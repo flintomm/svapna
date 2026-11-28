@@ -6,7 +6,7 @@ import { questions, cards, thinkers, HOW_MANY, HOW_MANY_CAP } from '../lib/atlas
 import { lessonsByModule } from '../lib/lessons.js';
 const siteUrl = 'https://svapnaproject.org/';
 const title = 'Svapna — the big questions and the history of dreaming, across 4,000 years';
-const description = `Three ways in. The questions: ${cards.length.toLocaleString('en')} passages from ${thinkers.length} thinkers, scriptures and traditions on ${HOW_MANY} of life’s big questions, each quoted from its source. The night: a history of dreaming in eight depths, from the Upanishads to the sleep laboratory. The sky: the history of astrology, and how horoscopes are made.`;
+const description = `${cards.length.toLocaleString('en')} sourced quotes on ${HOW_MANY} of life’s big questions, a history of dreaming, and the history of astrology. Free to read, every quote checked.`;
 // One light on the globe for every passage: where it was written, and the tone of its answer.
 const TONE = { low: 0, mid: 1, high: 2, none: 3 };
 const lights = cards.map(c => { const q = questions.find(x => x.id === c.question), st = q && q.steps.find(s => s.id === (c.readings[c.question] || {}).score); return [Math.round(c.lat * 10) / 10, Math.round(c.lng * 10) / 10, st ? TONE[st.tone] : 3]; });

@@ -21,9 +21,10 @@
 
   const cv = $('doors-gl'), T = window.THREE, doorQ = $('door-q'), doorD = $('door-d'), doorS = $('door-s'), stage = cv.parentElement;
   let scene = null;
-  if (T && cv) scene = (function () {
+  // The scene is built after the words have painted, so a slow phone shows the page first.
+  const build = () => { if (T && cv) scene = (function () {
     let renderer; try { renderer = new T.WebGLRenderer({ canvas: cv, antialias: true, alpha: true }); } catch { return null; }
-    renderer.setPixelRatio(Math.min(2, devicePixelRatio || 1)); renderer.setScissorTest(true); renderer.autoClear = false;
+    renderer.setPixelRatio(Math.min(innerWidth < 820 ? 1.5 : 2, devicePixelRatio || 1)); renderer.setScissorTest(true); renderer.autoClear = false;
     const night = () => root.dataset.mode !== 'light';
     const dotTex = (function () { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'), g = x.createRadialGradient(64, 64, 0, 64, 64, 64);
       g.addColorStop(0, 'rgba(255,255,255,1)'); g.addColorStop(.35, 'rgba(255,255,255,.45)'); g.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = g; x.fillRect(0, 0, 128, 128); return new T.CanvasTexture(c); })();
@@ -110,8 +111,12 @@
       renderer.setViewport(x, y, w, h); renderer.setScissor(x, y, w, h); cam.aspect = w / h; fn(w, h); cam.updateProjectionMatrix();
     }
     let last = 0, tt = 0, born = 0;
+    let slow = false, seen = 0, lag = 0;
     function frame(ts) {
-      requestAnimationFrame(frame); const dt = Math.min(64, ts - last || 16); last = ts; if (!onScreen || document.hidden) return;
+      requestAnimationFrame(frame); const raw = ts - last || 16, dt = Math.min(64, raw); last = ts; if (!onScreen || document.hidden) return;
+      // A device that cannot keep up gets a lighter scene: fewer pixels, and two frames in three skipped.
+      if (!slow && ++seen > 8 && seen < 40) { lag += raw; if (seen === 39 && lag / 31 > 45) { slow = true; renderer.setPixelRatio(1); } }
+      if (slow && seen++ % 3) return;
       const t = (tt += dt / 1000 * (reduce ? .15 : 1)); born = Math.min(1, born + dt / 1400);
       m[0] += (mouse[0] - m[0]) * Math.min(1, dt / 300); m[1] += (mouse[1] - m[1]) * Math.min(1, dt / 300);
       for (let i = 0; i < 3; i++) warm[i] += ((hot === i ? 1 : 0) - warm[i]) * Math.min(1, dt / 400);
@@ -138,5 +143,7 @@
     requestAnimationFrame(frame);
     cv.addEventListener('webglcontextlost', e => e.preventDefault()); cv.addEventListener('webglcontextrestored', () => location.reload());
     return { restyle };
-  })();
+  })(); };
+  const idle = window.requestIdleCallback ? () => requestIdleCallback(build, { timeout: 1200 }) : () => setTimeout(build, 200);
+  if (document.readyState === 'complete') idle(); else addEventListener('load', idle);
 })();
