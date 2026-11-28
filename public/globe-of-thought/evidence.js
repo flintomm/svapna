@@ -18494,6 +18494,111 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "apuleius-desire",
+      "question": "desire",
+      "name": "Apuleius",
+      "short": "Apuleius",
+      "work": "Apology (De Magia), chapter 20",
+      "excerpt": "he who desires least will possess most, inasmuch as he who wants but little will have all he wants.",
+      "period": "c. 158 CE",
+      "dateShort": "c. 158 CE",
+      "dateFull": "circa 158 CE",
+      "sortYear": 158,
+      "sourceLabel": "H. E. Butler translation (1909), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/2/6/2/9/26294/26294-8.txt",
+      "locator": "Chapter 20, beginning “I might even engage with you in controversy over the word poverty”.",
+      "place": "Sabratha, Libya",
+      "lat": 32.78,
+      "lng": 12.45,
+      "anchorType": "Documented delivery location",
+      "placeNote": "Apuleius was tried for magic before the proconsul Claudius Maximus at Sabratha in Roman Tripolitania, and delivered this defence there; the Gutenberg introduction says the trial took place at Sabrata, west of Oea, and the date is approximate.",
+      "placeSource": "https://gutenberg.pglaf.org/2/6/2/9/26294/26294-8.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "train",
+          "facet": "Wanting little",
+          "why": "Apuleius argues that a person is rich by wanting little, not by owning much, and that insatiable desire for gain is the real poverty. Desire is to be pared down by habit and judgement, not indulged and not abolished.",
+          "limit": "A courtroom speech of self-defence, in which praise of simple living answers a charge of marrying for money. The English is H. E. Butler’s 1909 translation, and the argument echoes Greek philosophical commonplaces.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "apuleius-happiness",
+      "question": "happiness",
+      "name": "Apuleius",
+      "short": "Apuleius",
+      "work": "Apology (De Magia), chapter 20",
+      "excerpt": "if my soul lacks nothing, I care little how much of the goods of this world be lacking to me; for it is no honour to possess them and no reproach to lack them.",
+      "period": "c. 158 CE",
+      "dateShort": "c. 158 CE",
+      "dateFull": "circa 158 CE",
+      "sortYear": 158,
+      "sourceLabel": "H. E. Butler translation (1909), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/2/6/2/9/26294/26294-8.txt",
+      "locator": "Chapter 20, final sentences, after “the badge of penury is desire, the badge of wealth contempt”.",
+      "place": "Sabratha, Libya",
+      "lat": 32.78,
+      "lng": 12.45,
+      "anchorType": "Documented delivery location",
+      "placeNote": "Apuleius was tried for magic before the proconsul Claudius Maximus at Sabratha in Roman Tripolitania, and delivered this defence there; the Gutenberg introduction says the trial took place at Sabrata, west of Oea, and the date is approximate.",
+      "placeSource": "https://gutenberg.pglaf.org/2/6/2/9/26294/26294-8.txt",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-oneself",
+          "facet": "The soul that lacks nothing",
+          "why": "Apuleius, answering a charge that his poverty shows him unworthy, says that a soul which wants nothing is untroubled by lacking the world's goods. Happiness rests on the state of the soul, not on possessions.",
+          "limit": "A courtroom speech of self-defence, so the praise of philosophical poverty serves his case against a charge of magic and of marrying a rich widow for her money. The English is H. E. Butler’s 1909 translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "apuleius-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Apuleius",
+      "short": "Apuleius",
+      "work": "Apology (De Magia), chapter 64",
+      "excerpt": "he is father without begetting, he knows no limitation of space or time or change, and therefore few may conceive and none may tell of his power.",
+      "period": "c. 158 CE",
+      "dateShort": "c. 158 CE",
+      "dateFull": "circa 158 CE",
+      "sortYear": 158,
+      "sourceLabel": "H. E. Butler translation (1909), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/2/6/2/9/26294/26294-8.txt",
+      "locator": "Chapter 64, after “All things depend upon the King of all things and for him only all things exist”.",
+      "place": "Sabratha, Libya",
+      "lat": 32.78,
+      "lng": 12.45,
+      "anchorType": "Documented delivery location",
+      "placeNote": "Apuleius was tried for magic before the proconsul Claudius Maximus at Sabratha in Roman Tripolitania, and delivered this defence there; the Gutenberg introduction says the trial took place at Sabrata, west of Oea, and the date is approximate.",
+      "placeSource": "https://gutenberg.pglaf.org/2/6/2/9/26294/26294-8.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "beyond-saying",
+          "facet": "The unnameable King of all things",
+          "why": "Apuleius, following Plato, describes the cause and father of all things as a being without limit of space, time or change, whose power few can conceive and no one can tell. An ultimate reality exists but lies beyond what words reach.",
+          "limit": "A courtroom speech, so the Platonic theology is used to mock the accuser’s charge of secret worship, and Apuleius declines to name the god he worships. The English is H. E. Butler’s 1909 translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "lucian-humiliation",
       "question": "humiliation",
       "name": "Lucian of Samosata",
@@ -19517,6 +19622,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "tertullian-desire",
+      "question": "desire",
+      "name": "Tertullian",
+      "short": "Tertullian",
+      "work": "De Spectaculis (The Shows), chapter 29",
+      "excerpt": "What greater pleasure than distaste of pleasure itself, contempt of all that the world can give, true liberty, a pure conscience, a contented life",
+      "period": "c. 200 CE",
+      "dateShort": "c. 200 CE",
+      "dateFull": "c. 200 CE",
+      "sortYear": 200,
+      "sourceLabel": "S. Thelwall translation (Ante-Nicene Fathers, vol. 3), New Advent",
+      "sourceUrl": "https://www.newadvent.org/fathers/0303.htm",
+      "locator": "Chapter 29, beginning “Even as things are, if your thought is to spend this period of existence in enjoyments”.",
+      "place": "Carthage (near Tunis), Tunisia",
+      "lat": 36.8,
+      "lng": 10.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Wikipedia describes Tertullian as an early Christian author from Carthage in the Roman province of Africa, born there and dying there after 220 CE. The page does not date this treatise to a place, so Carthage is the place of his career and not a recorded writing site.",
+      "placeSource": "https://en.wikipedia.org/wiki/Tertullian",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Renouncing the pleasures of the shows",
+          "why": "Tertullian argues that Christians should abstain from the public shows and finds the highest pleasure in the loss of taste for pleasure and in contempt for what the world offers. Desire for worldly enjoyment is to be given up.",
+          "limit": "A polemical treatise against theatre, circus and arena, in a nineteenth-century Ante-Nicene Fathers translation. It is aimed at Christians tempted by the shows, and the case rests on the belief that the shows are bound up with idol worship.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "tertullian-humiliation",
+      "question": "humiliation",
+      "name": "Tertullian",
+      "short": "Tertullian",
+      "work": "Of Patience, chapter 8",
+      "excerpt": "every injury, whether inflicted by tongue or hand, when it has lighted upon patience, will be dismissed with the same fate as, some weapon launched against and blunted on a rock",
+      "period": "c. 200 CE",
+      "dateShort": "c. 200 CE",
+      "dateFull": "c. 200 CE",
+      "sortYear": 200,
+      "sourceLabel": "S. Thelwall translation (Ante-Nicene Fathers, vol. 3), New Advent",
+      "sourceUrl": "https://www.newadvent.org/fathers/0325.htm",
+      "locator": "Chapter 8, “Of Patience Under Personal Violence and Malediction”.",
+      "place": "Carthage (near Tunis), Tunisia",
+      "lat": 36.8,
+      "lng": 10.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Wikipedia describes Tertullian as an early Christian author from Carthage in the Roman province of Africa, born there and dying there after 220 CE. The page does not date this treatise to a place, so Carthage is the place of his career and not a recorded writing site.",
+      "placeSource": "https://en.wikipedia.org/wiki/Tertullian",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "an-opinion",
+          "facet": "Injury blunted by patience",
+          "why": "Tertullian says an injury done by word or blow loses its force when it meets patience, as a weapon is blunted on rock. The harm of an insult depends on how the one insulted receives it.",
+          "limit": "A treatise on Christian patience by a North African writer, in a nineteenth-century Ante-Nicene Fathers translation. It is a religious ideal, modelled on Christ’s endurance, and not a general account of shame.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "tertullian-truth",
       "question": "truth",
       "name": "Tertullian",
@@ -19584,6 +19759,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "perpetua-death",
+      "question": "death",
+      "name": "Perpetua",
+      "short": "Perpetua",
+      "work": "The Passion of Perpetua and Felicitas, chapter 2 (Perpetua's prison account)",
+      "excerpt": "I was aroused, and knew that my brother was in suffering. But I trusted that my prayer would bring help to his suffering",
+      "period": "203 CE",
+      "dateShort": "203 CE",
+      "dateFull": "203 CE",
+      "sortYear": 203,
+      "sourceLabel": "Ante-Nicene Fathers, vol. 3 translation, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Ethical/The_Passion_of_the_Holy_Martyrs_Perpetua_and_Felicitas/Argument_II",
+      "locator": "Chapter 2, section 3, the vision of Dinocrates, after “I saw Dinocrates going out from a gloomy place”.",
+      "place": "Carthage, Tunisia",
+      "lat": 36.8,
+      "lng": 10.1,
+      "anchorType": "Documented writing location",
+      "placeNote": "The Passion states that Perpetua and her companions were held in prison at Carthage in the persecution of 203 CE and that she wrote the account in custody. The exact prison site is not known; the pin marks the city.",
+      "placeSource": "https://en.wikipedia.org/wiki/Perpetua_and_Felicitas",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Prayer for the dead brother",
+          "why": "Perpetua, awaiting the arena, takes a vision of her dead brother Dinocrates as proof that he still suffers after death and that her prayer can ease it. The dead continue to exist and can be helped by the living.",
+          "limit": "The account is a prison diary of a young Christian woman, preserved inside a later edited Latin Passion, here in the nineteenth-century Ante-Nicene Fathers translation. The belief rests on a dream she reports, and the Passion's editor, not Perpetua, shapes the frame.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "perpetua-free-will",
+      "question": "free-will",
+      "name": "Perpetua",
+      "short": "Perpetua",
+      "work": "The Passion of Perpetua and Felicitas, chapter 2 (Perpetua's prison account)",
+      "excerpt": "On that scaffold whatever God wills shall happen. For know that we are not placed in our own power, but in that of God.",
+      "period": "203 CE",
+      "dateShort": "203 CE",
+      "dateFull": "203 CE",
+      "sortYear": 203,
+      "sourceLabel": "Ante-Nicene Fathers, vol. 3 translation, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Ante-Nicene_Fathers/Volume_III/Ethical/The_Passion_of_the_Holy_Martyrs_Perpetua_and_Felicitas/Argument_II",
+      "locator": "Chapter 2, section 1, her answer to her father beginning “On that scaffold”.",
+      "place": "Carthage, Tunisia",
+      "lat": 36.8,
+      "lng": 10.1,
+      "anchorType": "Documented writing location",
+      "placeNote": "The Passion states that Perpetua and her companions were held in prison at Carthage in the persecution of 203 CE and that she wrote the account in custody. The exact prison site is not known; the pin marks the city.",
+      "placeSource": "https://en.wikipedia.org/wiki/Perpetua_and_Felicitas",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "Placed in God's power, not her own",
+          "why": "Perpetua tells her father, who begs her to renounce her faith, that at the trial whatever God wills will happen, because people are in God's power and not their own. Her fate is placed in God's hands.",
+          "limit": "A reply in a prison account, given to a father pleading with her, in a nineteenth-century Ante-Nicene Fathers translation. It states trust in God’s will before a trial and does not argue about whether she herself chooses to confess or not.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -19764,6 +20009,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "cyprian-of-carthage-desire",
+      "question": "desire",
+      "name": "Cyprian of Carthage",
+      "short": "Cyprian",
+      "work": "To Donatus (Epistle 1), chapter 14",
+      "excerpt": "He who is actually greater than the world can crave nothing, can desire nothing, from the world.",
+      "period": "c. 246 CE",
+      "dateShort": "c. 246 CE",
+      "dateFull": "c. 246 CE",
+      "sortYear": 246,
+      "sourceLabel": "Ante-Nicene Fathers, vol. 5 translation, New Advent",
+      "sourceUrl": "https://www.newadvent.org/fathers/050601.htm",
+      "locator": "Chapter 14, after “the one peaceful and trustworthy tranquillity”.",
+      "place": "Carthage, Tunisia",
+      "lat": 36.8,
+      "lng": 10.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Cyprian was a rhetorician at Carthage who was baptised there and wrote this letter to his friend Donatus shortly afterwards, around 246 CE, by the usual account. The linked page gives no place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Cyprian",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Freedom from craving the world",
+          "why": "Cyprian says the baptised man who has withdrawn from the world's distractions lifts his eyes to heaven and no longer craves anything from the world. Worldly desire is left behind, not managed.",
+          "limit": "A letter written soon after his conversion, in a nineteenth-century Ante-Nicene Fathers translation, and it describes the ideal of one who has already turned to God, not a method for getting there. The rhetoric is that of a new convert contrasting the world's vices with the Christian life.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "vatsyayana-desire",
       "question": "desire",
       "name": "Vatsyayana",
@@ -19831,6 +20111,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "cyprian-of-carthage-suffering",
+      "question": "suffering",
+      "name": "Cyprian of Carthage",
+      "short": "Cyprian",
+      "work": "On the Mortality, chapter 14",
+      "excerpt": "to embrace the benefit of the occasion; that in thus bravely showing forth our faith, and by suffering endured, going forward to Christ by the narrow way that Christ trod",
+      "period": "252 CE",
+      "dateShort": "252 CE",
+      "dateFull": "252 CE",
+      "sortYear": 252,
+      "sourceLabel": "Ante-Nicene Fathers, vol. 5 translation, New Advent",
+      "sourceUrl": "https://www.newadvent.org/fathers/050707.htm",
+      "locator": "Chapter 14, after “What sublimity, to stand erect amid the desolation of the human race”.",
+      "place": "Carthage, Tunisia",
+      "lat": 36.8,
+      "lng": 10.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Cyprian was bishop of Carthage and addressed this treatise to his flock during the plague that struck the city around 252 CE, by the usual account. The linked page gives no place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Cyprian",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "can-be-used",
+          "facet": "Plague as proof of faith",
+          "why": "Writing during the plague at Carthage, Cyprian says the sufferings of the disease are a proof of faith and the road by which believers go to Christ. The suffering is part of a larger good, not an evil without point. A second, independent reading moved this placement from “it has meaning” to “it can be put to use”: the words speak of embracing “the benefit of the occasion”, which is suffering put to use, and do not say it was sent.",
+          "limit": "A pastoral sermon for Christians, in a nineteenth-century Ante-Nicene Fathers translation. It offers consolation to believers who expect reward after death, and does not address the suffering of those outside that hope.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -19980,6 +20295,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "arnobius-of-sicca-death",
+      "question": "death",
+      "name": "Arnobius of Sicca",
+      "short": "Arnobius",
+      "work": "Against the Heathen (Adversus nationes), book 2, chapter 36",
+      "excerpt": "will He deign to confer eternal life upon souls also, although fell death seems able to cut them off and blot them out of existence in utter annihilation.",
+      "period": "c. 300 CE",
+      "dateShort": "c. 300 CE",
+      "dateFull": "c. 300 CE",
+      "sortYear": 300,
+      "sourceLabel": "Ante-Nicene Fathers, vol. 6 translation, New Advent",
+      "sourceUrl": "https://www.newadvent.org/fathers/06312.htm",
+      "locator": "Book 2, chapter 36, after “Not by nature, then, but by the good-will of God” and the comparison with the gods’ immortality.",
+      "place": "Sicca Veneria (El Kef), Tunisia",
+      "lat": 36.18,
+      "lng": 8.71,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Arnobius taught rhetoric at Sicca Veneria in Roman Africa, and Wikipedia and the usual accounts place the composition of Against the Heathen there around 300 CE; the linked text gives no place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Arnobius",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Immortality as God's gift",
+          "why": "Arnobius holds that souls are not immortal by nature and that death could annihilate them, yet God can confer eternal life on them as a gift. Something of the person is expected to go on, but only by grace.",
+          "limit": "A Latin apologetic work by a North African rhetorician newly turned Christian, in a nineteenth-century Ante-Nicene Fathers translation. The sentence is conditional and argumentative, part of a case against Platonist claims that the soul is immortal in itself.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "arnobius-of-sicca-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Arnobius of Sicca",
+      "short": "Arnobius",
+      "work": "Against the Heathen (Adversus nationes), book 1, chapter 31",
+      "excerpt": "of virtues inexpressible, of greatness indefinable; unrestricted as to locality, movement, and condition, concerning whom nothing can be clearly expressed by the significance of man's words.",
+      "period": "c. 300 CE",
+      "dateShort": "c. 300 CE",
+      "dateFull": "c. 300 CE",
+      "sortYear": 300,
+      "sourceLabel": "Ante-Nicene Fathers, vol. 6 translation, New Advent",
+      "sourceUrl": "https://www.newadvent.org/fathers/06311.htm",
+      "locator": "Book 1, chapter 31, the prayer beginning “O greatest, O Supreme Creator of things invisible!”.",
+      "place": "Sicca Veneria (El Kef), Tunisia",
+      "lat": 36.18,
+      "lng": 8.71,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Arnobius taught rhetoric at Sicca Veneria in Roman Africa, and Wikipedia and the usual accounts place the composition of Against the Heathen there around 300 CE; the linked text gives no place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Arnobius",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "beyond-saying",
+          "facet": "God beyond human words",
+          "why": "In a prayer inside his apologetic work Arnobius addresses God as the unseen first cause, whose greatness cannot be defined and about whom no human word can speak clearly. An ultimate reality is affirmed and placed beyond what language can state.",
+          "limit": "A prayer within a Latin polemic against pagan religion, by a rhetorician newly converted to Christianity, in a nineteenth-century Ante-Nicene Fathers translation. The sentence praises God and does not give grounds for the claim that he cannot be described.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -35460,6 +35845,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "takla-haymanot-death",
+      "question": "death",
+      "name": "Takla Haymanot (as reported in his Life)",
+      "short": "Takla Haymanot",
+      "work": "The Life of Takla Haymanot in the version of Dabra Libanos, farewell to the brethren",
+      "excerpt": "Observe patient endurance, and keep \"humility, and fear God, for these three things will bring a man unto the \"life which is everlasting.",
+      "period": "Life compiled after c. 1300; translated 1906",
+      "dateShort": "Life c. 14th–16th c.",
+      "dateFull": "Life compiled after his death in the 14th century or later; translated 1906",
+      "sortYear": 1450,
+      "sourceLabel": "E. A. Wallis Budge, The Life of Takla Haymanot in the Version of Dabra Libanos (1906), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/lifeoftaklahymnt00budg/lifeoftaklahymnt00budg_djvu.txt",
+      "locator": "Chapter on his departure from the brethren to Abbot Iyasus Mo'a, folio 118b-119a. The scanned text contains recognition errors.",
+      "place": "Dabra Libanos, Shewa, Ethiopia",
+      "lat": 9.71,
+      "lng": 38.85,
+      "anchorType": "Traditional association",
+      "placeNote": "The Life is the record kept at Debre Libanos, the house he founded in Shewa. The linked page does not name where this farewell took place, so the pin marks Debre Libanos as the tradition's home, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/lifeoftaklahymnt00budg/lifeoftaklahymnt00budg_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Everlasting life through humility",
+          "why": "The saint tells his brethren that patient endurance, humility and fear of God bring a man to everlasting life. He assumes a life beyond death to which conduct leads, so the person continues.",
+          "limit": "The words are put in the mouth of the thirteenth-century Ethiopian saint by the author of his Life, written long after his death, and translated by E. A. Wallis Budge in 1906. They are a monk's parting counsel, and the quotation marks inside the excerpt come from the printed text's line breaks.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "name": "Nezahualcoyotl (attributed), song in the Cantares Mexicanos",
       "short": "Nezahualcoyotl",
       "sourceLabel": "Daniel G. Brinton, Ancient Nahuatl Poetry (1887), Internet Archive",
@@ -36535,6 +36955,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "vision-of-mary-desire",
+      "question": "desire",
+      "name": "The Vision of Mary (Ethiopic)",
+      "short": "Vision of Mary",
+      "work": "Vision of Mary concerning Paradise and the punishments, in Legends of Our Lady Mary",
+      "excerpt": "those who have rejected and hated this fleeting world, and those who have not loved the riches of honour, and possessions, and any desirable thing of the world, and self, and pleasure",
+      "period": "Ethiopic version, undated medieval or later; translated 1922",
+      "dateShort": "Ethiopic version; trans. 1922",
+      "dateFull": "Ethiopic version of uncertain date, translated in 1922",
+      "sortYear": 1500,
+      "sourceLabel": "E. A. Wallis Budge, Legends of Our Lady Mary the Perpetual Virgin and Her Mother Hanna (1922), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/LegendsOfOurLadyMary/LegendsOfOurLadyMary_djvu.txt",
+      "locator": "The Vision of Mary, passage in which the Son describes who shall enter the city of God, folio 102b-103a. The scanned text contains recognition errors.",
+      "place": "Lake Tana region, Ethiopia",
+      "lat": 11.8,
+      "lng": 37.4,
+      "anchorType": "Approximate manuscript tradition",
+      "placeNote": "Budge's manuscripts came from the Ethiopian church library at Maqdala, taken in 1868, but the linked page does not say where or when this text was copied or composed; the pin marks the Ethiopian highland church tradition and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/LegendsOfOurLadyMary/LegendsOfOurLadyMary_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Hating the fleeting world",
+          "why": "In the vision Christ tells his mother who may enter the heavenly city: those who have rejected the world and not loved possessions, honour, any desirable thing, self or pleasure. Desire is to be given up entirely as the condition of entry.",
+          "limit": "This is an apocalyptic vision attributed to the Virgin Mary, kept in Ethiopic manuscripts and translated by E. A. Wallis Budge in 1922. The Ethiopic version derives from older Christian texts, is undated, and addresses monks above all, so the severe line may not be meant for every believer.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -38330,6 +38785,78 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "name": "Popol Vuh",
+      "short": "Popol Vuh",
+      "sourceLabel": "Brasseur de Bourbourg’s French translation (Paris, 1861), Internet Archive",
+      "sourceUrl": "https://archive.org/stream/popolvuhlelivres00bras_0/popolvuhlelivres00bras_0_djvu.txt",
+      "place": "Quiché highlands, Guatemala",
+      "lat": 14.94,
+      "lng": -91.11,
+      "anchorType": "Traditional association",
+      "placeNote": "The Popol Vuh was composed by Quiché Maya authors in the Guatemalan highlands, traditionally around Santa Cruz del Quiché, and the surviving copy was made at Chichicastenango; the exact place of writing is not stated in the linked page, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/popolvuhlelivres00bras_0/popolvuhlelivres00bras_0_djvu.txt",
+      "period": "Written in Quiché in the mid-sixteenth century",
+      "dateShort": "c. 1550s",
+      "dateFull": "circa 1550s",
+      "sortYear": 1555,
+      "id": "popol-vuh-meaning",
+      "question": "meaning",
+      "work": "Popol Vuh, the making of the first people",
+      "excerpt": "que nous soyons invoqués, que nous soyons adorés, que nous soyons commémorés par l'homme formé, par l'homme créé",
+      "translation": "that we may be invoked, that we may be adored, that we may be remembered by the man who is formed, by the man who is created",
+      "locator": "Part one, chapter two, the makers’ address to Xpiyacoc and Xmucané before the making of the wooden people. The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "meaning": {
+          "score": "meaning-given",
+          "facet": "Humans made to sustain the gods",
+          "why": "The makers say why people are to be made: so that the gods are invoked, adored and remembered. The purpose of human life is set by its makers before any human exists.",
+          "limit": "The Popol Vuh was written down in K’iche’ in the 1550s by Maya nobles under Spanish rule and survives in an eighteenth-century copy by the friar Francisco Ximénez. The words quoted are an 1861 French translation, with the translator’s additions in brackets; the English is the atlas’s own unreviewed translation. The speakers are the creator gods in a narrative, not a doctrine stated by the authors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "popol-vuh-truth",
+      "question": "truth",
+      "name": "Popol Vuh",
+      "short": "Popol Vuh",
+      "work": "Popol Vuh, the creation of the first four men",
+      "excerpt": "Seulement troublons un peu (notre œuvre), afin qu'il leur manque (quelque chose): ce n'est pas bon ce que nous voyons. Voudraient-ils par hasard s'égaler à nous qui les avons faits",
+      "translation": "Only let us disturb our work a little, so that something is lacking in them: what we see is not good. Would they by chance make themselves equal to us who made them?",
+      "period": "Written in Quiché in the mid-sixteenth century",
+      "dateShort": "c. 1550s",
+      "dateFull": "circa 1550s",
+      "sortYear": 1555,
+      "sourceLabel": "Brasseur de Bourbourg’s French translation (Paris, 1861), Internet Archive",
+      "sourceUrl": "https://archive.org/stream/popolvuhlelivres00bras_0/popolvuhlelivres00bras_0_djvu.txt",
+      "locator": "Part three, chapter two, the makers’ council after the first four men see and know everything. The scanned text contains recognition errors.",
+      "place": "Quiché highlands, Guatemala",
+      "lat": 14.94,
+      "lng": -91.11,
+      "anchorType": "Traditional association",
+      "placeNote": "The Popol Vuh was composed by Quiché Maya authors in the Guatemalan highlands, traditionally around Santa Cruz del Quiché, and the surviving copy was made at Chichicastenango; the exact place of writing is not stated in the linked page, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/popolvuhlelivres00bras_0/popolvuhlelivres00bras_0_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "truth": {
+          "score": "unscored",
+          "facet": "Limits set on human sight",
+          "why": "The makers decide that the first people know too much and deliberately leave something lacking in them, so human knowledge is real but held short of the whole. A second, independent reading moved this placement from “in part” to “unscored”: the quoted words say the makers left something lacking in people and do not name knowledge.",
+          "limit": "The Popol Vuh was written down in K’iche’ in the 1550s by Maya nobles under Spanish rule and survives in an eighteenth-century copy by the friar Francisco Ximénez. The words quoted are an 1861 French translation, with the translator’s additions in brackets; the English is the atlas’s own unreviewed translation. The speakers are the creator gods in a narrative, not a doctrine stated by the authors.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "john-calvin-free-will",
       "question": "free-will",
       "name": "John Calvin",
@@ -38618,6 +39145,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "nakuk-pech-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Nakuk Pech",
+      "short": "Nakuk Pech",
+      "work": "Chronicle of Chac Xulub Chen",
+      "excerpt": "Know ye, there comes to the town the one God, to the country the true God, the sign of the true God; go ye to live with Him, joyfully receive Him",
+      "period": "Written about 1562, in Maya",
+      "dateShort": "c. 1562",
+      "dateFull": "circa 1562",
+      "sortYear": 1562,
+      "sourceLabel": "Daniel G. Brinton, The Maya Chronicles (1882), Project Gutenberg text via the Internet Archive",
+      "sourceUrl": "https://archive.org/download/themayachronicle20205gut/20205-8.txt",
+      "locator": "Paragraph 30 of the Chronicle of Chac Xulub Chen, beginning “Thus also said our great father, Ah Naum Pech”.",
+      "place": "Chicxulub, Yucatán, Mexico",
+      "lat": 21.2,
+      "lng": -89.5,
+      "anchorType": "Documented writing location",
+      "placeNote": "The chronicle names Chac Xulub Chen, now Chicxulub, as the town Nakuk Pech governed and from which he writes; the pin is the village’s approximate position inland from the coast, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/download/themayachronicle20205gut/20205-8.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "The one true God announced to Maya lords",
+          "why": "The chronicler reports a Maya lord telling his people that the one true God is arriving and should be received gladly. God is affirmed as real and as the Christian God, while the speech also serves a case for cooperating with the conquest.",
+          "limit": "A report of a lord’s speech inside a chronicle written by a Christian convert under Spanish rule, partly to secure his family’s land and status, so the belief may be shaped by that purpose. The English is Daniel Brinton’s 1882 translation of a Maya text, and the speech is of Naum Pech as told by Nakuk Pech.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "joseph-karo-self-or-others-first",
       "question": "self-or-others-first",
       "name": "Joseph Karo",
@@ -38794,6 +39356,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "cuzco-informants-recorded-by-molina-death",
+      "question": "death",
+      "name": "Cuzco informants (recorded by Cristóbal de Molina)",
+      "short": "Cuzco informants",
+      "work": "Account of the Fables and Rites of the Yncas",
+      "excerpt": "they believed and held it for certain that souls did not die, but that those of good men went to rest with the Creator",
+      "period": "c. 1575",
+      "dateShort": "c. 1575",
+      "dateFull": "circa 1575",
+      "sortYear": 1575,
+      "sourceLabel": "Clements R. Markham translation, Narratives of the Rites and Laws of the Yncas (1873), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/narrativesofrite00markiala/narrativesofrite00markiala_djvu.txt",
+      "locator": "Account of the Fables and Rites of the Yncas, description of the feast at which the dead bodies were brought out and fed, sentence beginning “For they believed and held it for certain”. The scanned text contains recognition errors.",
+      "place": "Cuzco, Peru",
+      "lat": -13.52,
+      "lng": -71.97,
+      "anchorType": "Documented writing location",
+      "placeNote": "Molina served in Cuzco and gathered his informants there; the rite described took place in the Inca capital. The linked page gives the text only; the exact pin still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/narrativesofrite00markiala/narrativesofrite00markiala_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Souls that do not die",
+          "why": "The passage reports that the Incas held souls not to die, the souls of good men going to rest with the Creator, and fed the dead as if they were alive. Something of the person is said to go on after death.",
+          "limit": "Reported by the Spanish priest Cristóbal de Molina from Inca informants in Cuzco, c. 1575, and set in a Christian frame: the reference to a place of punishment for bad men may owe something to the reporter. The English is Clements Markham’s 1873 translation, from a scan.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "teresa-of-avila-desire",
       "question": "desire",
       "name": "Teresa of Ávila",
@@ -38827,6 +39424,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "topa-inca-yupanqui-recorded-by-molina-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Túpac Inca Yupanqui (as reported by Cristóbal de Molina)",
+      "short": "Túpac Inca Yupanqui",
+      "work": "Account of the Fables and Rites of the Yncas",
+      "excerpt": "it was not possible that the Sun could be the God who created all things, for if he was he would not permit a small cloud to obscure his splendour",
+      "period": "c. 1575 (reporting the reign of Túpac Inca Yupanqui, late 15th century)",
+      "dateShort": "c. 1575",
+      "dateFull": "circa 1575",
+      "sortYear": 1575,
+      "sourceLabel": "Clements R. Markham translation, Narratives of the Rites and Laws of the Yncas (1873), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/narrativesofrite00markiala/narrativesofrite00markiala_djvu.txt",
+      "locator": "Account of the Fables and Rites of the Yncas, passage on the Ynca who observed that the Sun never rested, beginning “He observed that it never had any rest”. The scanned text contains recognition errors.",
+      "place": "Cuzco, Peru",
+      "lat": -13.52,
+      "lng": -71.97,
+      "anchorType": "Documented writing location",
+      "placeNote": "Molina was a priest of the Hospital of Our Lady of Succour in Cuzco and gathered his informants there; the text itself names Cuzco buildings. The linked page gives the text only; the exact pin still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/narrativesofrite00markiala/narrativesofrite00markiala_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "A maker behind the Sun",
+          "why": "The Inca ruler is reported to have argued that the Sun, which never rests and can be dimmed by a cloud, cannot be the creator, so that someone must direct it: the Pacha-Yachachi, maker of the world. That affirms a creator behind the visible gods.",
+          "limit": "Reported by the Spanish priest Cristóbal de Molina (Cuzco, c. 1575) from Inca informants about a ruler of a century earlier, so the reasoning may have been shaped in the telling and by Christian expectations. The English is Clements Markham’s 1873 translation, from a scan.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -40360,6 +40992,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "garcilaso-inca-kin-given-or-made",
+      "question": "given-or-made",
+      "name": "Garcilaso’s Inca relatives (as reported by Inca Garcilaso de la Vega)",
+      "short": "Garcilaso’s Inca kin",
+      "work": "Comentarios reales de los Incas (Royal Commentaries of the Incas), Book I",
+      "excerpt": "to give them precepts and laws by which to live as reasonable and civilised men, and to teach them to live in houses and towns, to cultivate maize and other crops",
+      "period": "Spoken in Cuzco c. 1550s, written down 1609 (Comentarios reales)",
+      "dateShort": "1609",
+      "dateFull": "1609, reporting talk of the 1550s",
+      "sortYear": 1609,
+      "sourceLabel": "Clements R. Markham translation, First Part of the Royal Commentaries of the Yncas (1869), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/firstpartroyalc00markgoog/firstpartroyalc00markgoog_djvu.txt",
+      "locator": "Book I, chapter 15 (Garcilaso’s conversation with his uncle on the origin of the Incas), speech beginning “Our Father the Sun”. The scanned text contains recognition errors.",
+      "place": "Cuzco, Peru",
+      "lat": -13.52,
+      "lng": -71.97,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Garcilaso says the conversations took place in his mother’s house in Cuzco, where he grew up, though he wrote them down in Spain half a century later. The linked page gives the text only; the exact pin still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/firstpartroyalc00markgoog/firstpartroyalc00markgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "made",
+          "facet": "Civilised by teaching",
+          "why": "The aged Inca relative says the Sun sent his children to teach the scattered people laws, houses and farming so as to live as reasonable and civilised men instead of like beasts. People become what they are through instruction and formation by others.",
+          "limit": "The speaker is an Inca elder as remembered fifty years later by his mestizo nephew, in a founding story that also serves to justify Inca rule. The words are Garcilaso’s record in Markham’s 1869 translation, from a scan, not a transcript.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "garcilaso-inca-kin-humiliation",
+      "question": "humiliation",
+      "name": "Garcilaso’s Inca relatives (as reported by Inca Garcilaso de la Vega)",
+      "short": "Garcilaso’s Inca kin",
+      "work": "Comentarios reales de los Incas (Royal Commentaries of the Incas), Book I",
+      "excerpt": "they always concluded their conversations with tears and mourning, saying “We are turned from rulers into vassals.”",
+      "period": "Spoken in Cuzco c. 1550s, written down 1609 (Comentarios reales)",
+      "dateShort": "1609",
+      "dateFull": "1609, reporting talk of the 1550s",
+      "sortYear": 1609,
+      "sourceLabel": "Clements R. Markham translation, First Part of the Royal Commentaries of the Yncas (1869), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/firstpartroyalc00markgoog/firstpartroyalc00markgoog_djvu.txt",
+      "locator": "Book I, chapter 15, the paragraph describing how his Inca relatives visited his mother and mourned their lost happiness. The scanned text contains recognition errors.",
+      "place": "Cuzco, Peru",
+      "lat": -13.52,
+      "lng": -71.97,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Garcilaso says the conversations took place in his mother’s house in Cuzco, where he grew up, though he wrote them down in Spain half a century later. The linked page gives the text only; the exact pin still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/firstpartroyalc00markgoog/firstpartroyalc00markgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "Fallen from rulers to vassals",
+          "why": "Garcilaso reports that the surviving Incas and their women ended their talks of past glory in tears, lamenting that they had gone from rulers to vassals. The loss of rank is felt as a real injury to a people and its standing.",
+          "limit": "Garcilaso reports the grief of his mother’s kin as a boy remembered it, and uses it to frame his history; the words are his, in Markham’s 1869 translation from a scan. It concerns a conquered nobility, not humiliation in general.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "inca-garcilaso-death",
       "question": "death",
       "name": "Inca Garcilaso de la Vega",
@@ -40428,6 +41130,113 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "juan-de-santa-cruz-pachacuti-yamqui-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Juan de Santa Cruz Pachacuti Yamqui Salcamayhua",
+      "short": "Pachacuti Yamqui",
+      "work": "Relación de antigüedades deste reyno del Piru (Account of the Antiquities of Peru)",
+      "excerpt": "God is the true God above all other Gods, the powerful God our Creator, and he it is who, by his order, rules the heavens throughout all ages, as supreme Lord and Judge",
+      "period": "c. 1613",
+      "dateShort": "c. 1613",
+      "dateFull": "circa 1613",
+      "sortYear": 1613,
+      "sourceLabel": "Clements R. Markham translation, Narratives of the Rites and Laws of the Yncas (1873), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/narrativesofrite00markiala/narrativesofrite00markiala_djvu.txt",
+      "locator": "Opening profession of faith of the Relación, in the paragraph following the Creed, beginning “God is the true God”. The scanned text contains recognition errors.",
+      "place": "Canchis, Cuzco region, Peru",
+      "lat": -14.27,
+      "lng": -71.23,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Pachacuti Yamqui was a native noble of the Canas and Canchis provinces south-east of Cuzco, and the Relación is traditionally associated with that district. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/narrativesofrite00markiala/narrativesofrite00markiala_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "God as supreme Lord and Judge",
+          "why": "The Quechua nobleman affirms the Christian God as the one true God above all others, creator and ruler of the heavens. An ultimate reality is asserted plainly.",
+          "limit": "A Christian profession of faith that opens an account of pre-Conquest legends, written by a baptised Indian noble for Spanish readers and probably shaped by what they expected to read. The English is Clements Markham’s 1873 translation, from a scan.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "felipe-guaman-poma-de-ayala-death",
+      "question": "death",
+      "name": "Felipe Guaman Poma de Ayala",
+      "short": "Guaman Poma",
+      "work": "Nueva corónica y buen gobierno, first age of the Indians (page 70)",
+      "excerpt": "se enterrauan con sus comidas y beuidas y con su rropa y lleuauan plata y muger y llorauan muy mucho de los defuntos, como auían de padeser tanto trauajo en la otra uida después de muertos",
+      "translation": "they were buried with their food and drink and their clothes, and carried silver and a wife, and mourned the dead greatly, because they would suffer so much hardship in the other life after death.",
+      "period": "c. 1615",
+      "dateShort": "c. 1615",
+      "dateFull": "circa 1615",
+      "sortYear": 1615,
+      "sourceLabel": "Royal Library of Denmark (Det Kgl. Bibliotek), Guaman Poma Website, transcription of GKS 2232 4º",
+      "sourceUrl": "https://www.kb.dk/permalink/2006/poma/70/es/text/",
+      "locator": "Page 70 of the manuscript (foja 70), the chapter on the first age of the Indians, the sentence following the account of hell.",
+      "place": "Huamanga region, Ayacucho, Peru",
+      "lat": -13.16,
+      "lng": -74.22,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Guaman Poma came from the Lucanas and Huamanga country of Ayacucho and wrote much of the chronicle there before taking it to Lima; the exact place of writing is uncertain. The linked page gives the transcription only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://www.kb.dk/permalink/2006/poma/70/es/text/",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Toil in the life after death",
+          "why": "Guaman Poma says that the early Andean peoples buried their dead with food, clothing and goods and wept for them because they would endure hardship in another life after death. The person is taken to go on after death.",
+          "limit": "An Andean noble writing for the Spanish king in c. 1615, who presents pre-Inca burial customs through a Christian frame and sets them in an age before the Incas to criticise later idolatry. The English is the atlas’s own unreviewed translation, and the original spelling is kept.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "felipe-guaman-poma-de-ayala-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Felipe Guaman Poma de Ayala",
+      "short": "Guaman Poma",
+      "work": "Nueva corónica y buen gobierno, second age of the Indians (page 54)",
+      "excerpt": "O, señor, ¿adónde estás? ¿En el cielo o en el mundo o en el cabo del mundo o en el ynfierno? ¿Adónde estás? ¡Oyme, hazerdor del mundo y de los hombres! ¡Oyme, Dios!",
+      "translation": "O Lord, where are you? In heaven, or in the world, or at the end of the world, or in hell? Where are you? Hear me, maker of the world and of men! Hear me, God!",
+      "period": "c. 1615",
+      "dateShort": "c. 1615",
+      "dateFull": "circa 1615",
+      "sortYear": 1615,
+      "sourceLabel": "Royal Library of Denmark (Det Kgl. Bibliotek), Guaman Poma Website, transcription of GKS 2232 4º",
+      "sourceUrl": "https://www.kb.dk/permalink/2006/poma/54/es/text/",
+      "locator": "Page 54 of the manuscript (foja 54), the chapter on the second age of the Indians, the prayer ending with the Quechua refrain “Uyariway”.",
+      "place": "Huamanga region, Ayacucho, Peru",
+      "lat": -13.16,
+      "lng": -74.22,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Guaman Poma came from the Lucanas and Huamanga country of Ayacucho and wrote much of the chronicle there before taking it to Lima; the exact place of writing is uncertain. The linked page gives the transcription only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://www.kb.dk/permalink/2006/poma/54/es/text/",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "A maker invoked across the world",
+          "why": "Guaman Poma gives the prayer that early Andean peoples are said to have cried to the maker of the world and of men, asking where he was and begging him to hear. A creator is affirmed as real even though his place is unknown.",
+          "limit": "The author, a Christianised Andean noble writing c. 1615, translates a Quechua invocation and frames it as an early knowledge of the true God, so Christian wording may have shaped it. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -41039,6 +41848,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "wendat-informants-recorded-by-jean-de-brebeuf-death",
+      "question": "death",
+      "name": "Wendat (Huron) informants (recorded by Jean de Brébeuf)",
+      "short": "Wendat",
+      "work": "Jesuit Relations, Brébeuf's account of the Hurons in the Relation of 1636",
+      "excerpt": "The souls which are stronger and more robust have their gathering place, as I have said, toward the West, where each Nation has its own Village",
+      "period": "Written 1636; published 1637",
+      "dateShort": "1636",
+      "dateFull": "Written in 1636 and published in 1637",
+      "sortYear": 1636,
+      "sourceLabel": "Reuben Gold Thwaites (ed.), The Jesuit Relations and Allied Documents, vol. 10, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/jesuitrelationsa0010jesu/jesuitrelationsa0010jesu_djvu.txt",
+      "locator": "Volume 10, Brébeuf's chapter on the beliefs of the Hurons, in the account of the souls after death. The scanned text contains recognition errors.",
+      "place": "Ihonatiria, Huronia, Ontario, Canada",
+      "lat": 44.65,
+      "lng": -79.95,
+      "anchorType": "Approximate mission location",
+      "placeNote": "In 1636 Brébeuf lived and wrote at the Jesuit mission of Ihonatiria in Huronia, on Georgian Bay, Ontario. The exact site is uncertain and the linked page does not give coordinates; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/jesuitrelationsa0010jesu/jesuitrelationsa0010jesu_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The village of souls",
+          "why": "Brébeuf reports the Wendat belief that the souls of the dead go on to a gathering place in the west, with a village for each nation. Something of the person continues in a society much like the living one.",
+          "limit": "This is a Jesuit missionary's summary of Wendat belief, written to persuade French readers and patrons, and it speaks of “Savages” with contempt; the Wendat speakers are unnamed and their own words are not given. The English is the 1897-1901 Thwaites edition translation of Brébeuf's French.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -41889,6 +42733,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "abd-al-rahman-al-sadi-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Abd al-Rahman al-Sa'di",
+      "short": "Al-Sa'di",
+      "work": "Tarikh es-Soudan, doxology",
+      "excerpt": "Louange à Dieu, à qui seul appartiennent l'empire, l'éternité, la puissance et la gloire, et dont la science embrasse toutes les choses.",
+      "translation": "Praise be to God, to whom alone belong sovereignty, eternity, power and glory, and whose knowledge embraces all things.",
+      "period": "c. 1655",
+      "dateShort": "c. 1655",
+      "dateFull": "c. 1655",
+      "sortYear": 1655,
+      "sourceLabel": "Octave Houdas translation (1900), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/tarikhessoudanpa00sadauoft/tarikhessoudanpa00sadauoft_djvu.txt",
+      "locator": "Opening “Doxologie”, first paragraph after the invocation. The scanned text contains recognition errors.",
+      "place": "Timbuktu, Mali",
+      "lat": 16.77,
+      "lng": -3.01,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Al-Sa'di, an imam and scholar of Timbuktu, wrote the chronicle in that city in the mid-seventeenth century, as the work itself and standard accounts state; the linked scan does not mark the place of writing, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abd_al-Rahman_al-Sa%27di",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "Praise of God in the Tarikh",
+          "why": "The Timbuktu chronicler opens his history by naming God as the one possessor of eternity and power, whose knowledge takes in everything. God is treated as the ultimate, real and all-knowing.",
+          "limit": "A conventional Islamic doxology opening a chronicle of the Songhay empire and Timbuktu, written in Arabic and read here in Octave Houdas’s 1900 French translation; the English rendering is the atlas’s own unreviewed translation. It states belief and does not argue for it.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -46463,6 +47343,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "apu-ollantay-desire",
+      "question": "desire",
+      "name": "Apu Ollantay",
+      "short": "Ollantay",
+      "work": "Apu Ollantay, Act I (speech of Ollantay)",
+      "excerpt": "Yet will I fight all these combined And risk all else to gain my end, And whether it be life or death I’ll cast myself at Coyllur’s feet.",
+      "period": "Colonial-era Quechua drama, manuscripts of the 18th century",
+      "dateShort": "18th c.",
+      "dateFull": "eighteenth century",
+      "sortYear": 1770,
+      "sourceLabel": "Clements R. Markham translation, Ollanta: An Ancient Ynca Drama (1871), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/9/0/6/9068/9068-0.txt",
+      "locator": "Act I, Ollantay’s reply to Piqui Chaqui, beginning “Have I not already said”.",
+      "place": "Cuzco, Peru",
+      "lat": -13.52,
+      "lng": -71.97,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The drama is set at the Inca court in Cuzco and was preserved in manuscripts from the Cuzco region; where it was composed is unknown. The linked page gives the translation only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/9/0/6/9068/9068-0.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "follow",
+          "facet": "Passion that risks everything",
+          "why": "The general Ollantay declares that no mountain, enemy or death will stop his pursuit of the Inca’s daughter, and he stakes everything on it. Desire is treated as something to be obeyed and fulfilled whatever it costs.",
+          "limit": "A speech by a dramatic character, not a statement of the author’s own doctrine; the play ends with the lover’s defeat and pardon. The anonymous Quechua drama survives in colonial manuscripts of uncertain date, and this is Clements Markham’s 1871 English verse translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "baron-d-holbach-death",
       "question": "death",
       "name": "Paul-Henri Thiry, Baron d’Holbach",
@@ -48767,6 +49682,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "jean-jacques-dessalines-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Jean-Jacques Dessalines",
+      "short": "Dessalines",
+      "work": "Proclamation of 1804, as given in Beard’s Life of Toussaint L’Ouverture",
+      "excerpt": "What to me is the opinion which will be entertained of my conduct by my contemporaries, and by future generations 1 I have done my duty; I approve my conduct — that suffices.",
+      "period": "April 1804",
+      "dateShort": "1804",
+      "dateFull": "April 1804",
+      "sortYear": 1804,
+      "sourceLabel": "J. R. Beard, The Life of Toussaint L’Ouverture (1853), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/lifeoftoussaintlbear/lifeoftoussaintlbear_djvu.txt",
+      "locator": "Chapter on the proclamation after the massacre of the French, the paragraph beginning “Yes! we have given back to those anthropophagi war for war”. The scanned text contains recognition errors.",
+      "place": "Cap-Haïtien, Haiti",
+      "lat": 19.74,
+      "lng": -72.21,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "Dessalines issued this proclamation as ruler of newly independent Haiti in spring 1804, and it is generally associated with his headquarters at the Cape (Cap-Haïtien); the linked page does not state the place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/lifeoftoussaintlbear/lifeoftoussaintlbear_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "self",
+          "facet": "Own conscience over the verdict of others",
+          "why": "Dessalines says the opinion of his contemporaries and of later generations counts for nothing to him, because he has done his duty and approves his own conduct. The speaker’s own judgment is the final authority, which places the passage with the self.",
+          "limit": "The words come from the proclamation of April 1804 that defended the killing of the French colonists, quoted in English in a nineteenth-century biography of Toussaint; the translation is Beard’s or his source’s, and the question mark is misprinted as “1” in the scan. The same proclamation appeals to the preservation of his “unfortunate brethren”, so the claim of self-approval sits beside a claim of duty to others.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "william-wordsworth-lasting-self",
       "question": "lasting-self",
       "name": "William Wordsworth",
@@ -49157,6 +50107,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "andrianampoinimerina-death",
+      "question": "death",
+      "name": "Andrianampoinimerina (recorded by W. E. Cousins)",
+      "short": "Andrianampoinimerina",
+      "work": "Malagasy Kabary, as quoted in James Sibree, Madagascar Before the Conquest",
+      "excerpt": "My flesh will be buried, but my spirit and my mind will still be with you",
+      "period": "1810",
+      "dateShort": "1810",
+      "dateFull": "1810, shortly before the king's death",
+      "sortYear": 1810,
+      "sourceLabel": "James Sibree, Madagascar Before the Conquest (1896), Internet Archive full text, footnote quoting Cousins's Malagasy Kabary",
+      "sourceUrl": "https://archive.org/stream/madagascarbefore00sibr/madagascarbefore00sibr_djvu.txt",
+      "locator": "Footnote to the section on dreams and omens, p. 189, beginning 'The Malagasy have a very strong belief in life after death'. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate historical association",
+      "placeNote": "Andrianampoinimerina ruled Imerina from his capitals at Ambohimanga and Antananarivo and died in 1810; the text does not say where the words were spoken, so the pin marks the royal capital area, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/madagascarbefore00sibr/madagascarbefore00sibr_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The king's spirit after burial",
+          "why": "The dying Merina king says that only his body will be buried and that his spirit and mind will remain with his people and his successor, so something of him goes on after death.",
+          "limit": "These are reported words of a king shortly before his death, taken down in Malagasy by the missionary W. E. Cousins and rendered in English, then quoted in a footnote by James Sibree, who adds that the Malagasy strongly believe in life after death. The wording passed through a missionary translator and an oral tradition, and the speaker is addressing his subjects and heir rather than answering a seeker.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "andrianampoinimerina-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Andrianampoinimerina (recorded by W. E. Cousins)",
+      "short": "Andrianampoinimerina",
+      "work": "Farewell speech of Andrianampoinimerina, translated by W. E. Cousins",
+      "excerpt": "There is not a mountain I did not climb, nor a hillside on which I did not fight. For God who gave me the land gave it without reserve",
+      "period": "1810 (written down after 1820; translated 1885)",
+      "dateShort": "1810",
+      "dateFull": "1810, the year of the king's death; translation published 1885",
+      "sortYear": 1810,
+      "sourceLabel": "W. E. Cousins's translation, The Antananarivo Annual and Madagascar Magazine, no. 9 (Christmas 1885), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann02unkngoog/antananarvioann02unkngoog_djvu.txt",
+      "locator": "'Translation of the Farewell Speech of Andrianampoinimerina', the paragraph beginning 'O Idama, I am going home, and I shall leave you as my successor', pp. 48-49 of the Annual. The scanned text contains recognition errors.",
+      "place": "Ambohipo, near Antananarivo, Madagascar",
+      "lat": -18.96,
+      "lng": 47.49,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The introduction to the speech says it was spoken when the king was very ill at Ambohipo, a hill and royal residence just south-west of Antananarivo; the pin is an approximate position for that place, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann02unkngoog/antananarvioann02unkngoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "God as giver of the land",
+          "why": "The dying Merina king names God as the one who gave him his land, attributing his conquests to a divine gift rather than to his own strength alone, so he affirms a God who acts in the world.",
+          "limit": "The speech was kept by oral tradition and written down only after missionaries arrived in 1820; Cousins, its translator, warns that such speeches cannot be relied on as perfectly accurate and that the text is partly obscure. The Malagasy word translated 'God' (Andriamanitra or Zanahary) and the missionary's English rendering may colour a native idea of a creator.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "jane-austen-happiness",
       "question": "happiness",
       "name": "Jane Austen",
@@ -49365,6 +50385,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "mariano-melgar-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Mariano Melgar",
+      "short": "Melgar",
+      "work": "A la soledad (Oda III)",
+      "excerpt": "Oh Soledad amable, Donde vive el sosiego Que el hombre en otras partes busca en vano",
+      "translation": "O kindly Solitude, where lives the calm that man seeks in vain elsewhere.",
+      "period": "c. 1815",
+      "dateShort": "c. 1815",
+      "dateFull": "circa 1815",
+      "sortYear": 1815,
+      "sourceLabel": "Spanish Wikisource, Poesías de don Mariano Melgar",
+      "sourceUrl": "https://es.wikisource.org/wiki/A_la_soledad_(Melgar)",
+      "locator": "Oda III, opening lines of the first stanza.",
+      "place": "Arequipa, Peru",
+      "lat": -16.4,
+      "lng": -71.53,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Melgar lived and wrote in Arequipa until he joined the 1815 rising and was shot at Humachiri. The linked page gives the poem only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/A_la_soledad_(Melgar)",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "Peace found in solitude",
+          "why": "The ode addresses Solitude as the place where peace lives and says that the world, by contrast, only inflames desire and then refuses what it promised. Being alone is commended over life among others.",
+          "limit": "A short Romantic ode by a young Arequipa poet, written before his death in 1815; the speaker praises retreat as a pose as much as a plan of life. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -50219,6 +51275,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "malagasy-song-recorded-by-edward-baker-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Malagasy song of friendship (recorded by Edward Baker)",
+      "short": "Song of friendship",
+      "work": "'Exhortation to Friendship', in 'On the Poetry of Madagascar'",
+      "excerpt": "Let the living love each other; and do not build two houses too distant: for the distant (neighbour) cannot be called in, but the near will be preferred, and the many (together) are happy",
+      "period": "1820s (translation printed in the 1880s)",
+      "dateShort": "c. 1825",
+      "dateFull": "circa 1825, translated by Baker; printed in the Antananarivo Annual in the 1880s",
+      "sortYear": 1825,
+      "sourceLabel": "Edward Baker, 'On the Poetry of Madagascar', The Antananarivo Annual and Madagascar Magazine, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann02unkngoog/antananarvioann02unkngoog_djvu.txt",
+      "locator": "Piece 'Exhortation to Friendship', fourth verse, pp. 198-199 of the Annual. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate collecting association",
+      "placeNote": "Baker was a London Missionary Society missionary in Madagascar in the 1820s, most of it in and around the capital, and made his translations of Merina verse there; the text does not locate the song itself, so the pin marks Antananarivo, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann02unkngoog/antananarvioann02unkngoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "Living close to neighbours",
+          "why": "The song urges neighbours to build close together because a distant neighbour cannot be called on while a near one can, and it says that people in numbers are happy, so it values living among others.",
+          "limit": "This is an anonymous Malagasy composition rendered into English prose by the missionary Edward Baker in the 1820s and printed long afterwards in the Antananarivo Annual; the English is a free translation of an oral song and some words are bracketed by the translator. The verse speaks to the living in general and does not weigh any value of solitude.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "wolof-proverbs-inward-or-others",
       "question": "inward-or-others",
       "name": "Wolof proverbs (in Richard Burton’s Wit and Wisdom from West Africa)",
@@ -50428,6 +51519,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "razafilahy-death",
+      "question": "death",
+      "name": "Razafilahy (recorded by William Ellis)",
+      "short": "Razafilahy",
+      "work": "'A Song concerning the Dead', in Ellis's History of Madagascar, vol. 1",
+      "excerpt": "Their shrouded heads unmoving lie, Unknown the friends that o’er them sigh, Ah ! where are those thus doomed to die ?",
+      "period": "1820s-1830s (published 1838)",
+      "dateShort": "c. 1830",
+      "dateFull": "circa 1830; published in 1838",
+      "sortYear": 1830,
+      "sourceLabel": "William Ellis, History of Madagascar (London, 1838), vol. 1, Internet Archive full text; verse translated by Mr. Baker",
+      "sourceUrl": "https://archive.org/stream/historyofmadagas11838elli/historyofmadagas11838elli_djvu.txt",
+      "locator": "Vol. 1, chapter on the language, literature and music of the Malagasy, p. 276, the verse 'A Song concerning the Dead', second stanza. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Ellis says the bard came from Ambohimanarina and visited the capital, where the verses were taken down at the request of members of the mission; the pin marks Antananarivo, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/historyofmadagas11838elli/historyofmadagas11838elli_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unknown",
+          "facet": "Where the dead have gone",
+          "why": "The bard describes the dead as lying still and unaware of the friends who mourn them, and ends each stanza with the unanswered question of where those doomed to die have gone, so the song leaves their fate open.",
+          "limit": "The song was taken down in Malagasy from a travelling bard who visited the capital and was rendered into rhymed English verse by a missionary, Mr. Baker, who kept to the same number of lines, so the English is shaped by the metre. Ellis did not witness the performance and the Malagasy original is not given alongside the excerpt.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -50994,6 +52120,111 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "juan-francisco-manzano-death",
+      "question": "death",
+      "name": "Juan Francisco Manzano",
+      "short": "Manzano",
+      "work": "To Death (in Poems by a Slave in the Island of Cuba)",
+      "excerpt": "But let it be, when thou dost see me yield, Give my whole heart and soul to God above. To him who gave me life, nay more, revealed The truths of life eternal and of love.",
+      "period": "1830s, published 1840",
+      "dateShort": "1830s (pub. 1840)",
+      "dateFull": "written in the 1830s, published in 1840",
+      "sortYear": 1838,
+      "sourceLabel": "Poems by a Slave in the Island of Cuba, trans. R. R. Madden (1840), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poemsbyslaveinis00manz/poemsbyslaveinis00manz_djvu.txt",
+      "locator": "The poem “To Death”, final stanza, in the Poems section. The scanned text contains recognition errors.",
+      "place": "Havana, Cuba",
+      "lat": 23.08,
+      "lng": -82.37,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Manzano wrote his poems while enslaved in the Havana and Matanzas region of Cuba and gave the manuscripts to Madden in Havana in 1836; the exact place of composition of this poem is not stated, so the pin marks Havana approximately. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/poemsbyslaveinis00manz/poemsbyslaveinis00manz_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Giving the soul to God at death",
+          "why": "The speaker asks death to wait, but when it comes he will give his soul to the God who revealed eternal life. The passage treats death as a handing over of the soul to God and not an end, so it sits with continuation.",
+          "limit": "A poem written by Manzano while enslaved in Cuba and published in R. R. Madden's English verse translation of 1840, so the wording and rhyme are Madden's rather than Manzano's. It is a devotional poem and may use the conventions of Christian verse as much as personal certainty.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "juan-francisco-manzano-truth",
+      "question": "truth",
+      "work": "Religion: an Ode (in Poems by a Slave in the Island of Cuba)",
+      "excerpt": "Tis thou, O God, by faith who dost reveal Mysterious wonders to our senses weak : When thou dost speak to hearts that deeply feel, And humbly hear when thou dost deign to speak.",
+      "locator": "Final part of the ode “Religion”, beginning “'Tis thou, O God”. The scanned text contains recognition errors.",
+      "name": "Juan Francisco Manzano",
+      "short": "Manzano",
+      "period": "1830s, published 1840",
+      "dateShort": "1830s (pub. 1840)",
+      "dateFull": "written in the 1830s, published in 1840",
+      "sortYear": 1838,
+      "sourceLabel": "Poems by a Slave in the Island of Cuba, trans. R. R. Madden (1840), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poemsbyslaveinis00manz/poemsbyslaveinis00manz_djvu.txt",
+      "place": "Havana, Cuba",
+      "lat": 23.08,
+      "lng": -82.37,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Manzano wrote his poems while enslaved in the Havana and Matanzas region of Cuba and gave the manuscripts to Madden in Havana in 1836; the exact place of composition of this poem is not stated, so the pin marks Havana approximately. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/poemsbyslaveinis00manz/poemsbyslaveinis00manz_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "truth": {
+          "score": "partly-knowable",
+          "facet": "Faith as revelation",
+          "why": "The poem says God reveals mysterious truths through faith to those whose hearts feel deeply and who listen humbly. The deepest truths are treated as knowable by revelation, though only to the humble hearer. A second, independent reading moved this placement from “yes” to “in part”: the mysteries are revealed by faith, to “senses weak”, and only to those who humbly hear.",
+          "limit": "A devotional ode in R. R. Madden’s English verse of 1840, not Manzano’s Spanish wording, so the phrasing and rhyme are the translator’s. It is a statement of faith, and it limits the knowledge to those who receive it humbly.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "juan-francisco-manzano-ultimate-reality",
+      "question": "ultimate-reality",
+      "work": "Religion: an Ode (in Poems by a Slave in the Island of Cuba)",
+      "excerpt": "In thee, I find all purity and peace, All truth and goodness, wisdom far above All worldly wisdom, might beyond increase, And yet surpassing these, unbounded love.",
+      "locator": "Ode “Religion”, the stanza beginning “In thee, I find all purity and peace”. The scanned text contains recognition errors.",
+      "name": "Juan Francisco Manzano",
+      "short": "Manzano",
+      "period": "1830s, published 1840",
+      "dateShort": "1830s (pub. 1840)",
+      "dateFull": "written in the 1830s, published in 1840",
+      "sortYear": 1838,
+      "sourceLabel": "Poems by a Slave in the Island of Cuba, trans. R. R. Madden (1840), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poemsbyslaveinis00manz/poemsbyslaveinis00manz_djvu.txt",
+      "place": "Havana, Cuba",
+      "lat": 23.08,
+      "lng": -82.37,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Manzano wrote his poems while enslaved in the Havana and Matanzas region of Cuba and gave the manuscripts to Madden in Havana in 1836; the exact place of composition of this poem is not stated, so the pin marks Havana approximately. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/poemsbyslaveinis00manz/poemsbyslaveinis00manz_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "God of mercy and glory",
+          "why": "The speaker finds in God all purity, truth, goodness, wisdom and might, and above all unbounded love. The passage affirms God as the highest reality and source of every good.",
+          "limit": "A devotional ode in R. R. Madden’s English verse of 1840, so the wording is the translator’s; it addresses God in prayer and does not argue that God exists. The poet was enslaved when he wrote it, which shapes the plea that follows.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "david-malo-ultimate-reality",
       "question": "ultimate-reality",
       "name": "Davida Malo",
@@ -51063,6 +52294,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "placido-happiness",
+      "question": "happiness",
+      "name": "Plácido",
+      "short": "Plácido",
+      "work": "La felicidad",
+      "excerpt": "Algunos moralistas Dicen que la ventura Del hombre está, en su mano, Y que él puede crearse su fortuna. Defiendan tal aserto, Si quieren, doctas plumas, Que á mi ver esta máxima Es falsa enteramente, si no absurda.",
+      "translation": "Some moralists say that a man’s good fortune lies in his own hand and that he can create his own luck. Let learned pens defend that claim if they wish; in my view the maxim is entirely false, if not absurd.",
+      "period": "1830s–1840s",
+      "dateShort": "1830s–40s",
+      "dateFull": "written in the 1830s or 1840s, undated",
+      "sortYear": 1840,
+      "sourceLabel": "Poesías completas (1900), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poesascompletasc00plci/poesascompletasc00plci_djvu.txt",
+      "locator": "Poem “La felicidad”, opening stanzas. The scanned text contains recognition errors.",
+      "place": "Matanzas, Cuba",
+      "lat": 23.04,
+      "lng": -81.57,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Plácido worked as a craftsman and poet in Havana and later in Matanzas; the poem is undated in the linked collection, so the pin marks Matanzas, where he lived in his last years; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/poesascompletasc00plci/poesascompletasc00plci_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-fortune",
+          "facet": "Fortune and the deserving poor",
+          "why": "The poet rejects the claim that a person can make his own good fortune, pointing to honest, hard-working and patriotic men who never rise. Happiness is said to depend on luck and circumstance, not on oneself, which places the poem with fortune.",
+          "limit": "A satirical poem by a free man of colour in colonial Cuba, whose own life of talent without security colours the argument; it speaks of worldly success (ventura) and not of inner contentment, so it does not address whether peace of mind can be had whatever happens. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -51508,6 +52775,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "francisco-morazan-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Francisco Morazán",
+      "short": "Morazán",
+      "work": "Testament, San José, 15 September 1842",
+      "excerpt": "Declaro: Que mi amor a Centroamérica muere conmigo. Excito a la juventud, que es llamada a dar vida a este país que dejo con sentimiento por quedar anarquizado",
+      "translation": "I declare that my love for Central America dies with me. I urge the young, who are called to give life to this country that I leave with regret, anarchic as it is.",
+      "period": "Written 15 September 1842",
+      "dateShort": "15 Sept 1842",
+      "dateFull": "15 September 1842",
+      "sortYear": 1842,
+      "sourceLabel": "Spanish text, Spanish Wikisource",
+      "sourceUrl": "https://es.wikisource.org/wiki/Testamento_del_General_Francisco_Morazán",
+      "locator": "Paragraph beginning “Declaro: Que mi amor a Centroamérica muere conmigo”.",
+      "place": "San José, Costa Rica",
+      "lat": 9.93,
+      "lng": -84.08,
+      "anchorType": "Documented writing location",
+      "placeNote": "The text is headed “San José de Costa Rica: 15 de septiembre de 1842”, the day of his execution there.",
+      "placeSource": "https://es.wikisource.org/wiki/Testamento_del_General_Francisco_Morazán",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "A dying plea for Central America",
+          "why": "On the eve of his execution Morazán sets his own life against the unity of the country and asks the young to take his example of dying firmly rather than leave Central America to disorder. The country's good stands ahead of his own.",
+          "limit": "A political testament by a statesman about to be shot, written to justify himself as well as to exhort. The Wikisource transcription names no printed edition, so the wording should be checked against one. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "nikolai-gogol-humiliation",
       "question": "humiliation",
       "name": "Nikolai Gogol",
@@ -51897,6 +53200,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-20"
+      }
+    },
+    {
+      "id": "placido-death",
+      "question": "death",
+      "name": "Plácido",
+      "short": "Plácido",
+      "work": "Despedida a mi madre",
+      "excerpt": "Basta de llanto; el ánimo aflijido Recobre su quietud; moro en la gloria, Y mi plácida lira á tu memoria Lanza en la tumba su postrer sonido.",
+      "translation": "Enough weeping; let your afflicted spirit recover its calm; I dwell in glory, and my placid lyre sends its last sound to your memory from the tomb.",
+      "period": "1844",
+      "dateShort": "1844",
+      "dateFull": "1844, shortly before his execution",
+      "sortYear": 1844,
+      "sourceLabel": "Poesías completas (1900), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poesascompletasc00plci/poesascompletasc00plci_djvu.txt",
+      "locator": "Sonnet “Despedida a mi madre”, second quatrain, lines 5 to 8. The scanned text contains recognition errors.",
+      "place": "Matanzas, Cuba",
+      "lat": 23.04,
+      "lng": -81.57,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Plácido was imprisoned in Matanzas in 1844 and shot there; the poem is traditionally dated to his last days, which is general knowledge and not stated on the linked page, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/poesascompletasc00plci/poesascompletasc00plci_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Dwelling in glory after execution",
+          "why": "Written as a farewell to his mother before his execution, the sonnet tells her to stop weeping because he already dwells in glory. Death is presented as passage into a blessed life, which places the passage with continuation.",
+          "limit": "A sonnet of farewell attributed to Plácido in the last days before his execution in 1844, in the consolatory language of Catholic piety; the poem’s date, text and attribution come from a posthumous collection and are less secure than a printed first edition. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -52894,6 +54233,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "malagasy-christian-martyrs-recorded-by-james-sibree-suffering",
+      "question": "suffering",
+      "name": "Malagasy Christian martyrs of 1849 (recorded by James Sibree)",
+      "short": "Martyrs of 1849",
+      "work": "Madagascar and Its People, the martyrdom by burning at Faravohitra",
+      "excerpt": "receive our spirits ; for Thy love to us has caused this to come to us ; and lay not this sin to their charge !",
+      "period": "1849 (printed 1870)",
+      "dateShort": "1849",
+      "dateFull": "1849, the year of the burnings; the account was printed in 1870",
+      "sortYear": 1849,
+      "sourceLabel": "James Sibree, Madagascar and Its People (London, 1870), Internet Archive full text, quoting an eyewitness account",
+      "sourceUrl": "https://archive.org/stream/madagascaritspeo00sibr/madagascaritspeo00sibr_djvu.txt",
+      "locator": "Chapter on early missionary effort, section 'Martyrdom by Burning', pp. 430-431, the paragraph beginning 'That scene, and the hymn which these martyrs sang'. The scanned text contains recognition errors.",
+      "place": "Faravohitra, Antananarivo, Madagascar",
+      "lat": -18.9,
+      "lng": 47.52,
+      "anchorType": "Documented execution site",
+      "placeNote": "The text places the burning at Faravohitra, at the northern end of the Antananarivo city ridge, where a martyr memorial church now stands; the pin is approximate for that spot, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/madagascaritspeo00sibr/madagascaritspeo00sibr_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "has-meaning",
+          "facet": "Death at the stake as love",
+          "why": "The four Christians being burned at the stake pray that God receive their spirits and say that His love has caused this to come to them, so they treat their suffering as sent by God out of love and not as pointless.",
+          "limit": "These words come from an eyewitness account in a missionary book, translated into English and printed decades later by a writer who shares the martyrs' faith; the exact Malagasy words are not given. The cry is a prayer under execution, not a reasoned view of suffering in general.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "rossetti-death",
       "question": "death",
       "name": "Christina Rossetti",
@@ -53140,6 +54514,114 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "jose-de-la-luz-y-caballero-desire",
+      "question": "desire",
+      "work": "Aforismos (quoted in Rodríguez, Vida de Don José de la Luz y Caballero)",
+      "excerpt": "La Religión y el amor de las ciencias son los únicos contrapesos de las pasiones en la primavera de la vida.",
+      "translation": "Religion and the love of the sciences are the only counterweights to the passions in the springtime of life.",
+      "locator": "Chapter “Aforismos”, the numbered aphorism beginning “La Religión y el amor de las ciencias”, among the thoughts on education. The scanned text contains recognition errors.",
+      "name": "José de la Luz y Caballero",
+      "short": "Luz y Caballero",
+      "period": "1830s to 1862, collected 1874",
+      "dateShort": "1830s–1862",
+      "dateFull": "aphorisms written between the 1830s and 1862, collected in 1874",
+      "sortYear": 1850,
+      "sourceLabel": "José Ignacio Rodríguez, Vida de Don José de la Luz y Caballero (New York, 1874), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/vidadedonjosde00rodr/vidadedonjosde00rodr_djvu.txt",
+      "place": "Havana, Cuba",
+      "lat": 23.08,
+      "lng": -82.37,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Luz y Caballero taught and directed schools in and near Havana, including El Salvador, until his death in 1862; the aphorisms were collected by his biographer in a book printed in New York, and the linked page does not date or place each one, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/vidadedonjosde00rodr/vidadedonjosde00rodr_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "train",
+          "facet": "Religion and learning as counterweights to the passions",
+          "why": "The aphorism names religion and the love of learning as the forces that balance the passions of youth. It treats the passions as something to be checked and redirected through education, not extinguished or indulged, which fits training.",
+          "limit": "A single aphorism recorded by a biographer, from a teacher of the young; it speaks of the passions of youth and not of desire in general. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "jose-de-la-luz-y-caballero-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "José de la Luz y Caballero",
+      "short": "Luz y Caballero",
+      "work": "Aforismos (quoted in Rodríguez, Vida de Don José de la Luz y Caballero)",
+      "excerpt": "El verdadero amor desea mas perfecciones para el objeto amado que para el amante.",
+      "translation": "True love wishes more perfections for the beloved than for the lover.",
+      "period": "1830s to 1862, collected 1874",
+      "dateShort": "1830s–1862",
+      "dateFull": "aphorisms written between the 1830s and 1862, collected in 1874",
+      "sortYear": 1850,
+      "sourceLabel": "José Ignacio Rodríguez, Vida de Don José de la Luz y Caballero (New York, 1874), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/vidadedonjosde00rodr/vidadedonjosde00rodr_djvu.txt",
+      "locator": "Chapter “Aforismos”, the numbered aphorism on true love (printed as “Lili”, for LIII). The scanned text contains recognition errors.",
+      "place": "Havana, Cuba",
+      "lat": 23.08,
+      "lng": -82.37,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Luz y Caballero taught and directed schools in and near Havana, including El Salvador, until his death in 1862; the aphorisms were collected by his biographer in a book printed in New York, and the linked page does not date or place each one, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/vidadedonjosde00rodr/vidadedonjosde00rodr_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "True love wants more for the beloved",
+          "why": "The aphorism defines true love as wanting more good for the person loved than for oneself. It puts the other’s good ahead of one’s own within love, which places it with others.",
+          "limit": "A single aphorism, concerned with love and not with duty or politics in general; the following sentence in the source admits that such love makes a person partial towards those loved. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "jose-de-la-luz-y-caballero-solitude-or-company",
+      "question": "solitude-or-company",
+      "work": "Aforismos (quoted in Rodríguez, Vida de Don José de la Luz y Caballero)",
+      "excerpt": "Mas se piensa en un dia de soledad, que en ciento de sociedad. XLVI La soledad es el foco que permite mejor la visión.",
+      "translation": "One thinks more in a day of solitude than in a hundred of society. Solitude is the focus that allows the best vision.",
+      "locator": "Chapter “Aforismos”, numbered aphorisms XLV and XLVI. The scanned text contains recognition errors.",
+      "name": "José de la Luz y Caballero",
+      "short": "Luz y Caballero",
+      "period": "1830s to 1862, collected 1874",
+      "dateShort": "1830s–1862",
+      "dateFull": "aphorisms written between the 1830s and 1862, collected in 1874",
+      "sortYear": 1850,
+      "sourceLabel": "José Ignacio Rodríguez, Vida de Don José de la Luz y Caballero (New York, 1874), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/vidadedonjosde00rodr/vidadedonjosde00rodr_djvu.txt",
+      "place": "Havana, Cuba",
+      "lat": 23.08,
+      "lng": -82.37,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Luz y Caballero taught and directed schools in and near Havana, including El Salvador, until his death in 1862; the aphorisms were collected by his biographer in a book printed in New York, and the linked page does not date or place each one, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/vidadedonjosde00rodr/vidadedonjosde00rodr_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "Solitude as the place of thought",
+          "why": "The aphorist says a day alone yields more thought than a hundred in company, and that solitude gives the clearest vision. He commends being alone, at least for thinking, so the passage sits with solitude.",
+          "limit": "Two numbered aphorisms (the numeral XLVI is part of the printed run), recorded by a biographer, from a teacher who spent his life in public instruction; the claim concerns thinking and does not reject company in general. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -53702,6 +55184,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "susanna-moodie-happiness",
+      "question": "happiness",
+      "work": "Roughing It in the Bush, chapter “The ‘Ould Dhragoon’”",
+      "excerpt": "it is true wisdom to make the most of the present and to cultivate a spirit of happy contentment with the lot assigned to us by Providence.",
+      "locator": "Chapter XVII, “The ‘Ould Dhragoon’”, second paragraph. The scanned text contains recognition errors.",
+      "name": "Susanna Moodie",
+      "short": "Moodie",
+      "sourceLabel": "Susanna Moodie, Roughing It in the Bush (1852), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/roughingitinbush00mood_0/roughingitinbush00mood_0_djvu.txt",
+      "place": "Belleville, Ontario, Canada",
+      "lat": 44.19,
+      "lng": -77.39,
+      "anchorType": "Documented writing location",
+      "placeNote": "Moodie wrote the book in Belleville, Ontario, where her husband was sheriff, looking back on her years as a settler in Hamilton and Douro townships. The linked text does not state where each chapter was written; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/roughingitinbush00mood_0/roughingitinbush00mood_0_djvu.txt",
+      "period": "Written 1840s-1852; published 1852",
+      "dateShort": "1852",
+      "dateFull": "Written in the 1840s and published in 1852",
+      "sortYear": 1852,
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-oneself",
+          "facet": "Contentment under adversity",
+          "why": "Moodie argues that where future happiness is out of reach, a settler should make the most of the present and cultivate contentment. Happiness is placed in a habit of mind that can be cultivated whatever the circumstances.",
+          "limit": "The advice is offered by a settler whose own letters and later chapters show her struggling with poverty and homesickness. It is also tied to submission to Providence, and she praises an Irish veteran for it rather than claiming it for herself.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "susanna-moodie-suffering",
+      "question": "suffering",
+      "work": "Roughing It in the Bush, chapter “The Charivari”",
+      "excerpt": "The very misfortunes that overwhelmed, became the source from whence they derived both energy and strength",
+      "locator": "Chapter XIV, “The Charivari”, paragraph beginning “There was, however, a spirit in my family”. The scanned text contains recognition errors.",
+      "name": "Susanna Moodie",
+      "short": "Moodie",
+      "sourceLabel": "Susanna Moodie, Roughing It in the Bush (1852), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/roughingitinbush00mood_0/roughingitinbush00mood_0_djvu.txt",
+      "place": "Belleville, Ontario, Canada",
+      "lat": 44.19,
+      "lng": -77.39,
+      "anchorType": "Documented writing location",
+      "placeNote": "Moodie wrote the book in Belleville, Ontario, where her husband was sheriff, looking back on her years as a settler in Hamilton and Douro townships. The linked text does not state where each chapter was written; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/roughingitinbush00mood_0/roughingitinbush00mood_0_djvu.txt",
+      "period": "Written 1840s-1852; published 1852",
+      "dateShort": "1852",
+      "dateFull": "Written in the 1840s and published in 1852",
+      "sortYear": 1852,
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "can-be-used",
+          "facet": "Poverty as a teacher",
+          "why": "Moodie says the misfortunes that overwhelmed her family in the Canadian bush became the source of their energy and strength. Hardship is given no purpose of its own but is turned to use, which is the can-be-used position.",
+          "limit": "This is a settler memoir written for British readers by an educated gentlewoman, shaped to present her family in a good light. The same book often records poverty and loss as plain misery, and the claim concerns her own household.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -54526,6 +56078,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "dolores-veintimilla-humiliation",
+      "question": "humiliation",
+      "name": "Dolores Veintimilla",
+      "short": "Veintimilla",
+      "work": "A mis enemigos",
+      "excerpt": "¿Qué os hice yo, mujer desventurada Que en mi rostro, traidores, escupís De la infame calumnia la ponzoña Y así matáis a mi alma juvenil?",
+      "translation": "What did I do to you, unhappy woman, that you spit in my face, traitors, the poison of vile slander, and so kill my young soul?",
+      "period": "c. 1855–57",
+      "dateShort": "c. 1856",
+      "dateFull": "circa 1856",
+      "sortYear": 1856,
+      "sourceLabel": "Spanish Wikisource, Producciones literarias (Quito, 1908)",
+      "sourceUrl": "https://es.wikisource.org/wiki/A_mis_enemigos",
+      "locator": "Opening stanza of the poem.",
+      "place": "Cuenca, Ecuador",
+      "lat": -2.9,
+      "lng": -79.01,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Veintimilla de Galindo lived in Cuenca from her marriage until her death there in 1857, and her poems of this period are associated with the city. The linked page gives the poem only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/A_mis_enemigos",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "Slander that kills the soul",
+          "why": "The poet describes public slander as spitting in her face and as a killing of her soul, and goes on to say that she is marked as unchaste and that nothing in her is respected. Humiliation is a real injury to dignity and standing.",
+          "limit": "A lyric by a woman writer in 1850s Cuenca about a scandal over her unconventional life, spoken in the first person and rhetorical in manner; it does not argue for a theory of humiliation. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "walt-whitman-happiness",
       "question": "happiness",
       "name": "Walt Whitman",
@@ -55303,6 +56891,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "brigham-young-death",
+      "question": "death",
+      "name": "Brigham Young",
+      "short": "Young",
+      "work": "Discourses of Brigham Young, chapter on the spirit world and resurrection",
+      "excerpt": "After the spirit leaves the body, it remains without a tabernacle in the spirit world until the Lord, by his law that he has ordained, brings to pass the resurrection of the dead.",
+      "period": "sermons of the 1850s-1870s, compiled 1925",
+      "dateShort": "1850s-70s",
+      "dateFull": "preached in the 1850s to 1870s, compiled in 1925",
+      "sortYear": 1860,
+      "sourceLabel": "Discourses of Brigham Young, selected by John A. Widtsoe (1925), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/discoursesofbrig0000john_e1s5/discoursesofbrig0000john_e1s5_djvu.txt",
+      "locator": "Chapter “The Spirit World”, section “Our Bodies Will be Resurrected”.",
+      "place": "Salt Lake City, Utah, USA",
+      "lat": 40.77,
+      "lng": -111.89,
+      "anchorType": "Documented preaching location",
+      "placeNote": "Young preached most of the sermons collected here in the Tabernacle and other places in Salt Lake City, where he led the Church from 1847 to 1877. The extract does not name the sermon, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/discoursesofbrig0000john_e1s5/discoursesofbrig0000john_e1s5_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The spirit world and resurrection",
+          "why": "Young teaches that the spirit lives on in a spirit world after leaving the body and will be joined to a body again in the resurrection, so the person continues.",
+          "limit": "The extract comes from sermons compiled by John A. Widtsoe in 1925 and states the teaching of a church leader, not an argument for it. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "brigham-young-free-will",
+      "question": "free-will",
+      "name": "Brigham Young",
+      "short": "Young",
+      "work": "Discourses of Brigham Young, chapter on free agency",
+      "excerpt": "All his children have the right of making a path for themselves, of walking to the right or to the left, of telling the truth or that which is not true.",
+      "period": "sermons of the 1850s-1870s, compiled 1925",
+      "dateShort": "1850s-70s",
+      "dateFull": "preached in the 1850s to 1870s, compiled in 1925",
+      "sortYear": 1860,
+      "sourceLabel": "Discourses of Brigham Young, selected by John A. Widtsoe (1925), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/discoursesofbrig0000john_e1s5/discoursesofbrig0000john_e1s5_djvu.txt",
+      "locator": "Chapter “Free Agency”, paragraph beginning “He has given them the privilege of choosing for themselves”, second sentence.",
+      "place": "Salt Lake City, Utah, USA",
+      "lat": 40.77,
+      "lng": -111.89,
+      "anchorType": "Documented preaching location",
+      "placeNote": "Young preached most of the sermons collected here in the Tabernacle and other places in Salt Lake City, where he led the Church from 1847 to 1877. The extract does not name the sermon, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/discoursesofbrig0000john_e1s5/discoursesofbrig0000john_e1s5_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "free",
+          "facet": "Agency within God’s law",
+          "why": "Young says every child of God has the right to make their own path, to the right or the left, to truth or falsehood, which places the passage on the side of free choice.",
+          "limit": "The passage is a short extract from sermons in the Tabernacle, selected and arranged by John A. Widtsoe in 1925, not a connected argument. The next sentences in the same chapter say that the results of choice remain in God’s hand, so his wider view sets limits on freedom. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "ralph-waldo-emerson-free-will",
       "question": "free-will",
       "name": "Ralph Waldo Emerson",
@@ -55720,6 +57378,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "peter-jones-kahkewaquonaby-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Peter Jones (Kahkewaquonaby)",
+      "short": "Jones",
+      "work": "History of the Ojebway Indians, chapter on the origin and religion of the Ojebways",
+      "excerpt": "but that all were made by the same Supreme Being. How they were created is not known.",
+      "period": "Written c. 1850s; published 1861",
+      "dateShort": "1861",
+      "dateFull": "Written in the 1850s and published in 1861",
+      "sortYear": 1861,
+      "sourceLabel": "Peter Jones, History of the Ojebway Indians (London, 1861), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/historyofojebway00jonerich/historyofojebway00jonerich_djvu.txt",
+      "locator": "Chapter on the origin of the Indians, paragraph after “All the information I have been able to gain”. The scanned text contains recognition errors.",
+      "place": "Brantford, Ontario, Canada",
+      "lat": 43.14,
+      "lng": -80.26,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Jones lived at Echo Lodge near Brantford on the Grand River in his last years and was based among the Mississauga and Six Nations in southern Ontario. The linked page does not say where this chapter was written; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/historyofojebway00jonerich/historyofojebway00jonerich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "The Great Spirit as Creator of all nations",
+          "why": "Jones, an Ojibwe Methodist minister, reports the Ojibwe account that the Great Spirit, the Benevolent Spirit, made every nation, and affirms one Supreme Being as maker of all. How the creation happened is left unknown, but the existence of the Maker is affirmed.",
+          "limit": "Jones was a Christian convert writing for English-speaking readers, and he reports Ojibwe belief with “they say” while describing it in the vocabulary of the Bible. The passage does not distinguish older Ojibwe thought from what he had learned as a Methodist; the book was published after his death.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -57470,6 +59163,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "tewodros-ii-given-or-made",
+      "question": "given-or-made",
+      "name": "Tewodros II",
+      "short": "Tewodros II",
+      "work": "Conversation with Hormuzd Rassam at Magdala, early 1868",
+      "excerpt": "they will not despise me because I am black ; God has given us all the same faculties and heart",
+      "period": "Early 1868",
+      "dateShort": "1868",
+      "dateFull": "early 1868",
+      "sortYear": 1868,
+      "sourceLabel": "Hormuzd Rassam, Narrative of the British Mission to Theodore, King of Abyssinia (1869), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/narrativebritis01rassgoog/narrativebritis01rassgoog_djvu.txt",
+      "locator": "Chapter XXV, Theodore at Magdala, in the conversation at Magdala reported by Rassam, sentence beginning “I hope, Mr. Rassam, that when your people”. The scanned text contains recognition errors.",
+      "place": "Magdala (Amba Mariam), Ethiopia",
+      "lat": 11.74,
+      "lng": 39.12,
+      "anchorType": "Documented writing location",
+      "placeNote": "Rassam reports the conversation as held in the emperor's fortress of Magdala in the weeks before the British assault. The linked page names Magdala as the setting; coordinates are approximate.",
+      "placeSource": "https://archive.org/stream/narrativebritis01rassgoog/narrativebritis01rassgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "given",
+          "facet": "Equal faculties from God",
+          "why": "The emperor asks that British troops not despise him for his colour, because God has given all people the same faculties and heart. What a person is, in mind and feeling, is put down to an endowment from God shared by all.",
+          "limit": "The words are Rassam's English report of a spoken remark made as the emperor faced British invasion, and are a plea more than an argument. Rassam, his former prisoner, gives no Amharic wording.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "tewodros-ii-humiliation",
+      "question": "humiliation",
+      "name": "Tewodros II",
+      "short": "Tewodros II",
+      "work": "Last letter to Sir Robert Napier, April 1868 (as given by Hormuzd Rassam)",
+      "excerpt": "A warrior who has dandled strong men in his arms like infants will never suffer himself to be dandled in the arms of others",
+      "period": "April 1868",
+      "dateShort": "1868",
+      "dateFull": "April 1868",
+      "sortYear": 1868,
+      "sourceLabel": "Hormuzd Rassam, Narrative of the British Mission to Theodore, King of Abyssinia (1869), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/narrativebritis01rassgoog/narrativebritis01rassgoog_djvu.txt",
+      "locator": "Chapter XXVI, The Fall of Theodore, in the emperor's letter to Sir Robert Napier, in the paragraph beginning “Your people who have passed the night in joy”. The scanned text contains recognition errors.",
+      "place": "Magdala (Amba Mariam), Ethiopia",
+      "lat": 11.74,
+      "lng": 39.12,
+      "anchorType": "Documented writing location",
+      "placeNote": "Rassam reports that the letter was written by the emperor from his mountain fortress of Magdala shortly before the British assault. The linked page names Magdala as the fortress under siege; coordinates are approximate.",
+      "placeSource": "https://archive.org/stream/narrativebritis01rassgoog/narrativebritis01rassgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "Refusing to be dandled by others",
+          "why": "The defeated emperor, writing to the British commander on the eve of the fall of Magdala, says a warrior who has handled strong men like infants will never let himself be handled by others. Submission is treated as an injury to his standing that he will not bear.",
+          "limit": "The letter is known from Hormuzd Rassam's English version, the work of a British envoy who had been Tewodros's prisoner, taken from a rendering of an Amharic original. The emperor died by his own hand soon after, and the wording may reflect his translators.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "umpengula-mbanda-death",
       "question": "death",
       "name": "Umpengula Mbanda (Zulu informant, recorded by Henry Callaway)",
@@ -57979,6 +59742,184 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "liongo-humiliation",
+      "question": "humiliation",
+      "name": "Poem of Liongo (recorded by Edward Steere)",
+      "short": "Liongo",
+      "work": "Poem of Liongo (Mashairi ya Liongo), in Swahili Tales",
+      "excerpt": "I am bold, and love the acceptance of death ; for fear of disgrace and of the enemy's speaking of me.",
+      "period": "Traditional poem; recorded and published 1870",
+      "dateShort": "1870",
+      "dateFull": "published 1870",
+      "sortYear": 1870,
+      "sourceLabel": "Edward Steere, Swahili Tales as Told by Natives of Zanzibar (1870), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/swahilitalesasto00stee/swahilitalesasto00stee_djvu.txt",
+      "locator": "Poem of Liongo, in the stanza beginning “I go not into war if I have not something which makes me beat my breast”. The scanned text contains recognition errors.",
+      "place": "Zanzibar Town, Zanzibar, Tanzania",
+      "lat": -6.16,
+      "lng": 39.19,
+      "smallIsland": true,
+      "anchorType": "Recording location",
+      "placeNote": "Steere wrote down the tales and poems from Swahili narrators in Zanzibar, though the poem itself belongs to the Kenyan coast tradition of Liongo. The linked page does not name the exact place of this recording; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/swahilitalesasto00stee/swahilitalesasto00stee_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "Disgrace worse than death",
+          "why": "The warrior-poet says he welcomes death in battle because disgrace, and what an enemy would say of him, is something to be feared more than dying. Humiliation is treated as a real injury to a man's standing.",
+          "limit": "The poem is a traditional Swahili heroic poem about the outlaw hero Liongo, taken down in Zanzibar by the missionary bishop Edward Steere and translated by him in 1870. The speaker is a literary hero and the English is Steere's, in a printed text with recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "malagasy-fable-recorded-by-james-sibree-death",
+      "question": "death",
+      "name": "Malagasy fable (recorded by James Sibree)",
+      "short": "Malagasy fable",
+      "work": "Madagascar and Its People, the fable 'Asking of the Dead'",
+      "excerpt": "Difficult indeed is the going-out of life ; but when the life is departed, the good-doers shall see good, the evil-doers shall see evil.",
+      "period": "Published 1870 (undated folk tale)",
+      "dateShort": "1870 (tale undated)",
+      "dateFull": "recorded in the 1860s and published in 1870; the tale itself is undated",
+      "sortYear": 1870,
+      "sourceLabel": "James Sibree, Madagascar and Its People (London, 1870), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/madagascaritspeo00sibr/madagascaritspeo00sibr_djvu.txt",
+      "locator": "Chapter on the religious ideas of the people, section on notions of a future state, p. 245, the fable 'Asking of the Dead'. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate collecting association",
+      "placeNote": "Sibree lived and taught in Antananarivo from 1863 and gathered Malagasy tales and sayings there; the book does not say where this fable was heard, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/madagascaritspeo00sibr/madagascaritspeo00sibr_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "What the dead report",
+          "why": "In the fable the dead in the last tomb answer a messenger that dying is hard but that after life departs the good will see good and the wicked evil, so the person is taken to go on and be rewarded or punished.",
+          "limit": "This is a folk tale summarised and translated by a missionary, who says that such ideas of a future state exist among the Malagasy as traditions in fables and proverbs and have little influence on daily life. The answer is spoken by characters in a story, not by a named thinker, and the English is Sibree's.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "malagasy-hymn-recorded-by-james-sibree-desire",
+      "question": "desire",
+      "name": "Malagasy hymn (recorded by James Sibree)",
+      "short": "Malagasy hymn",
+      "work": "'Jehovah is my portion', in 'Malagasy Hymnology, and its Connection with Christian Life in Madagascar'",
+      "excerpt": "The world is not sweet to me, I desire not its delights ; Farewell to it all, Jehovah is my portion.",
+      "period": "19th century (translation printed in the 1880s)",
+      "dateShort": "19th c.",
+      "dateFull": "nineteenth century; Sibree's translation was printed in the Antananarivo Annual in the 1880s",
+      "sortYear": 1870,
+      "sourceLabel": "James Sibree, 'Malagasy Hymnology', The Antananarivo Annual and Madagascar Magazine, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann02unkngoog/antananarvioann02unkngoog_djvu.txt",
+      "locator": "Paper on Malagasy hymnology, pp. 189-190 of the Annual, the hymn that follows 'The Lord is my portion', in the verse beginning 'The world is not sweet to me'. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate regional association",
+      "placeNote": "Sibree was a London Missionary Society missionary at Antananarivo and wrote about the hymns sung by the Merina Christian congregations of the highlands; the hymn is not tied to one place, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann02unkngoog/antananarvioann02unkngoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Renouncing the world's delights",
+          "why": "The hymn has the singer turn away from the world's delights, saying that none of them is wanted and that God is the portion instead, so desire for worldly things is to be given up.",
+          "limit": "This is a Christian hymn sung by the Malagasy church, given in the missionary James Sibree's English version of the Malagasy text; its date and author are not stated, and its language of renouncing the world is shaped by the Christian setting. It speaks of worldly delights, not of every desire.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "salome-urena-death",
+      "question": "death",
+      "name": "Salomé Ureña",
+      "short": "Ureña",
+      "work": "Una lágrima: en la muerte de L. P. A.",
+      "excerpt": "Pero ya libre de miseria y llanto El suelo abandonaste, Y raudo te elevaste A ese mundo de luz do no hay quebranto",
+      "translation": "But now free of misery and weeping you have left the earth, and swiftly risen to that world of light where there is no grief.",
+      "period": "1870",
+      "dateShort": "1870",
+      "dateFull": "1870",
+      "sortYear": 1870,
+      "sourceLabel": "Poesías de Salomé Ureña de Henríquez (Santo Domingo, 1880), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poesiasdesalomu00henrgoog/poesiasdesalomu00henrgoog_djvu.txt",
+      "locator": "Poem “Una lágrima en la muerte de L. P. A.”, dated 1870, second half of the poem. The scanned text contains recognition errors.",
+      "place": "Santo Domingo, Dominican Republic",
+      "lat": 18.49,
+      "lng": -69.93,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Ureña lived in Santo Domingo, where her Poesías were collected and printed in 1880. The poem is dated 1870 but its place of writing is not stated in the linked text, so the pin marks her home city; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/poesiasdesalomu00henrgoog/poesiasdesalomu00henrgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The exile's soul in a world of light",
+          "why": "Mourning an exiled poet, the speaker says his soul has left the earth and risen to a world of light free of grief. The poem pictures the dead as going on in another world, which places it with continuation.",
+          "limit": "An elegy by a twenty-year-old poet in the conventions of nineteenth-century Catholic mourning verse, offering consolation for a dead patriot more than an argument. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "swahili-tales-free-will",
+      "question": "free-will",
+      "name": "Swahili tales (collected by Edward Steere)",
+      "short": "Swahili tales",
+      "work": "Tale of Sultan Majnun",
+      "excerpt": "Father, I cannot help going. Perhaps Almighty God has laid out my death for me",
+      "period": "Told before 1870; published 1870",
+      "dateShort": "1870",
+      "dateFull": "published 1870",
+      "sortYear": 1870,
+      "sourceLabel": "Edward Steere, Swahili Tales as Told by Natives of Zanzibar (1870), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/swahilitalesasto00stee/swahilitalesasto00stee_djvu.txt",
+      "locator": "Tale of Sultan Majnun, the father's plea and the son's reply. The scanned text contains recognition errors.",
+      "place": "Zanzibar Town, Zanzibar, Tanzania",
+      "lat": -6.16,
+      "lng": 39.19,
+      "smallIsland": true,
+      "anchorType": "Recording location",
+      "placeNote": "Steere took down the tales from Swahili narrators in Zanzibar. The linked page does not name the narrator of this tale or the exact place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/swahilitalesasto00stee/swahilitalesasto00stee_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "A death laid out by God",
+          "why": "The young hero tells his father he cannot turn back, because God may already have laid out his death for him. His going is put down to a fixed appointment and not to a choice he could withhold.",
+          "limit": "This is a character in a folk tale, speaking to his father, in an English rendering by the missionary Edward Steere from a Swahili narrator in Zanzibar. It voices a common Muslim idea of an appointed death, and the word “perhaps” leaves it half open.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -58938,6 +60879,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "guiana-indian-grandmother-recorded-by-dance-death",
+      "question": "death",
+      "name": "Guiana Indian grandmother (recorded by C. Daniel Dance)",
+      "short": "Guiana grandmother",
+      "work": "Lament over a dead child, as quoted in Walter E. Roth, An Inquiry into the Animism and Folk-Lore of the Guiana Indians",
+      "excerpt": "Look, I put your arrow and bow by your side that you may amuse yourself. I was always kind to you; be good and don't trouble me.",
+      "period": "c. 1870s, quoted 1915",
+      "dateShort": "c. 1870s",
+      "dateFull": "recorded by Dance in the 1870s or earlier and quoted by Roth in 1915",
+      "sortYear": 1875,
+      "sourceLabel": "Walter E. Roth, Bureau of American Ethnology Bulletin 30 (1915), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/cu31924104074665/cu31924104074665_djvu.txt",
+      "locator": "Section 73, speech of the grandmother over the open coffin of a child who had eaten sand. The scanned text contains recognition errors.",
+      "place": "York Hill, Demerara River area, British Guiana (Guyana)",
+      "lat": 5.95,
+      "lng": -58.25,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Roth places the scene at York Hill near Tinadu Creek in Demerara, British Guiana, quoting Dance. The exact position of York Hill is not known to the editor, so the pin marks the interior Demerara River area only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/cu31924104074665/cu31924104074665_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Speaking to a dead child",
+          "why": "The grandmother addresses the dead child as still present: she leaves a bow and arrow so that it may amuse itself, and asks it not to trouble her. Her words treat the child's spirit as going on.",
+          "limit": "The words were noted by the colonial writer Charles Daniel Dance at York Hill, Demerara, and later quoted by Roth, so the translation and the scene are filtered through two English writers. One spoken lament does not show what Guiana peoples generally believed, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "namik-kemal-solitude-or-company",
       "question": "solitude-or-company",
       "name": "Namık Kemal",
@@ -59157,6 +61133,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "malagasy-proverbs-clemes-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Malagasy proverbs (collected by S. Clemes)",
+      "short": "Malagasy proverbs",
+      "work": "'Malagasy Proverbs', an early Antananarivo Annual paper",
+      "excerpt": "If I am to die, let my friend die (instead); if my friend is to die, let the bullock die.",
+      "period": "Published c. 1876 (proverb in use earlier)",
+      "dateShort": "c. 1876",
+      "dateFull": "published in the Antananarivo Annual around 1876; the proverb is an older oral saying",
+      "sortYear": 1876,
+      "sourceLabel": "S. Clemes, 'Malagasy Proverbs', The Antananarivo Annual and Madagascar Magazine, vol. 1, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann01unkngoog/antananarvioann01unkngoog_djvu.txt",
+      "locator": "Paper 'Malagasy Proverbs', p. 28 of the Annual, in the group of proverbs that 'breathe the language of undiluted selfishness'. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate collecting association",
+      "placeNote": "Clemes wrote as a missionary of the Friends' Foreign Mission Association in the highlands of Imerina, and the Annual was printed in Antananarivo; the proverb is from Malagasy speech in general, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann01unkngoog/antananarvioann01unkngoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "self",
+          "facet": "Whose life is spared",
+          "why": "The proverb puts the speaker's own survival before a friend's, and the friend's before an ox's, so it ranks one's own life above the good of others.",
+          "limit": "Clemes quotes this as an example of proverbs that 'breathe the language of undiluted selfishness' and goes on to list many that urge friendship and generosity; it is a frank or ironical saying, not a stated rule. The Malagasy was translated into English by a Quaker missionary, and the paper is undated beyond the early Annual.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "malagasy-proverbs-cousins-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Malagasy proverbs (collected by W. E. Cousins)",
+      "short": "Malagasy proverbs",
+      "work": "'The Ancient Theism of the Hovas', citing a proverb of the ancients",
+      "excerpt": "God was also confessed to be greater than the imagination of man could conceive; thus another proverb says: “Do not say: God is fully understood by me",
+      "period": "Published c. 1876 (proverb in use earlier)",
+      "dateShort": "c. 1876",
+      "dateFull": "published in the Antananarivo Annual around 1876; the proverb is an older oral saying",
+      "sortYear": 1876,
+      "sourceLabel": "W. E. Cousins, 'The Ancient Theism of the Hovas', The Antananarivo Annual and Madagascar Magazine, vol. 1, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann01unkngoog/antananarvioann01unkngoog_djvu.txt",
+      "locator": "Paper 'The Ancient Theism of the Hovas', p. 9 of the Annual, paragraph on the attributes of God in the Ohabolan' ny Ntaolo, the proverbs of the ancients. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate collecting association",
+      "placeNote": "Cousins was a London Missionary Society missionary at Antananarivo, where the Annual was printed; the proverb is from Hova speech in general, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann01unkngoog/antananarvioann01unkngoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "beyond-saying",
+          "facet": "God beyond grasp",
+          "why": "The writer cites an old Hova proverb forbidding anyone to claim that God is fully understood, which treats the divine as greater than what a person can grasp or describe.",
+          "limit": "The first clause is the missionary Cousins's own framing, and the proverb is given in his English translation, with a literal rendering in brackets. He argues that such proverbs are traces of an old native theism and reads them in the light of his Christian belief, so the proverb's original sense may be narrower.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "marcus-clarke-solitude-or-company",
       "question": "solitude-or-company",
       "name": "Marcus Clarke",
@@ -59189,6 +61235,77 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "salome-urena-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Salomé Ureña",
+      "short": "Ureña",
+      "work": "En defensa de la sociedad",
+      "excerpt": "Allí do el alma pensadora siente Bullir el mundo y palpitar la vida. En solitaria calma No se alza solo hasta el Creador el alma.",
+      "translation": "There, where the thinking soul feels the world bustle and life throb: not in solitary calm alone does the soul rise to the Creator.",
+      "period": "c. 1870s, published 1880",
+      "dateShort": "1870s (pub. 1880)",
+      "dateFull": "written in the 1870s, published in 1880",
+      "sortYear": 1876,
+      "sourceLabel": "Poesías de Salomé Ureña de Henríquez (Santo Domingo, 1880), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poesiasdesalomu00henrgoog/poesiasdesalomu00henrgoog_djvu.txt",
+      "locator": "Poem “En defensa de la sociedad”, final lines of the section quoted. The scanned text contains recognition errors.",
+      "place": "Santo Domingo, Dominican Republic",
+      "lat": 18.49,
+      "lng": -69.93,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Ureña lived in Santo Domingo, where her Poesías were collected and printed in 1880. The poem’s exact date and place of writing are not given in the linked text, so the pin marks her home city; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/poesiasdesalomu00henrgoog/poesiasdesalomu00henrgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "The soul rising to God amid the world",
+          "why": "The poem calls on scientists and artists to leave quiet retreat for the busy life of society, saying the soul does not reach the Creator in solitary calm alone but where it feels the world stir. It values life among others over withdrawal.",
+          "limit": "A verse address to a society of scientists and artists in the language of nineteenth-century progress and religion; it argues for public engagement and does not deny that calm has some worth. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "merina-hain-teny-recorded-by-james-sibree-desire",
+      "question": "desire",
+      "name": "Merina oratory (recorded by James Sibree)",
+      "short": "Merina oratory",
+      "work": "'Take your fill of Pleasure while you live', a hain-teny lavalava from Dahle's Specimens of Malagasy Folk-lore",
+      "excerpt": "O ye prosperous people, O ye well to do folks, take your fill of pleasure while you live",
+      "period": "Printed 1877 (traditional oratory, earlier)",
+      "dateShort": "1877",
+      "dateFull": "printed in Dahle's collection in 1877; the speech is older traditional oratory",
+      "sortYear": 1877,
+      "sourceLabel": "James Sibree, Madagascar Before the Conquest (1896), Internet Archive full text, translating a piece from Dahle's Specimens of Malagasy Folk-lore",
+      "sourceUrl": "https://archive.org/stream/madagascarbefore00sibr/madagascarbefore00sibr_djvu.txt",
+      "locator": "Chapter on oratory, symbolic actions and conundrums, p. 197, the piece headed 'Take your fill of Pleasure while you live'. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate collecting association",
+      "placeNote": "Dahle collected these speeches among the Merina of the central highlands and printed them at Antananarivo, and Sibree translated them there; the book does not locate this speech, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/madagascarbefore00sibr/madagascarbefore00sibr_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "follow",
+          "facet": "Pleasure before the tomb",
+          "why": "The speech tells the well-off to take their fill of pleasure while alive because the tomb is a place to remain and not a visit, so desire is to be satisfied now and not put off.",
+          "limit": "This is a short traditional oratorical piece in Sibree's English translation of a Malagasy text printed by the Norwegian missionary Lars Dahle; Sibree introduces it as a parallel to the heathen saying “Let us eat and drink, for to-morrow we die”. The excerpt is only the first clause, the reason follows in the lines after it, and the speech addresses the prosperous, not everyone.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -59294,6 +61411,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "dom-pedro-v-of-kongo-free-will",
+      "question": "free-will",
+      "name": "Dom Pedro V of Kongo (as reported by W. Holman Bentley)",
+      "short": "Pedro V",
+      "work": "Pioneering on the Congo, vol. 1, ch. “The Establishment of the Mission: 1879”",
+      "excerpt": "He said that he knew all that we had told him of the love of God was true, but he felt that he could not do those things which were pleasing to God.",
+      "period": "August 1879",
+      "dateShort": "1879",
+      "dateFull": "August 1879 (published 1900)",
+      "sortYear": 1879,
+      "sourceLabel": "Pioneering on the Congo (London: Religious Tract Society, 1900), vol. 1, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/pioneeringoncong01bent/pioneeringoncong01bent_djvu.txt",
+      "locator": "Paragraph beginning “Mrs. Comber had a fever”, in the account of the first Sunday service held before the king. The scanned text contains recognition errors.",
+      "place": "San Salvador (Mbanza Kongo), Angola",
+      "lat": -6.27,
+      "lng": 14.25,
+      "anchorType": "Documented speaking location",
+      "placeNote": "Bentley places the service in the king's town, San Salvador, where the Baptist Missionary Society mission was founded in 1879 and where Dom Pedro V reigned until 1891. The pin marks the town; the linked text does not give coordinates, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/pioneeringoncong01bent/pioneeringoncong01bent_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "unscored",
+          "facet": "Knowing the good without being able to do it",
+          "why": "The king of Kongo, after hearing a missionary address, says he accepts that it is true but cannot bring himself to act on it. He takes a person to choose and act inside limits that knowledge alone does not remove. A second, independent reading moved this placement from “free within limits” to “unscored”: the words say he felt he could not act, and do not say whether that was fixed or chosen.",
+          "limit": "Bentley reports the king's answer in indirect speech after an address given in Portuguese and translated into Kongo by the king's secretary, so the wording is the missionary's. The remark concerns conduct pleasing to the Christian God, not choice in general.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -59718,6 +61870,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "kumpama-of-cherasulo-death",
+      "question": "death",
+      "name": "Kumpama of Cherasulo (recorded by Duff Macdonald)",
+      "short": "Kumpama",
+      "work": "Africana; or, The Heart of Heathen Africa, vol. 1, ch. 3, 'Immortality'",
+      "excerpt": "You ask me whether a man's spirit ever dies. I cannot tell. I have never been in the spirit world",
+      "period": "c. 1878-1881 (published 1882)",
+      "dateShort": "c. 1880",
+      "dateFull": "circa 1880, published 1882",
+      "sortYear": 1880,
+      "sourceLabel": "Duff Macdonald, Africana (London, 1882), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/africana01macd/africana01macd_djvu.txt",
+      "locator": "Vol. 1, chapter on beliefs about God, section 'Immortality', paragraph beginning 'Do these spirits ever die?'. The scanned text contains recognition errors.",
+      "place": "Blantyre Mission, Shire Highlands, Malawi",
+      "lat": -15.78,
+      "lng": 35.02,
+      "anchorType": "Approximate regional association",
+      "placeNote": "Macdonald ran the Church of Scotland mission at Blantyre in the Shire Highlands from 1878 and gathered his material from people of the district; Kumpama is identified in the text only as being of Cherasulo, a place near the mission that is not independently located here. The pin marks the mission area, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/africana01macd/africana01macd_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unknown",
+          "facet": "Whether the spirit dies",
+          "why": "Kumpama, asked whether a person's spirit ever dies, says he cannot tell because he has never been in the spirit world, so he leaves the question open while not denying that a spirit exists.",
+          "limit": "The words were put to the speaker by a Scottish missionary, written down in English from the Manganja (Mang'anja) language and printed years later; Macdonald himself calls this a typical cautious answer. In the sentence that follows the quoted words the speaker adds that spirits live a very long time, which the scanned text prints with an error and which is left out of the excerpt.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "leo-tolstoy-ultimate-reality",
       "question": "ultimate-reality",
       "name": "Leo Tolstoy",
@@ -60038,6 +62225,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "aged-sihanaka-man-recorded-by-j-pearse-death",
+      "question": "death",
+      "name": "An aged Sihanaka man (recorded by J. Pearse)",
+      "short": "Aged Sihanaka man",
+      "work": "'Death and Burial among the Sihanaka', account of an old man near death",
+      "excerpt": "Small fish and beef were served with rice. The town was very splendid, and I was unwilling to return, but I was not, at that time, allowed to remain.",
+      "period": "c. 1882 (published in the Annual)",
+      "dateShort": "c. 1882",
+      "dateFull": "circa 1882, the date of the Annual number",
+      "sortYear": 1882,
+      "sourceLabel": "J. Pearse, 'Death and Burial among the Sihanaka', The Antananarivo Annual and Madagascar Magazine, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann03unkngoog/antananarvioann03unkngoog_djvu.txt",
+      "locator": "Pearse's paper on death and burial among the Sihanaka, p. 155 of the Annual, paragraph beginning 'When life is failing, either through old age or disease' (the man's words are in quotation marks). The scanned text contains recognition errors.",
+      "place": "Ambatondrazaka, Antsihanaka, Madagascar",
+      "lat": -17.83,
+      "lng": 48.42,
+      "anchorType": "Approximate regional association",
+      "placeNote": "Pearse was a London Missionary Society missionary working among the Sihanaka of the Lake Alaotra region, where Ambatondrazaka is the main town; the text does not say where this man lived, so the pin marks the district, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann03unkngoog/antananarvioann03unkngoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "A dying man's visit to the dead",
+          "why": "A dying elder tells of having been carried to a splendid town of his deceased relatives, where food was served and he wished to stay, so he describes the dead as living on in a place like a village.",
+          "limit": "The speech is the missionary J. Pearse's English version of what an old man said to a visitor, and Pearse calls it a dream and the Sihanaka belief in a future state vague and indefinite. The excerpt omits the opening in which the man says he is soon to die and that his dead relatives had come for him, because the scanned text there contains errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "friedrich-nietzsche-ultimate-reality",
       "question": "ultimate-reality",
       "name": "Friedrich Nietzsche",
@@ -60330,6 +62552,146 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "guiana-indian-peoples-recorded-by-everard-im-thurn-death",
+      "question": "death",
+      "name": "Guiana Indian peoples (recorded by Everard im Thurn)",
+      "short": "Guiana peoples",
+      "work": "Among the Indians of Guiana",
+      "excerpt": "After death, as we have seen, the spirit appears in dreams to the survivors, and it is therefore believed still to exist.",
+      "period": "observed 1877-1882, published 1883",
+      "dateShort": "1883",
+      "dateFull": "observed from 1877 to 1882 and published in 1883",
+      "sortYear": 1883,
+      "sourceLabel": "Internet Archive full text of the 1883 Kegan Paul edition",
+      "sourceUrl": "https://archive.org/stream/amongindiansgui00thurgoog/amongindiansgui00thurgoog_djvu.txt",
+      "locator": "Chapter on the spirit after death, paragraph beginning “The first advance from the simplest animism”. The scanned text contains recognition errors.",
+      "place": "Pakaraima uplands near Roraima, British Guiana (Guyana)",
+      "lat": 5.1,
+      "lng": -60.6,
+      "anchorType": "Approximate field association",
+      "placeNote": "Im Thurn, a colonial official and naturalist, travelled among Carib, Arawak and Warrau peoples of interior British Guiana, including the Roraima region, between 1877 and 1882. The pin marks that general interior region, not one village; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/amongindiansgui00thurgoog/amongindiansgui00thurgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The spirit after death",
+          "why": "Im Thurn reports that Guiana Indians take the spirit to survive the body, because it appears in dreams, and he treats this as simple animism. It places the passage at continuation after death.",
+          "limit": "This is an official's summary and inference about the beliefs of several peoples, not a quotation of any Indian speaker, and it is written in the evolutionary vocabulary of the 1880s. He adds that no one asks whether the spirit lasts for ever, and he sees no belief in reward or punishment after death.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "guiana-indian-peoples-recorded-by-everard-im-thurn-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Guiana Indian peoples (recorded by Everard im Thurn)",
+      "short": "Guiana peoples",
+      "work": "Among the Indians of Guiana",
+      "excerpt": "probably only means that these spirits have recrossed the same ocean and gone back to the old country. Thus these supposed gods are really but the remembered dead of each tribe",
+      "period": "observed 1877-1882, published 1883",
+      "dateShort": "1883",
+      "dateFull": "observed from 1877 to 1882 and published in 1883",
+      "sortYear": 1883,
+      "sourceLabel": "Internet Archive full text of the 1883 Kegan Paul edition",
+      "sourceUrl": "https://archive.org/stream/amongindiansgui00thurgoog/amongindiansgui00thurgoog_djvu.txt",
+      "locator": "Chapter on the spirit world, passage following the list of Guiana names for a great spirit, ending “the chief traditional founder of the tribe”. The scanned text contains recognition errors.",
+      "place": "Pakaraima uplands near Roraima, British Guiana (Guyana)",
+      "lat": 5.1,
+      "lng": -60.6,
+      "anchorType": "Approximate field association",
+      "placeNote": "Im Thurn, a colonial official and naturalist, travelled among Carib, Arawak and Warrau peoples of interior British Guiana, including the Roraima region, between 1877 and 1882. The pin marks that general interior region, not one village; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/amongindiansgui00thurgoog/amongindiansgui00thurgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "no-ultimate",
+          "facet": "Gods as remembered ancestors",
+          "why": "Im Thurn argues that the Guiana names usually taken for a great spirit or God mean remote ancestors, so that the supposed gods are only remembered dead. On this reading there is no supreme being behind the world.",
+          "limit": "This is an outsider's interpretation of Carib, Arawak and Warrau words and stories, written to dispute missionary claims, not the words of an Indian speaker. His theory of ancestors and an 'old country' across the sky is contested, and his reading of the names may be wrong.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "muhammad-ahmad-al-mahdi-desire",
+      "question": "desire",
+      "name": "Muhammad Ahmad al-Mahdi (recorded by F. R. Wingate)",
+      "short": "The Mahdi",
+      "work": "Mahdiism and the Egyptian Sudan, chapter 4: circular to the ashraf",
+      "excerpt": "You should therefore give up the pleasures of this world, and sacrifice your whole life to the worship of the Almighty God",
+      "period": "1883",
+      "dateShort": "1883",
+      "dateFull": "1883",
+      "sortYear": 1883,
+      "sourceLabel": "F. R. Wingate, Mahdiism and the Egyptian Sudan (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "locator": "Chapter 4, “Fall of El Obeid”, the circular addressed to “Beloved” descendants of the Prophet, which begins “Beloved, I send this epistle especially to you”.",
+      "place": "El Obeid, Sudan",
+      "lat": 13.18,
+      "lng": 30.22,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "Wingate prints the circular in his chapter on the Mahdi's occupation of El Obeid after January 1883; the book does not name the exact spot of issue, so El Obeid marks the chapter's setting, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Giving up worldly pleasure",
+          "why": "The Mahdi, in a letter to those claiming descent from the Prophet, tells them to abandon the pleasures of this world and devote their whole life to worship. Desire for worldly pleasure is to be given up.",
+          "limit": "A proclamation by a military and religious leader, aimed at securing obedience in the Holy War, in the English of Major F. R. Wingate, an intelligence officer of the Egyptian army, working from Arabic originals that he does not reproduce. The demand serves discipline as well as piety.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "muhammad-ahmad-al-mahdi-free-will",
+      "question": "free-will",
+      "name": "Muhammad Ahmad al-Mahdi (recorded by F. R. Wingate)",
+      "short": "The Mahdi",
+      "work": "Mahdiism and the Egyptian Sudan, chapter 4: letter to the Senussi",
+      "excerpt": "Our ancestors and forefathers have all admitted that everything is subject to the will of God.",
+      "period": "1883",
+      "dateShort": "1883",
+      "dateFull": "1883",
+      "sortYear": 1883,
+      "sourceLabel": "F. R. Wingate, Mahdiism and the Egyptian Sudan (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "locator": "Chapter 4, “The Mahdi’s Letter to the Senussi”, paragraph beginning “Those who disbelieved pretend to know that everything is subject to the will of God”. The scanned text contains recognition errors.",
+      "place": "El Obeid, Sudan",
+      "lat": 13.18,
+      "lng": 30.22,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "Wingate prints the letter in his chapter after the fall of El Obeid in January 1883 and before the defeat of Hicks Pasha in November 1883, when the Mahdi was based there; the book does not name the exact spot of issue, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "Everything subject to God's will",
+          "why": "The Mahdi writes to the Senussi leader that everything, including his own call to Mahdiship, is subject to the will of God, which he says all earlier believers admitted. What happens, and what a person is called to do, is fixed by God.",
+          "limit": "A letter by a political and religious leader seeking an alliance, in the English of F. R. Wingate, an Egyptian army intelligence officer, from Arabic originals not shown. The sentence defends the Mahdi’s own claim to be chosen and is not a general theory of the will.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -60754,6 +63116,111 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "khalifa-abdullahi-death",
+      "question": "death",
+      "name": "Khalifa Abdullahi (recorded by F. R. Wingate)",
+      "short": "The Khalifa",
+      "work": "Mahdiism and the Egyptian Sudan, chapter 8: proclamation to the people of Darfur",
+      "excerpt": "we should try to approach daily nearer and nearer to God, in order to obtain the joys of Paradise after death. This world is but a place of preparation for the world to come.",
+      "period": "1885",
+      "dateShort": "1885",
+      "dateFull": "1885",
+      "sortYear": 1885,
+      "sourceLabel": "F. R. Wingate, Mahdiism and the Egyptian Sudan (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "locator": "Chapter 8, “Proclamation from the Khalifa of the Mahdi to all his friends in Ood, the natives of Darfur”, second sentence of the text. The scanned text contains recognition errors.",
+      "place": "Omdurman, Sudan",
+      "lat": 15.64,
+      "lng": 32.48,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "The Khalifa Abdullahi succeeded the Mahdi in June 1885 and ruled from Omdurman; Wingate prints the proclamation as one of his early acts and does not name where it was issued, so Omdurman is an approximation, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "This world as preparation",
+          "why": "The Mahdi's successor tells the people of Darfur that the purpose of life is to draw near to God so as to win the joys of Paradise after death. Life goes on beyond death, and this world only prepares for it.",
+          "limit": "A political proclamation, issued to win Darfur to the Mahdist cause, in the English of F. R. Wingate, an Egyptian army intelligence officer who called the Mahdist movement an imposture; the translation comes from Arabic originals not shown. The religious claim is stated as common ground, not argued.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "louis-riel-humiliation",
+      "question": "humiliation",
+      "name": "Louis Riel",
+      "short": "Riel",
+      "work": "Address to the court before sentence, Regina, 1 August 1885",
+      "excerpt": "since I have a mission, I cannot fulfil my mission as long as I am looked upon as an insane being",
+      "period": "Spoken 1 August 1885; trial report published 1886",
+      "dateShort": "1885",
+      "dateFull": "Spoken on 1 August 1885",
+      "sortYear": 1885,
+      "sourceLabel": "The Queen vs. Louis Riel (official trial report, Ottawa, 1886), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/queenvslouisriel00riel_1/queenvslouisriel00riel_1_djvu.txt",
+      "locator": "Riel's address when asked whether he had anything to say why sentence should not be passed, beginning “I suppose that after having been condemned”. The scanned text contains recognition errors.",
+      "place": "Regina, Saskatchewan, Canada",
+      "lat": 50.45,
+      "lng": -104.61,
+      "anchorType": "Documented speaking location",
+      "placeNote": "Riel's trial was held in Regina, North-West Territories, in July and August 1885, and the report records this address as spoken in that court. The courthouse coordinates are approximate to the city.",
+      "placeSource": "https://archive.org/stream/queenvslouisriel00riel_1/queenvslouisriel00riel_1_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "Being called insane",
+          "why": "Riel, at his treason trial, says being treated as insane stops him from his mission and takes away his standing as a human being. The label is treated as a real injury, and he welcomes condemnation because it would end it.",
+          "limit": "This is a courtroom address in a second language, taken down by a court reporter, by a man on trial for his life whose own defence counsel argued insanity against his wishes. The words concern the label of madness in his case, not humiliation in general.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "malagasy-people-recorded-by-henry-e-clark-free-will",
+      "question": "free-will",
+      "name": "Malagasy people (recorded by Henry E. Clark)",
+      "short": "Malagasy fatalism",
+      "work": "'The Ideas of the Malagasy with Regard to Destiny'",
+      "excerpt": "every person, and every animal also, has its appointed time of death, and nothing that any one may do can either hasten this or postpone it to a future day.",
+      "period": "Written c. 1885, published later in the Annual",
+      "dateShort": "c. 1885",
+      "dateFull": "written around 1885 and held over for a later number of the Antananarivo Annual",
+      "sortYear": 1885,
+      "sourceLabel": "Henry E. Clark, 'The Ideas of the Malagasy with Regard to Destiny', The Antananarivo Annual and Madagascar Magazine, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann02unkngoog/antananarvioann02unkngoog_djvu.txt",
+      "locator": "Opening paragraph of the paper, p. 185 of the Annual. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate regional association",
+      "placeNote": "Clark was a missionary of the Friends' Foreign Mission Association living at Antananarivo, and several of his scenes are set in the capital and its market; the belief is described for the Malagasy generally, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann02unkngoog/antananarvioann02unkngoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "An appointed time of death",
+          "why": "The missionary reports that the people of the highlands hold that each life has a fixed span that no action can shorten or lengthen, which places what happens to a person under a destiny that choice cannot alter.",
+          "limit": "This is an English missionary's summary of a belief he says seems prevalent, supported by a few remarks he overheard in the capital and on a journey; it is not the words of one Malagasy thinker. Clark sets the idea against Christian free will and reports that young people debated it, so his report may sharpen the fatalism.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -61280,6 +63747,112 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "archibald-lampman-solitude-or-company",
+      "question": "solitude-or-company",
+      "work": "“Why do ye call the poet lonely”, in Among the Millet",
+      "excerpt": "Why do ye call the poet lonely, Because he dreams in lonely places? He is not desolate, but only Sees, where ye cannot, hidden faces.",
+      "locator": "Four-line poem “Why do ye call the poet lonely”, early in the volume.",
+      "name": "Archibald Lampman",
+      "short": "Lampman",
+      "sourceLabel": "The Poems of Archibald Lampman (Toronto, 1900; Musson Book Company edition), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poemsofarchibald00lampuoft/poemsofarchibald00lampuoft_djvu.txt",
+      "place": "Ottawa, Ontario, Canada",
+      "lat": 45.42,
+      "lng": -75.7,
+      "anchorType": "Documented residence",
+      "placeNote": "Lampman worked as a clerk in the Post Office Department in Ottawa from 1883 until his death and wrote his poems there. The linked text does not date the individual poems, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/poemsofarchibald00lampuoft/poemsofarchibald00lampuoft_djvu.txt",
+      "period": "Published 1888 in Among the Millet",
+      "dateShort": "1888",
+      "dateFull": "Published in Among the Millet, 1888",
+      "sortYear": 1888,
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "The poet dreaming alone",
+          "why": "Lampman rejects the charge that the poet who dreams in lonely places is to be pitied as lonely. Being alone is treated as a way of seeing what company hides, so the poem commends solitude and does not treat it as a lack.",
+          "limit": "This is a four-line poem in a literary voice, defending the poet's calling and not recommending solitude to everyone. The “hidden faces” seen in solitude are imaginary company, which may lean toward the ‘both’ position.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "archibald-lampman-truth",
+      "question": "truth",
+      "work": "“The Truth”, in Among the Millet",
+      "excerpt": "Wisest is he, who, never quite secure, Changes his thoughts for better day by day : To-morrow some new light will shine, be sure, And thou shalt see thy thought another way.",
+      "locator": "Sonnet “The Truth”, last four lines.",
+      "name": "Archibald Lampman",
+      "short": "Lampman",
+      "sourceLabel": "The Poems of Archibald Lampman (Toronto, 1900; Musson Book Company edition), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poemsofarchibald00lampuoft/poemsofarchibald00lampuoft_djvu.txt",
+      "place": "Ottawa, Ontario, Canada",
+      "lat": 45.42,
+      "lng": -75.7,
+      "anchorType": "Documented residence",
+      "placeNote": "Lampman worked as a clerk in the Post Office Department in Ottawa from 1883 until his death and wrote his poems there. The linked text does not date the individual poems, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/poemsofarchibald00lampuoft/poemsofarchibald00lampuoft_djvu.txt",
+      "period": "Published 1888 in Among the Millet",
+      "dateShort": "1888",
+      "dateFull": "Published in Among the Millet, 1888",
+      "sortYear": 1888,
+      "review": "draft",
+      "readings": {
+        "truth": {
+          "score": "partly-knowable",
+          "facet": "Truth approached by changing one's mind",
+          "why": "In a sonnet on truth, Lampman says no mind has found the perfect truth, and calls wisest the person who keeps revising thoughts as new light comes. Truth is approached in stages and not held whole.",
+          "limit": "This is a sonnet by a Canadian poet addressed to a friend in an argument, and its immediate aim is to counsel gentleness in debate. The line stating that no mind has found the perfect truth is just before the excerpt, which gives the constructive side.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "enrique-jose-varona-relationships",
+      "question": "relationships",
+      "name": "Enrique José Varona",
+      "short": "Varona",
+      "work": "Conferencias filosóficas, series on morality",
+      "excerpt": "Resumiendo: el hombre vive en sociedad; la vida en sociedad determina la producción y evolución de una clase de sentimientos que la favorecen; éstos son los morales. El hombre es un ser sociable, por consiguiente moral.",
+      "translation": "To sum up: man lives in society; life in society determines the production and evolution of a class of feelings that favour it; these are the moral ones. Man is a sociable being, and therefore a moral one.",
+      "period": "1888",
+      "dateShort": "1888",
+      "dateFull": "1888",
+      "sortYear": 1888,
+      "sourceLabel": "Conferencias filosóficas (Havana, 1888), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/conferenciasfil01varogoog/conferenciasfil01varogoog_djvu.txt",
+      "locator": "Moral series, the passage summarising how social life produces moral feelings, beginning “Resumiendo”. The scanned text contains recognition errors.",
+      "place": "Havana, Cuba",
+      "lat": 23.08,
+      "lng": -82.37,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Varona gave his philosophical lectures in Havana and published the volumes there in 1880–88; the linked page does not state the place of this lecture, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/conferenciasfil01varogoog/conferenciasfil01varogoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "relationships": {
+          "score": "constitutive",
+          "facet": "Moral feeling made by life in society",
+          "why": "Varona argues that life in society produces the moral feelings, so that being sociable is what makes a person moral. Relationships are treated as necessary to form this part of the self, which places the passage with the necessary.",
+          "limit": "A positivist lecture on the evolution of morality, speaking of moral feeling and not of the self as a whole, and resting on nineteenth-century evolutionary assumptions. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -62600,6 +65173,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "wovoka-death",
+      "question": "death",
+      "name": "Wovoka (recorded by James Mooney)",
+      "short": "Wovoka",
+      "work": "Message to the Arapaho and Cheyenne delegation, in The Ghost-Dance Religion and the Sioux Outbreak of 1890",
+      "excerpt": "Jesus is now upon the earth. He appears like a cloud. The dead are all alive again. I do not know when they will be here; maybe this fall or in the spring.",
+      "period": "1890-1891, published 1896",
+      "dateShort": "1890",
+      "dateFull": "winter of 1890 to 1891, published 1896",
+      "sortYear": 1890,
+      "sourceLabel": "James Mooney, 14th Annual Report of the Bureau of American Ethnology (1896), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/ghostdancerelig00moongoog/ghostdancerelig00moongoog_djvu.txt",
+      "locator": "Chapter on the Ghost-Dance among the Arapaho and Cheyenne, the Messiah letter; paragraph beginning “Grandfather [a universal title of reverence among Indians” through “maybe this fall or in the spring”.",
+      "place": "Mason Valley, Nevada, USA",
+      "lat": 38.98,
+      "lng": -119.16,
+      "anchorType": "Documented residence of the speaker",
+      "placeNote": "Wovoka lived and taught in Mason Valley near Yerington, Nevada, where delegations from the Plains came to him. Mooney places the prophet in Mason Valley; the exact spot of the letter is not stated, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/ghostdancerelig00moongoog/ghostdancerelig00moongoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Return of the dead",
+          "why": "Wovoka, the Paiute prophet of the Ghost Dance, tells his followers that the dead are alive again and will return to the living, so the person does not end at death.",
+          "limit": "The words are a letter in English written down by a young Arapaho, Casper Edson, from Wovoka's message and published by James Mooney, who added bracketed notes. Wovoka mixes Paiute and Christian ideas, and the timing of the return is left open. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "abai-qunanbaiuly-desire",
       "question": "desire",
       "name": "Abai Qunanbaiuly",
@@ -63235,6 +65843,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "swahili-proverbs-suffering",
+      "question": "suffering",
+      "name": "Swahili proverbs (collected by W. E. Taylor)",
+      "short": "Swahili proverbs",
+      "work": "African Aphorisms, no. 296 (Mngu mkazi wa ulimwengu)",
+      "excerpt": "Mngu mkazi wa ulimwengu shida na raha hutuma.8 God, the Stablisher of- the world, sendeth adversity and prosperity.",
+      "period": "Collected 1880s; published 1891",
+      "dateShort": "1891",
+      "dateFull": "1891",
+      "sortYear": 1891,
+      "sourceLabel": "W. E. Taylor, African Aphorisms; or, Saws from Swahili-Land (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/AfricanAphorisms/African_aphorisms_djvu.txt",
+      "locator": "Proverb no. 296, in the section of proverbs beginning with Mng-. The scanned text contains recognition errors.",
+      "place": "Frere Town, Mombasa, Kenya",
+      "lat": -4.02,
+      "lng": 39.64,
+      "anchorType": "Traditional association",
+      "placeNote": "Taylor was a Church Missionary Society missionary at Frere Town near Mombasa, and the preface to the book places the collecting on the East African coast. The linked page gives no exact collection site; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/AfricanAphorisms/African_aphorisms_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "has-meaning",
+          "facet": "Adversity sent by God",
+          "why": "The Swahili proverb says God, who establishes the world, sends both hardship and ease. Suffering is put under God's sending, which makes it part of a larger order and not a chance event.",
+          "limit": "Taylor, a missionary, gives the Swahili with his own English rendering and a footnote; the saying does not say why God sends adversity or whether it is deserved. The scanned text prints a footnote number after the Swahili.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -64928,6 +67571,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "merina-proverbs-houlder-given-or-made",
+      "question": "given-or-made",
+      "name": "Merina proverbs (collected by J. A. Houlder)",
+      "short": "Merina proverbs",
+      "work": "Ohabolana, Part I, 'God', proverb 34",
+      "excerpt": "When God has made a face plain, covering the head won’t make it handsome.",
+      "period": "Published 1894 (proverb in use earlier)",
+      "dateShort": "1894",
+      "dateFull": "published in the Antananarivo Annual in 1894; the proverb is an older oral saying",
+      "sortYear": 1894,
+      "sourceLabel": "J. A. Houlder, 'Ohabolana, or Wit and Wisdom of the Hova of Madagascar', The Antananarivo Annual and Madagascar Magazine, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann05unkngoog/antananarvioann05unkngoog_djvu.txt",
+      "locator": "Part I (Christmas 1894 number), section II 'Religious Beliefs and Superstitions', 'God', no. 34, p. 194 of the Annual. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate collecting association",
+      "placeNote": "Houlder was a London Missionary Society missionary working among the Hova (Merina) of the central highlands, and the Annual was printed at the society's press in Antananarivo; the proverbs come from Imerina generally, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann05unkngoog/antananarvioann05unkngoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "given",
+          "facet": "A plain face made by God",
+          "why": "The proverb says that what God has made cannot be changed by covering it up, so a person's looks, and by extension the person, are taken as an endowment that effort cannot remake.",
+          "limit": "This is a Malagasy saying in a missionary's English translation, and it speaks only of a face, with Houlder's note explaining that people sometimes hide a disfigured face under a corner of their robe. Reading it as a view of the whole person goes beyond what it says.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "name": "Merina proverbs (collected by J. A. Houlder)",
+      "short": "Merina proverbs",
+      "period": "Published 1894-1895 (proverbs in use earlier)",
+      "dateShort": "1890s",
+      "dateFull": "published in the Antananarivo Annual in 1894 and 1895; the proverbs are older oral sayings",
+      "sortYear": 1894,
+      "sourceLabel": "J. A. Houlder, 'Ohabolana, or Wit and Wisdom of the Hova of Madagascar', The Antananarivo Annual and Madagascar Magazine, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann05unkngoog/antananarvioann05unkngoog_djvu.txt",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate collecting association",
+      "placeNote": "Houlder was a London Missionary Society missionary working among the Hova (Merina) of the central highlands, and the Annual was printed at the society's press in Antananarivo; the proverbs come from Imerina generally, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann05unkngoog/antananarvioann05unkngoog_djvu.txt",
+      "id": "merina-proverbs-houlder-ultimate-reality",
+      "question": "ultimate-reality",
+      "work": "Ohabolana, Part I, 'God', proverb 16",
+      "excerpt": "Don’t think of the silent valley, for it is God who is overhead. And the secret sin you intend committing there won't be secret to Him.",
+      "locator": "Part I, section II 'Religious Beliefs and Superstitions', 'God', no. 16, p. 192 of the Annual (Christmas 1894 number). The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "God sees what is hidden",
+          "why": "The proverb treats God as a real presence above every hidden place, so that wrongdoing in secret is still seen by Him.",
+          "limit": "This is a Malagasy saying in a missionary's English translation; the second sentence is Houlder's gloss and not part of the proverb, and he arranged the proverbs by meaning under the heading 'God' in a Christian setting. The Malagasy term Andriamanitra was also used by the missionaries for the Christian God, so the older sense of the proverb may differ.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "yoruba-proverbs-desire",
       "question": "desire",
       "locator": "Proverb 73 in the chapter list. The scanned text contains recognition errors.",
@@ -65363,6 +68076,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "name": "Merina proverbs (collected by J. A. Houlder)",
+      "short": "Merina proverbs",
+      "period": "Published 1895 (proverb in use earlier)",
+      "dateShort": "1895",
+      "dateFull": "published in the Antananarivo Annual in 1895; the proverb is an older oral saying",
+      "sortYear": 1895,
+      "sourceLabel": "J. A. Houlder, 'Ohabolana, or Wit and Wisdom of the Hova of Madagascar', The Antananarivo Annual and Madagascar Magazine, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/antananarvioann05unkngoog/antananarvioann05unkngoog_djvu.txt",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate collecting association",
+      "placeNote": "Houlder was a London Missionary Society missionary working among the Hova (Merina) of the central highlands, and the Annual was printed at the society's press in Antananarivo; the proverbs come from Imerina generally, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/antananarvioann05unkngoog/antananarvioann05unkngoog_djvu.txt",
+      "id": "merina-proverbs-houlder-solitude-or-company",
+      "question": "solitude-or-company",
+      "work": "Ohabolana, Part II, 'Love and Friendship', proverb 243",
+      "excerpt": "Two are better than one ; if (one) falls, there’s another to raise him up.",
+      "locator": "Part II (Christmas 1895 number), chapter IV 'Love and Friendship', 'Union and Companionship', no. 243, p. 288 of the Annual. The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "Help from a second person",
+          "why": "The proverb says a person with a companion is better off than one alone because the second can lift the first when he falls, so it commends company as a safeguard.",
+          "limit": "This is a Malagasy saying in a missionary's English translation, and it closely echoes a verse of Ecclesiastes, which may have shaped the wording. One proverb from a large collection says nothing about whether time alone also has a place.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "william-james-meaning",
       "question": "meaning",
       "name": "William James",
@@ -65765,6 +68513,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "oswald-durand-humiliation",
+      "question": "humiliation",
+      "name": "Oswald Durand",
+      "short": "Durand",
+      "work": "Le Fils du Noir (sonnets)",
+      "excerpt": "À vingt ans, j’aimais Lise. Elle était blanche et frêle. Moi, l’enfant du soleil, hélas ! trop brun pour elle, Je n’eus pas un regard de ses yeux étonnés !",
+      "translation": "At twenty I loved Lise. She was white and frail. I, the child of the sun, alas, too dark for her, did not win a glance from her startled eyes.",
+      "period": "1896 (collected)",
+      "dateShort": "1896",
+      "dateFull": "published in 1896 in Rires et Pleurs",
+      "sortYear": 1896,
+      "sourceLabel": "Rires et Pleurs (1896), French Wikisource",
+      "sourceUrl": "https://fr.wikisource.org/wiki/Le_Fils_du_Noir",
+      "locator": "Sonnet I of “Le Fils du Noir”, first tercet.",
+      "place": "Port-au-Prince, Haiti",
+      "lat": 18.54,
+      "lng": -72.34,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Durand lived and worked in Haiti and died in Port-au-Prince in 1906; the collection was printed in 1896, and the sonnet’s exact place and date of composition are not stated in the linked page, so the pin marks his home city; the place still needs an editor’s confirmation.",
+      "placeSource": "https://fr.wikisource.org/wiki/Auteur:Oswald_Durand",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "Rejection for colour",
+          "why": "The speaker says that being too dark for the woman he loved cost him her notice, and that the loss left his heart cold at thirty. Rejection on grounds of colour is treated as a lasting injury to the person, which fits the wound.",
+          "limit": "A sonnet in a poetic persona, so the speaker may not be Durand himself, and the passage reports a private rejection more than it defines humiliation. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "robert-ingersoll-ultimate-reality",
       "question": "ultimate-reality",
       "name": "Robert G. Ingersoll",
@@ -66021,6 +68805,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "yone-noguchi-death",
+      "question": "death",
+      "name": "Yone Noguchi",
+      "short": "Noguchi",
+      "work": "Seen and Unseen, or, Monologues of a Homeless Snail, “The Desert of No More”",
+      "excerpt": "where the god dies, my soul dies, darkness dies, silence dies; where nothing lives, but the Nothing that lives to the End.",
+      "period": "1896-1897",
+      "dateShort": "1896",
+      "dateFull": "written 1896, published 1896 to 1897",
+      "sortYear": 1896,
+      "sourceLabel": "Seen and Unseen (San Francisco: Gelett Burgess and Porter Garnett, 1897), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/seenunseenormono00nogu/seenunseenormono00nogu_djvu.txt",
+      "locator": "Poem “The Desert of No More”, beginning “Until Nothing muffles over the Universe of No More”.",
+      "place": "Oakland hills, California, USA",
+      "lat": 37.8,
+      "lng": -122.17,
+      "anchorType": "Approximate residence association",
+      "placeNote": "The book was printed in San Francisco, and its poems speak of a cabin in a canyon; Noguchi is known to have lived in a cabin on Joaquin Miller’s land in the Oakland hills in these years. The linked page names San Francisco and California only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/seenunseenormono00nogu/seenunseenormono00nogu_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "ends",
+          "facet": "The Desert of No More",
+          "why": "Noguchi imagines a desert beyond death where even the god and his own soul die and nothing remains but Nothing, so nothing of the person goes on.",
+          "limit": "The lines are a free-verse prose poem by a young Japanese poet writing in English in California, in a deliberately strange diction, and its mood changes from poem to poem; elsewhere in the book the soul roams and seeks the Universe. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -67453,6 +70272,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "isabelle-eberhardt-happiness",
+      "question": "happiness",
+      "name": "Isabelle Eberhardt",
+      "short": "Eberhardt",
+      "work": "Cahiers (journal), entry “Eloued, septembre 1900”, in Notes de route",
+      "excerpt": "l'écroulement infini des étoiles. Je me sens seule, libre, détachée de tout au monde et je suis heureuse.",
+      "translation": "the endless collapse of the stars. I feel alone, free, detached from everything in the world, and I am happy.",
+      "period": "September 1900",
+      "dateShort": "September 1900",
+      "dateFull": "September 1900",
+      "sortYear": 1900,
+      "sourceLabel": "Isabelle Eberhardt, Notes de route (1908), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/notesderoutemaro00eberuoft/notesderoutemaro00eberuoft_djvu.txt",
+      "locator": "Section “Cahiers”, entry headed “Eloued, septembre 1900”, near the end of the night on deck. The scanned text contains recognition errors.",
+      "place": "El Oued, Algeria",
+      "lat": 33.37,
+      "lng": 6.86,
+      "anchorType": "Documented writing location",
+      "placeNote": "The entry is headed “Eloued, septembre 1900”, so it was written in El Oued, in the Souf, although it recalls a sea crossing from Marseille in July; the editor’s note in the same section places her at El Oued in 1900 and 1901.",
+      "placeSource": "https://archive.org/stream/notesderoutemaro00eberuoft/notesderoutemaro00eberuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-oneself",
+          "facet": "Happy alone, free and detached",
+          "why": "Eberhardt lies on a ship's deck at night and names her happiness as the state of feeling alone, free and detached from everything. Her contentment comes from her own inner freedom, not from anything she possesses.",
+          "limit": "A private journal entry recalling one calm night on the crossing to Africa, written up at El Oued, and edited for publication after her death. The mood is tied to a night of sea and sky, and the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "jose-enrique-rodo-inward-or-others",
       "question": "inward-or-others",
       "name": "José Enrique Rodó",
@@ -67570,6 +70425,114 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "name": "Juan Ramón Molina",
+      "short": "Molina",
+      "sourceLabel": "Spanish text, Spanish Wikisource",
+      "period": "Written before 1908; collected in Tierras, mares y cielos, 1911",
+      "dateShort": "before 1908",
+      "dateFull": "before 1908",
+      "sortYear": 1900,
+      "place": "Tegucigalpa, Honduras",
+      "lat": 14.08,
+      "lng": -87.2,
+      "anchorType": "Author's base",
+      "placeNote": "Molina, a Honduran poet who died in 1908, lived and worked chiefly in Tegucigalpa, with years in Guatemala, Costa Rica and Mexico; the linked page does not say where this poem was written, so the place still needs an editor’s confirmation.",
+      "id": "juan-ramon-molina-death",
+      "question": "death",
+      "work": "Súrsum",
+      "excerpt": "porque –cuando se extingan nuestras vidas– nuestras dos almas cruzarán unidas el éter, en continuo ascendimiento.",
+      "translation": "because, when our lives are extinguished, our two souls will cross the ether together, in continual ascent.",
+      "sourceUrl": "https://es.wikisource.org/wiki/Súrsum",
+      "locator": "Lines 2 to 4.",
+      "placeSource": "https://es.wikisource.org/wiki/Súrsum",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Two souls rising together",
+          "why": "The sonnet says that when two lives end their souls go on, crossing the ether together and rising, so something of each person outlasts the body.",
+          "limit": "A love sonnet, so the afterlife serves a lover’s promise as well as a belief; the ending speaks of obeying a “divine law” without naming a creed. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "juan-ramon-molina-desire",
+      "question": "desire",
+      "name": "Juan Ramón Molina",
+      "short": "Molina",
+      "work": "Nada es todo",
+      "excerpt": "No siembres esa lívida seta emponzoñada En mi jardín de sueños, con tan amable modo Sino una vid de vida, de racimos cargada Que de alegría deje el corazón beodo",
+      "translation": "Do not sow that livid poisoned mushroom in my garden of dreams, so kindly, but a vine of life, heavy with clusters, that leaves the heart drunk with joy.",
+      "period": "Written before 1908; collected in Tierras, mares y cielos, 1911",
+      "dateShort": "before 1908",
+      "dateFull": "before 1908",
+      "sortYear": 1900,
+      "sourceLabel": "Spanish text, Spanish Wikisource",
+      "sourceUrl": "https://es.wikisource.org/wiki/Nada_es_todo",
+      "locator": "Second half of the poem, beginning “No siembres esa lívida seta”.",
+      "place": "Tegucigalpa, Honduras",
+      "lat": 14.08,
+      "lng": -87.2,
+      "anchorType": "Author's base",
+      "placeNote": "Molina, a Honduran poet who died in 1908, lived and worked chiefly in Tegucigalpa, with years in Guatemala, Costa Rica and Mexico; the linked page does not say where this poem was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/Nada_es_todo",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "follow",
+          "facet": "A vine of joy against contempt for this world",
+          "why": "Answering a friend who says this world is nothing and the next is everything, the speaker asks for a vine of life that fills the heart with joy, not for renunciation of this world’s pleasures.",
+          "limit": "A short poem answering a fellow poet, partly playful in its images; it rejects other-worldly contempt for the world but does not discuss desire in general. The English is the atlas’s own unreviewed translation, and line breaks in the original carry the punctuation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "name": "Juan Ramón Molina",
+      "short": "Molina",
+      "sourceLabel": "Spanish text, Spanish Wikisource",
+      "period": "Written before 1908; collected in Tierras, mares y cielos, 1911",
+      "dateShort": "before 1908",
+      "dateFull": "before 1908",
+      "sortYear": 1900,
+      "place": "Tegucigalpa, Honduras",
+      "lat": 14.08,
+      "lng": -87.2,
+      "anchorType": "Author's base",
+      "placeNote": "Molina, a Honduran poet who died in 1908, lived and worked chiefly in Tegucigalpa, with years in Guatemala, Costa Rica and Mexico; the linked page does not say where this poem was written, so the place still needs an editor’s confirmation.",
+      "id": "juan-ramon-molina-lasting-self",
+      "question": "lasting-self",
+      "work": "Metempsícosis",
+      "excerpt": "Hoy (convertido en hombre por órdenes obscuras), siento en mi ser los gérmenes de existencias futuras.",
+      "translation": "Today, turned into a man by dark orders, I feel in my being the seeds of future existences.",
+      "sourceUrl": "https://es.wikisource.org/wiki/Metempsícosis",
+      "locator": "Couplet beginning “Hoy (convertido en hombre por órdenes obscuras)”.",
+      "placeSource": "https://es.wikisource.org/wiki/Metempsícosis",
+      "review": "draft",
+      "readings": {
+        "lasting-self": {
+          "score": "unscored",
+          "facet": "One being through many forms",
+          "why": "The speaker recalls having been fish, viper, bird, eagle and lion and now being a man who carries seeds of lives to come. The self is real and continues, but through successive forms that it is still becoming. A second, independent reading moved this placement from “a changing self” to “unscored”: the line can be read as one soul passing through many lives or as a self always becoming something else.",
+          "limit": "A poem imagining transmigration in the manner of modern spiritualist poets, with the speaker asking where his soul will go and not asserting it. The English is the atlas’s own unreviewed translation.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -69068,6 +72031,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "isabelle-eberhardt-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Isabelle Eberhardt",
+      "short": "Eberhardt",
+      "work": "Notes de route, “Départ d’Alger”",
+      "excerpt": "Et moi, je goûtais la volupté profonde de la vie errante, la joie d'être seule, inconnue sous le burnous et le turban musulmans, et de regarder en paix le jour finir",
+      "translation": "And I savoured the deep delight of the wandering life, the joy of being alone, unknown under the Muslim burnous and turban, and of watching the day end in peace.",
+      "period": "1903",
+      "dateShort": "1903",
+      "dateFull": "1903",
+      "sortYear": 1903,
+      "sourceLabel": "Isabelle Eberhardt, Notes de route (1908), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/notesderoutemaro00eberuoft/notesderoutemaro00eberuoft_djvu.txt",
+      "locator": "Section “Départ d’Alger”, the evening at Perrégaux while waiting for the southbound train. The scanned text contains recognition errors.",
+      "place": "Perrégaux (Mohammadia), Algeria",
+      "lat": 35.58,
+      "lng": 0.07,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The sketch names Perrégaux, a town on the line from Oran to the south, as the place where she waited for the train in the autumn of 1903 after the battle of El-Moungar; it is the setting of the passage, which she wrote up later, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/notesderoutemaro00eberuoft/notesderoutemaro00eberuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "The joy of being alone on the road",
+          "why": "Eberhardt, travelling in men’s Arab dress, describes the joy of being alone and unknown as the deepest pleasure of a wandering life. Her contentment lies in solitude, not in company.",
+          "limit": "A travel sketch in French from a posthumous collection, edited after her death in 1904; the mood is one evening on the way south and not a considered doctrine. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "rainer-maria-rilke-death",
       "question": "death",
       "name": "Rainer Maria Rilke",
@@ -69136,6 +72135,78 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "saharan-songs-eberhardt-free-will",
+      "question": "free-will",
+      "name": "Saharan soldiers' songs (recorded by Isabelle Eberhardt)",
+      "short": "Saharan songs",
+      "work": "Notes de route, “Mélopées sahariennes”",
+      "excerpt": "Nul n'obtiendra ce qui n'était pas écrit, Et ce qui est écrit, nul ne l'évitera",
+      "translation": "No one will obtain what was not written, and what is written, no one will avoid.",
+      "period": "c. 1903",
+      "dateShort": "c. 1903",
+      "dateFull": "c. 1903",
+      "sortYear": 1903,
+      "sourceLabel": "Isabelle Eberhardt, Notes de route (1908), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/notesderoutemaro00eberuoft/notesderoutemaro00eberuoft_djvu.txt",
+      "locator": "Section “Mélopées sahariennes”, in the verses beginning “Mon coeur est mon avertisseur”. The scanned text contains recognition errors.",
+      "place": "Ain Sefra, Algeria",
+      "lat": 32.75,
+      "lng": -0.59,
+      "anchorType": "Approximate recording location",
+      "placeNote": "The sketch belongs to Eberhardt’s months in the Sud-Oranais, where she lived at Ain Sefra, and describes songs at a camp of the soldiers and nomads; it does not name the camp, so Ain Sefra is an approximation, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/notesderoutemaro00eberuoft/notesderoutemaro00eberuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "What is written cannot be avoided",
+          "why": "A song sung at night in a camp of soldiers and nomads says that only what is written will come, and that no one escapes what is written. What happens to a person is fixed in advance.",
+          "limit": "An improvised elegy, translated into French and written down by Isabelle Eberhardt, so the wording is hers and may smooth the original Arabic; the song voices a soldier’s resignation before a dangerous march and not a worked-out position. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "saharan-songs-eberhardt-suffering",
+      "question": "suffering",
+      "name": "Saharan soldiers' songs (recorded by Isabelle Eberhardt)",
+      "short": "Saharan songs",
+      "work": "Notes de route, “Mélopées sahariennes”",
+      "excerpt": "Calme-toi, mon âme, jusqu'à ce que Dieu ait pitié, Et si tu ne parviens pas à te calmer, il y a la mort...",
+      "translation": "Calm yourself, my soul, until God takes pity, and if you cannot calm yourself, there is death.",
+      "period": "c. 1903",
+      "dateShort": "c. 1903",
+      "dateFull": "c. 1903",
+      "sortYear": 1903,
+      "sourceLabel": "Isabelle Eberhardt, Notes de route (1908), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/notesderoutemaro00eberuoft/notesderoutemaro00eberuoft_djvu.txt",
+      "locator": "Section “Mélopées sahariennes”, in the first song, after “Nul n'obtiendra ce qui n'était pas écrit”. The scanned text contains recognition errors.",
+      "place": "Ain Sefra, Algeria",
+      "lat": 32.75,
+      "lng": -0.59,
+      "anchorType": "Approximate recording location",
+      "placeNote": "The sketch belongs to Eberhardt’s months in the Sud-Oranais, where she lived at Ain Sefra, and describes songs at a camp of the soldiers and nomads; it does not name the camp, so Ain Sefra is an approximation, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/notesderoutemaro00eberuoft/notesderoutemaro00eberuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "no-purpose",
+          "facet": "Endure until pity or death",
+          "why": "The song tells the singer's soul to endure its grief quietly until God has pity, and offers death as the last relief if calm fails. Suffering is something to be borne or ended, and no purpose in it is named.",
+          "limit": "An improvised song of exiled soldiers and nomads, rendered into French and written down by Isabelle Eberhardt, so the wording is hers and may smooth the Arabic original. It voices a mood of resignation in the singing, and the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -69391,6 +72462,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "gabon-informants-recorded-by-nassau-death",
+      "question": "death",
+      "name": "Gabon and Corisco informants (recorded by Robert H. Nassau)",
+      "short": "Gabon informants",
+      "work": "Fetichism in West Africa, ch. IV “Spiritual Beings in African Religion”",
+      "excerpt": "All the dead go to Njambi's Town, and live in that new life together, good and bad",
+      "period": "1904 (observations of about 1861 to 1900)",
+      "dateShort": "1904",
+      "dateFull": "published 1904, from observations of about 1861 to 1900",
+      "sortYear": 1904,
+      "sourceLabel": "Fetichism in West Africa (New York: Scribner, 1904), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/fetichisminwesta00nassrich/fetichisminwesta00nassrich_djvu.txt",
+      "locator": "Chapter IV, paragraph beginning “That world is all around us”. The scanned text contains recognition errors.",
+      "place": "Kangwe (Lambarene), Ogooue River, Gabon",
+      "lat": -0.7,
+      "lng": 10.22,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Nassau, a Presbyterian missionary, worked in Gabon and on Corisco Island from 1861 and later on the Ogooue River. The linked text does not tie this passage to one station, so the pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/fetichisminwesta00nassrich/fetichisminwesta00nassrich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Njambi's town of the dead",
+          "why": "Nassau reports that the peoples he knew in Gabon expect all the dead, good and bad alike, to go to Njambi's Town and live there together. Something of the person continues after death, in a new life.",
+          "limit": "A missionary's report of what many informants told him, not the words of any one speaker, and Nassau doubts that any idea of hell is native. He wrote to argue for Christian mission, and his generalisation covers several Bantu peoples at once.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "kurnai-informants-death",
       "question": "death",
       "name": "Kurnai informants (recorded by A. W. Howitt)",
@@ -69458,6 +72564,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "majaq-polar-inuit-death",
+      "question": "death",
+      "name": "Majaq (Polar Inuit, recorded by Knud Rasmussen)",
+      "short": "Majaq",
+      "work": "The People of the Polar North, chapter “The Soul”",
+      "excerpt": "There was once upon a time a man whom nobody could kill. His compatriots tried to kill him, but his soul merely changed its habitation ;",
+      "locator": "Chapter “The Soul”, Majaq's answer to Rasmussen's question about the soul. The scanned text contains recognition errors.",
+      "period": "Recorded 1903-04; published 1908",
+      "dateShort": "1908",
+      "dateFull": "Recorded in 1903-04 and published in 1908",
+      "sortYear": 1904,
+      "sourceLabel": "Knud Rasmussen, The People of the Polar North: A Record (1908), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/peopleofpolarnor00rasmuoft/peopleofpolarnor00rasmuoft_djvu.txt",
+      "place": "Thule district, Avanersuaq, Greenland",
+      "lat": 76.5,
+      "lng": -68.8,
+      "anchorType": "Approximate regional setting",
+      "placeNote": "Rasmussen gathered these beliefs among the Polar Inuit of the Thule district in northwest Greenland in 1903-04. The chapter does not name one settlement, so the coordinates are approximate for the district; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/peopleofpolarnor00rasmuoft/peopleofpolarnor00rasmuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The soul that cannot be killed",
+          "why": "Majaq of Cape York, asked what the soul is, tells of a man whose soul, when his body was killed, only changed its habitation and was born again into living creatures. The person goes on after the body is killed, so the passage sits with continues.",
+          "limit": "This is a traditional story told by Majaq and translated by Rasmussen in 1908, and its man “whom nobody could kill” is exceptional, so it is not a general account of what happens to everyone at death. The excerpt ends at a semicolon, and the story goes on to say the soul became a man again and taught others.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -69575,6 +72716,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "polar-inuit-informants-recorded-by-knud-rasmussen-lasting-self",
+      "question": "lasting-self",
+      "name": "Polar Inuit informants (recorded by Knud Rasmussen)",
+      "short": "Polar Inuit",
+      "work": "The People of the Polar North, chapter “The Soul”",
+      "excerpt": "They believe that a human being has a soul, or a spirit, which is immortal. The soul is outside the person, but follows it, as his shadow follows a man in the sunshine.",
+      "locator": "Chapter “The Soul”, opening paragraph after “Every person consists of a soul, a body and a name.” The scanned text contains recognition errors.",
+      "period": "Recorded 1903-04; published 1908",
+      "dateShort": "1908",
+      "dateFull": "Recorded in 1903-04 and published in 1908",
+      "sortYear": 1904,
+      "sourceLabel": "Knud Rasmussen, The People of the Polar North: A Record (1908), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/peopleofpolarnor00rasmuoft/peopleofpolarnor00rasmuoft_djvu.txt",
+      "place": "Thule district, Avanersuaq, Greenland",
+      "lat": 76.5,
+      "lng": -68.8,
+      "anchorType": "Approximate regional setting",
+      "placeNote": "Rasmussen gathered these beliefs among the Polar Inuit of the Thule district in northwest Greenland in 1903-04. The chapter does not name one settlement, so the coordinates are approximate for the district; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/peopleofpolarnor00rasmuoft/peopleofpolarnor00rasmuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "lasting-self": {
+          "score": "lasting",
+          "facet": "An immortal soul that follows the body",
+          "why": "Rasmussen reports the Polar Inuit belief that every person has a soul that is immortal and goes with the person like a shadow. A self that is distinct from the body and does not die is the lasting position.",
+          "limit": "This is the ethnographer's summary of what “they believe”, not any one speaker, and Rasmussen wrote for English readers in 1908 after about a year among the people. Elsewhere in the chapter a person also has a name and a body, and the soul can be stolen, so it is not simply a single indestructible self.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "qiu-jin-relationships",
       "question": "relationships",
       "name": "Qiu Jin",
@@ -69608,6 +72784,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "sagdloq-polar-inuit-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Sagdloq (Polar Inuit, recorded by Knud Rasmussen)",
+      "short": "Sagdloq",
+      "work": "The People of the Polar North, chapter “The Magician’s Last Great Inspiration”",
+      "excerpt": "I act as I am doing because life is no longer good, for me. I am too old to be alone.",
+      "period": "Recorded 1903-04; published 1908",
+      "dateShort": "1908",
+      "dateFull": "Spoken about 1903-04 and published in 1908",
+      "sortYear": 1904,
+      "sourceLabel": "Knud Rasmussen, The People of the Polar North: A Record (1908), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/peopleofpolarnor00rasmuoft/peopleofpolarnor00rasmuoft_djvu.txt",
+      "locator": "Chapter “The Magician’s Last Great Inspiration”, final pages, Sagdloq's reply to Rasmussen. The scanned text contains recognition errors.",
+      "place": "Thule district, Avanersuaq, Greenland",
+      "lat": 76.5,
+      "lng": -68.8,
+      "anchorType": "Approximate regional setting",
+      "placeNote": "Rasmussen was among the Polar Inuit of the Thule district in northwest Greenland in 1903-04, and the chapter describes a village there. The page does not name the village, so the coordinates are approximate for the district; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/peopleofpolarnor00rasmuoft/peopleofpolarnor00rasmuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "Too old to be alone",
+          "why": "Sagdloq, an old Polar Inuit magician, explains that after his wife's death he cannot bear life, because he is too old to be alone and she had cared for him for many years. Being alone is treated as a lack that ends the wish to live.",
+          "limit": "The words are Rasmussen's English rendering, in a book for general readers, of a statement made through the Polar Inuit dialect and framed by his own dramatic account of the old man's starving himself. Rasmussen gives only this one remark, and “alone” here concerns dependence on a wife's care as much as company.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -70068,6 +73279,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "name": "Rubén Darío",
+      "short": "Darío",
+      "anchorType": "Place of publication",
+      "sourceLabel": "Spanish text, Spanish Wikisource",
+      "period": "Published in Cantos de vida y esperanza, 1905",
+      "dateShort": "1905",
+      "dateFull": "1905",
+      "sortYear": 1905,
+      "place": "Madrid, Spain",
+      "lat": 40.42,
+      "lng": -3.7,
+      "placeNote": "Darío published Cantos de vida y esperanza in Madrid in 1905, while living in Spain as Nicaraguan consul and diplomat; where the poem itself was written is not stated, so the pin marks the place of publication and still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Rub%C3%A9n_Dar%C3%ADo",
+      "id": "ruben-dario-given-or-made",
+      "question": "given-or-made",
+      "work": "Cantos de vida y esperanza, “Los motivos del lobo”",
+      "excerpt": "En el hombre existe mala levadura. Cuando nace, viene con pecado. Es triste. Mas el alma simple de la bestia es pura.",
+      "translation": "In man there is a bad leaven. When he is born, he comes with sin. It is sad. But the simple soul of the beast is pure.",
+      "sourceUrl": "https://es.wikisource.org/wiki/Los_motivos_del_lobo",
+      "locator": "Speech of Francis, shortly after the wolf’s first explanation of his hunger.",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "given",
+          "facet": "Inherited sin in the human being",
+          "why": "Saint Francis in the poem says a human being is born already carrying sin, a condition he comes into by birth and not by his own making.",
+          "limit": "Spoken by Francis of Assisi inside a narrative poem, and the wolf in the same poem blames human envy and hatred more than birth; the poem is not a statement of Darío's own doctrine. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "ruben-dario-inward-or-others",
       "question": "inward-or-others",
       "name": "Rubén Darío",
@@ -70252,6 +73499,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "name": "Rubén Darío",
+      "short": "Darío",
+      "anchorType": "Place of publication",
+      "sourceLabel": "Spanish text, Spanish Wikisource",
+      "period": "Published in Cantos de vida y esperanza, 1905",
+      "dateShort": "1905",
+      "dateFull": "1905",
+      "sortYear": 1905,
+      "place": "Madrid, Spain",
+      "lat": 40.42,
+      "lng": -3.7,
+      "placeNote": "Darío published Cantos de vida y esperanza in Madrid in 1905, while living in Spain as Nicaraguan consul and diplomat; where the poem itself was written is not stated, so the pin marks the place of publication and still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Rub%C3%A9n_Dar%C3%ADo",
+      "id": "ruben-dario-ultimate-reality",
+      "question": "ultimate-reality",
+      "work": "Cantos de vida y esperanza, “Spes”",
+      "excerpt": "Jesús, incomparable perdonador de injurias, oye; Sembrador de trigo, dame el tierno pan de tus hostias",
+      "translation": "Jesus, incomparable forgiver of injuries, hear me; Sower of wheat, give me the tender bread of your hosts.",
+      "sourceUrl": "https://es.wikisource.org/wiki/Spes_(Cantos_de_vida_y_esperanza)",
+      "locator": "Opening lines of poem XIII, “Spes”.",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "A prayer to Jesus",
+          "why": "The poem is addressed directly to Jesus, as a forgiver who can hear and give, so the speaker takes the Christian God to be real and answering.",
+          "limit": "A lyric prayer by a poet who elsewhere voices doubt and dread; the speaker is in distress, and the poem asks for faith rather than reporting settled belief. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -70465,6 +73748,111 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "ambrose-bierce-death",
+      "question": "death",
+      "name": "Ambrose Bierce",
+      "short": "Bierce",
+      "work": "The Devil’s Dictionary",
+      "excerpt": "DEAD, adj. Done with the work of breathing; done With all the world; the mad race run Through to the end; the golden goal Attained and found to be a hole!",
+      "period": "columns 1881-1906, collected 1911",
+      "dateShort": "1881-1911",
+      "dateFull": "written as newspaper columns from 1881 to 1906, collected in 1911",
+      "sortYear": 1906,
+      "sourceLabel": "Project Gutenberg, The Devil’s Dictionary (1911), pglaf mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/9/7/972/972-0.txt",
+      "locator": "Entry “DEAD”, letter D.",
+      "place": "San Francisco, California, USA",
+      "lat": 37.77,
+      "lng": -122.44,
+      "anchorType": "Documented writing location",
+      "placeNote": "Bierce wrote the first definitions as columns for San Francisco newspapers such as the Wasp and the Examiner. The linked text is the collected book and does not give a place for each entry, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/9/7/972/972-0.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "ends",
+          "facet": "Death as the end of the race",
+          "why": "Bierce defines the dead as finished with breathing and with the world, the race run to its end and the prize found to be a hole, which treats death as the end of the person.",
+          "limit": "The entries are satirical definitions, so the stated view is a joke that may also be meant in earnest. Bierce’s own wider view was sceptical, and the dictionary is not a systematic argument. The verse is credited in the book to the invented poet Squatol Johnes, one of Bierce’s own pen names.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "ambrose-bierce-meaning",
+      "question": "meaning",
+      "name": "Ambrose Bierce",
+      "short": "Bierce",
+      "work": "The Devil’s Dictionary",
+      "excerpt": "EXISTENCE, n. A transient, horrible, fantastic dream, Wherein is nothing yet all things do seem: From which we're wakened by a friendly nudge Of our bedfellow Death",
+      "period": "columns 1881-1906, collected 1911",
+      "dateShort": "1881-1911",
+      "dateFull": "written as newspaper columns from 1881 to 1906, collected in 1911",
+      "sortYear": 1906,
+      "sourceLabel": "Project Gutenberg, The Devil’s Dictionary (1911), pglaf mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/9/7/972/972-0.txt",
+      "locator": "Entry “EXISTENCE”, letter E.",
+      "place": "San Francisco, California, USA",
+      "lat": 37.77,
+      "lng": -122.44,
+      "anchorType": "Documented writing location",
+      "placeNote": "Bierce wrote the first definitions as columns for San Francisco newspapers such as the Wasp and the Examiner. The linked text is the collected book and does not give a place for each entry, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/9/7/972/972-0.txt",
+      "review": "draft",
+      "readings": {
+        "meaning": {
+          "score": "no-meaning",
+          "facet": "Existence as a dream",
+          "why": "Bierce defines existence as a passing dream in which there is nothing though everything seems real, and ends it with a waking by Death, so life carries no purpose of its own.",
+          "limit": "The entries are satirical definitions, so the stated view is a joke that may also be meant in earnest. Bierce’s own wider view was sceptical, and the dictionary is not a systematic argument. The verse is a comic piece in the form of a dictionary entry.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "ambrose-bierce-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Ambrose Bierce",
+      "short": "Bierce",
+      "work": "The Devil’s Dictionary",
+      "excerpt": "RELIGION, n. A daughter of Hope and Fear, explaining to Ignorance the nature of the Unknowable.",
+      "period": "columns 1881-1906, collected 1911",
+      "dateShort": "1881-1911",
+      "dateFull": "written as newspaper columns from 1881 to 1906, collected in 1911",
+      "sortYear": 1906,
+      "sourceLabel": "Project Gutenberg, The Devil’s Dictionary (1911), pglaf mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/9/7/972/972-0.txt",
+      "locator": "Entry “RELIGION”, letter R.",
+      "place": "San Francisco, California, USA",
+      "lat": 37.77,
+      "lng": -122.44,
+      "anchorType": "Documented writing location",
+      "placeNote": "Bierce wrote the first definitions as columns for San Francisco newspapers such as the Wasp and the Examiner. The linked text is the collected book and does not give a place for each entry, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/9/7/972/972-0.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "beyond-saying",
+          "facet": "Religion and the Unknowable",
+          "why": "Bierce defines religion as an explanation, offered by hope and fear to ignorance, of what is by definition unknowable, which puts any God or ultimate reality beyond what can be said.",
+          "limit": "The entries are satirical definitions, so the stated view is a joke that may also be meant in earnest. Bierce’s own wider view was sceptical, and the dictionary is not a systematic argument. He treats the Unknowable as a real category and does not deny or affirm a God.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "arnold-wall-free-will",
       "question": "free-will",
       "name": "Arnold Wall",
@@ -70497,6 +73885,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "bavili-informants-recorded-by-dennett-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Bavili informants (recorded by R. E. Dennett)",
+      "short": "Bavili",
+      "work": "At the Back of the Black Man's Mind, ch. VII “Bavili Psychology”",
+      "excerpt": "the Bavili themselves say Nzambi u vanga bantu i u vanga ba- kici BACI, or God made man and he made the “powers” on earth also.",
+      "period": "1906 (observations of about 1880 to 1900)",
+      "dateShort": "1906",
+      "dateFull": "published 1906, from observations of about 1880 to 1900",
+      "sortYear": 1906,
+      "sourceLabel": "At the Back of the Black Man's Mind (London: Macmillan, 1906), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/atbackofblackman00denn/atbackofblackman00denn_djvu.txt",
+      "locator": "Footnote 1 beginning “Many people talk of the gods of the Bavili”. The scanned text contains recognition errors.",
+      "place": "Loango coast near Diosso, Republic of the Congo",
+      "lat": -4.75,
+      "lng": 11.7,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Dennett worked as a trader on the Loango coast (the Bavili country) for roughly two decades, but the linked text does not tie this saying to a single town. The pin marks the inland Loango region and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/atbackofblackman00denn/atbackofblackman00denn_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "God who made people and the powers",
+          "why": "Dennett reports that the Bavili distinguish the lesser 'powers' and fetishes from Nzambi, whom they say made both humankind and those powers. A real creator stands above the spirit world.",
+          "limit": "A trader and amateur ethnographer's rendering of a Kikongo-family saying, with his own spelling and translation, in a book that also forces Bavili belief into a tidy system of 'fours'. The speakers are unnamed and the date of the observation is not given.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -70672,6 +74095,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "geronimo-death",
+      "question": "death",
+      "name": "Geronimo (recorded by S. M. Barrett)",
+      "short": "Geronimo",
+      "work": "Geronimo’s Story of His Life, chapter on religion and burial customs",
+      "excerpt": "I have seen many men die; I have seen many human bodies decayed, but I have never seen that part which is called the spirit; I do not know what it is",
+      "period": "dictated 1905-1906",
+      "dateShort": "1906",
+      "dateFull": "dictated 1905 to 1906, published 1906",
+      "sortYear": 1906,
+      "sourceLabel": "Geronimo’s Story of His Life (1906), taken down by S. M. Barrett, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/geronimosstoryof00gerorich/geronimosstoryof00gerorich_djvu.txt",
+      "locator": "Chapter on religion and burial customs, paragraph beginning “As to the future state, the teachings of our tribe were not specific”.",
+      "place": "Fort Sill, Oklahoma, USA",
+      "lat": 34.65,
+      "lng": -98.4,
+      "anchorType": "Documented dictation location",
+      "placeNote": "Geronimo was held as a prisoner of war at Fort Sill when he told his story to S. M. Barrett, Superintendent of Education in Lawton, with Asa Daklugie interpreting. The book is dated at Fort Sill; the place still needs an editor’s confirmation of the exact site of dictation.",
+      "placeSource": "https://archive.org/stream/geronimosstoryof00gerorich/geronimosstoryof00gerorich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unknown",
+          "facet": "What lives after death",
+          "why": "Geronimo says the tribe held there is a life after this one but taught nothing definite, and that he has never seen the spirit and does not know what it is, which leaves the question open.",
+          "limit": "The words were spoken in Apache, interpreted and edited by S. M. Barrett, so the phrasing is not Geronimo’s own. Elsewhere in the same chapter he describes a hope that family ties will be resumed after death, which he says the tribe believed but did not know. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "geronimo-meaning",
+      "question": "meaning",
+      "name": "Geronimo (recorded by S. M. Barrett)",
+      "short": "Geronimo",
+      "work": "Geronimo’s Story of His Life, chapter on the Apache tribe",
+      "excerpt": "We are vanishing from the earth, yet I cannot think we are useless or Usen would not have created us.",
+      "period": "dictated 1905-1906",
+      "dateShort": "1906",
+      "dateFull": "dictated 1905 to 1906, published 1906",
+      "sortYear": 1906,
+      "sourceLabel": "Geronimo’s Story of His Life (1906), taken down by S. M. Barrett, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/geronimosstoryof00gerorich/geronimosstoryof00gerorich_djvu.txt",
+      "locator": "Chapter I, section “The Apache Tribe”, first paragraph.",
+      "place": "Fort Sill, Oklahoma, USA",
+      "lat": 34.65,
+      "lng": -98.4,
+      "anchorType": "Documented dictation location",
+      "placeNote": "Geronimo was held as a prisoner of war at Fort Sill when he told his story to S. M. Barrett, Superintendent of Education in Lawton, with Asa Daklugie interpreting. The book is dated at Fort Sill; the place still needs an editor’s confirmation of the exact site of dictation.",
+      "placeSource": "https://archive.org/stream/geronimosstoryof00gerorich/geronimosstoryof00gerorich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "meaning": {
+          "score": "meaning-given",
+          "facet": "Purpose of a people",
+          "why": "Geronimo argues that a people made by Usen, the Apache name for God, cannot be useless, so a life has a worth and purpose that was given by its creator.",
+          "limit": "The words were spoken in Apache, interpreted by Asa Daklugie and shaped by the editor S. M. Barrett, who also added footnotes and a title, so the phrasing is not Geronimo’s own. Geronimo speaks here as a prisoner and in a defeated moment, of a people rather than a single life. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -71060,6 +74553,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "short-bull-death",
+      "question": "death",
+      "name": "Short Bull (recorded by Natalie Curtis)",
+      "short": "Short Bull",
+      "work": "The Indians’ Book, “Short Bull’s Narrative”",
+      "excerpt": "When they danced they fell dead and went to the spirit-camp and saw those who had died, those whom they loved",
+      "period": "narrated c. 1903-1905, published 1907",
+      "dateShort": "1907",
+      "dateFull": "narrated about 1903 to 1905, published 1907",
+      "sortYear": 1907,
+      "sourceLabel": "Natalie Curtis, The Indians’ Book (1907), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/cu31924028767238/cu31924028767238_djvu.txt",
+      "locator": "Dakotas section, “Short Bull’s Narrative”, near the end of the narrative.",
+      "place": "Pine Ridge Reservation, South Dakota, USA",
+      "lat": 43.03,
+      "lng": -102.55,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Short Bull lived on the Rosebud and Pine Ridge reservations, and Curtis worked with Dakota informants in South Dakota; the book does not give the exact place of this narration, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/cu31924028767238/cu31924028767238_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Seeing the dead in the spirit-camp",
+          "why": "Short Bull, a Lakota leader of the Ghost Dance, says dancers who fell in trance went to the spirit-camp and saw the dead they loved, so the dead are present and living elsewhere.",
+          "limit": "The narrative was told to Natalie Curtis, interpreted and put into English by her, and she says the English tries to reflect the rhythm of Lakota. It describes a trance vision, which she notes the speaker takes as real, and it was told after the 1890 Wounded Knee killings. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "chesterton-free-will",
       "question": "free-will",
       "name": "G. K. Chesterton",
@@ -71162,6 +74690,114 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "rafael-barrett-given-or-made",
+      "question": "given-or-made",
+      "name": "Rafael Barrett",
+      "short": "Barrett",
+      "work": "El dolor paraguayo (essay on the doctor's title)",
+      "excerpt": "al lograr el honor en virtud del propio esfuerzo, introducimos en nuestra existencia la lógica, la unidad indispensable a los bellos destinos",
+      "translation": "when we gain honour by our own effort, we bring into our existence logic, the unity that fine destinies require",
+      "period": "1904-1909, collected 1909",
+      "dateShort": "1904-09",
+      "dateFull": "written 1904 to 1909 and collected in 1909",
+      "sortYear": 1908,
+      "sourceLabel": "Obra completa, Editorial La Protesta, Buenos Aires, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/eldolorparaguayo00barr_0/eldolorparaguayo00barr_0_djvu.txt",
+      "locator": "Essay on doctors and heredity, sentence beginning “Hemos roto una de las cadenas de la herencia”. The scanned text contains recognition errors.",
+      "place": "Asunción, Paraguay",
+      "lat": -25.29,
+      "lng": -57.63,
+      "anchorType": "Documented writing location",
+      "placeNote": "Barrett, a Spanish-born writer, lived and wrote journalism in Paraguay from 1904 until 1910, mostly in Asunción. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/eldolorparaguayo00barr_0/eldolorparaguayo00barr_0_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "made",
+          "facet": "Honour earned, not inherited",
+          "why": "Barrett argues that standing won by a person's own effort gives a life coherence, and that standing received by birth does not. In the words of the passage a person's worth is made by effort, not handed down.",
+          "limit": "The remark is a journalist's aside on academic titles in Paraguay, not a theory of the person, and the sentence before it calls inherited honour humiliating. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "rafael-barrett-humiliation",
+      "question": "humiliation",
+      "name": "Rafael Barrett",
+      "short": "Barrett",
+      "work": "El dolor paraguayo (essay on police violence)",
+      "excerpt": "que se les pegue, que se les desprecie y se les insulte. Porque no duele la violencia tan solo, sino el alma que acompaña a la violencia.",
+      "translation": "that they should be beaten, despised and insulted. For it is not only the violence that hurts, but the spirit that goes with the violence.",
+      "period": "1904-1909, collected 1909",
+      "dateShort": "1904-09",
+      "dateFull": "written 1904 to 1909 and collected in 1909",
+      "sortYear": 1908,
+      "sourceLabel": "Obra completa, Editorial La Protesta, Buenos Aires, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/eldolorparaguayo00barr_0/eldolorparaguayo00barr_0_djvu.txt",
+      "locator": "Essay on violence and the police, paragraph beginning “Porque no duele la violencia tan solo”. The scanned text contains recognition errors.",
+      "place": "Asunción, Paraguay",
+      "lat": -25.29,
+      "lng": -57.63,
+      "anchorType": "Documented writing location",
+      "placeNote": "Barrett, a Spanish-born writer, lived and wrote journalism in Paraguay from 1904 until 1910, mostly in Asunción. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/eldolorparaguayo00barr_0/eldolorparaguayo00barr_0_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "The injury behind the blow",
+          "why": "Barrett protests that Paraguayans do not deserve to be beaten, despised and insulted, and says the pain lies in the contempt that accompanies the blow as much as in the blow. He treats degradation as a real injury to the person.",
+          "limit": "This is a journalist's protest against police and prison abuse in Paraguay, written as an appeal to readers, not a general account of humiliation. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "rafael-barrett-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Rafael Barrett",
+      "short": "Barrett",
+      "work": "El dolor paraguayo (essay on labour and patriotism)",
+      "excerpt": "forman por toda la superficie del planeta una inmensa patria dolorosa. Lo que urge es la prosperidad de esta gran patria, y no la de las patrias chicas.",
+      "translation": "[the exploited] form over the whole surface of the planet one immense fatherland of suffering. What is urgent is the prosperity of this great fatherland, not that of the small ones.",
+      "period": "1904-1909, collected 1909",
+      "dateShort": "1904-09",
+      "dateFull": "written 1904 to 1909 and collected in 1909",
+      "sortYear": 1908,
+      "sourceLabel": "Obra completa, Editorial La Protesta, Buenos Aires, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/eldolorparaguayo00barr_0/eldolorparaguayo00barr_0_djvu.txt",
+      "locator": "Essay on strikes and capital, paragraph containing the words “Vuestros verdaderos compatriotas y hermanos no son vuestros patrones ni vuestros jefes”. The scanned text contains recognition errors.",
+      "place": "Asunción, Paraguay",
+      "lat": -25.29,
+      "lng": -57.63,
+      "anchorType": "Documented writing location",
+      "placeNote": "Barrett, a Spanish-born writer, lived and wrote journalism in Paraguay from 1904 until 1910, mostly in Asunción. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/eldolorparaguayo00barr_0/eldolorparaguayo00barr_0_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "A fatherland of the exploited",
+          "why": "Barrett tells workers that the exploited everywhere make up one great fatherland, and that its welfare comes before national loyalties. The claim of other sufferers outranks the claims of one's own country and employer.",
+          "limit": "This is a polemical essay written for an anarchist press, urging solidarity among workers, and the excerpt begins mid-sentence with the exploited as its subject. The English is the atlas's own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -71418,6 +75054,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "nandi-informants-death",
+      "question": "death",
+      "name": "Nandi informants (recorded by Alfred Claud Hollis)",
+      "short": "Nandi informants",
+      "work": "The Nandi: Their Language and Folklore, chapter on religion",
+      "excerpt": "The spirit is believed to reside in the shadow, and when adults die it survives, though children are supposed to perish entirely",
+      "period": "Collected c. 1900–1909; published 1909",
+      "dateShort": "1909",
+      "dateFull": "published 1909",
+      "sortYear": 1909,
+      "sourceLabel": "A. C. Hollis, The Nandi: Their Language and Folklore (1909), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/nanditheirlangua00holl/nanditheirlangua00holl_djvu.txt",
+      "locator": "Chapter on religion, paragraph beginning “The cult of the dead is fairly well developed”. The scanned text contains recognition errors.",
+      "place": "Nandi Hills, Kenya",
+      "lat": 0.1,
+      "lng": 35.18,
+      "anchorType": "Approximate collection area",
+      "placeNote": "Hollis, a colonial official in the East Africa Protectorate, wrote the book from his dealings with the Nandi of the Rift Valley highlands. The linked page does not name where the prayers were heard, so the pin marks the Nandi hills, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/nanditheirlangua00holl/nanditheirlangua00holl_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The spirit survives in adults",
+          "why": "Hollis reports a Nandi belief that the spirit lives in the shadow and survives the death of an adult, going on as an oiin under the earth. Something of the adult person continues, though children are said to perish entirely.",
+          "limit": "This is Hollis's English summary of Nandi belief, not a Nandi speaker's words, and it is divided: children are said to end at death. He was a colonial official and compares the beliefs with other peoples'.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "nandi-informants-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Nandi informants (recorded by Alfred Claud Hollis)",
+      "short": "Nandi informants",
+      "work": "The Nandi: Their Language and Folklore, chapter on religion",
+      "excerpt": "They certainly imply that, however vague the personality of Asis may be, he takes a benevolent interest in the daily life of the Nandi.",
+      "period": "Collected c. 1900–1909; published 1909",
+      "dateShort": "1909",
+      "dateFull": "published 1909",
+      "sortYear": 1909,
+      "sourceLabel": "A. C. Hollis, The Nandi: Their Language and Folklore (1909), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/nanditheirlangua00holl/nanditheirlangua00holl_djvu.txt",
+      "locator": "Chapter on religion, paragraph on prayers to Asis, after the sentence beginning “These prayers are mostly simple requests”. The scanned text contains recognition errors.",
+      "place": "Nandi Hills, Kenya",
+      "lat": 0.1,
+      "lng": 35.18,
+      "anchorType": "Approximate collection area",
+      "placeNote": "Hollis, a colonial official in the East Africa Protectorate, wrote the book from his dealings with the Nandi of the Rift Valley highlands. The linked page does not name where the prayers were heard, so the pin marks the Nandi hills, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/nanditheirlangua00holl/nanditheirlangua00holl_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "Asis, a God who cares for daily life",
+          "why": "Hollis reports that Nandi prayers ask Asis for health, offspring and cattle, and he reads from them that Asis takes a benevolent interest in daily life. The prayers address a God who hears and helps, which affirms an ultimate reality.",
+          "limit": "The claim is Hollis's own inference from Nandi prayers, which he gives in English, and not a Nandi speaker's statement. He was a colonial official, calls the personality of Asis vague, and equates a Nandi word for sun with God.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -71841,6 +75547,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "manuel-gonzalez-prada-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Manuel González Prada",
+      "short": "González Prada",
+      "work": "El individuo (Anarquía)",
+      "excerpt": "Sobre todos los poderes y todas las jerarquías, se levanta el individuo, con derecho a desenvolver íntegramente su persona, rechazando el yugo de los fuertes y la superstición de los ignorantes.",
+      "translation": "Above all powers and all hierarchies stands the individual, with the right to develop his person fully, rejecting the yoke of the strong and the superstition of the ignorant.",
+      "period": "c. 1910 (essays of his anarchist period; the Wikisource page is dated “191?”)",
+      "dateShort": "c. 1910",
+      "dateFull": "circa 1910",
+      "sortYear": 1910,
+      "sourceLabel": "Spanish Wikisource, Manuel González Prada, Anarquía",
+      "sourceUrl": "https://es.wikisource.org/wiki/El_individuo",
+      "locator": "Fourth paragraph of the essay, beginning “Sobre todos los poderes y todas las jerarquías”.",
+      "place": "Lima, Peru",
+      "lat": -12.05,
+      "lng": -77.03,
+      "anchorType": "Approximate writing association",
+      "placeNote": "González Prada lived in Lima after his return from Europe in 1898 and wrote his anarchist essays there. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/El_individuo",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "self",
+          "facet": "The individual above state and nation",
+          "why": "González Prada places the individual above every power and rank, with a right to full self-development and no duty to submit to majorities or to serve a fatherland. The person’s own good and judgment come first.",
+          "limit": "A polemical essay from his anarchist period, in which he elsewhere grants that people cannot live outside society and can claim only a relative isolation. The English is the atlas’s own unreviewed translation, and the date follows the Wikisource page’s “191?”.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -72559,6 +76301,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "ganda-proverbs-death",
+      "question": "death",
+      "name": "Ganda proverbs (collected by John Roscoe)",
+      "short": "Ganda proverbs",
+      "work": "The Baganda, chapter on folklore, proverbs",
+      "excerpt": "The grave and the next world are thought to be very cold, and in consequence the people place numbers of barkcloths for the ghost in the grave",
+      "period": "Collected c. 1900–1910; published 1911",
+      "dateShort": "1911",
+      "dateFull": "published 1911",
+      "sortYear": 1911,
+      "sourceLabel": "John Roscoe, The Baganda: An Account of Their Native Customs and Beliefs (1911), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/bagandaaccountof00roscuoft/bagandaaccountof00roscuoft_djvu.txt",
+      "locator": "Chapter XVII (Folklore), list of proverbs, the note on the proverb beginning “Atamanya mpewo ye magombe”. The scanned text contains recognition errors.",
+      "place": "Buganda, Uganda",
+      "lat": 0.32,
+      "lng": 32.58,
+      "anchorType": "Traditional association",
+      "placeNote": "Roscoe, a Church Missionary Society missionary, lived in Buganda from 1891 and collected the proverbs there. The linked page does not tie this proverb to a place, so the pin marks Kampala, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/bagandaaccountof00roscuoft/bagandaaccountof00roscuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The cold of the other world",
+          "why": "Roscoe's note on a proverb says the Baganda thought the next world cold and so buried the dead with barkcloths for the ghost. A ghost goes on to a next world and needs warmth, so something of the person continues.",
+          "limit": "The sentence is Roscoe's report of a belief, attached to a proverb about ignorance, and is not a Ganda speaker's own words. He wrote after two decades as a missionary and may have simplified what he was told about the dead.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "ganda-proverbs-free-will",
+      "question": "free-will",
+      "name": "Ganda proverbs (collected by John Roscoe)",
+      "short": "Ganda proverbs",
+      "work": "The Baganda, chapter on folklore, proverbs",
+      "excerpt": "Lubare mbera ngotadeko nentbiro. The god {Lubare) helps you when you put forth your running powers.",
+      "period": "Collected c. 1900–1910; published 1911",
+      "dateShort": "1911",
+      "dateFull": "published 1911",
+      "sortYear": 1911,
+      "sourceLabel": "John Roscoe, The Baganda: An Account of Their Native Customs and Beliefs (1911), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/bagandaaccountof00roscuoft/bagandaaccountof00roscuoft_djvu.txt",
+      "locator": "Chapter XVII (Folklore), list of proverbs, the fifth proverb. The scanned text contains recognition errors.",
+      "place": "Buganda, Uganda",
+      "lat": 0.32,
+      "lng": 32.58,
+      "anchorType": "Traditional association",
+      "placeNote": "Roscoe, a Church Missionary Society missionary, lived in Buganda from 1891 and collected the proverbs there. The linked page does not tie this proverb to a place, so the pin marks Kampala, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/bagandaaccountof00roscuoft/bagandaaccountof00roscuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "limited",
+          "facet": "Help for those who exert themselves",
+          "why": "The proverb says the god helps a person who puts forth his own running powers. Effort is the person's own and divine help answers it, which gives a real choice inside a power the person does not command.",
+          "limit": "Roscoe gives the proverb in Luganda with his own English rendering and no gloss, so the sense of running (flight, effort or pursuit) is his reading. A missionary's translation of a short saying that does not discuss fate or choice directly.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "ganda-proverbs-suffering",
       "question": "suffering",
       "name": "Ganda proverbs (collected by John Roscoe)",
@@ -72627,6 +76439,181 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "john-muir-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "John Muir",
+      "short": "Muir",
+      "work": "My First Summer in the Sierra",
+      "excerpt": "joining the plants in their fine, brave beauty-work—every crystal, every flower a window opening into heaven, a mirror reflecting the Creator.",
+      "period": "journal of July 1869, published 1911",
+      "dateShort": "1869/1911",
+      "dateFull": "written in the summer of 1869, published in 1911",
+      "sortYear": 1911,
+      "sourceLabel": "Project Gutenberg, My First Summer in the Sierra (1911), pglaf mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/2/5/4/32540/32540-0.txt",
+      "locator": "Entry for July 26, ramble to the summit of Mount Hoffman, paragraph beginning “The radiance in some places is so great as to be fairly dazzling”.",
+      "place": "Mount Hoffman, Yosemite, California, USA",
+      "lat": 37.84,
+      "lng": -119.49,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The entry for July 26 records a ramble to the summit of Mount Hoffman in the Sierra Nevada, where Muir was camped with a flock of sheep in the summer of 1869. The page gives the summit; the coordinates are an approximation and the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/3/2/5/4/32540/32540-0.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "Nature as a mirror of the Creator",
+          "why": "Muir, standing on Mount Hoffman, sees each crystal and flower as a window into heaven that reflects the Creator, which affirms a divine reality shown through the natural world.",
+          "limit": "The passage comes from a journal of 1869 revised for publication in 1911, so the wording is later than the day it records. Muir’s Creator is nearer to a presence in nature than to the God of a church, and the lines are a moment of delight, not an argument.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "lengua-informants-recorded-by-grubb-death",
+      "question": "death",
+      "name": "Lengua informants (recorded by W. Barbrooke Grubb)",
+      "short": "Lengua",
+      "work": "An Unknown People in an Unknown Land",
+      "excerpt": "the souls of the deceased continue to live in the spirit-world much the same life as they did when in the body",
+      "period": "c. 1890-1910, published 1911",
+      "dateShort": "1911",
+      "dateFull": "observed c. 1890 to 1910 and published in 1911",
+      "sortYear": 1911,
+      "sourceLabel": "Internet Archive full text of the 1911 Seeley, Service edition",
+      "sourceUrl": "https://archive.org/stream/unknownpeopleinu00grubuoft/unknownpeopleinu00grubuoft_djvu.txt",
+      "locator": "Chapter on the origin of the Chaco tribes, paragraph beginning “The Indians belief is that the souls of the deceased”. The scanned text contains recognition errors.",
+      "place": "Lengua country, Paraguayan Chaco",
+      "lat": -23.3,
+      "lng": -58.4,
+      "anchorType": "Approximate field association",
+      "placeNote": "Grubb worked as a missionary among the Lengua in the interior of the Paraguayan Chaco from 1889, and the pin marks that general region, not one station. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/unknownpeopleinu00grubuoft/unknownpeopleinu00grubuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Souls in the spirit-world",
+          "why": "Grubb reports that the Lengua hold the dead to live on as souls in a spirit-world with the same kind of life as before. That puts the passage at continuation after death.",
+          "limit": "The sentence is the missionary's summary of belief among the Lengua (Enxet) of the Paraguayan Chaco, not a direct quotation of any speaker, and it is filtered through his Christian framing and his theory about their origins. He notes elsewhere that beliefs varied among individuals.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "lengua-informants-recorded-by-grubb-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Lengua informants (recorded by W. Barbrooke Grubb)",
+      "short": "Lengua",
+      "work": "An Unknown People in an Unknown Land",
+      "excerpt": "Life would be unbearable in such a land without society and companionship. It would be impossible for the Indian to live the life of the lonely settler in the Colonies",
+      "period": "c. 1890-1910, published 1911",
+      "dateShort": "1911",
+      "dateFull": "observed c. 1890 to 1910 and published in 1911",
+      "sortYear": 1911,
+      "sourceLabel": "Internet Archive full text of the 1911 Seeley, Service edition",
+      "sourceUrl": "https://archive.org/stream/unknownpeopleinu00grubuoft/unknownpeopleinu00grubuoft_djvu.txt",
+      "locator": "Chapter on the Chaco and its peoples, paragraph beginning “Every man counted in war”. The scanned text contains recognition errors.",
+      "place": "Lengua country, Paraguayan Chaco",
+      "lat": -23.3,
+      "lng": -58.4,
+      "anchorType": "Approximate field association",
+      "placeNote": "Grubb worked as a missionary among the Lengua in the interior of the Paraguayan Chaco from 1889, and the pin marks that general region, not one station. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/unknownpeopleinu00grubuoft/unknownpeopleinu00grubuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "Clan life and companionship",
+          "why": "Grubb reports that the Lengua of the Chaco could not bear life without society and companionship, and that a solitary settler's life was unthinkable to them. Being alone is treated as a danger, which puts the passage at company.",
+          "limit": "This is the missionary's own summary of Lengua (Enxet) attitudes, offered as a reason for their clan life, not a quotation of any speaker, and he generalises across the whole people. He elsewhere describes individuals seeking solitude when ill.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "lengua-informants-recorded-by-grubb-suffering",
+      "question": "suffering",
+      "name": "Lengua informants (recorded by W. Barbrooke Grubb)",
+      "short": "Lengua",
+      "work": "An Unknown People in an Unknown Land",
+      "excerpt": "He believes that a man prospers and is happy in this life and the next in so far as he abides by these natural laws, and that he suffers and is punished when he infringes them.",
+      "period": "c. 1890-1910, published 1911",
+      "dateShort": "1911",
+      "dateFull": "observed c. 1890 to 1910 and published in 1911",
+      "sortYear": 1911,
+      "sourceLabel": "Internet Archive full text of the 1911 Seeley, Service edition",
+      "sourceUrl": "https://archive.org/stream/unknownpeopleinu00grubuoft/unknownpeopleinu00grubuoft_djvu.txt",
+      "locator": "Chapter on religion, paragraph beginning “The Indian appears to be a believer in simple and natural laws only”. The scanned text contains recognition errors.",
+      "place": "Lengua country, Paraguayan Chaco",
+      "lat": -23.3,
+      "lng": -58.4,
+      "anchorType": "Approximate field association",
+      "placeNote": "Grubb worked as a missionary among the Lengua in the interior of the Paraguayan Chaco from 1889, and the pin marks that general region, not one station. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/unknownpeopleinu00grubuoft/unknownpeopleinu00grubuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "has-meaning",
+          "facet": "Suffering as the price of breaking natural law",
+          "why": "Grubb reports that the Lengua hold suffering to be the punishment for breaking natural laws, while keeping them brings prosperity and happiness. Suffering is therefore deserved and part of an order, which puts the passage at has-meaning.",
+          "limit": "This is the missionary's summary of Lengua (Enxet) belief in the Paraguayan Chaco, not a quotation, and he adds that they also hold the Creator no longer rewards or punishes, so the punishment is automatic and not sent. His comment that 'heaven and hell are of man's own making' is his own.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "lengua-informants-recorded-by-grubb-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Lengua informants (recorded by W. Barbrooke Grubb)",
+      "short": "Lengua",
+      "work": "An Unknown People in an Unknown Land",
+      "excerpt": "they should retain a belief in an original Creator, in the immortality of the soul, and in the existence of these powerful and numerous evil personifications, which they call kilyikhama",
+      "period": "c. 1890-1910, published 1911",
+      "dateShort": "1911",
+      "dateFull": "observed c. 1890 to 1910 and published in 1911",
+      "sortYear": 1911,
+      "sourceLabel": "Internet Archive full text of the 1911 Seeley, Service edition",
+      "sourceUrl": "https://archive.org/stream/unknownpeopleinu00grubuoft/unknownpeopleinu00grubuoft_djvu.txt",
+      "locator": "Chapter on religion, paragraph beginning “It is rather remarkable, when we consider that they have no written records”. The scanned text contains recognition errors.",
+      "place": "Lengua country, Paraguayan Chaco",
+      "lat": -23.3,
+      "lng": -58.4,
+      "anchorType": "Approximate field association",
+      "placeNote": "Grubb worked as a missionary among the Lengua in the interior of the Paraguayan Chaco from 1889, and the pin marks that general region, not one station. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/unknownpeopleinu00grubuoft/unknownpeopleinu00grubuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "A creator who withdrew",
+          "why": "Grubb reports that the Lengua hold a belief in an original Creator, alongside belief in the soul's immortality and in powerful evil beings. That affirms an ultimate reality, though a distant one.",
+          "limit": "This is the missionary's summary of Lengua (Enxet) belief in the Paraguayan Chaco, not the words of a named speaker, and the framing is his. He adds that the Creator now takes no part in governing the world, and he compares the beliefs with Egyptian and Biblical ideas.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -72702,6 +76689,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "claude-mckay-given-or-made",
+      "question": "given-or-made",
+      "name": "Claude McKay",
+      "short": "McKay",
+      "work": "Constab Ballads, Preface",
+      "excerpt": "We blacks are all somewhat impatient of discipline, and to the natural impatience of my race there was added, in my particular case, a peculiar sensitiveness which made certain forms of discipline irksome, and a fierce hatred of injustice.",
+      "period": "1912",
+      "dateShort": "1912",
+      "dateFull": "1912",
+      "sortYear": 1912,
+      "sourceLabel": "Constab Ballads (1912), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/constabballads00mckarich/constabballads00mckarich_djvu.txt",
+      "locator": "Preface, second paragraph. The scanned text contains recognition errors.",
+      "place": "Kingston, Jamaica",
+      "lat": 18,
+      "lng": -76.8,
+      "anchorType": "Approximate writing association",
+      "placeNote": "McKay served in the Jamaica Constabulary in Kingston in 1911 and published Constab Ballads in 1912 before leaving Jamaica; the preface was presumably written in Jamaica in that period. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/constabballads00mckarich/constabballads00mckarich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "given",
+          "facet": "Temperament and race",
+          "why": "McKay explains his unfitness for police discipline by a natural impatience belonging to his race and a sensitiveness belonging to him in particular. He treats the traits as part of what he was born with, which places the passage with the given.",
+          "limit": "A preface by a young Jamaican poet explaining why his constable's life was unhappy, in the racial vocabulary of 1912; it is self-description and not a considered theory, and the idea of a shared racial temperament is not supported by evidence. He also says the rubs of daily life fed his rebellion, so the passage is not purely about endowment.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "e-pauline-johnson-death",
       "question": "death",
       "name": "E. Pauline Johnson (Tekahionwake)",
@@ -72734,6 +76756,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "e-pauline-johnson-humiliation",
+      "question": "humiliation",
+      "name": "E. Pauline Johnson (Tekahionwake)",
+      "short": "Johnson",
+      "work": "“As Red Men Die”, in Flint and Feather",
+      "excerpt": "Captive! Is there a hell to him like this? A taunt more galling than the Huron's hiss?",
+      "period": "Collected in Flint and Feather, 1912",
+      "dateShort": "1912",
+      "dateFull": "Collected in Flint and Feather, 1912",
+      "sortYear": 1912,
+      "sourceLabel": "Flint and Feather (1912), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/5/6/2/5625/5625.txt",
+      "locator": "Poem “As Red Men Die”, opening lines.",
+      "place": "Brantford, Ontario, Canada",
+      "lat": 43.14,
+      "lng": -80.26,
+      "anchorType": "Approximate association",
+      "placeNote": "Johnson grew up at Chiefswood on the Grand River near Brantford, Ontario, and lived in Brantford and Vancouver as an adult. The linked text does not say where this poem was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/5/6/2/5625/5625.txt",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "Captivity and taunts as a wound to pride",
+          "why": "Johnson's poem on a captured Mohawk chief opens by calling captivity and the enemy's taunting a hell for a proud man, and says the offer of the women's place makes his hands clench at the insult. Humiliation is treated as a real injury to a warrior's honour.",
+          "limit": "This is a narrative poem by a Mohawk and English poet, in a Victorian literary voice about a legendary Mohawk and Huron conflict; it is not Mohawk testimony. The chief answers the insult by defying it, and the poem is as much about heroic endurance as about the wound.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -72993,6 +77050,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "sourceLabel": "Among Congo Cannibals (London: Seeley, 1913), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/amongcongocannib00week_0/amongcongocannib00week_0_djvu.txt",
+      "placeSource": "https://archive.org/stream/amongcongocannib00week_0/amongcongocannib00week_0_djvu.txt",
+      "period": "1913 (recording from about 1882 to 1910)",
+      "dateShort": "1913",
+      "dateFull": "published 1913, from observations of about 1882 to 1910",
+      "sortYear": 1913,
+      "id": "boloki-informants-recorded-by-weeks-death",
+      "question": "death",
+      "name": "Boloki informants (recorded by John H. Weeks)",
+      "short": "Boloki",
+      "work": "Among Congo Cannibals, ch. on souls and spirits",
+      "excerpt": "The soul of a dying man escapes by his mouth and nose, so we always tie them in that fashion to keep the spirit, as long as possible, in the body.",
+      "locator": "Chapter on souls and disembodied spirits, paragraph beginning “I noticed that the mouths and nostrils of the recently dead were always plugged and tied”. The scanned text contains recognition errors.",
+      "place": "Boloki country on the Upper Congo, Democratic Republic of the Congo",
+      "lat": 0.55,
+      "lng": 18.6,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Weeks lived among the Boloki on the Upper Congo from about 1890 to 1910, but the linked text does not name the town where this reply was given. The pin marks the Boloki country on the Upper Congo and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The soul leaving by mouth and nose",
+          "why": "Boloki mourners told Weeks that the soul of a dying person leaves through the mouth and nose, and they bind these to hold it in the body as long as they can. Death is the soul's departure, not its end.",
+          "limit": "Weeks says he always received this reply when he asked why the mouths of the dead were tied, but names no speaker and gives the words in English only. The same chapter shows other Boloki ideas, such as the soul as a shadow, that complicate any single picture.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -73416,6 +77508,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "sourceLabel": "Among Congo Cannibals (London: Seeley, 1913), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/amongcongocannib00week_0/amongcongocannib00week_0_djvu.txt",
+      "placeSource": "https://archive.org/stream/amongcongocannib00week_0/amongcongocannib00week_0_djvu.txt",
+      "period": "1913 (recording from about 1882 to 1910)",
+      "dateShort": "1913",
+      "dateFull": "published 1913, from observations of about 1882 to 1910",
+      "sortYear": 1913,
+      "id": "kongo-informant-recorded-by-weeks-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Kongo informant (recorded by John H. Weeks)",
+      "short": "Kongo informant",
+      "work": "Among Congo Cannibals, ch. on religious beliefs",
+      "excerpt": "we all believed Nzambi was too far away to hear us or think of us, but because it was a saying amongst us for such times of distress.",
+      "locator": "Chapter on religious beliefs (“His various names”), paragraph beginning “About four years ago I asked a most intelligent native”. The scanned text contains recognition errors.",
+      "place": "San Salvador (Mbanza Kongo), Angola",
+      "lat": -6.27,
+      "lng": 14.25,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Weeks, a Baptist missionary, worked among the Kongo of the Lower Congo from 1882, beginning at San Salvador (Mbanza Kongo). The linked text does not say where this man was asked, so the pin marks the Kongo heartland and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "A creator too far away to hear",
+          "why": "A Kongo man tells Weeks that before the missionaries came people still cried out to Nzambi in distress, though all believed him too distant to hear. A supreme being is taken to exist, but one who takes no part in human affairs.",
+          "limit": "An unnamed man of about forty-five, answering a missionary's question about prayer, in Weeks's English and recalled some years later. His reply may reflect what he thought a missionary wished to hear, and it describes belief before Christian teaching, not his own view.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -73923,6 +78050,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "willa-cather-death",
+      "question": "death",
+      "name": "Willa Cather",
+      "short": "Cather",
+      "work": "O Pioneers!, Part V, chapter I (Alexandra speaking)",
+      "excerpt": "Maybe it’s like that with the dead. If they feel anything at all, it’s the old things, before they were born, that comfort people like the feeling of their own bed does when they are little.",
+      "period": "1913",
+      "dateShort": "1913",
+      "dateFull": "1913",
+      "sortYear": 1913,
+      "sourceLabel": "Project Gutenberg, O Pioneers! (1913), pglaf mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/2/24/24-0.txt",
+      "locator": "Part V, “Alexandra”, chapter I, Alexandra’s talk with Ivar on the way to the cemetery.",
+      "place": "Red Cloud, Nebraska, USA",
+      "lat": 40.09,
+      "lng": -98.52,
+      "anchorType": "Author’s home county and fictional setting",
+      "placeNote": "The novel is set on a fictional Divide in Nebraska drawn from Webster County, where Cather grew up in Red Cloud; she wrote the book in the East. The pin marks the place the story draws on, not the desk where it was written, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/2/24/24-0.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unknown",
+          "facet": "What the dead feel",
+          "why": "Alexandra Bergson, a Swedish-American farmer, wonders aloud what the dead feel and says only that if they feel anything it may be the comfort of the earth they came from, so the question stays open.",
+          "limit": "The speaker is a character in a novel, mourning her brother after a killing, and Ivar answers that the dead are in Paradise; the novel does not decide between them. The words are Cather’s fiction, not a statement of her own belief.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "sourceLabel": "Among the Primitive Bakongo (London: Seeley, Service, 1914), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/amongprimitiveba00weekuoft/amongprimitiveba00weekuoft_djvu.txt",
+      "place": "San Salvador (Mbanza Kongo), Angola",
+      "lat": -6.27,
+      "lng": 14.25,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Weeks, a Baptist missionary, worked among the Kongo from 1882, beginning at San Salvador (Mbanza Kongo), and the book describes the Lower Congo. The linked text does not tie each saying to one town, so the pin marks the Kongo heartland and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/amongprimitiveba00weekuoft/amongprimitiveba00weekuoft_djvu.txt",
+      "period": "1914 (recording from about 1882 to 1910)",
+      "dateShort": "1914",
+      "dateFull": "published 1914, from observations of about 1882 to 1910",
+      "sortYear": 1914,
+      "id": "bakongo-informants-recorded-by-weeks-death",
+      "question": "death",
+      "name": "Bakongo informants (recorded by John H. Weeks)",
+      "short": "Bakongo",
+      "work": "Among the Primitive Bakongo, ch. XXV, “Religious Beliefs”",
+      "excerpt": "it is commonly believed that in this forest the spirits have a great town, where they eat, drink, marry, continue their family and clan relationships, and act as in their former earthly life.",
+      "locator": "Chapter XXV, in the paragraphs after the account of sneezing and the spirit, beginning “It is generally believed that when a person dies”. The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "A town of the dead in the forest",
+          "why": "Weeks reports a Lower Congo belief that the dead go to a forest town and live on there much as before, marrying and keeping their clan ties. The person is taken to continue after death, in a society of spirits.",
+          "limit": "This is a missionary's summary of what he calls common belief, not the words of a named speaker, and it generalises over many towns. Weeks wrote for a British readership in 1914 and fits the beliefs into his own categories.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "gabriela-mistral-death",
       "question": "death",
       "name": "Gabriela Mistral",
@@ -73991,6 +78188,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-21"
+      }
+    },
+    {
+      "sourceLabel": "Among the Primitive Bakongo (London: Seeley, Service, 1914), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/amongprimitiveba00weekuoft/amongprimitiveba00weekuoft_djvu.txt",
+      "place": "San Salvador (Mbanza Kongo), Angola",
+      "lat": -6.27,
+      "lng": 14.25,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Weeks, a Baptist missionary, worked among the Kongo from 1882, beginning at San Salvador (Mbanza Kongo), and the book describes the Lower Congo. The linked text does not tie each saying to one town, so the pin marks the Kongo heartland and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/amongprimitiveba00weekuoft/amongprimitiveba00weekuoft_djvu.txt",
+      "period": "1914 (recording from about 1882 to 1910)",
+      "dateShort": "1914",
+      "dateFull": "published 1914, from observations of about 1882 to 1910",
+      "sortYear": 1914,
+      "id": "kongo-proverbs-collected-by-weeks-given-or-made",
+      "question": "given-or-made",
+      "name": "Kongo proverbs (collected by John H. Weeks)",
+      "short": "Kongo proverbs",
+      "work": "Among the Primitive Bakongo, ch. VII, “Language, Idioms, and Proverbs”",
+      "excerpt": "That there is no royal road to learning is fully recognised even in Africa, as shown by the following proverb : Wisdom is not a medicine to be swallowed.",
+      "locator": "Chapter VII, in the paragraph on foolishness and learning, beginning “Foolishness in all its various aspects”. The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "made",
+          "facet": "Wisdom must be acquired",
+          "why": "The proverb says wisdom cannot be taken in like a dose of medicine, and Weeks glosses it as 'no royal road to learning'. A person becomes wise through effort and time, not by being handed it.",
+          "limit": "A single proverb, translated and explained by a missionary who gives no speaker or date, so it shows a saying current among the Kongo and nothing of how it was used. The English wording and the 'royal road' gloss are Weeks's.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "sourceLabel": "Among the Primitive Bakongo (London: Seeley, Service, 1914), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/amongprimitiveba00weekuoft/amongprimitiveba00weekuoft_djvu.txt",
+      "place": "San Salvador (Mbanza Kongo), Angola",
+      "lat": -6.27,
+      "lng": 14.25,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Weeks, a Baptist missionary, worked among the Kongo from 1882, beginning at San Salvador (Mbanza Kongo), and the book describes the Lower Congo. The linked text does not tie each saying to one town, so the pin marks the Kongo heartland and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/amongprimitiveba00weekuoft/amongprimitiveba00weekuoft_djvu.txt",
+      "period": "1914 (recording from about 1882 to 1910)",
+      "dateShort": "1914",
+      "dateFull": "published 1914, from observations of about 1882 to 1910",
+      "sortYear": 1914,
+      "id": "kongo-proverbs-collected-by-weeks-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Kongo proverbs (collected by John H. Weeks)",
+      "short": "Kongo proverbs",
+      "work": "Among the Primitive Bakongo, ch. VII, “Language, Idioms, and Proverbs”",
+      "excerpt": "the proverb means that if you make everybody an enemy who will help you in the hour of need.",
+      "locator": "Chapter VII, paragraph beginning “A blustering, boastful, conceited man”. The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "Needing friends in a crisis",
+          "why": "Weeks explains a Kongo proverb used against a quarrelsome man: someone who sets everyone against him will have no help when it is needed. Living at peace among others is treated as a practical necessity.",
+          "limit": "The excerpt is Weeks's gloss on a proverb about the partridge and the cock that announce the dawn, not the proverb itself. It warns against quarrelling and says nothing about whether time alone has any value.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -74136,6 +78403,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "abraham-valdelomar-relationships",
+      "question": "relationships",
+      "name": "Abraham Valdelomar",
+      "short": "Valdelomar",
+      "work": "Tristitia",
+      "excerpt": "y lo que él me dijera aún en mi alma persiste; mi padre era callado y mi madre era triste y la alegría nadie me la supo enseñar",
+      "translation": "and what the sea said to me still lives in my soul; my father was silent and my mother was sad, and no one knew how to teach me joy.",
+      "period": "c. 1910s (Valdelomar died in 1919)",
+      "dateShort": "c. 1915",
+      "dateFull": "circa 1915",
+      "sortYear": 1915,
+      "sourceLabel": "Spanish Wikisource, poems of Abraham Valdelomar",
+      "sourceUrl": "https://es.wikisource.org/wiki/Tristitia",
+      "locator": "Final stanza of the poem.",
+      "place": "Pisco, Peru",
+      "lat": -13.72,
+      "lng": -76.17,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The poem recalls Valdelomar’s childhood in a fishing village on the Pisco coast; where it was written is not given, and he later lived in Lima. The linked page gives the poem only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/Tristitia",
+      "review": "draft",
+      "readings": {
+        "relationships": {
+          "score": "contributory",
+          "facet": "A sad childhood and the parents’ silence",
+          "why": "The poet traces his melancholy to a childhood with a silent father and a sad mother, in which nobody taught him joy, alongside the sea’s influence. Other people, and their absences, help shape the temperament described, together with the landscape.",
+          "limit": "A short autobiographical lyric by a modernist poet writing about his own mood, not an argument about selfhood, and the sea and sky share the credit with his parents. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "amado-nervo-meaning",
       "question": "meaning",
       "name": "Amado Nervo",
@@ -74246,6 +78549,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "guiana-indian-peoples-recorded-by-walter-e-roth-lasting-self",
+      "question": "lasting-self",
+      "name": "Guiana Indian peoples (recorded by Walter E. Roth)",
+      "short": "Guiana peoples",
+      "work": "An Inquiry into the Animism and Folk-Lore of the Guiana Indians",
+      "excerpt": "I purposely say \"one or more\" because it would seem that originally, not only the shadow, but also the heart, the head, and the more perceptible of all the parts of the body where there is a pulsation of arteries",
+      "period": "1906-1915, published 1915",
+      "dateShort": "1915",
+      "dateFull": "fieldwork 1906 to 1915 and published in 1915",
+      "sortYear": 1915,
+      "sourceLabel": "Walter E. Roth, Bureau of American Ethnology Bulletin 30 (1915), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/cu31924104074665/cu31924104074665_djvu.txt",
+      "locator": "Section 68, on the Body Spirit, paragraph beginning “Having reached a higher stage of belief”. The scanned text contains recognition errors.",
+      "place": "Pomeroon and Moruca river country, British Guiana (Guyana)",
+      "lat": 7.3,
+      "lng": -58.9,
+      "anchorType": "Approximate field association",
+      "placeNote": "Roth worked as a magistrate and protector of Indians in the Pomeroon and Moruca districts of British Guiana and gathered much of this material there. The pin marks that river country in general, not a single site; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/cu31924104074665/cu31924104074665_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "lasting-self": {
+          "score": "unscored",
+          "facet": "Several spirits in one person",
+          "why": "Roth reports that the Guiana peoples did not treat a person as having one soul. Shadow, heart, head and pulse were each counted as a spirit of the body, so the self appears as composite. A second, independent reading moved this placement from “a changing self” to “unscored”: the words count several souls in the body and do not say whether any of them endures.",
+          "limit": "This is the ethnographer's reconstruction ('it would seem that originally'), drawn from many earlier writers and informants across Arawak, Carib and Warrau peoples, not the words of one speaker. It describes how the spirits are counted, not whether any of them lasts as one and the same self, and the scanned text contains recognition errors.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -74512,6 +78850,111 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "northwest-amazon-informants-recorded-by-whiffen-death",
+      "question": "death",
+      "name": "North-West Amazon informants (recorded by Thomas Whiffen)",
+      "short": "NW Amazon peoples",
+      "work": "The North-West Amazons",
+      "excerpt": "Man's soul in Indian belief is immortal, that is to say it exists as long as it is felt to exist, whilst it continues to appear in the dreams, in the thoughts of the survivors",
+      "period": "1908-1909, published 1915",
+      "dateShort": "1915",
+      "dateFull": "observed 1908 to 1909 and published in 1915",
+      "sortYear": 1915,
+      "sourceLabel": "Internet Archive full text of the 1915 Constable edition",
+      "sourceUrl": "https://archive.org/stream/northwestamazons00whif/northwestamazons00whif_djvu.txt",
+      "locator": "Chapter on the Indians' magico-religious system, section on spirits and the soul, paragraph beginning “Man's soul in Indian belief is immortal”. The scanned text contains recognition errors.",
+      "place": "Upper Putumayo and Caquetá region, north-west Amazon",
+      "lat": -0.9,
+      "lng": -72,
+      "anchorType": "Approximate field association",
+      "placeNote": "Whiffen travelled in 1908 and 1909 among peoples between the Putumayo (Issa) and Caquetá (Japurá) rivers in what is now Colombia and Peru. The pin marks that general region, not a single place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/northwestamazons00whif/northwestamazons00whif_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Immortality as remembrance",
+          "why": "Whiffen reports that the peoples among whom he travelled hold the soul to be immortal, and he explains this as lasting while it appears in dreams and in the survivors' thoughts. The soul is said to go on, though its duration is tied to being remembered.",
+          "limit": "This is the English officer's own summary and gloss ('Surely this is immortality'), not a quotation of any Indian speaker, and it covers many peoples at once. His reading that the soul lasts only as long as it is remembered may reflect his own view more than theirs. The same chapter reports burial customs that assume the dead go to a spirit world.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "northwest-amazon-informants-recorded-by-whiffen-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "North-West Amazon informants (recorded by Thomas Whiffen)",
+      "short": "NW Amazon peoples",
+      "work": "The North-West Amazons",
+      "excerpt": "The individual can gain nothing for himself, he can only work for the greater glory of the group, and has therefore no intimate incentive for strenuous advancement.",
+      "period": "1908-1909, published 1915",
+      "dateShort": "1915",
+      "dateFull": "observed 1908 to 1909 and published in 1915",
+      "sortYear": 1915,
+      "sourceLabel": "Internet Archive full text of the 1915 Constable edition",
+      "sourceUrl": "https://archive.org/stream/northwestamazons00whif/northwestamazons00whif_djvu.txt",
+      "locator": "Concluding chapter on the Indian character, paragraph beginning “We find, then, the group system”. The scanned text contains recognition errors.",
+      "place": "Upper Putumayo and Caquetá region, north-west Amazon",
+      "lat": -0.9,
+      "lng": -72,
+      "anchorType": "Approximate field association",
+      "placeNote": "Whiffen travelled in 1908 and 1909 among peoples between the Putumayo (Issa) and Caquetá (Japurá) rivers in what is now Colombia and Peru. The pin marks that general region, not a single place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/northwestamazons00whif/northwestamazons00whif_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "The group before the individual",
+          "why": "Whiffen describes the forest peoples as living under a group system in which the individual works only for the group and not for himself. The passage puts the community's claim ahead of the person's own.",
+          "limit": "This is the English officer's outside judgment, offered as an explanation of why he thought these peoples 'backward', not a statement by any member of them, and it shows the evolutionary prejudice of his day. It describes how he saw social life working, not what the peoples themselves said they ought to do.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "northwest-amazon-informants-recorded-by-whiffen-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "North-West Amazon informants (recorded by Thomas Whiffen)",
+      "short": "NW Amazon peoples",
+      "work": "The North-West Amazons",
+      "excerpt": "These are not only the subjects of the Good Spirit, they were made by him. He made all the good things of the forest ; and he also made the rivers and the skies.",
+      "period": "1908-1909, published 1915",
+      "dateShort": "1915",
+      "dateFull": "observed 1908 to 1909 and published in 1915",
+      "sortYear": 1915,
+      "sourceLabel": "Internet Archive full text of the 1915 Constable edition",
+      "sourceUrl": "https://archive.org/stream/northwestamazons00whif/northwestamazons00whif_djvu.txt",
+      "locator": "Chapter on the Indians' magico-religious system, section on the Good Spirit and the Bad Spirit, paragraph beginning “As regards the rule of these supreme spirits”. The scanned text contains recognition errors.",
+      "place": "Upper Putumayo and Caquetá region, north-west Amazon",
+      "lat": -0.9,
+      "lng": -72,
+      "anchorType": "Approximate field association",
+      "placeNote": "Whiffen travelled in 1908 and 1909 among peoples between the Putumayo (Issa) and Caquetá (Japurá) rivers in what is now Colombia and Peru. The pin marks that general region, not a single place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/northwestamazons00whif/northwestamazons00whif_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "A Good Spirit as maker",
+          "why": "Whiffen reports that the peoples he met hold a supreme Good Spirit who made the good things of the forest, the rivers and the skies. The passage affirms an ultimate maker behind the world, with a Bad Spirit as its counterpart.",
+          "limit": "This is the English officer's summary of belief across several peoples between the Putumayo and Caquetá, not a quotation of any speaker, and he calls their beliefs about a deity 'indefinite'. He also suggests the idea of a Good Spirit may derive from missionary influence, and notes there is no prayer to it.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -75696,6 +80139,78 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "medardo-angel-silva-meaning",
+      "question": "meaning",
+      "name": "Medardo Ángel Silva",
+      "short": "Silva",
+      "work": "Canción de tedio",
+      "excerpt": "¡Oh, vida inútil, vida triste, que no sabemos en qué emplear! Nos cansa todo lo que existe por conocido y por vulgar.",
+      "translation": "Oh useless life, sad life, that we do not know what to use for! Everything that exists tires us for being known and common.",
+      "period": "1918",
+      "dateShort": "1918",
+      "dateFull": "1918",
+      "sortYear": 1918,
+      "sourceLabel": "Spanish Wikisource, poems of Medardo Ángel Silva",
+      "sourceUrl": "https://es.wikisource.org/wiki/Canción_de_tedio",
+      "locator": "Opening quatrain of the poem.",
+      "place": "Guayaquil, Ecuador",
+      "lat": -2.17,
+      "lng": -79.92,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Silva lived and worked in Guayaquil all his short life. The linked page gives the poem only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/Canción_de_tedio",
+      "review": "draft",
+      "readings": {
+        "meaning": {
+          "score": "no-meaning",
+          "facet": "A useless, weary life",
+          "why": "The poem calls life useless and sad, with no known use to put it to, and says that everything bores by familiarity. Life is presented as lacking any purpose.",
+          "limit": "A modernist lyric by a very young poet in a mood of spleen; later stanzas turn to God and the grave, so the poem is not a settled denial of all purpose. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "medardo-angel-silva-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Medardo Ángel Silva",
+      "short": "Silva",
+      "work": "El precepto",
+      "excerpt": "Deja la plaza pública al fariseo, deja la calle al necio y tú enciérrate, alma mía, y que sólo la lira interprete tu queja",
+      "translation": "Leave the public square to the Pharisee, leave the street to the fool, and shut yourself in, my soul, so that only the lyre may voice your complaint.",
+      "period": "before 1919",
+      "dateShort": "by 1919",
+      "dateFull": "before 1919",
+      "sortYear": 1918,
+      "sourceLabel": "Spanish Wikisource, poems of Medardo Ángel Silva",
+      "sourceUrl": "https://es.wikisource.org/wiki/El_precepto",
+      "locator": "Opening quatrain of the sonnet.",
+      "place": "Guayaquil, Ecuador",
+      "lat": -2.17,
+      "lng": -79.92,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Silva lived and worked in Guayaquil all his short life. The linked page gives the poem only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/El_precepto",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "Withdrawing from the crowd",
+          "why": "The poet tells his own soul to leave public places to hypocrites and fools and shut itself away, with only poetry to speak its grief. That commends being alone over company.",
+          "limit": "A lyric by a young Guayaquil modernist, voicing a melancholic poet’s pose rather than a reasoned view, and dated only by his short life (he died in 1919). The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "ramon-lopez-velarde-desire",
       "question": "desire",
       "name": "Ramón López Velarde",
@@ -75732,6 +80247,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "willa-cather-relationships",
+      "question": "relationships",
+      "name": "Willa Cather",
+      "short": "Cather",
+      "work": "My Ántonia, Book IV (Jim Burden speaking to Ántonia)",
+      "excerpt": "The idea of you is a part of my mind; you influence my likes and dislikes, all my tastes, hundreds of times when I don’t realize it. You really are a part of me.",
+      "period": "1918",
+      "dateShort": "1918",
+      "dateFull": "1918",
+      "sortYear": 1918,
+      "sourceLabel": "Project Gutenberg, My Ántonia (1918), pglaf mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/2/4/242/242-0.txt",
+      "locator": "Book IV, “The Pioneer Woman’s Story”, Jim’s farewell talk with Ántonia before he leaves for college.",
+      "place": "Red Cloud, Nebraska, USA",
+      "lat": 40.09,
+      "lng": -98.52,
+      "anchorType": "Author’s home county and fictional setting",
+      "placeNote": "The novel is set in the fictional Black Hawk, drawn from Red Cloud, Nebraska, where Cather grew up; she wrote the book in the East. The pin marks the place the story draws on, not the desk where it was written, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/2/4/242/242-0.txt",
+      "review": "draft",
+      "readings": {
+        "relationships": {
+          "score": "contributory",
+          "facet": "A friend as part of one’s mind",
+          "why": "Jim Burden tells Ántonia that the idea of her has become part of his mind and shapes his tastes without his noticing, so a particular relationship forms the person he is. A second, independent reading moved this placement from “necessary” to “helps shape”: the speaker says another person influences his tastes and is part of him, and does not say that without her there would be no self.",
+          "limit": "The speaker is a narrator in a novel, speaking to a childhood friend on the Nebraska prairie, and the sentiment is one character’s; Cather does not argue it as a general claim. The words describe one friendship, not relationships in general.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "alfonsina-storni-desire",
       "question": "desire",
       "name": "Alfonsina Storni",
@@ -75765,6 +80315,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "akamba-informants-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Akamba informants (recorded by Gerhard Lindblom)",
+      "short": "Akamba informants",
+      "work": "The Akamba in British East Africa, chapter on the conception of Mulungu (Ngai)",
+      "excerpt": "Mulungu is not worshipped at all (or at least extremely seldom) by offering of sacrifices, nor in any other way. He dwells in the skies at an indefinite distance",
+      "period": "Collected 1911–1912; published 1920",
+      "dateShort": "1920",
+      "dateFull": "published 1920",
+      "sortYear": 1920,
+      "sourceLabel": "Gerhard Lindblom, The Akamba in British East Africa (1920), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/akambainbritishe00lind/akambainbritishe00lind_djvu.txt",
+      "locator": "Chapter XIII, section 6, “The conception of Mulungu (Ngai)”, paragraph beginning “Mulungu is not worshipped at all”. The scanned text contains recognition errors.",
+      "place": "Machakos, Kenya",
+      "lat": -1.52,
+      "lng": 37.26,
+      "anchorType": "Approximate collection area",
+      "placeNote": "Lindblom did his fieldwork in Ukamba in 1911-12, and the linked text names Machakos as the centre of the western region it describes. It does not say where this statement was made, so the pin marks Machakos, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/akambainbritishe00lind/akambainbritishe00lind_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "A remote creator in the sky",
+          "why": "Lindblom reports that the Akamba hold Mulungu to dwell in the sky, far off, and do not worship him. A distant maker is affirmed as real even though he is not approached.",
+          "limit": "The words are the Swedish ethnographer Gerhard Lindblom's English summary of what the Akamba told him, not a Kamba speaker's statement. He notes that sources differ on whether Mulungu is a person or a quality, and that other Akamba see the high god differently.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -76493,6 +81078,112 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "name": "Alberto Masferrer",
+      "short": "Masferrer",
+      "place": "San Salvador, El Salvador",
+      "lat": 13.69,
+      "lng": -89.19,
+      "anchorType": "Author's base",
+      "placeNote": "Masferrer lived and published mainly in San Salvador; the linked page does not say where this text was written, and he spent periods abroad, so the place still needs an editor’s confirmation.",
+      "id": "alberto-masferrer-humiliation",
+      "question": "humiliation",
+      "work": "Justicia para el indio",
+      "excerpt": "Se les ha ultrajado en su cuerpo, en su propiedad, en sus sentimientos, en su trabajo, en su honra, en sus creencias.",
+      "translation": "They have been outraged in their bodies, their property, their feelings, their work, their honour and their beliefs.",
+      "period": "Written c. 1922",
+      "dateShort": "c. 1922",
+      "dateFull": "circa 1922",
+      "sortYear": 1922,
+      "sourceLabel": "Spanish Wikisource",
+      "sourceUrl": "https://es.wikisource.org/wiki/Justicia_para_el_indio",
+      "locator": "Second paragraph.",
+      "placeSource": "https://es.wikisource.org/wiki/Justicia_para_el_indio",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "Contempt and outrage against Indigenous peoples",
+          "why": "Masferrer lists contempt and outrage against the Indigenous majority as injuries to body, property, feeling, honour and belief, treating being brought low as a real wrong done to people.",
+          "limit": "A campaign essay by a Salvadoran writer, who speaks for Indigenous people rather than as one of them; the date is inferred from the text’s “four hundred and thirty years” since the conquest, and the Wikisource listing’s “ca. 1900” does not fit it. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "aua-iglulik-inuit-death",
+      "question": "death",
+      "name": "Aua (Iglulik Inuit, recorded by Knud Rasmussen)",
+      "short": "Aua",
+      "work": "Intellectual Culture of the Iglulik Eskimos, chapter on death and the soul",
+      "excerpt": "Mysterious as the manner in which death came into life, even so mysterious is death itself",
+      "period": "Spoken 1921-22; published 1929",
+      "dateShort": "1921-22",
+      "dateFull": "Spoken in 1921-22 and published in 1929",
+      "sortYear": 1922,
+      "sourceLabel": "Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos (Report of the Fifth Thule Expedition, vol. 7), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/intellectualcult00rasm_1/intellectualcult00rasm_1_djvu.txt",
+      "locator": "Chapter on death, in the passage introduced by “says Aua”. The scanned text contains recognition errors.",
+      "place": "Danish Island area, Melville Peninsula, Nunavut, Canada",
+      "lat": 66.5,
+      "lng": -84,
+      "anchorType": "Documented winter camp",
+      "placeNote": "Rasmussen spent the winter of 1921-22 with Aua and his family at their camp near Danish Island on the Melville Peninsula, and recorded Aua's statements there. The coordinates are approximate for the camp area; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/intellectualcult00rasm_1/intellectualcult00rasm_1_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unknown",
+          "facet": "The mystery of death",
+          "why": "Aua, an Iglulik shaman, calls death as mysterious as its origin in the myth and says that what changes in a body at death is not understood. He neither denies nor affirms survival, so the passage sits at the open position.",
+          "limit": "The words were taken down and translated by Knud Rasmussen, a Danish-Greenlandic explorer, in 1921-22 and published in 1929; Aua spoke in Inuktitut, and the English may smooth or reshape his sayings. Other pages of the same chapter set out Iglulik beliefs in soul survival, which this line does not state.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "aua-iglulik-inuit-lasting-self",
+      "question": "lasting-self",
+      "name": "Aua (Iglulik Inuit, recorded by Knud Rasmussen)",
+      "short": "Aua",
+      "work": "Intellectual Culture of the Iglulik Eskimos, chapter on the soul",
+      "excerpt": "What we have heard about the soul shows us that the life of men and beasts does not end with death. When at the end of life we draw our last breath, that is not the end.",
+      "period": "Spoken 1921-22; published 1929",
+      "dateShort": "1921-22",
+      "dateFull": "Spoken in 1921-22 and published in 1929",
+      "sortYear": 1922,
+      "sourceLabel": "Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos (Report of the Fifth Thule Expedition, vol. 7), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/intellectualcult00rasm_1/intellectualcult00rasm_1_djvu.txt",
+      "locator": "Chapter on the soul, answer beginning “We ignorant Eskimos living up here”. The scanned text contains recognition errors.",
+      "place": "Danish Island area, Melville Peninsula, Nunavut, Canada",
+      "lat": 66.5,
+      "lng": -84,
+      "anchorType": "Documented winter camp",
+      "placeNote": "Rasmussen spent the winter of 1921-22 with Aua's household in the Lyon Inlet and Danish Island region of the Melville Peninsula. The coordinates are approximate for the camp area; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/intellectualcult00rasm_1/intellectualcult00rasm_1_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "lasting-self": {
+          "score": "lasting",
+          "facet": "The soul after the last breath",
+          "why": "Aua, an Iglulik shaman, answers Rasmussen's question about why the soul matters by saying the soul carries the same living being through death and out the other side. A self that wakes again after the last breath is one that endures.",
+          "limit": "The words were taken down and translated by Knud Rasmussen in 1921-22 and published in 1929; Aua spoke Inuktitut, and the English may reshape his phrasing. Iglulik thought also holds that a person has several souls and takes a name-soul from an ancestor, which this passage does not detail.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "d-h-lawrence-solitude-or-company",
       "question": "solitude-or-company",
       "name": "D. H. Lawrence",
@@ -76561,6 +81252,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "igjugarjuk-caribou-inuit-solitude-or-company",
+      "question": "solitude-or-company",
+      "work": "Across Arctic America, chapter VI",
+      "name": "Igjugarjuk (Caribou Inuit, recorded by Knud Rasmussen)",
+      "short": "Igjugarjuk",
+      "period": "Spoken 1922; published 1927",
+      "dateShort": "1922",
+      "dateFull": "Spoken in 1922 and published in 1927",
+      "sortYear": 1922,
+      "sourceLabel": "Knud Rasmussen, Across Arctic America (1927), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/acrossarcticamer006641mbp/acrossarcticamer006641mbp_djvu.txt",
+      "place": "Near Lake Hikoligjuaq (Yathkyed), Kivalliq, Nunavut, Canada",
+      "lat": 62.5,
+      "lng": -98.8,
+      "anchorType": "Documented camp location",
+      "placeNote": "Rasmussen met Igjugarjuk and the Padlermiut (Caribou Inuit) at his small camp near Lake Hikoligjuaq (Yathkyed Lake) in the spring of 1922 and talked with him there. The coordinates are approximate for the lake district; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/acrossarcticamer006641mbp/acrossarcticamer006641mbp_djvu.txt",
+      "excerpt": "All true wisdom is only to be learned far from the dwellings of men, out in the great solitudes; and is only to be attained through suffering.",
+      "locator": "Chapter VI, “Nomad’s Life in the Barren Grounds”, paragraph before “A man does not become an angakoq”. The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "Wisdom far from other people",
+          "why": "Igjugarjuk says true wisdom is learned far from the dwellings of men, in the great solitudes. Wisdom is placed away from company, which commends being alone for that purpose.",
+          "limit": "The saying concerns the training of a shaman, who was sent out alone for weeks in winter, rather than everyday life, which Igjugarjuk spent in a small camp with kin. Rasmussen translated and summarised it, and the English may reshape the Inuktitut.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "igjugarjuk-caribou-inuit-suffering",
+      "question": "suffering",
+      "work": "Across Arctic America, chapter VI",
+      "name": "Igjugarjuk (Caribou Inuit, recorded by Knud Rasmussen)",
+      "short": "Igjugarjuk",
+      "period": "Spoken 1922; published 1927",
+      "dateShort": "1922",
+      "dateFull": "Spoken in 1922 and published in 1927",
+      "sortYear": 1922,
+      "sourceLabel": "Knud Rasmussen, Across Arctic America (1927), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/acrossarcticamer006641mbp/acrossarcticamer006641mbp_djvu.txt",
+      "place": "Near Lake Hikoligjuaq (Yathkyed), Kivalliq, Nunavut, Canada",
+      "lat": 62.5,
+      "lng": -98.8,
+      "anchorType": "Documented camp location",
+      "placeNote": "Rasmussen met Igjugarjuk and the Padlermiut (Caribou Inuit) at his small camp near Lake Hikoligjuaq (Yathkyed Lake) in the spring of 1922 and talked with him there. The coordinates are approximate for the lake district; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/acrossarcticamer006641mbp/acrossarcticamer006641mbp_djvu.txt",
+      "excerpt": "All true wisdom is only to be learned far from the dwellings of men, out in the great solitudes; and is only to be attained through suffering.",
+      "locator": "Chapter VI, “Nomad’s Life in the Barren Grounds”, paragraph before “A man does not become an angakoq”. The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "can-be-used",
+          "facet": "Suffering as the way to wisdom",
+          "why": "Igjugarjuk, a Caribou Inuit shaman, says that wisdom comes only through suffering and privation, which open the mind to what is hidden from others. Suffering is not wanted for itself but is the means of insight, which is the can-be-used position.",
+          "limit": "Rasmussen gives this as Igjugarjuk's own summary, translated and condensed by Rasmussen in a travel narrative; the Inuktitut original is not given. Igjugarjuk spoke of the shaman's initiation, where cold, hunger and isolation were endured on purpose, so he may not have meant suffering in general.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -76669,6 +81430,111 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "kamba-informants-death",
+      "question": "death",
+      "name": "Kamba informants (recorded by C. W. Hobley)",
+      "short": "Kamba informants",
+      "work": "Bantu Beliefs and Magic, chapter I, Spirit Beliefs",
+      "excerpt": "belief in the vitality of the ancestral spirits is very strong among both the Kikuyu and the Kamba peoples",
+      "period": "Collected c. 1895-1920; published 1922",
+      "dateShort": "1922",
+      "dateFull": "published 1922",
+      "sortYear": 1922,
+      "sourceLabel": "C. W. Hobley, Bantu Beliefs and Magic (1922), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/bantubeliefsmagi00hobl/bantubeliefsmagi00hobl_djvu.txt",
+      "locator": "Chapter I, Spirit Beliefs, opening paragraph under “Ancestral Spirits”. The scanned text contains recognition errors.",
+      "place": "Kitui, Kenya",
+      "lat": -1.37,
+      "lng": 38.01,
+      "anchorType": "Approximate collection area",
+      "placeNote": "Hobley collected Kamba beliefs while serving in Ukamba and Kitui districts of British East Africa. The linked page names Kitui in this passage's neighbourhood but not the exact place of the conversation; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/bantubeliefsmagi00hobl/bantubeliefsmagi00hobl_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Ancestral spirits live on",
+          "why": "Hobley reports that the Kikuyu and Kamba strongly believe the ancestral spirits remain vital. The dead are held to go on as spirits that act among the living, so something of the person continues after death.",
+          "limit": "This is Hobley's own summary, not a Kamba speaker's words, and it covers both the Kikuyu and the Kamba. He was a colonial official who compared what he heard with Assyrian and Hebrew beliefs, which colours his account.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "kamba-informants-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Kamba informants (recorded by C. W. Hobley)",
+      "short": "Kamba informants",
+      "work": "Bantu Beliefs and Magic, chapter on sacrifice",
+      "excerpt": "although the aiimu can afflict a living person, they cannot kill him unless Mulungu concurs",
+      "period": "Collected c. 1895-1920; published 1922",
+      "dateShort": "1922",
+      "dateFull": "published 1922",
+      "sortYear": 1922,
+      "sourceLabel": "C. W. Hobley, Bantu Beliefs and Magic (1922), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/bantubeliefsmagi00hobl/bantubeliefsmagi00hobl_djvu.txt",
+      "locator": "Paragraph beginning “It is sometimes said that Engai lives in the high mountains”. The scanned text contains recognition errors.",
+      "place": "Kitui, Kenya",
+      "lat": -1.37,
+      "lng": 38.01,
+      "anchorType": "Approximate collection area",
+      "placeNote": "Hobley collected Kamba beliefs while serving in Ukamba and Kitui districts of British East Africa. The linked page names Kitui in this passage's neighbourhood but not the exact place of the conversation; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/bantubeliefsmagi00hobl/bantubeliefsmagi00hobl_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "One high god over the ancestral spirits",
+          "why": "Kamba elders, as reported by Hobley, hold that the ancestral spirits can afflict the living but can kill only with the consent of the high god Engai or Mulungu. A single supreme power stands over the spirits, which affirms a God.",
+          "limit": "The words are Hobley's English report of what Kamba elders told him, a colonial administrator's summary and not a verbatim statement. He notes that the elders spoke freely in his presence, but his own terms (high god, spirits) shape the account, and he doubts that the names Engai and Mulungu are used consistently.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "katanga-bantu-informants-recorded-by-campbell-death",
+      "question": "death",
+      "name": "Katanga Bantu informants (recorded by Dugald Campbell)",
+      "short": "Katanga Bantu",
+      "work": "In the Heart of Bantuland, ch. on theology and religion",
+      "excerpt": "When a good man dies they say, “ He has gone and will plead my cause with God ” ; “ he shall speak for me to the good spirits of my departed friends ”",
+      "locator": "Chapter on theology and religion, paragraph beginning “They are very much given to sending messages to the other world”. The scanned text contains recognition errors.",
+      "sourceLabel": "In the Heart of Bantuland (London: Seeley, Service, 1922), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/inheartofbantul00camp/inheartofbantul00camp_djvu.txt",
+      "period": "1922 (recording from about 1890 to 1920)",
+      "dateShort": "1922",
+      "dateFull": "published 1922, from observations of about 1890 to 1920",
+      "sortYear": 1922,
+      "place": "Bunkeya, Katanga, Democratic Republic of the Congo",
+      "lat": -10.4,
+      "lng": 26.97,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Campbell, a Plymouth Brethren missionary, worked in Katanga (Garenganze) from the 1890s, and the book names Bunkeya as the capital of the region. The linked text does not place each saying at one village, so the pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/inheartofbantul00camp/inheartofbantul00camp_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Going to plead with God",
+          "why": "Campbell records what is said at the death of a good man: he has gone to God and will speak for the living to the spirits of the dead. The person is taken to go on after death and to keep a voice there.",
+          "limit": "A missionary's report of what 'they' say among the Luba, Lunda and Bemba peoples he worked among, written in 1922 for British readers, with no named speaker. Campbell argues in the same passage that Bantu belief in immortality is old, which colours his selection.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "katherine-mansfield-inward-or-others",
       "question": "inward-or-others",
       "name": "Katherine Mansfield",
@@ -76736,6 +81602,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "luban-servant-recorded-by-campbell-given-or-made",
+      "question": "given-or-made",
+      "name": "Luban servant (recorded by Dugald Campbell)",
+      "short": "Luban servant",
+      "work": "In the Heart of Bantuland, chapter on native crafts",
+      "excerpt": "I never forget an old Luban boy of mine who used continually to remind me, “ God made some of us to go slow, sir.”",
+      "period": "1922 (remark from about 1890 to 1920)",
+      "dateShort": "1922",
+      "dateFull": "published 1922, from a remark of about 1890 to 1920",
+      "sortYear": 1922,
+      "sourceLabel": "In the Heart of Bantuland (London: Seeley, Service, 1922), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/inheartofbantul00camp/inheartofbantul00camp_djvu.txt",
+      "locator": "Paragraph beginning “Of course time was no object”, in the account of Bantu blacksmiths. The scanned text contains recognition errors.",
+      "place": "Bunkeya, Katanga, Democratic Republic of the Congo",
+      "lat": -10.4,
+      "lng": 26.97,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Campbell, a Plymouth Brethren missionary, worked in Katanga (Garenganze) from the 1890s, and the book names Bunkeya as the capital of the region. The linked text does not say where this servant spoke, so the pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/inheartofbantul00camp/inheartofbantul00camp_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "given",
+          "facet": "Pace as God's endowment",
+          "why": "Campbell's Luba servant answers his employer's hurrying by saying that God made some people slow. A trait of temperament, here the pace of work, is presented as a gift of the Maker and not as a habit to be unlearned.",
+          "limit": "A single remark made to a European employer, recalled by that employer years later and set beside a proverb he calls typical, with no date. It speaks of one trait of temperament, not of character in general.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -77572,6 +82473,186 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "name": "Alberto Masferrer",
+      "short": "Masferrer",
+      "place": "San Salvador, El Salvador",
+      "lat": 13.69,
+      "lng": -89.19,
+      "anchorType": "Author's base",
+      "placeNote": "Masferrer lived and published mainly in San Salvador; the linked page does not say where this text was written, and he spent periods abroad, so the place still needs an editor’s confirmation.",
+      "id": "alberto-masferrer-happiness",
+      "question": "happiness",
+      "work": "Hazte un cristal",
+      "excerpt": "Perfecta es la alegría de aquél que no se deja empañar por nieblas ni tinieblas; que sabe irisar sus propias lágrimas",
+      "translation": "Perfect is the joy of the one who does not let mists or darkness cloud him, who knows how to make his own tears shimmer with colour.",
+      "period": "Written in the 1920s",
+      "dateShort": "1920s",
+      "dateFull": "the 1920s",
+      "sortYear": 1925,
+      "sourceLabel": "Spanish Wikisource",
+      "sourceUrl": "https://es.wikisource.org/wiki/Hazte_un_cristal",
+      "locator": "Paragraph beginning “Perfecta es la alegría”.",
+      "placeSource": "https://es.wikisource.org/wiki/Hazte_un_cristal",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-oneself",
+          "facet": "Joy that mist cannot dim",
+          "why": "Joy is described as the quality of someone who is not clouded by outer darkness and can turn even his own tears to light, which places happiness in the person’s own keeping.",
+          "limit": "An exhortation in lyrical prose, not an argument, and joy is only one of five virtues listed as the path to becoming a crystal for the light that comes “from above”. The English is the atlas’s own unreviewed translation; the date is conventional.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "name": "Alberto Masferrer",
+      "short": "Masferrer",
+      "place": "San Salvador, El Salvador",
+      "lat": 13.69,
+      "lng": -89.19,
+      "anchorType": "Author's base",
+      "placeNote": "Masferrer lived and published mainly in San Salvador; the linked page does not say where this text was written, and he spent periods abroad, so the place still needs an editor’s confirmation.",
+      "id": "alberto-masferrer-inward-or-others",
+      "question": "inward-or-others",
+      "work": "El elogio del silencio",
+      "excerpt": "Silencio es SER UNO MISMO, y no tambor que resuene bajo los dedos de la muchedumbre.",
+      "translation": "Silence is to be oneself, and not a drum that sounds under the fingers of the crowd.",
+      "period": "Written in the 1920s",
+      "dateShort": "1920s",
+      "dateFull": "the 1920s",
+      "sortYear": 1925,
+      "sourceLabel": "Spanish Wikisource",
+      "sourceUrl": "https://es.wikisource.org/wiki/El_elogio_del_silencio",
+      "locator": "Paragraph beginning “Silencio es SER UNO MISMO”.",
+      "placeSource": "https://es.wikisource.org/wiki/El_elogio_del_silencio",
+      "review": "draft",
+      "readings": {
+        "inward-or-others": {
+          "score": "inward",
+          "facet": "Silence as self-possession",
+          "why": "Masferrer defines silence as being oneself and not an echo of the crowd, which sends the person inward and away from the pressure of others.",
+          "limit": "A short prose meditation in praise of silence, which elsewhere in the same text also urges care for other people’s reputations and pains. The English is the atlas’s own unreviewed translation; the date is conventional, since the page gives none.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "name": "Alberto Masferrer",
+      "short": "Masferrer",
+      "place": "San Salvador, El Salvador",
+      "lat": 13.69,
+      "lng": -89.19,
+      "anchorType": "Author's base",
+      "placeNote": "Masferrer lived and published mainly in San Salvador; the linked page does not say where this text was written, and he spent periods abroad, so the place still needs an editor’s confirmation.",
+      "id": "alberto-masferrer-suffering",
+      "question": "suffering",
+      "work": "El elogio del silencio",
+      "excerpt": "Silencio es hablar uno calladamente con su propio dolor, y contenerlo hasta que se convierta en sonrisa, en plegaria, o en canto.",
+      "translation": "Silence is to speak quietly with one’s own pain, and to hold it until it turns into a smile, a prayer or a song.",
+      "period": "Written in the 1920s",
+      "dateShort": "1920s",
+      "dateFull": "the 1920s",
+      "sortYear": 1925,
+      "sourceLabel": "Spanish Wikisource",
+      "sourceUrl": "https://es.wikisource.org/wiki/El_elogio_del_silencio",
+      "locator": "Paragraph beginning “Silencio es hablar uno calladamente con su propio dolor”.",
+      "placeSource": "https://es.wikisource.org/wiki/El_elogio_del_silencio",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "can-be-used",
+          "facet": "Pain turned into prayer or song",
+          "why": "Pain has no stated purpose here, but held in silence it can become something else, a smile, prayer or song. That is use made of suffering, not a meaning given to it.",
+          "limit": "A short prose meditation, not an argument; it speaks of one’s own pain only and does not say whether pain is deserved or sent. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "name": "Alfredo Espino",
+      "short": "Espino",
+      "sourceLabel": "Spanish text, Spanish Wikisource",
+      "period": "Written before 1928; published in Jícaras tristes, 1932",
+      "dateShort": "before 1928",
+      "dateFull": "before 1928",
+      "sortYear": 1925,
+      "place": "San Salvador, El Salvador",
+      "lat": 13.7,
+      "lng": -89.2,
+      "anchorType": "Author's base",
+      "placeNote": "Espino, a Salvadoran poet who died in 1928, studied and lived in San Salvador; the linked page does not say where this poem was written, and its landscapes are rural, so the place still needs an editor’s confirmation.",
+      "id": "alfredo-espino-death",
+      "question": "death",
+      "work": "Alma cándida",
+      "excerpt": "el alma limpia es gota de una agua milagrosa, que si bien se evapora, vuelve en formas mejores a iluminar el sueño de nieve de otras rosas.",
+      "translation": "the clean soul is a drop of miraculous water that, although it evaporates, returns in better forms to light the snow-dream of other roses.",
+      "sourceUrl": "https://es.wikisource.org/wiki/Alma_cándida",
+      "locator": "Final tercet.",
+      "placeSource": "https://es.wikisource.org/wiki/Alma_cándida",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "A pure soul returning in better forms",
+          "why": "The sonnet compares a pure soul to a drop of water that rises to heaven and returns in better forms, so death is a change of form and not an end.",
+          "limit": "A lyric built on one image, not a statement of doctrine; the passage is about a “clean” soul only. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "name": "Alfredo Espino",
+      "short": "Espino",
+      "sourceLabel": "Spanish text, Spanish Wikisource",
+      "period": "Written before 1928; published in Jícaras tristes, 1932",
+      "dateShort": "before 1928",
+      "dateFull": "before 1928",
+      "sortYear": 1925,
+      "place": "San Salvador, El Salvador",
+      "lat": 13.7,
+      "lng": -89.2,
+      "anchorType": "Author's base",
+      "placeNote": "Espino, a Salvadoran poet who died in 1928, studied and lived in San Salvador; the linked page does not say where this poem was written, and its landscapes are rural, so the place still needs an editor’s confirmation.",
+      "id": "alfredo-espino-solitude-or-company",
+      "question": "solitude-or-company",
+      "work": "Ascención",
+      "excerpt": "¡Qué pequeños los hombres! No llegan los rumores de allá abajo, del cieno; ni el grito horripilante con que aúlla el deseo, ni el clamor desbordante de las malas pasiones",
+      "translation": "How small men are! The rumours from down below, from the mud, do not reach here, nor the horrifying cry with which desire howls, nor the overflowing clamour of the bad passions",
+      "sourceUrl": "https://es.wikisource.org/wiki/Ascención",
+      "locator": "Lines 6 to 9.",
+      "placeSource": "https://es.wikisource.org/wiki/Ascención",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "The mountain peak above men's passions",
+          "why": "On the summit the speaker finds himself beyond the noise and passions of men, and the poem ends in disgust at having to go down again, so being apart from others is the better state.",
+          "limit": "A lyric of one afternoon’s climb; the speaker wishes for wings and the poem does not argue for a settled life of solitude. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -78446,6 +83527,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "jose-carlos-mariategui-meaning",
+      "question": "meaning",
+      "name": "José Carlos Mariátegui",
+      "short": "Mariátegui",
+      "work": "Siete ensayos de interpretación de la realidad peruana, IV (El proceso de la instrucción pública)",
+      "excerpt": "El destino del hombre es la creación. Y el trabajo es creación, vale decir liberación. El hombre se realiza en su trabajo.",
+      "translation": "The destiny of man is creation. And work is creation, that is to say liberation. A man fulfils himself in his work.",
+      "period": "1928",
+      "dateShort": "1928",
+      "dateFull": "1928",
+      "sortYear": 1928,
+      "sourceLabel": "Spanish Wikisource, text of the first edition (Editorial Minerva, Lima, 1928)",
+      "sourceUrl": "https://es.wikisource.org/wiki/7_ensayos_de_interpretación_de_la_realidad_peruana/El_proceso_de_la_instrucción_pública",
+      "locator": "Fourth essay, El proceso de la instrucción pública, in the section criticising the view of work as servitude, sentences beginning “El destino del hombre es la creación”.",
+      "place": "Lima, Peru",
+      "lat": -12.05,
+      "lng": -77.03,
+      "anchorType": "Documented writing location",
+      "placeNote": "Mariátegui lived in Lima while writing the essays in 1927–28 for his journal Amauta; the Siete ensayos were published there in 1928. The linked page gives the text only; the exact pin still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/7_ensayos_de_interpretación_de_la_realidad_peruana/El_proceso_de_la_instrucción_pública",
+      "review": "draft",
+      "readings": {
+        "meaning": {
+          "score": "unscored",
+          "facet": "Creation as the destiny of man",
+          "why": "Mariátegui names creation as the destiny of man and work as its form, so that a person realises himself through making. The purpose is stated as belonging to the human condition and is worked out in labour. A second, independent reading moved this placement from “given” to “unscored”: the words call creation man’s destiny, which reads as given, and say he fulfils himself by making, which reads as made.",
+          "limit": "Written against a Peruvian educator’s view that work is servitude, as a claim about education and society, not a general theory of meaning; a Marxist-humanist reading may place the purpose in human effort rather than in an order given. The English is the atlas’s own unreviewed translation.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "luther-standing-bear-happiness",
       "question": "happiness",
       "name": "Luther Standing Bear (Ota K’te)",
@@ -78513,6 +83630,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "luther-standing-bear-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Luther Standing Bear (Ota K’te)",
+      "short": "Standing Bear",
+      "work": "My People the Sioux, chapter XII, “The Sun Dance”",
+      "excerpt": "We then knew that there was a God above us all. We called God ‘Wakan Tanka,’ or the ‘Big Holy,’ or sometimes ‘Grandfather.’ You call God Father.",
+      "period": "1928",
+      "dateShort": "1928",
+      "dateFull": "1928",
+      "sortYear": 1928,
+      "sourceLabel": "Luther Standing Bear, My People the Sioux (1928), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mypeoplesioux00stan_0/mypeoplesioux00stan_0_djvu.txt",
+      "locator": "Chapter XII, “The Sun Dance”, second paragraph.",
+      "place": "Los Angeles, California, USA",
+      "lat": 34.05,
+      "lng": -118.24,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Standing Bear lived and worked in the Los Angeles area from the 1920s, and the book was published in 1928. The linked scan does not say where each chapter was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mypeoplesioux00stan_0/mypeoplesioux00stan_0_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "Wakan Tanka as God",
+          "why": "Standing Bear says the Lakota knew of a God above all, called Wakan Tanka or the Big Holy, and sets the name beside the Christian Father, so the passage affirms an ultimate reality.",
+          "limit": "The book was written in English for a general readership, with the help of a niece and an editor, and he puts the Lakota idea in a Christian frame (“God”, “Father”) to make it understood. It describes his people’s belief in the old days from the standpoint of a school-educated adult in 1928, and the book is out of copyright in the United States.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -79050,6 +84202,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "plenty-coups-death",
+      "question": "death",
+      "name": "Plenty Coups (recorded by Frank B. Linderman)",
+      "short": "Plenty Coups",
+      "work": "Plenty-coups, Chief of the Crows (American: the life story of a great Indian), the old chief’s closing words",
+      "excerpt": "I know that I am standing on the brink of the life that nobody knows all about, and I am anxious to go to my Father, Ah-badt-dadt-deah, to live again as men were intended to live, even on this world.",
+      "period": "told c. 1928-1930, published 1930",
+      "dateShort": "1930",
+      "dateFull": "told about 1928 to 1930, published 1930",
+      "sortYear": 1930,
+      "sourceLabel": "Frank B. Linderman, American: the life story of a great Indian, Plenty-coups, Chief of the Crows (1930), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/americanlifestor0000lind/americanlifestor0000lind_djvu.txt",
+      "locator": "Chapter on the end of the buffalo days, the old chief’s words about his age, paragraph beginning “I am old and am living an unnatural life”.",
+      "place": "Pryor, Montana, USA",
+      "lat": 45.42,
+      "lng": -108.52,
+      "anchorType": "Documented telling location",
+      "placeNote": "Linderman wrote that Plenty Coups told him his story at his home near Pryor on the Crow reservation, with the interpreter Goes-Together, and the text speaks of “this very house”. The linked page gives the home setting; the exact coordinates are an approximation and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/americanlifestor0000lind/americanlifestor0000lind_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Going to the Maker",
+          "why": "Plenty Coups, near the end of his life, says he stands at the edge of a life no one fully knows and is eager to go to his Father to live again, which expects something of the person to go on.",
+          "limit": "He admits that no one knows that life fully, so the hope is stated as expectation, not proof. The words were spoken in Crow, interpreted by Goes-Together and shaped by Linderman, who also says the old man’s account was cut short after the end of the buffalo days. The scanned text contains recognition errors. The book was published in 1930 and is out of copyright in the United States.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "plenty-coups-given-or-made",
+      "question": "given-or-made",
+      "name": "Plenty Coups (recorded by Frank B. Linderman)",
+      "short": "Plenty Coups",
+      "work": "Plenty-coups, Chief of the Crows (American: the life story of a great Indian), the dream on the mountain",
+      "excerpt": "He already possesses the power to become great if he will use it. Let him cultivate his senses, let him use the powers which Ah-badt-dadt-deah has given him, and he will go far.",
+      "period": "told c. 1928-1930, published 1930",
+      "dateShort": "1930",
+      "dateFull": "told about 1928 to 1930, published 1930",
+      "sortYear": 1930,
+      "sourceLabel": "Frank B. Linderman, American: the life story of a great Indian, Plenty-coups, Chief of the Crows (1930), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/americanlifestor0000lind/americanlifestor0000lind_djvu.txt",
+      "locator": "Chapter on the dream, the Dwarf-chief’s words to the Bad Storms and to the boy, paragraph beginning “‘He will be a Chief,’ said the Dwarf-chief”.",
+      "place": "Pryor, Montana, USA",
+      "lat": 45.42,
+      "lng": -108.52,
+      "anchorType": "Documented telling location",
+      "placeNote": "Linderman wrote that Plenty Coups told him his story at his home near Pryor on the Crow reservation, with the interpreter Goes-Together, and the text speaks of “this very house”. The linked page gives the home setting; the exact coordinates are an approximation and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/americanlifestor0000lind/americanlifestor0000lind_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "both",
+          "facet": "Powers given and then used",
+          "why": "In his dream, the Dwarf-chief says the boy already has the power to become great, given by Ah-badt-dadt-deah, the Maker, but that he must cultivate and use it, so what a person is comes from both gift and development.",
+          "limit": "This is a dream-teaching reported by Plenty Coups, spoken by a spirit person in the dream and not by him in his own voice. The words were spoken in Crow, interpreted by Goes-Together and shaped by Linderman, who also says the old man’s account was cut short after the end of the buffalo days. The scanned text contains recognition errors. The book was published in 1930 and is out of copyright in the United States.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -81535,6 +86757,181 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "haile-selassie-i-desire",
+      "question": "desire",
+      "name": "Haile Selassie I",
+      "short": "Haile Selassie",
+      "work": "Speech on Leadership",
+      "excerpt": "He who would be a leader must pay the price in self-discipline and moral restraints. This details the correction and improvement of his personal character, the checking of passions and desires",
+      "period": "Undated speech, reign of Haile Selassie (1930–1974)",
+      "dateShort": "1930–74",
+      "dateFull": "undated; delivered between 1930 and 1974",
+      "sortYear": 1960,
+      "sourceLabel": "Haile Selassie I Press translation, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Leadership",
+      "locator": "Paragraph beginning “The true leader is one who realizes by faith”.",
+      "place": "Addis Ababa, Ethiopia",
+      "lat": 9.03,
+      "lng": 38.74,
+      "anchorType": "Approximate delivery location",
+      "placeNote": "The speech is one of an undated collection of the emperor's public addresses issued by the Haile Selassie I Press in Ethiopia. The linked page gives neither a date nor a venue, so the pin marks the capital; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Leadership",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "train",
+          "facet": "Checking passions and desires",
+          "why": "The emperor says a leader must pay in self-discipline, which means correcting his character and checking his passions and desires. Desire is to be restrained and brought under control, not extinguished.",
+          "limit": "The page prints the speech undated, in an official English translation by the emperor's own press, and gives no occasion or audience. A ruler's public address, it states an aim for others and does not show how he applied it himself.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "haile-selassie-i-free-will",
+      "question": "free-will",
+      "name": "Haile Selassie I",
+      "short": "Haile Selassie",
+      "work": "Speech on Work",
+      "excerpt": "And now We add that the capacity to earn depends on the individual: Each individual is responsible for his misfortunes, his fate.",
+      "period": "Undated speech, reign of Haile Selassie (1930–1974)",
+      "dateShort": "1930–74",
+      "dateFull": "undated; delivered between 1930 and 1974",
+      "sortYear": 1960,
+      "sourceLabel": "Haile Selassie I Press translation, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Work",
+      "locator": "Paragraph beginning “Yes, we too are aware that giving alms serves no useful purpose”.",
+      "place": "Addis Ababa, Ethiopia",
+      "lat": 9.03,
+      "lng": 38.74,
+      "anchorType": "Approximate delivery location",
+      "placeNote": "The speech is one of an undated collection of the emperor's public addresses issued by the Haile Selassie I Press in Ethiopia. The linked page gives neither a date nor a venue, so the pin marks the capital; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Work",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "free",
+          "facet": "Responsible for one's own fate",
+          "why": "The emperor says each person is responsible for his own misfortunes and fate, because the capacity to earn rests on the individual. Outcomes are put down to the person's own choices and work.",
+          "limit": "The words come from an exhortation to work and a rejection of alms, and the claim covers wealth and poverty, not every kind of fate. The page prints the speech undated, in an official English translation by the emperor's own press, and gives no occasion or audience. A ruler's public address, it states an aim for others and does not show how he applied it himself.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "haile-selassie-i-given-or-made",
+      "question": "given-or-made",
+      "name": "Haile Selassie I",
+      "short": "Haile Selassie",
+      "work": "Speech on Responsibility",
+      "excerpt": "It is the duty of teachers to direct the thought and outlook as well as mould the character of their students.",
+      "period": "Undated speech, reign of Haile Selassie (1930–1974)",
+      "dateShort": "1930–74",
+      "dateFull": "undated; delivered between 1930 and 1974",
+      "sortYear": 1960,
+      "sourceLabel": "Haile Selassie I Press translation, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Responsibility",
+      "locator": "Paragraph beginning “It is the duty of teachers to direct the thought”.",
+      "place": "Addis Ababa, Ethiopia",
+      "lat": 9.03,
+      "lng": 38.74,
+      "anchorType": "Approximate delivery location",
+      "placeNote": "The speech is one of an undated collection of the emperor's public addresses issued by the Haile Selassie I Press in Ethiopia. The linked page gives neither a date nor a venue, so the pin marks the capital; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Responsibility",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "made",
+          "facet": "Teachers mould character",
+          "why": "The emperor assigns teachers the duty of moulding their students' character and directing their thought. Character is formed by schooling, which treats a person as made.",
+          "limit": "The sentence is about the role of teachers in a state education drive, and does not say that nothing is inborn. The page prints the speech undated, in an official English translation by the emperor's own press, and gives no occasion or audience. A ruler's public address, it states an aim for others and does not show how he applied it himself.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "haile-selassie-i-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Haile Selassie I",
+      "short": "Haile Selassie",
+      "work": "Speech on Responsibility",
+      "excerpt": "It is both the duty and responsibility of the world's fortunate few to help fulfil the legitimate aspirations of the unfortunate many.",
+      "period": "Undated speech, reign of Haile Selassie (1930–1974)",
+      "dateShort": "1930–74",
+      "dateFull": "undated; delivered between 1930 and 1974",
+      "sortYear": 1960,
+      "sourceLabel": "Haile Selassie I Press translation, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Responsibility",
+      "locator": "Opening sentence of the speech.",
+      "place": "Addis Ababa, Ethiopia",
+      "lat": 9.03,
+      "lng": 38.74,
+      "anchorType": "Approximate delivery location",
+      "placeNote": "The speech is one of an undated collection of the emperor's public addresses issued by the Haile Selassie I Press in Ethiopia. The linked page gives neither a date nor a venue, so the pin marks the capital; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Responsibility",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "Duty of the fortunate",
+          "why": "The emperor makes it a duty of the fortunate to help satisfy the aspirations of the unfortunate. Others' needs claim the resources of the better off, which puts duty to others first.",
+          "limit": "The line is about nations and the well-off in general and speaks of duty without saying what it would cost. The page prints the speech undated, in an official English translation by the emperor's own press, and gives no occasion or audience. A ruler's public address, it states an aim for others and does not show how he applied it himself.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "haile-selassie-i-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Haile Selassie I",
+      "short": "Haile Selassie",
+      "work": "Speech on Leadership",
+      "excerpt": "The true leader is one who realizes by faith that he is an instrument in the hands of God, and dedicates himself to be a guide and inspirer of the nobler sentiments and aspirations of the people.",
+      "period": "Undated speech, reign of Haile Selassie (1930–1974)",
+      "dateShort": "1930–74",
+      "dateFull": "undated; delivered between 1930 and 1974",
+      "sortYear": 1960,
+      "sourceLabel": "Haile Selassie I Press translation, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Leadership",
+      "locator": "Paragraph beginning “Leadership does not mean domination”.",
+      "place": "Addis Ababa, Ethiopia",
+      "lat": 9.03,
+      "lng": 38.74,
+      "anchorType": "Approximate delivery location",
+      "placeNote": "The speech is one of an undated collection of the emperor's public addresses issued by the Haile Selassie I Press in Ethiopia. The linked page gives neither a date nor a venue, so the pin marks the capital; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Selassie%27s_speech_on_Leadership",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "Leader as God's instrument",
+          "why": "The emperor speaks of a leader who acts by faith as an instrument in God's hands. He takes for granted a God who works through human leaders, which affirms an ultimate reality.",
+          "limit": "The sentence assumes God's existence and does not argue for it. The page prints the speech undated, in an official English translation by the emperor's own press, and gives no occasion or audience. A ruler's public address, it states an aim for others and does not show how he applied it himself.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
+      }
+    },
+    {
       "id": "hannah-arendt-inward-or-others",
       "question": "inward-or-others",
       "name": "Hannah Arendt",
@@ -81602,6 +86999,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "patrice-lumumba-humiliation",
+      "question": "humiliation",
+      "name": "Patrice Lumumba",
+      "short": "Lumumba",
+      "work": "Speech at the ceremony of the proclamation of the Congo's independence",
+      "excerpt": "Morning, noon and night we were subjected to jeers, insults and blows because we were \"Negroes\". Who will ever forget that the black was addressed as \"tu\"",
+      "period": "30 June 1960",
+      "dateShort": "1960",
+      "dateFull": "30 June 1960",
+      "sortYear": 1960,
+      "sourceLabel": "English text in The Truth about a Monstrous Crime of the Colonialists (Moscow, 1961), transcribed on marxists.org",
+      "sourceUrl": "https://www.marxists.org/subject/africa/lumumba/1960/06/independence.htm",
+      "locator": "Paragraph beginning “Morning, noon and night”. The text is a translation from the French.",
+      "place": "Palais de la Nation, Leopoldville (Kinshasa), Democratic Republic of the Congo",
+      "lat": -4.3,
+      "lng": 15.3,
+      "anchorType": "Documented speaking location",
+      "placeNote": "The speech was delivered at the independence ceremony in Leopoldville on 30 June 1960. The linked page gives the date and the text but not the building, so the exact pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://www.marxists.org/subject/africa/lumumba/1960/06/independence.htm",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-wound",
+          "facet": "Colonial insult as injury",
+          "why": "Lumumba lists the daily jeers, insults and blows of colonial rule, and the use of the familiar 'tu' to Black men, as wrongs that nobody will forget. Humiliation here is a real injury done to a people's standing, to be answered by independence.",
+          "limit": "A political speech to a crowd at independence, in the English version published by the Foreign Languages Publishing House, Moscow, in 1961. It speaks for a collective and aims to rally listeners, so it does not say how an individual should bear insult.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -81708,6 +87140,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "patrice-lumumba-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Patrice Lumumba",
+      "short": "Lumumba",
+      "work": "Letter from Thysville Prison to his wife",
+      "excerpt": "alive or dead, free or in jail—it is not a question of me personally. The main thing is the Congo, our unhappy people, whose independence is being trampled upon.",
+      "period": "Winter 1960 to 1961",
+      "dateShort": "c. 1961",
+      "dateFull": "late 1960 or early 1961",
+      "sortYear": 1961,
+      "sourceLabel": "English text in The Truth about a Monstrous Crime of the Colonialists (Moscow, 1961), transcribed on marxists.org",
+      "sourceUrl": "https://www.marxists.org/subject/africa/lumumba/1961/xx/letter.htm",
+      "locator": "Paragraph beginning “What I can say is this”.",
+      "place": "Thysville military camp (Mbanza-Ngungu), Democratic Republic of the Congo",
+      "lat": -5.25,
+      "lng": 14.86,
+      "anchorType": "Documented writing location",
+      "placeNote": "The letter is headed Thysville prison, where Lumumba was held in December 1960 and January 1961. The linked page gives the heading but not the coordinates, so the pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://www.marxists.org/subject/africa/lumumba/1961/xx/letter.htm",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "His own fate against the nation's",
+          "why": "Lumumba, imprisoned and expecting to die, says that his own life or freedom is not the point and that the Congo and its people come first. This puts duty to the community ahead of his own claims.",
+          "limit": "A private letter to his wife written under arrest, in an English version published in Moscow in 1961 and translated from the French. It was written by a man who knew he might be killed, so it also shapes how he wished to be remembered.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-28"
       }
     },
     {
@@ -91555,6 +97022,451 @@ window.PILOT_EVIDENCE={
     },
     "Yuan Zhen": {
       "about": "Chinese poet and official of the Tang dynasty, known for his poems mourning his wife.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Abd al-Rahman al-Sa'di": {
+      "about": "Chronicler of Timbuktu who wrote the Tarikh es-Soudan around 1655, a history of the Songhay empire and the middle Niger.",
+      "tradition": "Islam and Sufism",
+      "sure": true
+    },
+    "Abraham Valdelomar": {
+      "about": "Peruvian poet and writer of Pisco, active in the 1910s, whose poem Tristitia dates from about 1915.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "An aged Sihanaka man (recorded by J. Pearse)": {
+      "about": "Account of death and burial among the Sihanaka of Madagascar, given by an old man and recorded by the missionary J. Pearse around 1882.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": false
+    },
+    "Akamba informants (recorded by Gerhard Lindblom)": {
+      "about": "Statements of Akamba people of Machakos, Kenya, on the idea of Mulungu or Ngai, recorded by the Swedish ethnographer Gerhard Lindblom in 1920.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Alberto Masferrer": {
+      "about": "Salvadoran essayist and thinker who published Hazte un cristal, a short moral text, in San Salvador in the 1920s.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Alfredo Espino": {
+      "about": "Salvadoran poet who died in 1928 at the age of twenty-eight; his poems were collected after his death as Jícaras tristes.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Ambrose Bierce": {
+      "about": "American journalist and satirist who wrote The Devil's Dictionary, a book of cynical definitions, in installments from 1881 to 1911.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Andrianampoinimerina (recorded by W. E. Cousins)": {
+      "about": "Merina king who ruled from Antananarivo until about 1810; his speeches (kabary) were kept in Merina tradition and published by the missionary W. E. Cousins.",
+      "tradition": "Politics and reform",
+      "sure": false
+    },
+    "Apu Ollantay": {
+      "about": "Anonymous Quechua drama set in Cuzco, preserved in 18th-century manuscripts, in which the general Ollantay speaks of his love for an Inca princess.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Apuleius": {
+      "about": "Latin prose writer of Madauros and Carthage who wrote the novel Metamorphoses, called The Golden Ass, around 160 CE, ending with Isis initiation.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Archibald Lampman": {
+      "about": "Canadian poet of Ottawa who published the collection Among the Millet in 1888, including a poem on the poet's solitude.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Arnobius of Sicca": {
+      "about": "Christian rhetorician of Sicca Veneria in North Africa who wrote Against the Heathen, a defence of Christianity, around 300 CE.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Aua (Iglulik Inuit, recorded by Knud Rasmussen)": {
+      "about": "Iglulik Inuit shaman and spokesman whose account of death and the soul was recorded by Knud Rasmussen during the Fifth Thule Expedition, 1921-22.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Bakongo informants (recorded by John H. Weeks)": {
+      "about": "Bakongo people of the lower Congo, whose religious beliefs were recorded by the missionary John H. Weeks and published in 1914.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Bavili informants (recorded by R. E. Dennett)": {
+      "about": "Bavili people of the Loango coast, whose ideas of the soul were recorded by the trader R. E. Dennett and published in 1906.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Boloki informants (recorded by John H. Weeks)": {
+      "about": "Boloki people of the Upper Congo, whose beliefs about souls and spirits were recorded by the missionary John H. Weeks and published in 1913.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Brigham Young": {
+      "about": "American religious leader and second president of the Latter-day Saints, whose sermons on the spirit world were delivered in Salt Lake City from the 1850s to 1870s.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Claude McKay": {
+      "about": "Jamaican-born poet and novelist who published Constab Ballads, dialect verse about police life, in Kingston in 1912, with a preface.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Cuzco informants (recorded by Cristóbal de Molina)": {
+      "about": "Cuzco Inca informants whose fables and rites were written down by the priest Cristóbal de Molina around 1575 in Cuzco.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Dolores Veintimilla": {
+      "about": "Ecuadorian poet of Cuenca who wrote A mis enemigos around 1856, answering public condemnation of her life.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Dom Pedro V of Kongo (as reported by W. Holman Bentley)": {
+      "about": "King of Kongo who spoke with the Baptist missionary W. Holman Bentley at San Salvador in 1879, as reported in Bentley's Pioneering on the Congo.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Enrique José Varona": {
+      "about": "Cuban philosopher and writer who delivered his Conferencias filosóficas on morality in Havana in 1888.",
+      "tradition": "Modern philosophy",
+      "sure": true
+    },
+    "Felipe Guaman Poma de Ayala": {
+      "about": "Quechua nobleman of the Huamanga region who wrote and illustrated Nueva corónica y buen gobierno around 1615, a chronicle of Andean life under Spanish rule.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Francisco Morazán": {
+      "about": "Central American statesman and former president of the Federal Republic, who wrote his testament in San José, Costa Rica, on 15 September 1842, shortly before his execution.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Gabon and Corisco informants (recorded by Robert H. Nassau)": {
+      "about": "Peoples of Gabon and Corisco, whose beliefs about spiritual beings were recorded by the American missionary Robert H. Nassau and published in 1904.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Garcilaso’s Inca relatives (as reported by Inca Garcilaso de la Vega)": {
+      "about": "Inca relatives of the chronicler Garcilaso de la Vega, whose accounts of Cuzco he reported in his Comentarios reales of 1609.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Geronimo (recorded by S. M. Barrett)": {
+      "about": "Chiricahua Apache leader whose life story was taken down by S. M. Barrett at Fort Sill, Oklahoma, and published in 1906.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Guiana Indian grandmother (recorded by C. Daniel Dance)": {
+      "about": "Guiana Indian grandmother whose lament for a dead child was recorded by C. Daniel Dance and quoted by Walter E. Roth in 1915.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": false
+    },
+    "Guiana Indian peoples (recorded by Everard im Thurn)": {
+      "about": "Indigenous peoples of the Pakaraima uplands in British Guiana, described by the explorer Everard im Thurn in Among the Indians of Guiana, 1883.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Guiana Indian peoples (recorded by Walter E. Roth)": {
+      "about": "Indigenous peoples of the Pomeroon and Moruca rivers in British Guiana, whose beliefs were recorded by Walter E. Roth and published in 1915.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Haile Selassie I": {
+      "about": "Emperor of Ethiopia, reigning 1930 to 1974 from Addis Ababa, whose speech on leadership is quoted here.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Igjugarjuk (Caribou Inuit, recorded by Knud Rasmussen)": {
+      "about": "Caribou Inuit shaman of the Hikoligjuaq area, whose words were recorded by Knud Rasmussen in 1922 and published in Across Arctic America.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Isabelle Eberhardt": {
+      "about": "Swiss-born writer and traveller who lived in Algeria, whose journal entry written at El Oued in September 1900 appears in Notes de route.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Jean-Jacques Dessalines": {
+      "about": "Haitian revolutionary leader and first ruler of independent Haiti, whose proclamation of 1804 is given in John R. Beard's Life of Toussaint L'Ouverture.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "John Muir": {
+      "about": "Scottish-American naturalist whose journal of the summer of 1869 in the Sierra Nevada was published as My First Summer in the Sierra in 1911.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "José Carlos Mariátegui": {
+      "about": "Peruvian Marxist writer who analysed public education in his Siete ensayos de interpretación de la realidad peruana, published in Lima in 1928.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "José de la Luz y Caballero": {
+      "about": "Cuban educator and philosopher of Havana, whose aphorisms from the 1830s to 1862 were collected after his death.",
+      "tradition": "Modern philosophy",
+      "sure": true
+    },
+    "Juan de Santa Cruz Pachacuti Yamqui Salcamayhua": {
+      "about": "Andean nobleman of the Cuzco region who wrote the Relación de antigüedades deste reyno del Piru around 1613, mixing Quechua and Christian traditions.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Juan Francisco Manzano": {
+      "about": "Cuban poet born into slavery in Havana, who wrote the poem To Death in the 1830s, published in English in 1840.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Juan Ramón Molina": {
+      "about": "Honduran poet of Tegucigalpa who wrote Súrsum before 1908, a modernist poem.",
+      "tradition": "Literature and poetry",
+      "sure": false
+    },
+    "Kamba informants (recorded by C. W. Hobley)": {
+      "about": "Kamba people of Kitui, Kenya, whose beliefs about spirits were recorded by the colonial official C. W. Hobley in Bantu Beliefs and Magic, 1922.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Katanga Bantu informants (recorded by Dugald Campbell)": {
+      "about": "Bantu peoples of Katanga whose beliefs about God and religion were recorded by the missionary Dugald Campbell in 1922.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Khalifa Abdullahi (recorded by F. R. Wingate)": {
+      "about": "Successor of the Sudanese Mahdi, whose 1885 proclamation to the people of Darfur was published by F. R. Wingate in Mahdiism and the Egyptian Sudan.",
+      "tradition": "Islam and Sufism",
+      "sure": true
+    },
+    "Kongo informant (recorded by John H. Weeks)": {
+      "about": "Kongo informant whose account of religious belief was recorded by the missionary John H. Weeks in Among Congo Cannibals, 1913.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Kongo proverbs (collected by John H. Weeks)": {
+      "about": "Kongo proverbs collected by the missionary John H. Weeks and published in Among the Primitive Bakongo in 1914.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Kumpama of Cherasulo (recorded by Duff Macdonald)": {
+      "about": "Kumpama, an African man of Cherasulo near Blantyre, Malawi, whose words on immortality were recorded by the missionary Duff Macdonald around 1880.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Lengua informants (recorded by W. Barbrooke Grubb)": {
+      "about": "Lengua people of the Paraguayan Chaco, whose beliefs were recorded by the missionary W. Barbrooke Grubb and published in 1911.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Poem of Liongo (recorded by Edward Steere)": {
+      "about": "Swahili poem attributed to Liongo, a legendary poet-hero of the Swahili coast, taken down by Edward Steere in Zanzibar and published in 1870.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Louis Riel": {
+      "about": "Métis leader of the Red River and Saskatchewan resistances, who addressed the court at Regina before sentence on 1 August 1885.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Luban servant (recorded by Dugald Campbell)": {
+      "about": "Luban servant at Bunkeya in Katanga, whose remarks on native crafts were recorded by the missionary Dugald Campbell in 1922.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Majaq (Polar Inuit, recorded by Knud Rasmussen)": {
+      "about": "Polar Inuit man of the Thule district whose account of the soul was recorded by Knud Rasmussen and published in 1908.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": false
+    },
+    "Malagasy Christian martyrs of 1849 (recorded by James Sibree)": {
+      "about": "Malagasy Christians burned at Faravohitra, Antananarivo, in 1849, whose martyrdom was recorded by the missionary James Sibree.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Malagasy fable (recorded by James Sibree)": {
+      "about": "Malagasy fable called Asking of the Dead, recorded by the missionary James Sibree in Madagascar and Its People, 1870.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Malagasy hymn (recorded by James Sibree)": {
+      "about": "Malagasy hymn beginning Jehovah is my portion, discussed by the missionary James Sibree in a paper on Malagasy hymnology.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Malagasy people (recorded by Henry E. Clark)": {
+      "about": "Merina ideas about destiny, recorded in Antananarivo by the missionary Henry E. Clark around 1885.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Malagasy proverbs (collected by S. Clemes)": {
+      "about": "Malagasy proverbs gathered by S. Clemes in Antananarivo around 1876 for the Antananarivo Annual.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Malagasy proverbs (collected by W. E. Cousins)": {
+      "about": "Ancient Malagasy proverb cited by the missionary W. E. Cousins in a paper on the theism of the Hovas, around 1876.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Malagasy song of friendship (recorded by Edward Baker)": {
+      "about": "Malagasy song of friendship, recorded by the missionary Edward Baker around 1825 and published in a paper on Madagascar poetry.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": false
+    },
+    "Mariano Melgar": {
+      "about": "Peruvian poet and revolutionary of Arequipa, who wrote the ode A la soledad around 1815 and was executed that year.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Medardo Ángel Silva": {
+      "about": "Ecuadorian poet of Guayaquil who wrote Canción de tedio in 1918, a year before his death at age twenty-one.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Merina oratory (recorded by James Sibree)": {
+      "about": "Merina speech recorded by the missionary James Sibree in 1877, a long hain-teny urging people to take their fill of pleasure while they live.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Merina proverbs (collected by J. A. Houlder)": {
+      "about": "Merina proverbs on God, collected by J. A. Houlder in Antananarivo and published in 1894.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Muhammad Ahmad al-Mahdi (recorded by F. R. Wingate)": {
+      "about": "Sudanese religious leader who proclaimed himself the Mahdi, whose 1883 circular to the ashraf from El Obeid was published by F. R. Wingate.",
+      "tradition": "Islam and Sufism",
+      "sure": true
+    },
+    "Nakuk Pech": {
+      "about": "Yucatec Maya nobleman who wrote a chronicle of Chac Xulub Chen, near Chicxulub, around 1562.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Nandi informants (recorded by Alfred Claud Hollis)": {
+      "about": "Nandi people of Kenya, whose religion was recorded by the colonial official Alfred Claud Hollis in The Nandi, published in 1909.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "North-West Amazon informants (recorded by Thomas Whiffen)": {
+      "about": "Peoples of the upper Putumayo and Caquetá in the north-west Amazon, whose customs were recorded by Thomas Whiffen and published in 1915.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Oswald Durand": {
+      "about": "Haitian poet of Port-au-Prince who published the sonnets of Le Fils du Noir in 1896.",
+      "tradition": "Literature and poetry",
+      "sure": false
+    },
+    "Patrice Lumumba": {
+      "about": "Congolese independence leader and first prime minister, who spoke at the independence ceremony in Leopoldville on 30 June 1960.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Perpetua": {
+      "about": "Young Carthaginian Christian woman whose prison account, in the Passion of Perpetua and Felicitas, dates from 203 CE before her martyrdom.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Peter Jones (Kahkewaquonaby)": {
+      "about": "Ojibwe Methodist missionary and chief, who published History of the Ojebway Indians in 1861.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Plenty Coups (recorded by Frank B. Linderman)": {
+      "about": "Crow chief whose life story was told to Frank B. Linderman and published in 1930, including his closing words.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Polar Inuit informants (recorded by Knud Rasmussen)": {
+      "about": "Polar Inuit informants of the Thule district, whose beliefs about the soul were recorded by Knud Rasmussen and published in 1908.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Popol Vuh": {
+      "about": "K'iche' Maya book of creation, written down in the Guatemalan highlands in the 1550s, here telling how the first people were made.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Rafael Barrett": {
+      "about": "Spanish-born writer who lived in Paraguay and wrote essays such as El dolor paraguayo between 1904 and 1909.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Razafilahy (recorded by William Ellis)": {
+      "about": "Merina man whose song about the dead was recorded by the missionary William Ellis and published in his History of Madagascar around 1830.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": false
+    },
+    "Sagdloq (Polar Inuit, recorded by Knud Rasmussen)": {
+      "about": "Polar Inuit man of the Thule district, whose account of a magician's last inspiration was recorded by Knud Rasmussen in 1908.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Saharan soldiers' songs (recorded by Isabelle Eberhardt)": {
+      "about": "Soldiers' songs of the Sahara recorded by Isabelle Eberhardt at Ain Sefra, Algeria, around 1903 and published in Notes de route.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Salomé Ureña": {
+      "about": "Dominican poet and educator of Santo Domingo who wrote Una lágrima, an elegy, in 1870.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Short Bull (recorded by Natalie Curtis)": {
+      "about": "Brulé Lakota leader whose narrative of the Ghost Dance was recorded by Natalie Curtis at Pine Ridge in 1907.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Susanna Moodie": {
+      "about": "English-born Canadian settler and writer who published Roughing It in the Bush in 1852, an account of life in Upper Canada.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Swahili tales (collected by Edward Steere)": {
+      "about": "Swahili tales collected in Zanzibar by Edward Steere, including the Tale of Sultan Majnun, published in 1870.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Takla Haymanot (as reported in his Life)": {
+      "about": "Ethiopian saint of the Dabra Libanos tradition, whose farewell to his brethren is reported in his Life, composed between the 14th and 16th centuries.",
+      "tradition": "Christianity",
+      "sure": false
+    },
+    "Tewodros II": {
+      "about": "Emperor of Ethiopia who spoke with the British envoy Hormuzd Rassam at Magdala in early 1868, shortly before his death.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Túpac Inca Yupanqui (as reported by Cristóbal de Molina)": {
+      "about": "Inca ruler of the 15th century, whose sayings were reported by the priest Cristóbal de Molina around 1575 in Cuzco.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": false
+    },
+    "The Vision of Mary (Ethiopic)": {
+      "about": "Ethiopic text of the Vision of Mary about paradise and punishments, in the Legends of Our Lady Mary, translated into English in 1922.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Wendat (Huron) informants (recorded by Jean de Brébeuf)": {
+      "about": "Wendat (Huron) people of Ontario, whose beliefs were recorded by the Jesuit Jean de Brébeuf in the Relation of 1636.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Willa Cather": {
+      "about": "American novelist who published O Pioneers! in 1913, set among immigrant farmers in Nebraska.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Wovoka (recorded by James Mooney)": {
+      "about": "Northern Paiute prophet of the Ghost Dance, whose 1890 message to Arapaho and Cheyenne delegates was recorded by James Mooney.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Yone Noguchi": {
+      "about": "Japanese poet who lived in California, and published Seen and Unseen, or Monologues of a Homeless Snail, in 1896.",
       "tradition": "Literature and poetry",
       "sure": true
     }
