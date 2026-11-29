@@ -40,10 +40,14 @@ const unique = cards.filter(c => { const k = c.name + '|' + c.excerpt; if (seen.
 const qOf = Object.fromEntries(questions.map(q => [q.id, q]));
 const home = c => qOf[c.question || 'relationships'];
 const text = c => (c.translation ? c.translation + ' ' : '') + (c.lang ? '' : c.excerpt);
-export const topics = TOPICS.map(t => ({ ...t, passages: unique.filter(c => t.re.test(text(c))).map(c => ({ ...c, home: home(c) })).sort((a, b) => a.sortYear - b.sortYear) })).filter(t => t.passages.length >= 10);
+// The order topics and occasions are offered in: the brighter subjects first, loss and hardship last.
+const BRIGHT = ['love', 'friendship', 'happiness', 'hope', 'courage', 'kindness', 'wisdom', 'freedom', 'nature', 'virtue', 'truth', 'knowledge', 'work', 'children', 'change', 'time', 'justice', 'humility', 'solitude', 'mind', 'soul', 'god', 'desire', 'fate', 'wealth', 'anger', 'fear', 'suffering', 'grief', 'death'];
+const rank = (list, slug) => { const i = list.indexOf(slug); return i < 0 ? list.length : i; };
+export const topics = TOPICS.map(t => ({ ...t, passages: unique.filter(c => t.re.test(text(c))).map(c => ({ ...c, home: home(c) })).sort((a, b) => a.sortYear - b.sortYear) })).filter(t => t.passages.length >= 10).sort((a, b) => rank(BRIGHT, a.slug) - rank(BRIGHT, b.slug));
 export const short = c => (c.translation || c.excerpt).split(/\s+/).length;
 
 // Occasions: short sets chosen by hand from passages both readers agreed on, across traditions.
+const GLAD = ['a-friend', 'a-graduation', 'time-alone', 'a-hard-time', 'being-put-down', 'someone-grieving', 'a-funeral'];
 const O = (slug, title, short_, line, ids) => ({ slug, title, short: short_, line, ids });
 const byId = Object.fromEntries(cards.map(c => [c.id, c]));
 export const occasions = [
@@ -61,7 +65,8 @@ export const occasions = [
     ['yoshida-kenko', 'john-milton-solitude-or-company', 'wang-wei-solitude-or-company', 'liu-zongyuan-solitude-or-company', 'marban-solitude-or-company', 'ralph-waldo-emerson-solitude-or-company', 'johann-wolfgang-von-goethe-solitude-or-company', 'katherine-mansfield-solitude-or-company', 'william-hazlitt-solitude-or-company', 'blaise-pascal-solitude-or-company', 'charles-eastman', 'william-cowper-solitude-or-company', 'seneca-solitude-or-company', 'kate-chopin-solitude-or-company']),
   O('being-put-down', 'Words for when you have been put down', 'Being put down', 'On insult, mockery and being looked down on, from people who met it and kept their footing.',
     ['marcus-aurelius-humiliation', 'diogenes-the-cynic-humiliation', 'hong-yingming-humiliation', 'booker-t-washington-humiliation', 'liliuokalani-humiliation', 'confucius-humiliation', 'song-rongzi-humiliation', 'epictetus-humiliation', 'akkosa-sutta-humiliation', 'jane-austen-humiliation', 'wang-yangming-humiliation', 'thomas-hobbes-humiliation', 'john-cassian-humiliation']),
-].map(o => ({ ...o, passages: o.ids.map(id => byId[id]).filter(Boolean).map(c => ({ ...c, home: home(c) })) }));
+].map(o => ({ ...o, passages: o.ids.map(id => byId[id]).filter(Boolean).map(c => ({ ...c, home: home(c) })) }))
+  .sort((a, b) => rank(GLAD, a.slug) - rank(GLAD, b.slug));
 
 // Elegies for a particular person, grouped by who is mourned (the card's facet says which).
 const WHO_DIED = [['Mourning a parent', 'A parent', 'parent'], ['Mourning a child', 'A child', 'child'], ['Mourning a husband or wife', 'A husband or wife', 'spouse'], ['Mourning a brother or sister', 'A brother or sister', 'sibling'], ['Mourning a friend', 'A friend', 'friend']];

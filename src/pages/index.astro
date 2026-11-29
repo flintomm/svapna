@@ -64,7 +64,7 @@ const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0)
       <div class="top-right"><button id="mode" type="button">Light</button><a href="/you">Your answers</a><a href="/search">Search</a></div>
     </header>
     <h1 class="say">A free library of what people have said about life’s big questions, about dreaming and about the stars. <span>{cards.length.toLocaleString('en')} quotes, each checked against its source.</span></h1>
-    <p class="say-links">Quotes for {occasions.slice(0, 4).map((o, i) => <>{i > 0 && ', '}<a href={`/quotes/for/${o.slug}`}>{o.short.toLowerCase()}</a></>)} · <a href="/quotes">by topic</a> · <a href="/thinkers">by thinker</a> · <a href="/search">search</a></p>
+    <p class="say-links">Quotes on {topics.slice(0, 5).map((t, i) => <>{i > 0 && ', '}<a href={`/quotes/${t.slug}`}>{t.name}</a></>)} · <a href="/quotes">all topics</a> · <a href="/thinkers">by thinker</a> · <a href="/search">search</a></p>
     <div class="doors">
       <a class="door" id="door-q" href="/world" data-total={questions.length} data-pirsch-event="door_questions">
         <span class="small">The big questions</span>
@@ -94,11 +94,11 @@ const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0)
       <ol>{questions.map(q => <li><a href={`/questions/${q.id}`}>{q.plain}<span>{q.placed.length}</span></a></li>)}</ol>
     </section>
     <section>
-      <h2>Quotes for an occasion</h2>
-      <p>Short passages chosen by hand, each with its source and a citation to copy.</p>
-      <ul>{occasions.map(o => <li><a href={`/quotes/for/${o.slug}`}>{o.title}<span>{o.passages.length}</span></a></li>)}</ul>
-      <h2 style="margin-top:44px">Quotes by topic</h2>
-      <ul>{topics.slice(0, 8).map(t => <li><a href={`/quotes/${t.slug}`}>{t.name.charAt(0).toUpperCase() + t.name.slice(1)}<span>{t.passages.length}</span></a></li>)}<li><a href="/quotes">All topics<span>{topics.length}</span></a></li><li><a href="/thinkers">All {thinkers.length.toLocaleString('en')} thinkers and texts</a></li></ul>
+      <h2>Quotes by topic</h2>
+      <p>Each one checked against its source, with a citation to copy.</p>
+      <ul>{topics.slice(0, 8).map(t => <li><a href={`/quotes/${t.slug}`}>{t.name.charAt(0).toUpperCase() + t.name.slice(1)}<span>{t.passages.length}</span></a></li>)}<li><a href="/quotes">All {topics.length} topics</a></li><li><a href="/thinkers">All {thinkers.length.toLocaleString('en')} thinkers and texts</a></li></ul>
+      <h2 style="margin-top:44px">Words for an occasion</h2>
+      <ul>{occasions.map(o => <li><a href={`/quotes/for/${o.slug}`}>{o.short}<span>{o.passages.length}</span></a></li>)}</ul>
     </section>
     <section>
       <h2>Dreaming</h2>
