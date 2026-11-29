@@ -2,7 +2,7 @@
 import Fonts from '../components/Fonts.astro';
 // The home page: one quote to begin with, a question to answer, then the three sections.
 import { organizationSchema, websiteSchema } from '../lib/seo.js';
-import { questions, cards, thinkers, slugify, HOW_MANY } from '../lib/atlas.js';
+import { questions, cards, thinkers, slugify, countryOf, HOW_MANY } from '../lib/atlas.js';
 import LEADS from '../data/leads.json';
 import { lessonsByModule } from '../lib/lessons.js';
 import { occasions, topics } from '../lib/topics.js';
@@ -17,14 +17,19 @@ const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0)
 // The quote a visitor meets first: short, glad, well known, from many places. One is chosen on each visit.
 const HERO = ['ralph-waldo-emerson-inward-or-others', 'william-james-meaning', 'booker-t-washington-happiness', 'swami-vivekananda-free-will', 'ben-sira-solitude-or-company', 'proverbs', 'emma-goldman-desire', 'charlotte-bronte-free-will', 'walt-whitman-lasting-self', 'albert-camus-happiness', 'hannah-arendt-free-will', 'muhammad-iqbal-desire', 'kabir-inward-or-others', 'locke-truth', 'spinoza-happiness', 'ashanti-proverbs-ultimate-reality', 'tagore-truth', 'dogen', 'dhammapada', 'kahlil-gibran-given-or-made', 'zhuangzi-lasting-self', 'augustine'];
 const byId = Object.fromEntries(cards.map(c => [c.id, c]));
-const hero = HERO.map(id => byId[id]).filter(Boolean).map(c => ({ t: c.excerpt, n: c.name, w: `${c.work} · ${c.dateShort}`, u: c.readUrl, h: `/thinkers/${slugify(c.name)}#${c.id}`, c: `“${c.excerpt}” — ${c.name}, ${c.work} (${c.dateShort}). ${c.readUrl}` }));
+// A short name for the place each was written or taught, for the pin on the globe.
+const PLACE = { 'ralph-waldo-emerson-inward-or-others': 'Concord, Massachusetts', 'william-james-meaning': 'Cambridge, Massachusetts', 'booker-t-washington-happiness': 'Tuskegee, Alabama', 'swami-vivekananda-free-will': 'New York', 'ben-sira-solitude-or-company': 'Jerusalem', proverbs: 'Jerusalem', 'emma-goldman-desire': 'New York', 'charlotte-bronte-free-will': 'Haworth, Yorkshire', 'walt-whitman-lasting-self': 'Brooklyn, New York', 'albert-camus-happiness': 'Oran, Algeria', 'hannah-arendt-free-will': 'Chicago', 'muhammad-iqbal-desire': 'Lahore', 'kabir-inward-or-others': 'Varanasi, India', 'locke-truth': 'London', 'spinoza-happiness': 'The Hague', 'ashanti-proverbs-ultimate-reality': 'Ashanti, Ghana', 'tagore-truth': 'Cambridge, Massachusetts', dogen: 'Kyoto, Japan', dhammapada: 'Shravasti, India', 'kahlil-gibran-given-or-made': 'New York', 'zhuangzi-lasting-self': 'Meng, China', augustine: 'Hippo, North Africa' };
+const scale = t => t.length < 62 ? 1.16 : t.length < 96 ? 1 : t.length < 126 ? .88 : .78;
+const hero = HERO.map(id => byId[id]).filter(Boolean).map(c => ({ t: c.excerpt, n: c.name, w: `${c.work} · ${c.dateShort}`, u: c.readUrl, h: `/thinkers/${slugify(c.name)}#${c.id}`, c: `“${c.excerpt}” — ${c.name}, ${c.work} (${c.dateShort}). ${c.readUrl}`, la: c.lat, lo: c.lng, pl: `${PLACE[c.id] || countryOf(c.place)} · ${c.dateShort}`, k: scale(c.excerpt) }));
 // A question to answer on the spot. For each answer: how many passages say the same, and three of them from different parts of the world.
 const ASK = ['happiness', 'meaning', 'free-will', 'given-or-made', 'solitude-or-company', 'relationships', 'inward-or-others', 'self-or-others-first', 'desire', 'truth', 'lasting-self', 'ultimate-reality'];
 const known = new Set(Object.values(LEADS)), weight = Object.fromEntries(thinkers.map(t => [t.name, t.own.length]));
 const fits = c => { const x = (c.translation || c.excerpt).trim(); return c.second === 'agreed' && /^[A-Z“‘"']/.test(x) && x.length >= 40 && x.length <= 170; };
+// Lines that read easily today: no thee and thou, no broken dashes, and ending where a sentence ends.
+const plainly = c => { const x = (c.translation || c.excerpt).trim(); return x.length <= 140 && /[.!?”’"']$/.test(x) && !/\b(hath|thee|thou|thy|thine|ye|doth|saith|unto|shalt)\b|--/i.test(x); };
 const asks = ASK.map(id => questions.find(q => q.id === id)).filter(Boolean).map(q => ({ id: q.id, p: q.plain, total: q.placed.length, steps: q.steps.filter(s => s.tone !== 'none').map(s => {
   // Voices a visitor is likely to know come first: authors with the most passages here, then a passage chosen to lead its author's page.
-  const pool = q.placed.filter(c => c.score === s.id), good = pool.filter(fits).sort((a, b) => (weight[b.name] || 0) - (weight[a.name] || 0) || known.has(b.id) - known.has(a.id)), pick = [];
+  const pool = q.placed.filter(c => c.score === s.id), good = pool.filter(fits).sort((a, b) => plainly(b) - plainly(a) || (weight[b.name] || 0) - (weight[a.name] || 0) || known.has(b.id) - known.has(a.id)), pick = [];
   for (const c of good) { if (pick.length >= 3) break; if (!pick.some(x => x.region === c.region || x.name === c.name)) pick.push(c); }
   for (const c of good) { if (pick.length >= 3) break; if (!pick.some(x => x.name === c.name)) pick.push(c); }
   return { id: s.id, a: s.plain, tone: s.tone, n: pool.length, v: pick.map(c => ({ t: c.translation || c.excerpt, n: c.name, d: c.dateShort, h: `/thinkers/${slugify(c.name)}#${c.id}` })) };
@@ -79,23 +84,28 @@ const qIds = JSON.stringify(questions.map(q => q.id));
 </header>
 <main>
   <section class="hero">
-    <h1 class="kicker">Svapna is a free library of {cards.length.toLocaleString('en')} quotes on life’s big questions, each checked against its source.</h1>
-    <figure class="hq">
-      <blockquote id="hq-t">“{hero[0].t}”</blockquote>
-      <figcaption><a id="hq-n" href={hero[0].h}>{hero[0].n}</a><span id="hq-w">{hero[0].w}</span></figcaption>
-      <p class="hq-acts"><a id="hq-u" href={hero[0].u} target="_blank" rel="noopener">Checked against its source ↗</a><button id="hq-copy" type="button" data-copy={hero[0].c}>Copy with citation</button><button id="hq-next" type="button">Another quote →</button></p>
-    </figure>
+    <div class="hero-main">
+      <h1 class="kicker">Svapna is a free library of {cards.length.toLocaleString('en')} quotes on life’s big questions, each checked against its source and pinned to the place it comes from.</h1>
+      <figure class="hq">
+        <blockquote id="hq-t" style={`--k:${hero[0].k}`}>“{hero[0].t}”</blockquote>
+        <figcaption><a id="hq-n" href={hero[0].h}>{hero[0].n}</a><span id="hq-w">{hero[0].w}</span><span id="hq-p" class="hq-place">{hero[0].pl.split(' · ')[0]}</span></figcaption>
+        <p class="hq-acts"><a id="hq-u" href={hero[0].u} target="_blank" rel="noopener">Checked against its source ↗</a><button id="hq-copy" type="button" data-copy={hero[0].c}>Copy with citation</button><button id="hq-next" type="button">Another quote →</button></p>
+      </figure>
+    </div>
+    <div class="hero-globe" aria-hidden="true"><canvas id="hg"></canvas><span id="hg-label">{hero[0].pl}</span></div>
     <script is:inline type="application/json" id="hq-pool" set:html={JSON.stringify(hero)}></script>
     <script is:inline>
       // A different quote on each visit, chosen before the page is painted.
-      (function () { try { var P = JSON.parse(document.getElementById('hq-pool').textContent), i = Math.floor(Math.random() * P.length), q = P[i];
-        window.__hq = { P: P, i: i, put: function (q) { document.getElementById('hq-t').textContent = '“' + q.t + '”'; var n = document.getElementById('hq-n'); n.textContent = q.n; n.href = q.h; document.getElementById('hq-w').textContent = q.w; document.getElementById('hq-u').href = q.u; document.getElementById('hq-copy').dataset.copy = q.c; } };
-        window.__hq.put(q); } catch (e) {} })();
+      (function () { try { var P = JSON.parse(document.getElementById('hq-pool').textContent), i = Math.floor(Math.random() * P.length);
+        window.__hq = { P: P, i: i, put: function (q) { var t = document.getElementById('hq-t'); t.textContent = '“' + q.t + '”'; t.style.setProperty('--k', q.k); var n = document.getElementById('hq-n'); n.textContent = q.n; n.href = q.h; document.getElementById('hq-w').textContent = q.w; document.getElementById('hq-p').textContent = q.pl.split(' · ')[0]; document.getElementById('hq-u').href = q.u; document.getElementById('hq-copy').dataset.copy = q.c; if (window.__globe) window.__globe.to(q.la, q.lo, q.pl); } };
+        window.__hq.put(P[i]); } catch (e) {} })();
     </script>
-    <form class="hs" action="/search/" method="get" role="search">
-      <input name="q" type="search" placeholder="Search the quotes: a word, a name, a place" aria-label="Search the quotes" /><button type="submit">Search</button>
-    </form>
-    <p class="chips"><span class="sr-only">Quotes on </span>{topics.slice(0, 8).map(t => <a href={`/quotes/${t.slug}`}>{t.name}</a>)}<a class="all" href="/quotes">all {topics.length} topics →</a></p>
+    <div class="hero-find">
+      <form class="hs" action="/search/" method="get" role="search">
+        <input name="q" type="search" placeholder="Search the quotes: a word, a name, a place" aria-label="Search the quotes" /><button type="submit">Search</button>
+      </form>
+      <p class="chips"><span class="sr-only">Quotes on </span>{topics.slice(0, 8).map(t => <a href={`/quotes/${t.slug}`}>{t.name}</a>)}<a class="all" href="/quotes">all {topics.length} topics →</a></p>
+    </div>
   </section>
 
   <section class="ask" id="ask" data-total={asks.length}>
@@ -103,6 +113,7 @@ const qIds = JSON.stringify(questions.map(q => q.id));
     <h2 id="ask-q">{ask0.p}</h2>
     <div class="ask-opts" id="ask-opts">{ask0.steps.map(s => <a class="opt" href={`/questions/${ask0.id}#${s.id}`} data-step={s.id} style={`--c:var(--${s.tone})`}><span class="dot"></span>{s.a}</a>)}</div>
     <div class="ask-out" id="ask-out" hidden aria-live="polite">
+      <div class="ask-bar" id="ask-bar" aria-hidden="true"></div>
       <p class="ask-n" id="ask-n"></p>
       <div class="ask-voices" id="ask-voices"></div>
       <p class="ask-go"><a class="go" id="ask-world" href="/world">See everyone on the globe →</a><a class="go" id="ask-all" href="/questions">Read every answer →</a><button class="go" id="ask-next" type="button">Another question →</button></p>
@@ -184,5 +195,6 @@ const qIds = JSON.stringify(questions.map(q => q.id));
 <script is:inline type="application/json" id="lights" set:html={JSON.stringify(lights)}></script>
 <script is:inline defer src="/doors/doors.js"></script>
 <script is:inline defer src="/home/home.js"></script>
+<script is:inline defer src="/home/globe.js"></script>
 </body>
 </html>

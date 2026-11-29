@@ -3,7 +3,7 @@
   var $ = function (id) { return document.getElementById(id); };
   // Another quote, and copying one with its citation.
   var hq = window.__hq, next = $('hq-next'), copy = $('hq-copy');
-  if (hq && next) next.addEventListener('click', function () { hq.i = (hq.i + 1) % hq.P.length; hq.put(hq.P[hq.i]); });
+  if (hq && next) next.addEventListener('click', function () { hq.i = (hq.i + 1) % hq.P.length; hq.put(hq.P[hq.i]); var f = document.querySelector('.hq'); f.classList.remove('in'); void f.offsetWidth; f.classList.add('in'); });
   if (copy) copy.addEventListener('click', function () { var was = copy.textContent, done = function (m) { copy.textContent = m; setTimeout(function () { copy.textContent = was; }, 2200); };
     if (navigator.clipboard) navigator.clipboard.writeText(copy.dataset.copy).then(function () { done('Copied'); }, function () { done('Could not copy'); }); else done('Could not copy'); });
 
@@ -16,9 +16,11 @@
   function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
   function show(q, step, fresh) {
     [].forEach.call(opts.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.step === step.id)); }); opts.classList.add('done');
+    // How the voices divide, with the chosen answer marked.
+    var bar = $('ask-bar'); bar.textContent = ''; q.steps.forEach(function (x) { var i = el('i', x.id === step.id ? 'on' : ''); i.style.flex = String(x.n); i.style.setProperty('--c', 'var(--' + x.tone + ')'); i.append(el('span', '', x.n + ' ' + x.a.toLowerCase())); bar.append(i); });
     var n = $('ask-n'); n.textContent = ''; n.append(el('b', '', step.n + ' of the ' + q.total + ' voices'), ' gathered here on this question said the same. ' + (step.v.length === 3 ? 'Three of them:' : 'Among them:'));
     var v = $('ask-voices'); v.textContent = '';
-    step.v.forEach(function (c) { var f = el('figure', 'voice'), cap = el('figcaption'), a = el('a', '', c.n); a.href = c.h; cap.append(a, c.d); f.append(el('blockquote', '', '“' + c.t + '”'), cap); v.append(f); });
+    step.v.forEach(function (c) { var f = el('figure', 'voice'); f.style.setProperty('--vc', 'var(--' + step.tone + ')'); var cap = el('figcaption'), a = el('a', '', c.n); a.href = c.h; cap.append(a, c.d); f.append(el('blockquote', '', '“' + c.t + '”'), cap); v.append(f); });
     $('ask-world').href = '/world/#' + q.id; $('ask-all').href = '/questions/' + q.id + '/#' + step.id; out.hidden = false;
     if (fresh) { try { var m = mine(); m[q.id] = step.id; localStorage.setItem('svapna_answers', JSON.stringify(m)); } catch { /* private mode */ } if (window.pirsch) { try { window.pirsch('home_answer', { meta: { question: q.id } }); } catch { /* analytics blocked */ } } }
     var left = Q.filter(function (x) { return !mine()[x.id]; }).length; $('ask-next').hidden = !left; count();
