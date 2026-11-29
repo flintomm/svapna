@@ -63,10 +63,10 @@ const sample = atlas.questions.map(q => ({ id: q.id, q: q.question, cards: atlas
 <header class="top">
   <a class="mark" href="/" aria-label="Svapna home">∴ Svapna</a>
   <div class="top-right">
-    <button id="mode" class="mono" type="button">Night</button>
+    <button id="mode" class="mono" type="button">Dark</button>
     <button id="open-menu" class="mono" type="button">Menu</button>
-    <a class="mono" href="/dream">The night</a>
-    <a class="mono" id="you-link" href="/you">You</a>
+    <a class="mono" href="/dream">Dreaming</a>
+    <a class="mono" id="you-link" href="/you">Your answers</a>
   </div>
 </header>
 
@@ -91,7 +91,7 @@ const sample = atlas.questions.map(q => ({ id: q.id, q: q.question, cards: atlas
       var h = document.getElementById('ask-q'), parts = q.p.split(' '), cut = Math.max(1, parts.length - 3), lead = document.createElement('span'), em = document.createElement('em');
       lead.textContent = parts.slice(0, cut).join(' ') + ' '; em.textContent = parts.slice(cut).join(' '); h.append(lead, em); h.dataset.pre = q.id;
       var hello = document.getElementById('ask-count'), fresh = before && O.total > before ? ' ' + (O.total - before) + ' passages have been added since your last visit.' : '';
-      if (!done) hello.textContent = seen && fresh ? fresh.trim() : 'Welcome. Start with a question.';
+      if (!done) hello.textContent = seen && fresh ? fresh.trim() : 'Pick an answer to see who, across four thousand years, said the same.';
       else { hello.textContent = (left.length ? 'You’ve answered ' + done + ' of ' + Q.length + '.' : 'You’ve answered all ' + Q.length + '.') + fresh + ' '; var y = document.createElement('a'); y.href = '/you'; y.textContent = 'See your matches →'; y.style.textDecoration = 'underline'; hello.append(y); }
       var box = document.getElementById('ask-answers');
       q.a.forEach(function (a) { var b = document.createElement('button'); b.type = 'button'; b.append(document.createElement('i'), a[1]);

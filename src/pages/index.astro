@@ -64,6 +64,7 @@ const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0)
       <div class="top-right"><button id="mode" type="button">Light</button><a href="/you">Your answers</a><a href="/search">Search</a></div>
     </header>
     <h1 class="say">A free library of what people have said about life’s big questions, about dreaming and about the stars. <span>{cards.length.toLocaleString('en')} quotes, each checked against its source.</span></h1>
+    <p class="say-links">Quotes for {occasions.slice(0, 4).map((o, i) => <>{i > 0 && ', '}<a href={`/quotes/for/${o.slug}`}>{o.short.toLowerCase()}</a></>)} · <a href="/quotes">by topic</a> · <a href="/thinkers">by thinker</a> · <a href="/search">search</a></p>
     <div class="doors">
       <a class="door" id="door-q" href="/world" data-total={questions.length} data-pirsch-event="door_questions">
         <span class="small">The big questions</span>

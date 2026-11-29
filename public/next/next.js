@@ -12,7 +12,7 @@
   { const b = document.getElementById('mode');
     if (b) {
       const light = V !== 'cine' && V !== 'night' && V !== 'ink';
-      b.textContent = light ? 'Night' : 'Light'; b.setAttribute('aria-label', light ? 'Switch to night mode' : 'Switch to light mode');
+      b.textContent = light ? 'Dark' : 'Light'; b.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
       b.addEventListener('click', () => {
         try { localStorage.setItem('svapna_mode', light ? 'night' : 'light'); } catch (e) { /* private mode */ }
         const u = new URL(location.href); u.searchParams.delete('v'); location.replace(u.toString()); if (!u.search && u.href === location.href) location.reload();
@@ -527,7 +527,7 @@ void main(){vec2 p=(gl_FragCoord.xy-.5*r)/r.y;p+=m*.06;
     answer = null; filter = 'all'; shown = cards; at = 0; spin = true; goal = null;
     if (w3) w3.setCards(cards, tones);
     clearTimeout(driftTimer);
-    if (!(first && $('ask-q').dataset.pre === q.id)) $('ask-count').textContent = first ? 'Welcome. Start with a question.' : `Question ${questions.indexOf(q) + 1} of ${questions.length}`;
+    if (!(first && $('ask-q').dataset.pre === q.id)) $('ask-count').textContent = first ? 'Pick an answer to see who, across four thousand years, said the same.' : `Question ${questions.indexOf(q) + 1} of ${questions.length}`;
     first = false;
     // The last clause of the question is set in italics.
     const parts = ask_(q).split(' '), cut = Math.max(1, parts.length - 3);

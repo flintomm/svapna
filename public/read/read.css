@@ -232,3 +232,6 @@ html[data-big] body{zoom:1.25;width:80%}.who{font-size:15px}.row .tr,.row .why{f
 @media print{.pq-acts button,.pq-more,.find-fold,.what,.pq-ways{display:none!important}.pq-acts a.src::after{content:' ' attr(href);font-size:8pt;word-break:break-all}.row.pq{padding:10pt 0}}
 .stars-go{max-width:36rem;margin-top:30px}.stars-go .row2{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:flex-end}.stars-go label{flex:1 1 12rem;margin-top:0}.stars-go .go{margin:0}.stars-go .small{margin-top:14px;line-height:1.5}
 .row.pq[hidden]{display:none}
+
+.pq-pick{margin-top:22px;gap:6px 18px}.pq-jumpto{margin:26px 0 -18px}
+@media(max-width:760px){h1,h1 em{line-height:.98}}

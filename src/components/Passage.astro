@@ -26,7 +26,7 @@ const limit = mode === 'question' ? c.limit : mode === 'thinker' ? (places.find(
   {c.translation && <p class="tr">{c.translation}</p>}
   <p class="pq-by">{mode !== 'thinker' && <a class="name" href={href}>{c.name}</a>}<span>{[c.work, c.dateShort, mode === 'thinker' ? c.place : country].filter(Boolean).join(' · ')}</span></p>
   {line && <p class="pq-line">{line}</p>}
-  {mode === 'thinker' && places.map(p => <p class="pq-says" style={`--c:var(--${p.step.tone})`}><span class="dot"></span><a href={`/questions/${p.question.id}${p.anchor ? '#' + p.anchor : ''}`}>{p.question.plain}</a> <b>{p.step.plain}</b></p>)}
+  {mode === 'thinker' && places.map(p => <p class="pq-says" style={`--c:var(--${p.step.tone})`}><span class="dot"></span>{p.step.tone === 'none' ? 'On' : 'These words answer'} <a href={`/questions/${p.question.id}${p.anchor ? '#' + p.anchor : ''}`}>“{p.question.plain}”</a>{p.step.tone === 'none' ? <> they give <b>another kind of answer</b></> : <> with <b>{lower(p.step.plain)}</b></>}</p>)}
   <div class="pq-acts">
     <button class="src" type="button" data-copy={cite}>Copy with citation</button>
     <a class="src" href={c.readUrl} target="_blank" rel="noopener">Source ↗</a>

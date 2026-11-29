@@ -30,6 +30,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/questions">Questions</a></p>
   <h1>{words.slice(0, cut).join(' ')} <em>{words.slice(cut).join(' ')}</em></h1>
   <p class="lede">{total} answers from {first.dateShort} to {last.dateShort}, each in its author’s own words and checked against its source.</p>
+  <p class="small pq-jumpto">Jump to an answer</p>
   <p class="keys pq-keys">{q.steps.map(s => count(s) > 0 && <a href={`#${s.id}`}><span class="dot" style={`--c:var(--${s.tone})`}></span><b>{count(s)}</b> {s.tone === 'none' ? 'give another kind of answer' : <>say “{s.plain.toLowerCase()}”</>}</a>)}</p>
   <div class="tally" aria-hidden="true">{q.steps.map(s => count(s) > 0 && <i style={`flex:${count(s)};background:var(--${s.tone})`}></i>)}</div>
   {lead && <figure class="lead-voice"><blockquote>“{lead.excerpt}”</blockquote><figcaption><a href={`#${lead.id}`}>{lead.name}</a> · {lead.dateShort}</figcaption></figure>}

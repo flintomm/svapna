@@ -51,7 +51,7 @@ const canonical = siteUrl.replace(/\/$/, '') + path;
   <a class="mark" href="/">∴ Svapna</a>
   <nav><a href="/questions">Questions</a><a href="/thinkers">Thinkers</a><a href="/dream">Dreaming</a><a href="/you">You</a><a href="/search" class="wide-only">Search</a><button id="big-top" type="button" aria-label="A+ larger text" title="Larger text">A+</button><button id="mode" type="button">Mode</button></nav>
 </header>
-<p class="what" id="what">New here? Svapna is a free library of quotes on life’s big questions, each checked against its source. <a href="/">See what’s here →</a></p>
+<p class="what" id="what">{path.startsWith('/stars') ? 'New here? This is the astrology section of Svapna, a free library on life’s big questions, dreaming and the stars.' : /^\/(dream|curriculum|glossary|library|history)/.test(path) ? 'New here? This is the dreaming section of Svapna, a free library on life’s big questions, dreaming and the stars.' : 'New here? Svapna is a free library of quotes on life’s big questions, each checked against its source.'} <a href="/">See what’s here →</a></p>
 <script is:inline>
   // Shown on a first visit only: a line saying what this site is, for someone arriving from a search.
   (function () { var w = document.getElementById('what'); try { if (localStorage.getItem('svapna_seen') || localStorage.getItem('svapna_done') || localStorage.getItem('svapna_answers')) w.hidden = true; localStorage.setItem('svapna_seen', '1'); } catch (e) {} })();

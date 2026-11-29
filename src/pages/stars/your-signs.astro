@@ -41,6 +41,12 @@ import StarsNav from '../../components/StarsNav.astro';
     .signs-form{max-width:34rem;margin-top:36px}.signs-form label{display:block;margin-top:18px}.signs-more{margin-top:22px}.signs-more summary{cursor:pointer;font:500 16px/1.4 'Inter Tight',sans-serif}
     #signs-out .steps b small{display:block;margin-top:8px;font:500 13px/1.3 'Inter Tight',sans-serif;letter-spacing:0;color:var(--soft)}
     #signs-out{scroll-margin-top:84px}#signs-out .steps p+p{margin-top:10px}#signs-out h2 .eg{display:block;margin-bottom:8px;font:500 13px/1.3 'Inter Tight',sans-serif;letter-spacing:0;color:var(--soft)}#signs-out .gl{font-family:'Segoe UI Symbol','Apple Symbols','Noto Sans Symbols2',sans-serif;font-weight:400}.signs-how .prose{margin-top:8px}.stars-go{max-width:34rem;margin-top:30px}.stars-go .row2{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:flex-end}.stars-go label{flex:1 1 12rem}.stars-go .go{margin:0}
+    .tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:22px;max-width:60rem}
+    .tile{border:1px solid var(--line);border-radius:14px;padding:16px 14px 14px;display:flex;flex-direction:column;gap:5px;min-width:0}
+    .tile .sym{font:400 40px/1.1 'Instrument Serif','Segoe UI Symbol','Apple Symbols','Noto Sans Symbols2',serif;height:46px}
+    .tile b{font:600 16px/1.2 'Inter Tight',sans-serif;letter-spacing:-.02em}.tile small{font-size:12.5px;color:var(--soft)}
+    @media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tile:first-child{grid-column:span 2}}
+    #signs-out .steps p{color:color-mix(in srgb,var(--ink) 82%,transparent)}
     #signs-out .steps .sign{color:var(--ink);font:600 clamp(20px,2vw,26px)/1.2 'Inter Tight',sans-serif;letter-spacing:-.03em}
   </style>
   <script is:inline src="/stars/sky.js"></script>
