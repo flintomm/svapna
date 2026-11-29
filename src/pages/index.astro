@@ -15,12 +15,40 @@ const lights = cards.map(c => { const q = questions.find(x => x.id === c.questio
 const depths = [['awake', 'Awake', '23:00'], ['drifting', 'Drifting', '23:20'], ['deep', 'Deep sleep', '00:05'], ['dreaming', 'Dreaming', '00:40'], ['lucid', 'Knowing it is a dream', '05:25'], ['working', 'Working with the dream', '05:55'], ['ground', 'The ground beneath', '06:20'], ['morning', 'Morning', '07:00']];
 const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0);
 // The quote a visitor meets first: short, glad, well known, from many places. One is chosen on each visit.
-const HERO = ['ralph-waldo-emerson-inward-or-others', 'william-james-meaning', 'booker-t-washington-happiness', 'swami-vivekananda-free-will', 'ben-sira-solitude-or-company', 'proverbs', 'emma-goldman-desire', 'charlotte-bronte-free-will', 'walt-whitman-lasting-self', 'albert-camus-happiness', 'hannah-arendt-free-will', 'muhammad-iqbal-desire', 'kabir-inward-or-others', 'locke-truth', 'spinoza-happiness', 'ashanti-proverbs-ultimate-reality', 'tagore-truth', 'dogen', 'dhammapada', 'kahlil-gibran-given-or-made', 'zhuangzi-lasting-self', 'augustine'];
+const HERO = [
+  // North America
+  'ralph-waldo-emerson-inward-or-others', 'william-james-meaning', 'booker-t-washington-happiness', 'walt-whitman-lasting-self', 'emma-goldman-desire', 'luther-standing-bear-happiness', 'zitkala-sa-ultimate-reality',
+  // Latin America and the Caribbean, in their own language
+  'amado-nervo-free-will', 'sor-juana-ines-de-la-cruz-happiness', 'jose-enrique-rodo-lasting-self', 'jose-de-la-luz-y-caballero-self-or-others-first',
+  // Europe
+  'charlotte-bronte-free-will', 'john-donne', 'william-blake-truth', 'spinoza-happiness', 'marcus-aurelius-happiness', 'marcus-tullius-cicero-inward-or-others', 'adam-smith-happiness', 'jean-paul-sartre-given-or-made', 'pindar-desire', 'ludwig-wittgenstein', 'locke-truth',
+  // West Asia and North Africa
+  'ben-sira-solitude-or-company', 'hillel-the-elder-inward-or-others', 'saadi-happiness', 'rustaveli-self-or-others-first', 'albert-camus-happiness', 'augustine',
+  // Africa south of the Sahara
+  'ashanti-proverbs-ultimate-reality', 'swahili-proverbs-given-or-made', 'sotho-proverbs-solitude-or-company', 'nandi-proverbs-solitude-or-company', 'yoruba-proverbs-given-or-made',
+  // South Asia
+  'kabir-inward-or-others', 'dhammapada-happiness', 'iqbal-meaning', 'mahatma-gandhi-ultimate-reality', 'guru-nanak-ultimate-reality', 'panchatantra-given-or-made', 'the-buddha-given-or-made',
+  // East and South-East Asia
+  'dogen', 'zhuangzi-lasting-self', 'confucius-given-or-made', 'laozi-desire', 'kartini-meaning', 'lu-xun-meaning', 'ho-xuan-huong', 'li-bai-meaning', 'emilio-jacinto-self-or-others-first',
+  // The Pacific
+  'tamasese-efi', 'witi-ihimaera-relationships',
+];
 const byId = Object.fromEntries(cards.map(c => [c.id, c]));
 // A short name for the place each was written or taught, for the pin on the globe.
-const PLACE = { 'ralph-waldo-emerson-inward-or-others': 'Concord, Massachusetts', 'william-james-meaning': 'Cambridge, Massachusetts', 'booker-t-washington-happiness': 'Tuskegee, Alabama', 'swami-vivekananda-free-will': 'New York', 'ben-sira-solitude-or-company': 'Jerusalem', proverbs: 'Jerusalem', 'emma-goldman-desire': 'New York', 'charlotte-bronte-free-will': 'Haworth, Yorkshire', 'walt-whitman-lasting-self': 'Brooklyn, New York', 'albert-camus-happiness': 'Oran, Algeria', 'hannah-arendt-free-will': 'Chicago', 'muhammad-iqbal-desire': 'Lahore', 'kabir-inward-or-others': 'Varanasi, India', 'locke-truth': 'London', 'spinoza-happiness': 'The Hague', 'ashanti-proverbs-ultimate-reality': 'Ashanti, Ghana', 'tagore-truth': 'Cambridge, Massachusetts', dogen: 'Kyoto, Japan', dhammapada: 'Shravasti, India', 'kahlil-gibran-given-or-made': 'New York', 'zhuangzi-lasting-self': 'Meng, China', augustine: 'Hippo, North Africa' };
+const PLACE = {
+  'ralph-waldo-emerson-inward-or-others': 'Concord, Massachusetts', 'william-james-meaning': 'Cambridge, Massachusetts', 'booker-t-washington-happiness': 'Tuskegee, Alabama', 'walt-whitman-lasting-self': 'Brooklyn, New York', 'emma-goldman-desire': 'New York', 'luther-standing-bear-happiness': 'Los Angeles', 'zitkala-sa-ultimate-reality': 'Yankton, South Dakota',
+  'amado-nervo-free-will': 'Mexico City', 'sor-juana-ines-de-la-cruz-happiness': 'Mexico City', 'jose-enrique-rodo-lasting-self': 'Montevideo, Uruguay', 'jose-de-la-luz-y-caballero-self-or-others-first': 'Havana, Cuba',
+  'charlotte-bronte-free-will': 'Haworth, Yorkshire', 'john-donne': 'London', 'william-blake-truth': 'London', 'spinoza-happiness': 'The Hague', 'marcus-aurelius-happiness': 'Carnuntum, on the Danube', 'marcus-tullius-cicero-inward-or-others': 'Tusculum, Italy', 'adam-smith-happiness': 'Glasgow', 'jean-paul-sartre-given-or-made': 'Paris', 'pindar-desire': 'Syracuse, Sicily', 'ludwig-wittgenstein': 'Vienna', 'locke-truth': 'London',
+  'ben-sira-solitude-or-company': 'Jerusalem', 'hillel-the-elder-inward-or-others': 'Jerusalem', 'saadi-happiness': 'Shiraz, Iran', 'rustaveli-self-or-others-first': 'Tbilisi, Georgia', 'albert-camus-happiness': 'Oran, Algeria', augustine: 'Hippo, North Africa',
+  'ashanti-proverbs-ultimate-reality': 'Ashanti, Ghana', 'swahili-proverbs-given-or-made': 'Mombasa, Kenya', 'sotho-proverbs-solitude-or-company': 'Morija, Lesotho', 'nandi-proverbs-solitude-or-company': 'Nandi country, Kenya', 'yoruba-proverbs-given-or-made': 'Yorubaland, Nigeria',
+  'kabir-inward-or-others': 'Varanasi, India', 'dhammapada-happiness': 'Rajgir, India', 'iqbal-meaning': 'Lahore', 'mahatma-gandhi-ultimate-reality': 'Ahmedabad, India', 'guru-nanak-ultimate-reality': 'Kartarpur, Punjab', 'panchatantra-given-or-made': 'Kashmir', 'the-buddha-given-or-made': 'Shravasti, India',
+  dogen: 'Kyoto, Japan', 'zhuangzi-lasting-self': 'Meng, China', 'confucius-given-or-made': 'Qufu, China', 'laozi-desire': 'Henan, China', 'kartini-meaning': 'Jepara, Java', 'lu-xun-meaning': 'Beijing', 'ho-xuan-huong': 'Hanoi', 'li-bai-meaning': 'Anlu, China', 'emilio-jacinto-self-or-others-first': 'Manila',
+  'tamasese-efi': 'Apia, Samoa', 'witi-ihimaera-relationships': 'Auckland',
+};
 const scale = t => t.length < 62 ? 1.16 : t.length < 96 ? 1 : t.length < 126 ? .88 : .78;
-const hero = HERO.map(id => byId[id]).filter(Boolean).map(c => ({ t: c.excerpt, n: c.name, w: `${c.work} · ${c.dateShort}`, u: c.readUrl, h: `/thinkers/${slugify(c.name)}#${c.id}`, c: `“${c.excerpt}” — ${c.name}, ${c.work} (${c.dateShort}). ${c.readUrl}`, la: c.lat, lo: c.lng, pl: `${PLACE[c.id] || countryOf(c.place)} · ${c.dateShort}`, k: scale(c.excerpt) }));
+const when = c => c.dateShort.replace(/\s*\(compiled\)/, '');
+// A passage in another language is shown in its own words, with the English under it.
+const hero = HERO.map(id => byId[id]).filter(Boolean).map(c => ({ t: c.excerpt, tr: c.translation ? c.translation.replace(/[;,]$/, '.') : '', lg: c.translation ? c.lang || '' : '', n: c.name, w: `${c.work} · ${when(c)}`, u: c.readUrl, h: `/thinkers/${slugify(c.name)}#${c.id}`, c: `“${c.excerpt}” — ${c.name}, ${c.work} (${c.dateShort}). ${c.readUrl}`, la: c.lat, lo: c.lng, pl: `${PLACE[c.id] || countryOf(c.place)} · ${when(c)}`, k: scale(c.excerpt) }));
 // A question to answer on the spot. For each answer: how many passages say the same, and three of them from different parts of the world.
 const ASK = ['happiness', 'meaning', 'free-will', 'given-or-made', 'solitude-or-company', 'relationships', 'inward-or-others', 'self-or-others-first', 'desire', 'truth', 'lasting-self', 'ultimate-reality'];
 const known = new Set(Object.values(LEADS)), weight = Object.fromEntries(thinkers.map(t => [t.name, t.own.length]));
@@ -88,6 +116,7 @@ const qIds = JSON.stringify(questions.map(q => q.id));
       <h1 class="kicker">Svapna is a free library of {cards.length.toLocaleString('en')} quotes on life’s big questions, each checked against its source and pinned to the place it comes from.</h1>
       <figure class="hq">
         <blockquote id="hq-t" style={`--k:${hero[0].k}`}>“{hero[0].t}”</blockquote>
+        <p class="hq-tr" id="hq-tr" hidden={!hero[0].tr}>{hero[0].tr}</p>
         <figcaption><a id="hq-n" href={hero[0].h}>{hero[0].n}</a><span id="hq-w">{hero[0].w}</span><span id="hq-p" class="hq-place">{hero[0].pl.split(' · ')[0]}</span></figcaption>
         <p class="hq-acts"><a id="hq-u" href={hero[0].u} target="_blank" rel="noopener">Checked against its source ↗</a><button id="hq-copy" type="button" data-copy={hero[0].c}>Copy with citation</button><button id="hq-next" type="button">Another quote →</button></p>
       </figure>
@@ -97,7 +126,7 @@ const qIds = JSON.stringify(questions.map(q => q.id));
     <script is:inline>
       // A different quote on each visit, chosen before the page is painted.
       (function () { try { var P = JSON.parse(document.getElementById('hq-pool').textContent), i = Math.floor(Math.random() * P.length);
-        window.__hq = { P: P, i: i, put: function (q) { var t = document.getElementById('hq-t'); t.textContent = '“' + q.t + '”'; t.style.setProperty('--k', q.k); var n = document.getElementById('hq-n'); n.textContent = q.n; n.href = q.h; document.getElementById('hq-w').textContent = q.w; document.getElementById('hq-p').textContent = q.pl.split(' · ')[0]; document.getElementById('hq-u').href = q.u; document.getElementById('hq-copy').dataset.copy = q.c; if (window.__globe) window.__globe.to(q.la, q.lo, q.pl); } };
+        window.__hq = { P: P, i: i, put: function (q) { var t = document.getElementById('hq-t'); t.textContent = '“' + q.t + '”'; t.style.setProperty('--k', q.k); if (q.lg) { t.lang = q.lg; t.setAttribute('translate', 'no'); } else { t.removeAttribute('lang'); t.removeAttribute('translate'); } var r = document.getElementById('hq-tr'); r.textContent = q.tr || ''; r.hidden = !q.tr; var n = document.getElementById('hq-n'); n.textContent = q.n; n.href = q.h; document.getElementById('hq-w').textContent = q.w; document.getElementById('hq-p').textContent = q.pl.split(' · ')[0]; document.getElementById('hq-u').href = q.u; document.getElementById('hq-copy').dataset.copy = q.c; if (window.__globe) window.__globe.to(q.la, q.lo, q.pl); } };
         window.__hq.put(P[i]); } catch (e) {} })();
     </script>
     <div class="hero-find">
