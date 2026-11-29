@@ -1,8 +1,9 @@
 ---
 import Fonts from '../components/Fonts.astro';
-// The home page: three doors of equal weight. The questions, the night, and the sky.
+// The home page: one quote to begin with, a question to answer, then the three sections.
 import { organizationSchema, websiteSchema } from '../lib/seo.js';
-import { questions, cards, thinkers, HOW_MANY, HOW_MANY_CAP } from '../lib/atlas.js';
+import { questions, cards, thinkers, slugify, HOW_MANY } from '../lib/atlas.js';
+import LEADS from '../data/leads.json';
 import { lessonsByModule } from '../lib/lessons.js';
 import { occasions, topics } from '../lib/topics.js';
 const siteUrl = 'https://svapnaproject.org/';
@@ -13,6 +14,23 @@ const TONE = { low: 0, mid: 1, high: 2, none: 3 };
 const lights = cards.map(c => { const q = questions.find(x => x.id === c.question), st = q && q.steps.find(s => s.id === (c.readings[c.question] || {}).score); return [Math.round(c.lat * 10) / 10, Math.round(c.lng * 10) / 10, st ? TONE[st.tone] : 3]; });
 const depths = [['awake', 'Awake', '23:00'], ['drifting', 'Drifting', '23:20'], ['deep', 'Deep sleep', '00:05'], ['dreaming', 'Dreaming', '00:40'], ['lucid', 'Knowing it is a dream', '05:25'], ['working', 'Working with the dream', '05:55'], ['ground', 'The ground beneath', '06:20'], ['morning', 'Morning', '07:00']];
 const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0);
+// The quote a visitor meets first: short, glad, well known, from many places. One is chosen on each visit.
+const HERO = ['ralph-waldo-emerson-inward-or-others', 'william-james-meaning', 'booker-t-washington-happiness', 'swami-vivekananda-free-will', 'ben-sira-solitude-or-company', 'proverbs', 'emma-goldman-desire', 'charlotte-bronte-free-will', 'walt-whitman-lasting-self', 'albert-camus-happiness', 'hannah-arendt-free-will', 'muhammad-iqbal-desire', 'kabir-inward-or-others', 'locke-truth', 'spinoza-happiness', 'ashanti-proverbs-ultimate-reality', 'tagore-truth', 'dogen', 'dhammapada', 'kahlil-gibran-given-or-made', 'zhuangzi-lasting-self', 'augustine'];
+const byId = Object.fromEntries(cards.map(c => [c.id, c]));
+const hero = HERO.map(id => byId[id]).filter(Boolean).map(c => ({ t: c.excerpt, n: c.name, w: `${c.work} · ${c.dateShort}`, u: c.readUrl, h: `/thinkers/${slugify(c.name)}#${c.id}`, c: `“${c.excerpt}” — ${c.name}, ${c.work} (${c.dateShort}). ${c.readUrl}` }));
+// A question to answer on the spot. For each answer: how many passages say the same, and three of them from different parts of the world.
+const ASK = ['happiness', 'meaning', 'free-will', 'given-or-made', 'solitude-or-company', 'relationships', 'inward-or-others', 'self-or-others-first', 'desire', 'truth', 'lasting-self', 'ultimate-reality'];
+const known = new Set(Object.values(LEADS)), weight = Object.fromEntries(thinkers.map(t => [t.name, t.own.length]));
+const fits = c => { const x = (c.translation || c.excerpt).trim(); return c.second === 'agreed' && /^[A-Z“‘"']/.test(x) && x.length >= 40 && x.length <= 170; };
+const asks = ASK.map(id => questions.find(q => q.id === id)).filter(Boolean).map(q => ({ id: q.id, p: q.plain, total: q.placed.length, steps: q.steps.filter(s => s.tone !== 'none').map(s => {
+  // Voices a visitor is likely to know come first: authors with the most passages here, then a passage chosen to lead its author's page.
+  const pool = q.placed.filter(c => c.score === s.id), good = pool.filter(fits).sort((a, b) => (weight[b.name] || 0) - (weight[a.name] || 0) || known.has(b.id) - known.has(a.id)), pick = [];
+  for (const c of good) { if (pick.length >= 3) break; if (!pick.some(x => x.region === c.region || x.name === c.name)) pick.push(c); }
+  for (const c of good) { if (pick.length >= 3) break; if (!pick.some(x => x.name === c.name)) pick.push(c); }
+  return { id: s.id, a: s.plain, tone: s.tone, n: pool.length, v: pick.map(c => ({ t: c.translation || c.excerpt, n: c.name, d: c.dateShort, h: `/thinkers/${slugify(c.name)}#${c.id}` })) };
+}) }));
+const ask0 = asks[0];
+const qIds = JSON.stringify(questions.map(q => q.id));
 ---
 <!doctype html>
 <html lang="en">
@@ -44,48 +62,79 @@ const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0)
 <link rel="alternate" type="application/rss+xml" title="Svapna" href="/rss.xml" />
 <script type="application/ld+json" set:html={JSON.stringify(organizationSchema(siteUrl))} />
 <script type="application/ld+json" set:html={JSON.stringify(websiteSchema(siteUrl))} />
+<script is:inline set:html={`var QS=${qIds};`}></script>
 <script is:inline>
   // Links shared before the questions moved to their own address still arrive at the right place.
-  (function () { var h = location.hash; if (/^#[a-z-]+$/.test(h) && h !== '#doors') { location.replace('/world/' + h); return; }
+  (function () { var h = location.hash.slice(1); if (h && QS.indexOf(h) >= 0) { location.replace('/world/#' + h); return; }
     var m = null; try { m = localStorage.getItem('svapna_mode'); } catch (e) {} if (m !== 'light' && m !== 'night') m = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'night'; document.documentElement.dataset.mode = m; })();
 </script>
 <Fonts italic />
-<link rel="stylesheet" href="/doors/doors.css" />
-<link rel="prefetch" href="/world" />
-<link rel="prefetch" href="/dream" />
+<link rel="stylesheet" href="/home/home.css" />
 <script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="ZKEB8d2dhWfXicXcGrjg6juT4izbzLaK"></script>
 </head>
 <body>
+<header class="top">
+  <a class="mark" href="/" aria-label="Svapna home">∴ Svapna</a>
+  <nav class="top-right" aria-label="Sections"><a class="wide" href="/questions">Questions</a><a class="wide" href="/quotes">Quotes</a><a class="wide" href="/dream">Dreaming</a><a class="wide" href="/stars">Astrology</a><a id="you-link" href="/you" hidden>Your answers</a><a href="/search">Search</a><button id="mode" type="button">Light</button></nav>
+</header>
 <main>
-  <div class="stage">
-    <canvas id="doors-gl" aria-hidden="true"></canvas>
-    <header class="top">
-      <a class="mark" href="/" aria-label="Svapna home">∴ Svapna</a>
-      <div class="top-right"><button id="mode" type="button">Light</button><a href="/you">Your answers</a><a href="/search">Search</a></div>
-    </header>
-    <h1 class="say">A free library of what people have said about life’s big questions, about dreaming and about the stars. <span>{cards.length.toLocaleString('en')} quotes, each checked against its source.</span></h1>
-    <p class="say-links">Quotes on {topics.slice(0, 5).map((t, i) => <>{i > 0 && ', '}<a href={`/quotes/${t.slug}`}>{t.name}</a></>)} · <a href="/quotes">all topics</a> · <a href="/thinkers">by thinker</a> · <a href="/search">search</a></p>
-    <div class="doors">
-      <a class="door" id="door-q" href="/world" data-total={questions.length} data-pirsch-event="door_questions">
-        <span class="small">The big questions</span>
-        <span class="big">What people have <em>thought.</em></span>
-        <span class="sub">{cards.length.toLocaleString('en')} quotes on {HOW_MANY} questions, from four thousand years. Answer one and see who agreed with you.</span>
-        <span class="go" id="door-q-go">Answer a question →</span>
-      </a>
-      <a class="door" id="door-d" href="/dream" data-depths={JSON.stringify(Object.fromEntries(depths.map(d => [d[0], d[1]])))} data-pirsch-event="door_night">
-        <span class="small">Dreaming</span>
-        <span class="big">What people have <em>dreamed.</em></span>
-        <span class="sub">A history of dreaming told as one night, from the Upanishads to the sleep laboratory.</span>
-        <span class="go" id="door-d-go">Read the night →</span>
-      </a>
-      <a class="door" id="door-s" href="/stars" data-pirsch-event="door_stars">
-        <span class="small">Astrology</span>
-        <span class="big">What people have <em>read in the stars.</em></span>
-        <span class="sub">Your birthday in five traditions, the history of astrology, and how horoscopes are written.</span>
-        <span class="go">See your signs →</span>
-      </a>
+  <section class="hero">
+    <h1 class="kicker">Svapna is a free library of {cards.length.toLocaleString('en')} quotes on life’s big questions, each checked against its source.</h1>
+    <figure class="hq">
+      <blockquote id="hq-t">“{hero[0].t}”</blockquote>
+      <figcaption><a id="hq-n" href={hero[0].h}>{hero[0].n}</a><span id="hq-w">{hero[0].w}</span></figcaption>
+      <p class="hq-acts"><a id="hq-u" href={hero[0].u} target="_blank" rel="noopener">Checked against its source ↗</a><button id="hq-copy" type="button" data-copy={hero[0].c}>Copy with citation</button><button id="hq-next" type="button">Another quote →</button></p>
+    </figure>
+    <script is:inline type="application/json" id="hq-pool" set:html={JSON.stringify(hero)}></script>
+    <script is:inline>
+      // A different quote on each visit, chosen before the page is painted.
+      (function () { try { var P = JSON.parse(document.getElementById('hq-pool').textContent), i = Math.floor(Math.random() * P.length), q = P[i];
+        window.__hq = { P: P, i: i, put: function (q) { document.getElementById('hq-t').textContent = '“' + q.t + '”'; var n = document.getElementById('hq-n'); n.textContent = q.n; n.href = q.h; document.getElementById('hq-w').textContent = q.w; document.getElementById('hq-u').href = q.u; document.getElementById('hq-copy').dataset.copy = q.c; } };
+        window.__hq.put(q); } catch (e) {} })();
+    </script>
+    <form class="hs" action="/search/" method="get" role="search">
+      <input name="q" type="search" placeholder="Search the quotes: a word, a name, a place" aria-label="Search the quotes" /><button type="submit">Search</button>
+    </form>
+    <p class="chips"><span class="sr-only">Quotes on </span>{topics.slice(0, 8).map(t => <a href={`/quotes/${t.slug}`}>{t.name}</a>)}<a class="all" href="/quotes">all {topics.length} topics →</a></p>
+  </section>
+
+  <section class="ask" id="ask" data-total={asks.length}>
+    <p class="eyebrow" id="ask-eyebrow">A question. Pick an answer to see who said the same.</p>
+    <h2 id="ask-q">{ask0.p}</h2>
+    <div class="ask-opts" id="ask-opts">{ask0.steps.map(s => <a class="opt" href={`/questions/${ask0.id}#${s.id}`} data-step={s.id} style={`--c:var(--${s.tone})`}><span class="dot"></span>{s.a}</a>)}</div>
+    <div class="ask-out" id="ask-out" hidden aria-live="polite">
+      <p class="ask-n" id="ask-n"></p>
+      <div class="ask-voices" id="ask-voices"></div>
+      <p class="ask-go"><a class="go" id="ask-world" href="/world">See everyone on the globe →</a><a class="go" id="ask-all" href="/questions">Read every answer →</a><button class="go" id="ask-next" type="button">Another question →</button></p>
     </div>
-  </div>
+    <script is:inline type="application/json" id="ask-data" set:html={JSON.stringify(asks)}></script>
+  </section>
+
+  <section class="rooms" aria-label="The three sections">
+    <div class="stage">
+      <canvas id="doors-gl" aria-hidden="true"></canvas>
+      <div class="doors">
+        <a class="door" id="door-q" href="/world" data-total={questions.length} data-pirsch-event="door_questions">
+          <span class="small">What people have thought</span>
+          <span class="big">The big questions</span>
+          <span class="sub">{cards.length.toLocaleString('en')} quotes on {HOW_MANY} questions, from four thousand years, shown on a globe where each was written.</span>
+          <span class="go" id="door-q-go">Answer a question →</span>
+        </a>
+        <a class="door" id="door-d" href="/dream" data-depths={JSON.stringify(Object.fromEntries(depths.map(d => [d[0], d[1]])))} data-pirsch-event="door_night">
+          <span class="small">What people have dreamed</span>
+          <span class="big">Dreaming</span>
+          <span class="sub">A history of dreaming told as one night, from the Upanishads to the sleep laboratory.</span>
+          <span class="go" id="door-d-go">Read the night →</span>
+        </a>
+        <a class="door" id="door-s" href="/stars" data-pirsch-event="door_stars">
+          <span class="small">What people have read in the stars</span>
+          <span class="big">Astrology</span>
+          <span class="sub">Your birthday in five traditions, the history of astrology, and how horoscopes are written.</span>
+          <span class="go">See your signs →</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
   <div class="below">
     <section>
@@ -133,7 +182,7 @@ const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0)
   <p><span class="fine">Quotes are checked word for word against the linked source. Where a passage sits on a scale has been read twice, independently, by machine; no human editor has reviewed it yet.</span></p>
 </footer>
 <script is:inline type="application/json" id="lights" set:html={JSON.stringify(lights)}></script>
-<script is:inline defer src="/next/three.min.js"></script>
 <script is:inline defer src="/doors/doors.js"></script>
+<script is:inline defer src="/home/home.js"></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-// The home page: three doors, all alive. The world, lit where people answered; the body of light from Dreaming,
+// The home page's three sections, all alive. The world, lit where people answered; the body of light from Dreaming,
 // moving through three of its forms; and the sky, with the sun travelling the ring of the zodiac. One canvas draws
 // all three, each inside its own door.
 (function () {
@@ -19,7 +19,8 @@
     if (at && names[at]) { $('door-d-go').textContent = 'Go back down to ' + names[at] + ' →'; $('door-d').href = '/dream/#' + at; }
   } catch { /* private mode */ }
 
-  const cv = $('doors-gl'), T = window.THREE, doorQ = $('door-q'), doorD = $('door-d'), doorS = $('door-s'), stage = cv.parentElement;
+  const cv = $('doors-gl'), doorQ = $('door-q'), doorD = $('door-d'), doorS = $('door-s'), stage = cv.parentElement;
+  let T = window.THREE;
   let scene = null;
   // The scene is built after the words have painted, so a slow phone shows the page first.
   const build = () => { if (T && cv) scene = (function () {
@@ -122,7 +123,7 @@
       for (let i = 0; i < 3; i++) warm[i] += ((hot === i ? 1 : 0) - warm[i]) * Math.min(1, dt / 400);
       renderer.setScissorTest(false); renderer.clear(); renderer.setScissorTest(true);
       // The world: turning slowly, sitting in the upper part of its door, a little nearer when pointed at.
-      view(doorQ, camA, (w, h) => { const a = w / h, fr = h < 300 ? .3 : h < 520 ? .4 : .47, off = h < 300 ? .6 : h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(1 / (fr * t16), 1 / (.8 * t16 * a)) * (1 - warm[0] * .08); camA.position.set(m[0] * .25, m[1] * .15, d); camA.lookAt(0, 0, 0); tiltG.position.set(0, d * t16 * off, 0); air.position.copy(tiltG.position); });
+      view(doorQ, camA, (w, h) => { const a = w / h, fr = h < 300 ? .3 : h < 380 ? .36 : h < 520 ? .4 : .47, off = h < 300 ? .6 : h < 380 ? .52 : h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(1 / (fr * t16), 1 / (.8 * t16 * a)) * (1 - warm[0] * .08); camA.position.set(m[0] * .25, m[1] * .15, d); camA.lookAt(0, 0, 0); tiltG.position.set(0, d * t16 * off, 0); air.position.copy(tiltG.position); });
       turn.rotation.y = t * .05 - 3.5;           // opens on Asia and turns west, across the most crowded part of the map lights.material.opacity = born;
       renderer.render(sA, camA);
       // The night: a globe of small lights, then the storm, then the lotus, and round again.
@@ -130,13 +131,13 @@
       for (let i = 0; i < M; i++) { const p = sh[i]; pose(ka, p, t, A); if (e > .001) { pose(kb, p, t, B); A.p.lerp(B.p, e); A.q.slerp(B.q, e); A.s += (B.s - A.s) * e; A.c.lerp(B.c, e); }
         o.position.copy(A.p); o.quaternion.copy(A.q); o.scale.set(A.s, A.s, 1); o.updateMatrix(); body.setMatrixAt(i, o.matrix); body.setColorAt(i, A.c); }
       body.instanceMatrix.needsUpdate = true; body.instanceColor.needsUpdate = true; body.material.opacity = born * (isNight ? .78 : .86);
-      view(doorD, camB, (w, h) => { const a = w / h, fr = h < 300 ? .3 : h < 520 ? .4 : .47, off = h < 300 ? .6 : h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(9.5 / (fr * t20), 9.5 / (.8 * t20 * a)) * (1 - warm[1] * .08); camB.position.set(m[0] * 2, -d * t20 * off + m[1] * 1.4, d); camB.lookAt(0, -d * t20 * off, 0); });
+      view(doorD, camB, (w, h) => { const a = w / h, fr = h < 300 ? .3 : h < 380 ? .36 : h < 520 ? .4 : .47, off = h < 300 ? .6 : h < 380 ? .52 : h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(9.5 / (fr * t20), 9.5 / (.8 * t20 * a)) * (1 - warm[1] * .08); camB.position.set(m[0] * 2, -d * t20 * off + m[1] * 1.4, d); camB.lookAt(0, -d * t20 * off, 0); });
       renderer.render(sB, camB);
       // The sky: the stars drift, and the sun goes round the twelve signs once every two minutes.
       if (doorS) {
         const sa = -t * Math.PI / 60; sun.geometry.attributes.position.setXYZ(0, Math.cos(sa) * RR, 0, Math.sin(sa) * RR); sun.geometry.attributes.position.needsUpdate = true;
         sky.rotation.y = t * .012; ringG.rotation.y = t * .02; stars.material.opacity = born * (isNight ? .9 : .55); signs.material.opacity = born; sun.material.opacity = born;
-        view(doorS, camC, (w, h) => { const a = w / h, fr = h < 300 ? .3 : h < 520 ? .4 : .47, off = h < 300 ? .6 : h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(3.6 / (fr * t20), 3.6 / (.8 * t20 * a)) * (1 - warm[2] * .08); camC.position.set(m[0] * 1.2, -d * t20 * off + m[1] * .8, d); camC.lookAt(0, -d * t20 * off, 0); });
+        view(doorS, camC, (w, h) => { const a = w / h, fr = h < 300 ? .3 : h < 380 ? .36 : h < 520 ? .4 : .47, off = h < 300 ? .6 : h < 380 ? .52 : h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(3.6 / (fr * t20), 3.6 / (.8 * t20 * a)) * (1 - warm[2] * .08); camC.position.set(m[0] * 1.2, -d * t20 * off + m[1] * .8, d); camC.lookAt(0, -d * t20 * off, 0); });
         renderer.render(sC, camC);
       }
     }
@@ -144,6 +145,9 @@
     cv.addEventListener('webglcontextlost', e => e.preventDefault()); cv.addEventListener('webglcontextrestored', () => location.reload());
     return { restyle };
   })(); };
-  const idle = window.requestIdleCallback ? () => requestIdleCallback(build, { timeout: 1200 }) : () => setTimeout(build, 200);
-  if (document.readyState === 'complete') idle(); else addEventListener('load', idle);
+  // The three figures sit further down the page, so the 3D library is fetched only when they come near.
+  let begun = false;
+  const begin = () => { if (begun) return; begun = true; if (T) { build(); return; } const sc = document.createElement('script'); sc.src = '/next/three.min.js'; sc.onload = () => { T = window.THREE; build(); }; document.head.appendChild(sc); };
+  if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); begin(); } }, { rootMargin: '120px 0px' }); io.observe(stage); }
+  else addEventListener('load', () => setTimeout(begin, 400));
 })();
