@@ -28,6 +28,24 @@ for (const file of ['app.js', 'evidence.js', 'land.js', 'd3.min.js', 'third-part
   fs.copyFileSync(path.join(dist, file), path.join(out, file));
 }
 
+// 1b. A question joins the site once it has enough passages to read as a set. Until then it, and the passages
+//     gathered for it, are held back from everything the site shows and counts.
+const LIVE_AT = 100;
+{
+  const file = path.join(out, 'evidence.js'), raw = fs.readFileSync(file, 'utf8'), from = raw.indexOf('{'), to = raw.lastIndexOf('}') + 1;
+  const data = JSON.parse(raw.slice(from, to)), count = {};
+  for (const c of data.cards) count[c.question] = (count[c.question] || 0) + 1;
+  const held = data.questions.filter(q => (count[q.id] || 0) < LIVE_AT).map(q => q.id);
+  if (held.length) {
+    const off = new Set(held);
+    data.questions = data.questions.filter(q => !off.has(q.id));
+    data.cards = data.cards.filter(c => !off.has(c.question));
+    for (const c of data.cards) for (const k of Object.keys(c.readings || {})) if (off.has(k)) delete c.readings[k];
+    fs.writeFileSync(file, raw.slice(0, from) + JSON.stringify(data) + raw.slice(to));
+    console.log(`Held back until they reach ${LIVE_AT} passages: ${held.map(id => `${id} (${count[id] || 0})`).join(', ')}.`);
+  }
+}
+
 // 2. page body
 const html = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
 const main = html.slice(html.indexOf('<main>') + 6, html.indexOf('</main>'));
