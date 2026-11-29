@@ -18,10 +18,10 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
 <Read title={title} description={desc} path={`/quotes/${t.slug}`} crumbs={[{ name: 'Quotes', path: '/quotes' }, { name: t.name, path: `/quotes/${t.slug}` }]} jsonLd={jsonLd}>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/quotes">Quotes</a></p>
   <h1>Quotes about <em>{t.name}.</em></h1>
-  <p class="lede">{t.line} {n} passages from {voices} voices, {first.dateShort} to {last.dateShort}, oldest first. Each is quoted exactly and linked to the source it was checked against.</p>
-  <p class="def">A passage is here because its own words name the subject. It was chosen by rule, not by an editor, so a few use the word in passing.</p>
+  <p class="lede">{t.line} {n} passages from {voices} voices, {first.dateShort} to {last.dateShort}, oldest first, each checked against its source.</p>
   <div class="find"><label class="find-short"><input type="checkbox" id="q-short" /> Short enough for a card ({brief})</label></div>
   <div class="rows" id="q-rows">{t.passages.map(c => <Passage c={c} />)}</div>
+  <p class="def">A passage is here because its own words name the subject. It was chosen by rule, not by an editor, so a few use the word in passing.</p>
   <section>
     <h2>More topics</h2>
     <p class="keys">{others.map(x => <a href={`/quotes/${x.slug}`}><b>{x.name.charAt(0).toUpperCase() + x.name.slice(1)}</b> {x.passages.length}</a>)}</p>

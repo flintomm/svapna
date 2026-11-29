@@ -3,10 +3,15 @@ import Read from '../../layouts/Read.astro';
 import StarsNav from '../../components/StarsNav.astro';
 import { STARS } from '../../lib/stars.js';
 ---
-<Read title="Astrology: its history, its traditions, and how horoscopes are made — Svapna" description="Where astrology came from, how it differs between Europe, India, China and the Americas, how it changed over 4,000 years, and how today’s horoscope columns and apps produce their predictions." path="/stars" image="/og/stars.jpg" crumbs={[{ name: 'The sky', path: '/stars' }]}>
-  <p class="small crumb"><a href="/">Svapna</a> · The sky</p>
+<Read title="Astrology: its history, its traditions, and how horoscopes are made — Svapna" description="Where astrology came from, how it differs between Europe, India, China and the Americas, how it changed over 4,000 years, and how today’s horoscope columns and apps produce their predictions." path="/stars" image="/og/stars.jpg" crumbs={[{ name: 'Astrology', path: '/stars' }]}>
+  <p class="small crumb"><a href="/">Svapna</a> · Astrology</p>
   <h1>What people have <em>read in the stars.</em></h1>
-  <p class="lede">For about four thousand years people have looked at the sky for news about themselves. This section describes how that began, how it differs from one part of the world to another, how it changed, and how the horoscope in a newspaper or an app is produced today.</p>
+  <p class="lede">People have looked to the sky for news about themselves for about four thousand years. Start with your own birthday, then read how it began and how today’s horoscopes are written.</p>
+
+  <form class="form stars-go" action="/stars/your-signs/" method="get">
+    <div class="row2"><label for="hub-date">Your date of birth<input id="hub-date" name="d" type="date" min="1900-01-01" max="2100-12-31" required /></label><button class="go big" type="submit">Show my signs →</button></div>
+    <p class="small">You get the date in five traditions. For example, 15 July 1990 is Cancer in the West, Gemini in India, a Metal Horse in China, 12 Chikchan in the Maya count and Sunday-born in Burma.</p>
+  </form>
   <StarsNav path="/stars" />
 
   <div class="qlist">
@@ -14,12 +19,6 @@ import { STARS } from '../../lib/stars.js';
   </div>
 
   <div class="prose">
-    <h2>How this section treats the subject</h2>
-    <p>These pages describe astrology as history and as living practice. They say what each tradition teaches, in that tradition’s own terms, and they give the evidence from the tests that have been run. They make no predictions.</p>
-    <p>Astrology and astronomy were one subject for most of their history. The same people who kept the records of eclipses and worked out where the planets would be also said what those positions meant. The two parted in Europe in the seventeenth century. Astronomy kept the measurements, and astrology kept the meanings.</p>
-    <p>The measurements are exact. Where the sun, moon and planets were on any date can be calculated to a fraction of a degree, and astrologers and astronomers use the same tables. The disagreement is about whether those positions say anything about a person. Controlled tests have so far found that they do not, and <a href="/stars/horoscopes#tests">the page on horoscopes</a> sets out what was tested and how.</p>
-    <p>In a Pew Research Center survey published in 2025, 28 per cent of adults in the United States said they consult astrology or a horoscope at least once a year, and more of them do it for fun than for guidance. In India, China, Japan and many other countries, birth charts and calendars of lucky days still play a part in weddings, names and the timing of important events.</p>
-
     <h2>Short answers</h2>
     <h3>Where does astrology come from?</h3>
     <p>From Mesopotamia. Scribes there recorded omens in the sky for their kings from about 1800 BCE, divided the sun’s path into twelve equal signs in the fifth century BCE, and wrote the oldest known birth horoscope in 410 BCE. <a href="/stars/history">The history</a>.</p>
@@ -29,6 +28,12 @@ import { STARS } from '../../lib/stars.js';
     <p>The planets’ positions come from astronomical tables. The meanings, and usually the wording, are supplied in advance by astrologers and writers, and software matches them to the positions. <a href="/stars/horoscopes">How horoscopes are made</a>.</p>
     <h3>What are my signs in other traditions?</h3>
     <p><a href="/stars/your-signs">Enter a birth date</a> to see it in the Western and Indian zodiacs, the Chinese cycle of years, the Maya count of days and the Burmese days of the week.</p>
+
+    <h2>Where these pages stand</h2>
+    <p>These pages describe astrology as history and as living practice. They say what each tradition teaches, in that tradition’s own terms, and they give the evidence from the tests that have been run. They make no predictions.</p>
+    <p>Astrology and astronomy were one subject for most of their history. The same people who kept the records of eclipses and worked out where the planets would be also said what those positions meant. The two parted in Europe in the seventeenth century. Astronomy kept the measurements, and astrology kept the meanings.</p>
+    <p>The measurements are exact. Where the sun, moon and planets were on any date can be calculated to a fraction of a degree, and astrologers and astronomers use the same tables. The disagreement is about whether those positions say anything about a person. Controlled tests have so far found that they do not, and <a href="/stars/horoscopes#tests">the page on horoscopes</a> sets out what was tested and how.</p>
+    <p>In a Pew Research Center survey published in 2025, 28 per cent of adults in the United States said they consult astrology or a horoscope at least once a year, and more of them do it for fun than for guidance. In India, China, Japan and many other countries, birth charts and calendars of lucky days still play a part in weddings, names and the timing of important events.</p>
 
     <h2>Sources</h2>
     <ul>

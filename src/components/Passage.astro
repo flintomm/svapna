@@ -1,25 +1,53 @@
 ---
-// One passage, as the question pages show it: the words, who and where, and what can be done with it.
-import { slugify } from '../lib/atlas.js';
-const { c, note = true, view = false } = Astro.props;
-// Where this passage stands on its own question, in the plain wording.
-const step = c.home && c.readings[c.home.id] ? c.home.steps.find(s => s.id === c.readings[c.home.id].score) : null;
-const says = step && step.tone !== 'none' ? step.plain : '';
+// One passage, quote first. The words, who said them, and one line of context are shown; how it was placed,
+// what it does not show and the lesser actions sit behind "About this passage".
+//   mode "list":     a passage on a topic or occasion page.
+//   mode "question": a passage under its answer on a question's page (c carries that reading's why, limit, second).
+//   mode "thinker":  a passage on its own author's page (places: every question it was read against).
+import { slugify, countryOf } from '../lib/atlas.js';
+const { c, mode = 'list', q = null, places = [], attrs = {} } = Astro.props;
+const href = `/thinkers/${slugify(c.name)}#${c.id}`;
 const cite = `“${c.excerpt}” — ${c.name}, ${c.work} (${c.dateShort}). ${c.readUrl}`;
+const country = countryOf(c.place);
+const lower = s => s.charAt(0).toLowerCase() + s.slice(1);
+const CHECKED = { agreed: 'Two separate readings placed it here.', settled: 'Two readings differed on where it belongs, and a third settled it.', differed: 'Two readings differed on where it belongs, and it could sit either way.' };
+// The first sentence of the note on a passage, where that is enough to stand alone.
+const first = s => { const m = /^([\s\S]{40,}?[.!?])\s+(?=[A-Z“‘])/.exec(s || ''); return m && s.length > 190 ? m[1] : (s || ''); };
+// The reading this passage was gathered for, in the plain wording.
+const home = c.home || null, own = home && c.readings[home.id] ? c.readings[home.id] : null;
+const step = home && own ? home.steps.find(s => s.id === own.score) : null;
+const line = mode === 'question' ? first(c.why) : '';
+const rest = mode === 'question' && line !== c.why ? c.why.slice(line.length).trim() : '';
+const aboutQ = mode === 'question' ? q.id : mode === 'thinker' ? (places.find(p => p.home) || places[0]).question.id : home ? home.id : '';
+const limit = mode === 'question' ? c.limit : mode === 'thinker' ? (places.find(p => p.home) || places[0]).limit : own ? own.limit : '';
 ---
-<article class="row" id={c.id} data-v={step ? step.id : undefined} data-w={(c.translation || c.excerpt).split(/\s+/).length}>
-  <div>
-    <blockquote lang={c.lang || undefined} translate={c.lang ? 'no' : undefined}>“{c.excerpt}”</blockquote>
-    {c.translation && <p class="tr">{c.translation}</p>}
-    {view && says && <p class="twice says">Says: {says.charAt(0).toLowerCase() + says.slice(1)}</p>}
-    {note && c.home && <p class="why">From the passages on <a href={`/questions/${c.home.id}#${c.id}`}>{c.home.plain.charAt(0).toLowerCase() + c.home.plain.slice(1)}</a></p>}
-  </div>
-  <div class="who">
-    <a class="name" href={`/thinkers/${slugify(c.name)}#${c.id}`}>{c.name}</a>
-    <p>{c.place}</p><p>{c.dateShort}</p><p>{c.work}</p>
-    <a class="src" href={c.readUrl} target="_blank" rel="noopener">Read it at the source ↗</a>
-    <button class="src quiet say" type="button" data-say={`${c.translation || c.excerpt} ${c.name}.`} hidden>Listen</button>
-    <button class="src quiet" type="button" data-copy={cite}>Copy with citation</button>
-    <button class="src quiet keep" type="button" data-keep={c.id} data-name={c.name} data-text={c.excerpt} data-href={`/thinkers/${slugify(c.name)}#${c.id}`} data-cite={`${c.work} (${c.dateShort}). ${c.readUrl}`}>Keep this passage</button>
+<article class="row pq" id={c.id} data-v={mode === 'list' && step ? step.id : undefined} data-w={(c.translation || c.excerpt).split(/\s+/).length} {...attrs}>
+  <blockquote lang={c.lang || undefined} translate={c.lang ? 'no' : undefined}>“{c.excerpt}”</blockquote>
+  {c.translation && <p class="tr">{c.translation}</p>}
+  <p class="pq-by">{mode !== 'thinker' && <a class="name" href={href}>{c.name}</a>}<span>{[c.work, c.dateShort, mode === 'thinker' ? c.place : country].filter(Boolean).join(' · ')}</span></p>
+  {line && <p class="pq-line">{line}</p>}
+  {mode === 'thinker' && places.map(p => <p class="pq-says" style={`--c:var(--${p.step.tone})`}><span class="dot"></span><a href={`/questions/${p.question.id}${p.anchor ? '#' + p.anchor : ''}`}>{p.question.plain}</a> <b>{p.step.plain}</b></p>)}
+  <div class="pq-acts">
+    <button class="src" type="button" data-copy={cite}>Copy with citation</button>
+    <a class="src" href={c.readUrl} target="_blank" rel="noopener">Source ↗</a>
+    <details class="pq-more">
+      <summary>About<span class="pq-wide"> this passage</span></summary>
+      <div>
+        {mode === 'list' && home && <p>From the passages on <a href={`/questions/${home.id}#${c.id}`}>{lower(home.plain)}</a>{step && step.tone !== 'none' && <> It is read as saying: <b>{lower(step.plain)}</b>.</>}</p>}
+        {mode === 'list' && own && <p>{own.why}</p>}
+        {mode === 'question' && rest && <p>{rest}</p>}
+        {mode === 'question' && CHECKED[c.second] && <p class="pq-check">{CHECKED[c.second]}</p>}
+        {mode === 'list' && own && CHECKED[own.second] && <p class="pq-check">{CHECKED[own.second]}</p>}
+        {mode === 'thinker' && places.map(p => <p><b>{p.question.plain}</b> {p.why}{CHECKED[p.second] && <span class="pq-check"> {CHECKED[p.second]}</span>}</p>)}
+        {limit && <p><b>What it doesn’t show.</b> {limit}</p>}
+        <p class="pq-src">{c.place}. {c.sourceLabel}.{c.checked && <> Quote checked word for word against the source on {c.checked}.</>}</p>
+        <p class="pq-do">
+          <button class="src say" type="button" data-say={`${c.translation || c.excerpt} ${c.name}.`} hidden>Listen</button>
+          <button class="src keep" type="button" data-keep={c.id} data-name={c.name} data-text={c.excerpt} data-href={href} data-cite={`${c.work} (${c.dateShort}). ${c.readUrl}`}>Keep this passage</button>
+          {aboutQ && <a class="src" href={`/world#${aboutQ}`}>See it on the world →</a>}
+          {aboutQ && <a class="src" href={`/about/contact?about=${aboutQ}:${c.id}`} rel="nofollow">Correct or disagree?</a>}
+        </p>
+      </div>
+    </details>
   </div>
 </article>

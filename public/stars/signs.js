@@ -2,6 +2,7 @@
 (function () {
   var S = window.Sky, $ = function (id) { return document.getElementById(id); }, form = $('signs-form'), out = $('signs-out'); if (!form || !S) return;
   var W = [['Aries', 'the ram', 'cardinal fire', 'Mars', 'bold, quick to begin and impatient', 'Mesha'], ['Taurus', 'the bull', 'fixed earth', 'Venus', 'steady, fond of comfort and slow to change', 'Vrishabha'], ['Gemini', 'the twins', 'mutable air', 'Mercury', 'curious, talkative and changeable', 'Mithuna'], ['Cancer', 'the crab', 'cardinal water', 'the Moon', 'protective, attached to home and moody', 'Karka'], ['Leo', 'the lion', 'fixed fire', 'the Sun', 'proud, generous and fond of attention', 'Simha'], ['Virgo', 'the maiden', 'mutable earth', 'Mercury', 'careful, practical and critical', 'Kanya'], ['Libra', 'the scales', 'cardinal air', 'Venus', 'fair-minded, sociable and slow to decide', 'Tula'], ['Scorpio', 'the scorpion', 'fixed water', 'Mars', 'intense, private and determined', 'Vrishchika'], ['Sagittarius', 'the archer', 'mutable fire', 'Jupiter', 'frank, restless and hopeful', 'Dhanu'], ['Capricorn', 'the sea-goat', 'cardinal earth', 'Saturn', 'ambitious, disciplined and reserved', 'Makara'], ['Aquarius', 'the water-bearer', 'fixed air', 'Saturn', 'independent, inventive and detached', 'Kumbha'], ['Pisces', 'the fishes', 'mutable water', 'Jupiter', 'dreamy, sympathetic and easily swayed', 'Meena']];
+  var GL = '♈♉♊♋♌♍♎♏♐♑♒♓', glyph = function (i) { return '<span class="gl" aria-hidden="true">' + GL.charAt(i) + '\uFE0E</span> '; };
   var NAK = ['Ashwini', 'Bharani', 'Krittika', 'Rohini', 'Mrigashira', 'Ardra', 'Punarvasu', 'Pushya', 'Ashlesha', 'Magha', 'Purva Phalguni', 'Uttara Phalguni', 'Hasta', 'Chitra', 'Swati', 'Vishakha', 'Anuradha', 'Jyeshtha', 'Mula', 'Purva Ashadha', 'Uttara Ashadha', 'Shravana', 'Dhanishta', 'Shatabhisha', 'Purva Bhadrapada', 'Uttara Bhadrapada', 'Revati'];
   var AN = [['Rat', '子', 'quick-witted and resourceful'], ['Ox', '丑', 'patient and dependable'], ['Tiger', '寅', 'brave and impulsive'], ['Rabbit', '卯', 'gentle and cautious'], ['Dragon', '辰', 'confident and ambitious'], ['Snake', '巳', 'shrewd and private'], ['Horse', '午', 'energetic and independent'], ['Goat', '未', 'mild and artistic'], ['Monkey', '申', 'clever and mischievous'], ['Rooster', '酉', 'observant and outspoken'], ['Dog', '戌', 'loyal and honest'], ['Pig', '亥', 'generous and easy-going']];
   var STEM = '甲乙丙丁戊己庚辛壬癸', PH = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'];
@@ -9,7 +10,6 @@
   var BUR = [['Sunday', 'the garuda, a mythical bird', 'the Sun', 'north-east', 'red'], ['Monday', 'the tiger', 'the Moon', 'east', 'yellow'], ['Tuesday', 'the lion', 'Mars', 'south-east', 'pink'], ['Wednesday', 'the elephant', 'Mercury', 'south', 'green'], ['Thursday', 'the rat', 'Jupiter', 'west', 'orange'], ['Friday', 'the guinea pig', 'Venus', 'north', 'light blue'], ['Saturday', 'the naga, a serpent-dragon', 'Saturn', 'south-west', 'purple']];
   var off = $('s-off'), here = Math.round(-new Date().getTimezoneOffset() / 30) / 2;
   for (var h = -12; h <= 14; h += .5) { var o = document.createElement('option'), a = Math.abs(h); o.value = h; o.textContent = h === 0 ? 'The same as Greenwich (UTC)' : (Math.floor(a) + (a % 1 ? ':30' : ':00') + (h > 0 ? ' ahead' : ' behind')); if (h === here) o.selected = true; off.appendChild(o); }
-  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function row(head, sub, body) { return '<div><b>' + head + '<small>' + sub + '</small></b><div>' + body + '</div></div>'; }
   function an(w) { return /^[AEIOU]/.test(w) ? 'an ' + w : 'a ' + w; }
   var MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -33,11 +33,11 @@
 
   function chinese(yr) { var s = ((yr - 4) % 10 + 10) % 10, b = ((yr - 4) % 12 + 12) % 12; return { name: PH[s >> 1] + ' ' + AN[b][0], han: STEM.charAt(s) + AN[b][1], yin: s % 2 ? 'yin' : 'yang', a: AN[b], ph: PH[s >> 1] }; }
 
-  function render(y, m, d, time, tz) {
+  function render(y, m, d, time, tz, example) {
     var r = compute(y, m, d, time, tz), h = '', timed = time != null, need = timed ? ' The change came within about twenty minutes of the time given, which is closer than this page can resolve.' : ' <a href="#s-date" class="signs-add">Add the time of birth</a> to settle it.';
     // Western
     var w = W[r.sun[0]], b;
-    if (r.sun[0] === r.sun[1]) b = '<p class="sign">Sun in ' + w[0] + ', ' + w[1] + '</p><p>' + w[0] + ' is a sign of ' + w[2] + ', ruled by ' + w[3] + '. Western handbooks describe people born under it as ' + w[4] + '.</p>';
+    if (r.sun[0] === r.sun[1]) b = '<p class="sign">' + glyph(r.sun[0]) + 'Sun in ' + w[0] + ', ' + w[1] + '</p><p>' + w[0] + ' is a sign of ' + w[2] + ', ruled by ' + w[3] + '. Western handbooks describe people born under it as ' + w[4] + '.</p>';
     else b = '<p class="sign">Sun in ' + w[0] + ' or ' + W[r.sun[1]][0] + '</p><p>The sun moved from ' + w[0] + ' into ' + W[r.sun[1]][0] + ' on this date' + (timed ? '.' : ', and the hour of birth decides which.') + need + '</p>';
     b += r.moon[0] === r.moon[1] ? '<p>The moon was in ' + W[r.moon[0]][0] + '. In a Western chart the moon’s sign is read for feeling and habit, and the sun’s for the conscious self.</p>' : '<p>The moon moved from ' + W[r.moon[0]][0] + ' into ' + W[r.moon[1]][0] + ' during this day.' + need + '</p>';
     h += row('Western', 'Zodiac measured from the spring equinox', b);
@@ -60,14 +60,20 @@
     var bu = BUR[r.dow], animal = bu[1];
     if (r.dow === 3) animal = r.pm == null ? 'the elephant: with tusks for a birth before noon, without tusks for a birth after noon, when the day belongs to the shadow planet Rahu' : r.pm ? 'the elephant without tusks, since from noon the day belongs to the shadow planet Rahu' : 'the elephant with tusks';
     h += row('Burmese', 'The day of the week', '<p class="sign">' + bu[0] + '-born</p><p>In Burma the birth day’s animal is ' + animal + '. Its planet is ' + (r.dow === 3 && r.pm ? 'Rahu' : bu[2]) + ', and its shrine stands at the ' + (r.dow === 3 && r.pm ? 'north-west' : bu[3]) + ' corner of a pagoda. In Thailand the colour of ' + bu[0] + ' is ' + bu[4] + '.</p>');
-    out.innerHTML = '<h2>' + d + ' ' + MON[m - 1] + ' ' + y + '</h2><div class="steps">' + h + '</div><p class="def">Five systems, five different answers for one day. Each follows its own rules exactly. None of them has been shown to describe a person better than chance: <a href="/stars/horoscopes#tests">what tests have found</a>.</p>';
+    out.innerHTML = '<h2>' + (example ? '<span class="small eg">An example</span>' : '') + d + ' ' + MON[m - 1] + ' ' + y + '</h2><div class="steps">' + h + '</div><p class="def">Five systems, five different answers for one day, each following its own rules exactly. On whether a sign says anything about a person, see <a href="/stars/horoscopes#tests">what tests have found</a>.</p>';
     [].forEach.call(out.querySelectorAll('.signs-add'), function (a) { a.addEventListener('click', function (e) { e.preventDefault(); form.querySelector('details').open = true; $('s-time').focus(); }); });
   }
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault(); var v = $('s-date').value, t = $('s-time').value; if (!v) return;
+  function show(v, t, scroll) {
     var p = v.split('-').map(Number); if (p[0] < 1900 || p[0] > 2100) { out.innerHTML = '<p class="def">This page covers dates from 1900 to 2100.</p>'; return; }
     var time = t ? Number(t.slice(0, 2)) + Number(t.slice(3, 5)) / 60 : null;
-    render(p[0], p[1], p[2], time, Number(off.value)); out.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
+    render(p[0], p[1], p[2], time, Number(off.value));
+    try { history.replaceState(null, '', location.pathname + '?d=' + v); } catch { /* a sandboxed page cannot rewrite its address */ }
+    if (scroll) out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  form.addEventListener('submit', function (e) { e.preventDefault(); var v = $('s-date').value; if (v) show(v, $('s-time').value, true); });
+  // A date in the link is shown at once; otherwise an example shows what the page gives.
+  var d0 = (new URLSearchParams(location.search).get('d') || '').slice(0, 10);
+  if (/^\d{4}-\d{2}-\d{2}$/.test(d0) && !isNaN(Date.parse(d0))) { $('s-date').value = d0; show(d0, '', false); }
+  else render(1990, 7, 15, null, 0, true);
 })();

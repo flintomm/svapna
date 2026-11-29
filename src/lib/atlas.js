@@ -41,6 +41,8 @@ export const regionOf = c => { const a = c.lat, o = c.lng;
   if (o < 60) return a < 12 || (a < 16 && o < 40) || (a < 18 && o < 20) ? 'africa' : 'wana';
   if (o < 100) return 'sasia';
   return a > -10 ? 'easia' : 'oceania'; };
+// The last part of a place, usually the country, for a one-line attribution.
+export const countryOf = place => { const x = String(place || '').split(',').slice(-1)[0].trim(); return x.includes(')') && !x.includes('(') ? x.replace(/\)+$/, '') : x; };
 export const regionName = id => (REGIONS.find(r => r[0] === id) || [])[1] || '';
 // The checker reads a plain-text mirror of Project Gutenberg; readers are sent to the book's own page there.
 export const readUrl = u => { const m = /^https:\/\/gutenberg\.pglaf\.org\/(?:\d\/)*(\d+)\/\1[-.]/.exec(u); if (m) return 'https://www.gutenberg.org/ebooks/' + m[1]; const sf = /^https:\/\/www\.sefaria\.org\/api\/texts\/([^?]+)/.exec(u); return sf ? 'https://www.sefaria.org/' + sf[1] : u; };

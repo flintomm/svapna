@@ -7,7 +7,7 @@
 
   // Light or night: the visitor's own choice, else the device's.
   const modeBtn = $('mode'), themeMeta = document.querySelector('meta[name=theme-color]');
-  const paintMode = () => { const light = root.dataset.mode === 'light'; modeBtn.textContent = light ? 'Night' : 'Light'; if (themeMeta) themeMeta.content = light ? '#ffffff' : '#03040a'; };
+  const paintMode = () => { const light = root.dataset.mode === 'light'; modeBtn.textContent = light ? 'Dark' : 'Light'; modeBtn.setAttribute('aria-label', light ? 'Dark mode' : 'Light mode'); if (themeMeta) themeMeta.content = light ? '#ffffff' : '#03040a'; };
   modeBtn.addEventListener('click', () => { root.dataset.mode = root.dataset.mode === 'light' ? 'night' : 'light'; try { localStorage.setItem('svapna_mode', root.dataset.mode); } catch { /* private mode */ } paintMode(); if (scene) scene.restyle(); });
   paintMode();
 
@@ -122,7 +122,7 @@
       for (let i = 0; i < 3; i++) warm[i] += ((hot === i ? 1 : 0) - warm[i]) * Math.min(1, dt / 400);
       renderer.setScissorTest(false); renderer.clear(); renderer.setScissorTest(true);
       // The world: turning slowly, sitting in the upper part of its door, a little nearer when pointed at.
-      view(doorQ, camA, (w, h) => { const a = w / h, fr = h < 520 ? .4 : .47, off = h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(1 / (fr * t16), 1 / (.8 * t16 * a)) * (1 - warm[0] * .08); camA.position.set(m[0] * .25, m[1] * .15, d); camA.lookAt(0, 0, 0); tiltG.position.set(0, d * t16 * off, 0); air.position.copy(tiltG.position); });
+      view(doorQ, camA, (w, h) => { const a = w / h, fr = h < 300 ? .3 : h < 520 ? .4 : .47, off = h < 300 ? .6 : h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(1 / (fr * t16), 1 / (.8 * t16 * a)) * (1 - warm[0] * .08); camA.position.set(m[0] * .25, m[1] * .15, d); camA.lookAt(0, 0, 0); tiltG.position.set(0, d * t16 * off, 0); air.position.copy(tiltG.position); });
       turn.rotation.y = t * .05 - 3.5;           // opens on Asia and turns west, across the most crowded part of the map lights.material.opacity = born;
       renderer.render(sA, camA);
       // The night: a globe of small lights, then the storm, then the lotus, and round again.
@@ -130,13 +130,13 @@
       for (let i = 0; i < M; i++) { const p = sh[i]; pose(ka, p, t, A); if (e > .001) { pose(kb, p, t, B); A.p.lerp(B.p, e); A.q.slerp(B.q, e); A.s += (B.s - A.s) * e; A.c.lerp(B.c, e); }
         o.position.copy(A.p); o.quaternion.copy(A.q); o.scale.set(A.s, A.s, 1); o.updateMatrix(); body.setMatrixAt(i, o.matrix); body.setColorAt(i, A.c); }
       body.instanceMatrix.needsUpdate = true; body.instanceColor.needsUpdate = true; body.material.opacity = born * (isNight ? .78 : .86);
-      view(doorD, camB, (w, h) => { const a = w / h, fr = h < 520 ? .4 : .47, off = h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(9.5 / (fr * t20), 9.5 / (.8 * t20 * a)) * (1 - warm[1] * .08); camB.position.set(m[0] * 2, -d * t20 * off + m[1] * 1.4, d); camB.lookAt(0, -d * t20 * off, 0); });
+      view(doorD, camB, (w, h) => { const a = w / h, fr = h < 300 ? .3 : h < 520 ? .4 : .47, off = h < 300 ? .6 : h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(9.5 / (fr * t20), 9.5 / (.8 * t20 * a)) * (1 - warm[1] * .08); camB.position.set(m[0] * 2, -d * t20 * off + m[1] * 1.4, d); camB.lookAt(0, -d * t20 * off, 0); });
       renderer.render(sB, camB);
       // The sky: the stars drift, and the sun goes round the twelve signs once every two minutes.
       if (doorS) {
         const sa = -t * Math.PI / 60; sun.geometry.attributes.position.setXYZ(0, Math.cos(sa) * RR, 0, Math.sin(sa) * RR); sun.geometry.attributes.position.needsUpdate = true;
         sky.rotation.y = t * .012; ringG.rotation.y = t * .02; stars.material.opacity = born * (isNight ? .9 : .55); signs.material.opacity = born; sun.material.opacity = born;
-        view(doorS, camC, (w, h) => { const a = w / h, fr = h < 520 ? .4 : .47, off = h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(3.6 / (fr * t20), 3.6 / (.8 * t20 * a)) * (1 - warm[2] * .08); camC.position.set(m[0] * 1.2, -d * t20 * off + m[1] * .8, d); camC.lookAt(0, -d * t20 * off, 0); });
+        view(doorS, camC, (w, h) => { const a = w / h, fr = h < 300 ? .3 : h < 520 ? .4 : .47, off = h < 300 ? .6 : h < 520 ? .42 : a > 1 ? .27 : .34, d = Math.max(3.6 / (fr * t20), 3.6 / (.8 * t20 * a)) * (1 - warm[2] * .08); camC.position.set(m[0] * 1.2, -d * t20 * off + m[1] * .8, d); camC.lookAt(0, -d * t20 * off, 0); });
         renderer.render(sC, camC);
       }
     }

@@ -17,11 +17,11 @@ const desc = `${o.title}: ${n} short passages from ${voices} voices across four 
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/quotes">Quotes</a></p>
   <h1>{words.slice(0, cut).join(' ')} <em>{words.slice(cut).join(' ')}.</em></h1>
   <p class="lede">{o.line}</p>
-  <p class="def">{n} passages, chosen by hand for being short and plain. Each can be copied with its citation or saved as an image, and each links to the source it was checked against.</p>
+  <div class="rows" id="o-rows">{o.passages.map(c => <Passage c={c} />)}</div>
   {views.length > 1 && (
-    <div class="find"><span class="find-eras" id="o-views"><button type="button" data-v="" aria-pressed="true">All {n}</button>{views.map(s => <button type="button" data-v={s.id} aria-pressed="false">{s.plain} ({o.passages.filter(c => c.readings[one.id].score === s.id).length})</button>)}</span></div>
+    <div class="find pq-after"><span class="small">Keep only the ones that say</span><span class="find-eras" id="o-views"><button type="button" data-v="" aria-pressed="true">All {n}</button>{views.map(s => <button type="button" data-v={s.id} aria-pressed="false">{s.plain} ({o.passages.filter(c => c.readings[one.id].score === s.id).length})</button>)}</span></div>
   )}
-  <div class="rows" id="o-rows">{o.passages.map(c => <Passage c={c} view />)}</div>
+  <p class="def">{n} passages, chosen by hand for being short and plain. Each can be copied with its citation or saved as an image, and each links to the source it was checked against.</p>
   {(o.slug === 'a-funeral' || o.slug === 'someone-grieving') && mourning.length > 0 && (
     <section id="who">
       <h2>For a particular person</h2>
@@ -30,7 +30,7 @@ const desc = `${o.title}: ${n} short passages from ${voices} voices across four 
       {mourning.map(g => (
         <div id={`for-${g.id}`}>
           <h3 class="h-src" style="margin-top:44px">{g.name}</h3>
-          <div class="rows">{g.passages.map(c => <Passage c={c} note={false} />)}</div>
+          <div class="rows">{g.passages.map(c => <Passage c={c} />)}</div>
         </div>
       ))}
     </section>
@@ -40,6 +40,6 @@ const desc = `${o.title}: ${n} short passages from ${voices} voices across four 
     <p class="def">Other occasions: {occasions.filter(x => x.slug !== o.slug).map((x, i) => <>{i > 0 && ', '}<a href={`/quotes/for/${x.slug}`}>{x.short.toLowerCase()}</a></>)}. Or browse <a href="/quotes">quotes by topic</a>: {topics.slice(0, 8).map((t, i) => <>{i > 0 && ', '}<a href={`/quotes/${t.slug}`}>{t.name}</a></>)} and more.</p>
   </section>
   <script is:inline>
-    (function () { var box = document.getElementById('o-views'); if (!box) return; box.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; box.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); document.querySelectorAll('#o-rows .row').forEach(function (r) { r.hidden = !!b.dataset.v && r.dataset.v !== b.dataset.v; }); }); })();
+    (function () { var box = document.getElementById('o-views'); if (!box) return; box.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; box.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); document.querySelectorAll('#o-rows .row').forEach(function (r) { r.hidden = !!b.dataset.v && r.dataset.v !== b.dataset.v; }); document.getElementById('o-rows').scrollIntoView({ behavior: 'smooth', block: 'start' }); }); })();
   </script>
 </Read>

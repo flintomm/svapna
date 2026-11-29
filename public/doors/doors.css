@@ -56,3 +56,17 @@ html[data-mode=light] #door-d::before{background:radial-gradient(120% 90% at 40%
 @media(max-width:820px){.door .big{font-size:clamp(27px,7.6vw,40px);margin-top:6px}.door .sub{display:none}.door .go{margin-top:12px}.door{padding-bottom:18px}.stage{min-height:620px}}
 #door-s::before{background:radial-gradient(120% 90% at 50% 30%,#0f2a3a 0%,#081420 50%,#03040a 100%)}
 html[data-mode=light] #door-s::before{background:radial-gradient(120% 90% at 50% 30%,#fff3d9 0%,#fbf7ee 50%,#fff 100%)}
+
+/* What the site is, in a sentence, above the three doors. */
+.say{position:absolute;z-index:4;left:32px;right:32px;top:74px;margin:0;max-width:52em;font:500 clamp(15px,1.25vw,18px)/1.4 'Inter Tight',sans-serif;letter-spacing:-.012em;color:var(--ink)}
+.say span{color:var(--soft)}
+.doors{top:138px;border-top:1px solid var(--line)}
+.door .small{font-weight:600;color:var(--ink);letter-spacing:-.01em}
+@media(max-width:820px){
+  .say{left:18px;right:18px;top:58px;font-size:14px;line-height:1.38}
+  .doors{top:142px}
+  .stage{height:auto;min-height:max(100svh,800px)}
+  .door{padding-bottom:16px}.door .big{font-size:clamp(24px,6.6vw,34px);margin-top:4px}
+  .door .sub{display:block;margin-top:6px;font-size:13.5px;line-height:1.38;max-width:34em}.door .go{margin-top:10px;font-size:15px}
+}
+@media(max-width:380px){.say span{display:none}.doors{top:124px}}

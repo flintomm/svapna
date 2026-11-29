@@ -51,14 +51,19 @@ const canonical = siteUrl.replace(/\/$/, '') + path;
   <a class="mark" href="/">∴ Svapna</a>
   <nav><a href="/questions">Questions</a><a href="/thinkers">Thinkers</a><a href="/dream">Dreaming</a><a href="/you">You</a><a href="/search" class="wide-only">Search</a><button id="big-top" type="button" aria-label="A+ larger text" title="Larger text">A+</button><button id="mode" type="button">Mode</button></nav>
 </header>
+<p class="what" id="what">New here? Svapna is a free library of quotes on life’s big questions, each checked against its source. <a href="/">See what’s here →</a></p>
+<script is:inline>
+  // Shown on a first visit only: a line saying what this site is, for someone arriving from a search.
+  (function () { var w = document.getElementById('what'); try { if (localStorage.getItem('svapna_seen') || localStorage.getItem('svapna_done') || localStorage.getItem('svapna_answers')) w.hidden = true; localStorage.setItem('svapna_seen', '1'); } catch (e) {} })();
+</script>
 <main id="main" tabindex="-1"><slot /></main>
 <footer class="foot">
-  <p><a href="/world">The world</a><a href="/questions">Questions</a><a href="/quotes">Quotes</a><a href="/thinkers">Thinkers</a><a href="/circles">Circles</a><a href="/dream">Dreaming</a><a href="/stars">The sky</a><a href="/glossary">Glossary</a><a href="/search">Search</a></p>
+  <p><a href="/world">The world</a><a href="/questions">Questions</a><a href="/quotes">Quotes</a><a href="/thinkers">Thinkers</a><a href="/circles">Circles</a><a href="/dream">Dreaming</a><a href="/stars">Astrology</a><a href="/glossary">Glossary</a><a href="/search">Search</a></p>
   <p><a href="/letter">The letter</a><a href="/support">Support Svapna</a><a href="https://www.buymeacoffee.com/svapna" target="_blank" rel="noopener">Buy a coffee ↗</a><a href="/how-it-works">How it works</a><a href="/data">Data</a><a href="/about/privacy">Privacy</a><a href="/about/terms">Terms</a></p>
   <p class="fine">Quotes are checked word for word against the linked source. Where a passage sits on a scale has been read twice, independently, by machine; no human editor has reviewed it yet. <a href="/how-it-works">How it works</a>. Quotes were checked in the language shown; a browser’s translation of them is not the checked text. <button type="button" id="type">Plainer type</button> <button type="button" id="big">Larger text</button></p>
 </footer>
 <script is:inline>
-  (function () { var b = document.getElementById('mode'), r = document.documentElement; function paint() { b.textContent = r.dataset.mode === 'light' ? 'Night' : 'Light'; }
+  (function () { var b = document.getElementById('mode'), r = document.documentElement; function paint() { b.textContent = r.dataset.mode === 'light' ? 'Dark' : 'Light'; b.setAttribute('aria-label', r.dataset.mode === 'light' ? 'Dark mode' : 'Light mode'); }
     b.addEventListener('click', function () { r.dataset.mode = r.dataset.mode === 'light' ? 'night' : 'light'; try { localStorage.setItem('svapna_mode', r.dataset.mode); } catch (e) {} var tc = document.querySelector('meta[name=theme-color]'); if (tc) tc.content = r.dataset.mode === 'light' ? '#ffffff' : '#05060c'; paint(); }); paint(); })();
 </script>
 <script is:inline>
@@ -87,8 +92,8 @@ const canonical = siteUrl.replace(/\/$/, '') + path;
       var go = function () { var who = (mla && mla[p.name]) || p.name, t = new Date(), mon = ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'][t.getMonth()]; put(b, (p.own ? '' : who + (/\.$/.test(who) ? ' ' : '. ')) + p.work + '. ' + (p.date ? p.date.replace(/^c\. /, 'c. ') + '. ' : '') + p.url + '. Accessed ' + t.getDate() + ' ' + mon + ' ' + t.getFullYear() + '.'); };
       if (mla) go(); else fetch('/data/cite.json').then(function (r) { return r.json(); }).then(function (d) { mla = d; go(); }, function () { mla = {}; go(); }); });
     // Save a passage as an image, with its attribution, for sharing or printing. Drawn here on the device.
-    function addCard(b) { if (b.nextElementSibling && b.nextElementSibling.dataset.card) return; var s = document.createElement('button'); s.type = 'button'; s.className = 'src quiet'; s.textContent = 'Save as image'; s.dataset.card = '1'; b.after(s); }
-    document.querySelectorAll('.who [data-copy]').forEach(addCard); window.svapnaCard = addCard;
+    function addCard(b) { if (b.nextElementSibling && b.nextElementSibling.dataset.card) return; var s = document.createElement('button'); s.type = 'button'; s.className = 'src quiet'; s.textContent = 'Save image'; s.dataset.card = '1'; b.after(s); }
+    document.querySelectorAll('.who [data-copy], .pq-acts [data-copy]').forEach(addCard); window.svapnaCard = addCard;
     function wrap(x, text, max) { var out = [], line = ''; text.split(/\s+/).forEach(function (w) { var t = line ? line + ' ' + w : w; if (x.measureText(t).width > max && line) { out.push(line); line = w; } else line = t; }); if (line) out.push(line); return out; }
     document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-card]'); if (!b) return;
       if (b.dataset.card === '1') { // first tap: offer the two shapes

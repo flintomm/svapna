@@ -1,7 +1,7 @@
 ---
 import Read from '../../layouts/Read.astro';
 import Coffee from '../../components/Coffee.astro';
-import { circles, questions } from '../../lib/atlas.js';
+import { circles, questions, countryOf } from '../../lib/atlas.js';
 export function getStaticPaths() { return circles.map(c => ({ params: { id: c.id }, props: { c } })); }
 const { c } = Astro.props;
 const qs = c.axis.qs.map(id => questions.find(q => q.id === id)).filter(Boolean);
@@ -29,9 +29,10 @@ const names = c.members.slice(0, 6).map(m => m.t.name).join(', ');
       <h2>In their words</h2>
       <div class="rows">
         {voices.map(v => (
-          <article class="row">
-            <div><p class="pos" style={`--c:var(--${v.p.step.tone})`}><span class="dot"></span><a href={`/questions/${v.q.id}`}>{v.q.plain}</a> {v.p.step.plain}</p><blockquote>“{v.p.card.excerpt}”</blockquote></div>
-            <div class="who"><a class="name" href={`/thinkers/${v.t.slug}#${v.p.card.id}`}>{v.t.name}</a><p>{v.p.card.place}</p><p>{v.p.card.dateShort}</p></div>
+          <article class="row pq">
+            <blockquote>“{v.p.card.translation || v.p.card.excerpt}”</blockquote>
+            <p class="pq-by"><a class="name" href={`/thinkers/${v.t.slug}#${v.p.card.id}`}>{v.t.name}</a><span>{[v.p.card.dateShort, countryOf(v.p.card.place)].join(' · ')}</span></p>
+            <p class="pq-says" style={`--c:var(--${v.p.step.tone})`}><span class="dot"></span><a href={`/questions/${v.q.id}`}>{v.q.plain}</a> <b>{v.p.step.plain}</b></p>
           </article>
         ))}
       </div>

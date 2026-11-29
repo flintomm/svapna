@@ -1,6 +1,7 @@
 ---
 import Coffee from '../../components/Coffee.astro';
 import Read from '../../layouts/Read.astro';
+import Passage from '../../components/Passage.astro';
 import { questions, slugify, SECOND, REGIONS, TRADITIONS, TOPIC, TRAD, tradSets } from '../../lib/atlas.js';
 export function getStaticPaths() { return questions.map(q => ({ params: { id: q.id }, props: { q } })); }
 const { q } = Astro.props;
@@ -28,9 +29,12 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
 <Read title={`${q.plain} ${total} quotes on ${TOPIC[q.id] || 'it'}, with sources — Svapna`} description={desc} path={`/questions/${q.id}`} image={`/og/q-${q.id}.jpg`} crumbs={[{ name: 'Questions', path: '/questions' }, { name: q.plain, path: `/questions/${q.id}` }]} jsonLd={jsonLd}>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/questions">Questions</a></p>
   <h1>{words.slice(0, cut).join(' ')} <em>{words.slice(cut).join(' ')}</em></h1>
-  <p class="lede">{total} passages from {first.dateShort} to {last.dateShort}, each in its author’s own words.{q.question.toLowerCase() !== q.plain.toLowerCase() && <> Put more exactly, the question is: {q.question.charAt(0).toLowerCase() + q.question.slice(1)}</>}</p>
-  {lead && <figure class="lead-voice"><blockquote>“{lead.excerpt}”</blockquote><figcaption><a href={`#${lead.id}`}>{lead.name}</a> · {lead.dateShort} · one of {total} voices</figcaption></figure>}
-  {HEAVY[q.id] && <p class="def gentle">These are the thoughts and opinions of others, gathered across four thousand years. For anyone in crisis, <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> lists free, confidential lines by country.</p>}
+  <p class="lede">{total} answers from {first.dateShort} to {last.dateShort}, each in its author’s own words and checked against its source.</p>
+  <p class="keys pq-keys">{q.steps.map(s => count(s) > 0 && <a href={`#${s.id}`}><span class="dot" style={`--c:var(--${s.tone})`}></span><b>{count(s)}</b> {s.tone === 'none' ? 'give another kind of answer' : <>say “{s.plain.toLowerCase()}”</>}</a>)}</p>
+  <div class="tally" aria-hidden="true">{q.steps.map(s => count(s) > 0 && <i style={`flex:${count(s)};background:var(--${s.tone})`}></i>)}</div>
+  {lead && <figure class="lead-voice"><blockquote>“{lead.excerpt}”</blockquote><figcaption><a href={`#${lead.id}`}>{lead.name}</a> · {lead.dateShort}</figcaption></figure>}
+  <p class="pq-ways"><a class="go" href={`/world#${q.id}`}>Give your own answer and see who agrees →</a></p>
+  {HEAVY[q.id] && <p class="def gentle">These are the thoughts of others, gathered across four thousand years. For anyone in crisis, <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> lists free, confidential lines by country.</p>}
   {childSet.length > 0 && (
     <details class="child-set">
       <summary>For reading with a child</summary>
@@ -38,39 +42,24 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
       {childSet.map(c => <figure><blockquote lang={c.lang || undefined} translate={c.lang ? 'no' : undefined}>“{c.translation || c.excerpt}”</blockquote><figcaption><a href={`#${c.id}`}>{c.name}</a> · {c.place.split(',').slice(-1)[0].trim()} · {c.dateShort}</figcaption></figure>)}
     </details>
   )}
-  <a class="go" href={`/world#${q.id}`}>Answer it and see the world light up →</a>
-  <div class="tally" aria-hidden="true">{q.steps.map(s => count(s) > 0 && <i style={`flex:${count(s)};background:var(--${s.tone})`}></i>)}</div>
-  <div class="find" id="find"><input id="find-q" type="search" placeholder="Find a name, a place or a word" aria-label="Find a name, a place or a word" /><span class="find-eras">{[['all', 'All of time'], ['a', 'Before 1 CE'], ['b', '1–1500'], ['c', '1500–1900'], ['d', 'Since 1900']].map(([id, label]) => <button type="button" data-era={id} aria-pressed={String(id === 'all')}>{label}</button>)}</span><span class="small" id="find-n" aria-live="polite"></span>
-    <span class="find-eras find-regions"><button type="button" data-region="all" aria-pressed="true">Everywhere</button>{regions.map(([id, label]) => <button type="button" data-region={id} aria-pressed="false">{label}</button>)}</span>
-    <label class="find-t"><span class="small">Tradition</span> <select id="find-t"><option value="">Any</option>{traditions.map(t => <option value={t}>{t}</option>)}</select></label>
-    <label class="find-short"><input type="checkbox" id="find-short" /> <span class="small">Short enough to read aloud</span></label>
-    <span class="find-do"><button type="button" id="find-link">Copy a link to this set</button><button type="button" id="find-print">Print it</button><span class="small" id="find-ok" role="status"></span></span></div>
-  <p class="small tally-note">A count of the passages gathered here so far.</p>
-  <p class="keys">{q.steps.map(s => count(s) > 0 && <a href={`#${s.id}`}><span class="dot" style={`--c:var(--${s.tone})`}></span><b>{count(s)}</b> {s.plain.toLowerCase()}{s.tone === 'none' ? ' (does not fit the scale)' : ''}</a>)}</p>
+  <details class="find-fold" id="find-fold">
+    <summary>Search and filter these {total}</summary>
+    <div class="find" id="find"><input id="find-q" type="search" placeholder="Find a name, a place or a word" aria-label="Find a name, a place or a word" /><span class="find-eras">{[['all', 'All of time'], ['a', 'Before 1 CE'], ['b', '1–1500'], ['c', '1500–1900'], ['d', 'Since 1900']].map(([id, label]) => <button type="button" data-era={id} aria-pressed={String(id === 'all')}>{label}</button>)}</span>
+      <span class="find-eras find-regions"><button type="button" data-region="all" aria-pressed="true">Everywhere</button>{regions.map(([id, label]) => <button type="button" data-region={id} aria-pressed="false">{label}</button>)}</span>
+      <label class="find-t"><span class="small">Tradition</span> <select id="find-t"><option value="">Any</option>{traditions.map(t => <option value={t}>{t}</option>)}</select></label>
+      <label class="find-short"><input type="checkbox" id="find-short" /> <span class="small">Short enough to read aloud</span></label>
+      <span class="find-do"><button type="button" id="find-link">Copy a link to this set</button><button type="button" id="find-print">Print it</button><span class="small" id="find-ok" role="status"></span></span></div>
+    <p class="small tally-note">The counts are of passages gathered here so far, and say nothing about how many people have held each view.{q.question.toLowerCase() !== q.plain.toLowerCase() && <> Each passage was read against the question in this form: {q.question.charAt(0).toLowerCase() + q.question.slice(1)}</>}</p>
+  </details>
+  <p class="small" id="find-n" aria-live="polite"></p>
 
   {q.steps.map(s => count(s) > 0 && (
     <section id={s.id}>
-      <h2><span class="dot" style={`--c:var(--${s.tone})`}></span>{s.plain}</h2>
+      <h2><span class="dot" style={`--c:var(--${s.tone})`}></span>{s.tone === 'none' ? 'Another kind of answer' : s.plain}</h2>
       <p class="def">{s.definition}</p>
       <div class="rows">
         {q.placed.filter(c => c.score === s.id).map(c => (
-          <article class="row" id={c.id} data-y={c.sortYear} data-r={c.region} data-t={c.tradition} data-w={(c.translation || c.excerpt).split(/\s+/).length}>
-            <div>
-              <blockquote lang={c.lang || undefined} translate={c.lang ? 'no' : undefined}>“{c.excerpt}”</blockquote>
-              {c.translation && <p class="tr">{c.translation}</p>}
-              <p class="why">{c.why}</p>
-              {SECOND[c.second] && <p class={`twice ${c.second}`}>{SECOND[c.second]}</p>}
-            </div>
-            <div class="who">
-              <a class="name" href={`/thinkers/${slugify(c.name)}#${c.id}`}>{c.name}</a>
-              <p>{c.place}</p><p>{c.dateShort}</p><p>{c.work}</p>
-              <a class="src" href={c.readUrl} target="_blank" rel="noopener">Read it at the source ↗</a>
-              <button class="src quiet say" type="button" data-say={`${c.translation || c.excerpt} ${c.name}.`} hidden>Listen</button>
-              <button class="src quiet" type="button" data-copy={cite(c)}>Copy with citation</button>
-              <button class="src quiet keep" type="button" data-keep={c.id} data-name={c.name} data-text={c.excerpt} data-href={`/thinkers/${slugify(c.name)}#${c.id}`} data-cite={`${c.work} (${c.dateShort}). ${c.readUrl}`}>Keep this passage</button>
-              <a class="src quiet" href={`/about/contact?about=${q.id}:${c.id}`} rel="nofollow">Correct or disagree?</a>
-            </div>
-          </article>
+          <Passage c={c} mode="question" q={q} attrs={{ 'data-y': c.sortYear, 'data-r': c.region, 'data-t': c.tradition }} />
         ))}
       </div>
     </section>
@@ -99,7 +88,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
       document.getElementById('find-print').addEventListener('click', function () { print(); });
       document.getElementById('find-link').addEventListener('click', function () { var ok = document.getElementById('find-ok'); navigator.clipboard.writeText(location.href.split('#')[0]).then(function () { ok.textContent = 'Link copied.'; }, function () { ok.textContent = location.href; }); setTimeout(function () { ok.textContent = ''; }, 2600); });
       // A shared link restores the same set.
-      (function () { var sp = new URLSearchParams(location.search), f = sp.get('find'), e = sp.get('era'), r = sp.get('region'), t = sp.get('tradition'), sw = sp.get('short'); if (!f && !e && !r && !t && !sw) return; if (sw) sh.checked = true; if (t) { ts.value = t; if (ts.value !== t) ts.value = ''; } if (f) q.value = f.slice(0, 80); if (/^[abcd]$/.test(e || '')) { era = e; press('.find-eras:not(.find-regions) button', 'era', era); } if (r && document.querySelector('.find-regions button[data-region="' + r.replace(/[^a-z]/g, '') + '"]')) { region = r; press('.find-regions button', 'region', region); } run(); })();
+      (function () { var sp = new URLSearchParams(location.search), f = sp.get('find'), e = sp.get('era'), r = sp.get('region'), t = sp.get('tradition'), sw = sp.get('short'); if (!f && !e && !r && !t && !sw) return; document.getElementById('find-fold').open = true; if (sw) sh.checked = true; if (t) { ts.value = t; if (ts.value !== t) ts.value = ''; } if (f) q.value = f.slice(0, 80); if (/^[abcd]$/.test(e || '')) { era = e; press('.find-eras:not(.find-regions) button', 'era', era); } if (r && document.querySelector('.find-regions button[data-region="' + r.replace(/[^a-z]/g, '') + '"]')) { region = r; press('.find-regions button', 'region', region); } run(); })();
       document.querySelectorAll('.find-eras:not(.find-regions) button').forEach(function (b) { b.addEventListener('click', function () { era = b.dataset.era; press('.find-eras:not(.find-regions) button', 'era', era); run(); }); });
     })();
   </script>

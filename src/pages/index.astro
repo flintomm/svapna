@@ -4,8 +4,9 @@ import Fonts from '../components/Fonts.astro';
 import { organizationSchema, websiteSchema } from '../lib/seo.js';
 import { questions, cards, thinkers, HOW_MANY, HOW_MANY_CAP } from '../lib/atlas.js';
 import { lessonsByModule } from '../lib/lessons.js';
+import { occasions, topics } from '../lib/topics.js';
 const siteUrl = 'https://svapnaproject.org/';
-const title = 'Svapna — the big questions and the history of dreaming, across 4,000 years';
+const title = 'Svapna — sourced quotes on life’s big questions, dreaming and astrology';
 const description = `${cards.length.toLocaleString('en')} sourced quotes on ${HOW_MANY} of life’s big questions, a history of dreaming, and the history of astrology. Free to read, every quote checked.`;
 // One light on the globe for every passage: where it was written, and the tone of its answer.
 const TONE = { low: 0, mid: 1, high: 2, none: 3 };
@@ -60,39 +61,46 @@ const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0)
     <canvas id="doors-gl" aria-hidden="true"></canvas>
     <header class="top">
       <a class="mark" href="/" aria-label="Svapna home">∴ Svapna</a>
-      <div class="top-right"><button id="mode" type="button">Light</button><a href="/you">You</a><a href="/search">Search</a></div>
+      <div class="top-right"><button id="mode" type="button">Light</button><a href="/you">Your answers</a><a href="/search">Search</a></div>
     </header>
-    <h1 class="sr-only">Svapna: the big questions, the history of dreaming, and the history of astrology</h1>
+    <h1 class="say">A free library of what people have said about life’s big questions, about dreaming and about the stars. <span>{cards.length.toLocaleString('en')} quotes, each checked against its source.</span></h1>
     <div class="doors">
       <a class="door" id="door-q" href="/world" data-total={questions.length} data-pirsch-event="door_questions">
-        <span class="small">The questions</span>
+        <span class="small">The big questions</span>
         <span class="big">What people have <em>thought.</em></span>
-        <span class="sub">{HOW_MANY_CAP} questions and {cards.length.toLocaleString('en')} answers from four thousand years, each quoted from its source.</span>
-        <span class="go" id="door-q-go">Answer one →</span>
+        <span class="sub">{cards.length.toLocaleString('en')} quotes on {HOW_MANY} questions, from four thousand years. Answer one and see who agreed with you.</span>
+        <span class="go" id="door-q-go">Answer a question →</span>
       </a>
       <a class="door" id="door-d" href="/dream" data-depths={JSON.stringify(Object.fromEntries(depths.map(d => [d[0], d[1]])))} data-pirsch-event="door_night">
-        <span class="small">The night</span>
+        <span class="small">Dreaming</span>
         <span class="big">What people have <em>dreamed.</em></span>
-        <span class="sub">One night in eight depths, from the Upanishads to the sleep laboratory.</span>
-        <span class="go" id="door-d-go">Sink through it →</span>
+        <span class="sub">A history of dreaming told as one night, from the Upanishads to the sleep laboratory.</span>
+        <span class="go" id="door-d-go">Read the night →</span>
       </a>
       <a class="door" id="door-s" href="/stars" data-pirsch-event="door_stars">
-        <span class="small">The sky</span>
+        <span class="small">Astrology</span>
         <span class="big">What people have <em>read in the stars.</em></span>
-        <span class="sub">Astrology from Babylon to the horoscope app: where it came from, how it differs around the world, and how today’s predictions are made.</span>
-        <span class="go">Look up →</span>
+        <span class="sub">Your birthday in five traditions, the history of astrology, and how horoscopes are written.</span>
+        <span class="go">See your signs →</span>
       </a>
     </div>
   </div>
 
   <div class="below">
     <section>
-      <h2>The questions</h2>
-      <p>Each one answered by thinkers, scriptures and traditions on every continent. Every passage is checked word for word against its source.</p>
+      <h2>The big questions</h2>
+      <p>Each one answered by thinkers, scriptures and traditions on every continent, in their own words.</p>
       <ol>{questions.map(q => <li><a href={`/questions/${q.id}`}>{q.plain}<span>{q.placed.length}</span></a></li>)}</ol>
     </section>
     <section>
-      <h2>The night</h2>
+      <h2>Quotes for an occasion</h2>
+      <p>Short passages chosen by hand, each with its source and a citation to copy.</p>
+      <ul>{occasions.map(o => <li><a href={`/quotes/for/${o.slug}`}>{o.title}<span>{o.passages.length}</span></a></li>)}</ul>
+      <h2 style="margin-top:44px">Quotes by topic</h2>
+      <ul>{topics.slice(0, 8).map(t => <li><a href={`/quotes/${t.slug}`}>{t.name.charAt(0).toUpperCase() + t.name.slice(1)}<span>{t.passages.length}</span></a></li>)}<li><a href="/quotes">All topics<span>{topics.length}</span></a></li><li><a href="/thinkers">All {thinkers.length.toLocaleString('en')} thinkers and texts</a></li></ul>
+    </section>
+    <section>
+      <h2>Dreaming</h2>
       <p>What people have found at each depth of sleep, over three and a half thousand years.</p>
       <ol>{depths.map(d => <li><a href={`/dream#${d[0]}`}>{d[1]}<span>{d[2]}</span></a></li>)}</ol>
       <ul style="margin-top:26px">
@@ -101,10 +109,25 @@ const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0)
         <li><a href="/library">The library</a></li>
       </ul>
     </section>
+    <section>
+      <h2>Astrology</h2>
+      <p>Where it came from, how it differs around the world, and how today’s horoscopes are made.</p>
+      <ul>
+        <li><a href="/stars/your-signs">Your birthday in five traditions</a></li>
+        <li><a href="/stars/history">The history, from Babylon to the apps</a></li>
+        <li><a href="/stars/traditions">Astrology around the world</a></li>
+        <li><a href="/stars/horoscopes">How horoscopes are made</a></li>
+      </ul>
+      <h2 style="margin-top:44px">About</h2>
+      <ul>
+        <li><a href="/how-it-works">How every quote is checked</a></li>
+        <li><a href="/support">Who makes it, and how it is paid for</a></li>
+      </ul>
+    </section>
   </div>
 </main>
 <footer class="foot">
-  <p><a href="/world">The world</a><a href="/questions">Questions</a><a href="/quotes">Quotes</a><a href="/thinkers">Thinkers</a><a href="/circles">Circles</a><a href="/dream">Dreaming</a><a href="/you">You</a><a href="/search">Search</a></p>
+  <p><a href="/world">The world</a><a href="/questions">Questions</a><a href="/quotes">Quotes</a><a href="/thinkers">Thinkers</a><a href="/circles">Circles</a><a href="/dream">Dreaming</a><a href="/stars">Astrology</a><a href="/you">Your answers</a><a href="/search">Search</a></p>
   <p><a href="/how-it-works">How it works</a><a href="/community">Community</a><a href="/letter">The letter</a><a href="/support">Support Svapna</a><a href="/about/privacy">Privacy</a><a href="/about/terms">Terms</a></p>
   <p><span class="fine">Quotes are checked word for word against the linked source. Where a passage sits on a scale has been read twice, independently, by machine; no human editor has reviewed it yet.</span></p>
 </footer>

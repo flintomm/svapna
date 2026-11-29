@@ -2,6 +2,7 @@
 // One question as answered within one tradition: every passage the atlas holds, grouped by answer.
 import Read from '../../../layouts/Read.astro';
 import Coffee from '../../../components/Coffee.astro';
+import Passage from '../../../components/Passage.astro';
 import { slugify, SECOND, TOPIC, TRAD, tradSets } from '../../../lib/atlas.js';
 export function getStaticPaths() { return tradSets.map(x => ({ params: { id: x.q.id, tradition: x.slug }, props: { x } })); }
 const { x } = Astro.props, q = x.q, [who, one] = TRAD[x.t], topic = TOPIC[q.id];
@@ -25,19 +26,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
       <p class="def">{s.definition}</p>
       <div class="rows">
         {x.placed.filter(c => c.score === s.id).map(c => (
-          <article class="row">
-            <div>
-              <blockquote lang={c.lang || undefined} translate={c.lang ? 'no' : undefined}>“{c.excerpt}”</blockquote>
-              {c.translation && <p class="tr">{c.translation}</p>}
-              <p class="why">{c.why}</p>
-              {SECOND[c.second] && <p class={`twice ${c.second}`}>{SECOND[c.second]}</p>}
-            </div>
-            <div class="who">
-              <a class="name" href={`/thinkers/${slugify(c.name)}#${c.id}`}>{c.name}</a>
-              <p>{c.place}</p><p>{c.dateShort}</p><p>{c.work}</p>
-              <a class="src" href={c.readUrl} target="_blank" rel="noopener">Read it at the source ↗</a>
-            </div>
-          </article>
+          <Passage c={c} mode="question" q={q} />
         ))}
       </div>
     </section>

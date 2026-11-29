@@ -201,3 +201,34 @@ html[data-big] body{zoom:1.25;width:80%}.who{font-size:15px}.row .tr,.row .why{f
 /* Long lists: the browser lays out only the rows near the screen. */
 .rows>.row{content-visibility:auto;contain-intrinsic-size:auto 320px}
 @media print{.rows>.row{content-visibility:visible}}
+
+/* A passage, quote first: the words, who said them, one line, and the working on request. */
+.row.pq{display:block;padding:28px 0 16px;max-width:56rem}
+.pq-by{margin:14px 0 0;font-size:15px;line-height:1.45;color:var(--soft)}
+.pq-by .name{color:var(--ink);font-weight:600;font-size:16px;letter-spacing:-.02em;text-decoration:none;margin-right:.55em}.pq-by .name:hover{text-decoration:underline}
+.pq-line{margin:8px 0 0;font-size:15px;color:var(--soft);max-width:46em}
+.pq-says{margin:8px 0 0;font:500 14px/1.45 'Inter Tight',sans-serif;color:var(--soft)}.pq-says a{color:inherit}.pq-says b{color:var(--ink);font-weight:600}.pq-says .dot{background:var(--c)}
+.pq-acts{display:flex;flex-wrap:wrap;gap:0 22px;align-items:baseline;margin-top:8px;font-size:14px;color:var(--soft)}
+.pq-acts .src,.pq-more summary{font:inherit;color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;padding:8px 0;cursor:pointer}
+.pq-acts .src:hover,.pq-more summary:hover{color:var(--ink)}
+.pq-acts .card-as{text-decoration:none;cursor:default;margin-right:-12px;opacity:.7}
+.pq-more summary{list-style:none}.pq-more summary::-webkit-details-marker{display:none}.pq-more summary::after{content:' +';text-decoration:none;display:inline-block;margin-left:.3em}.pq-more[open] summary::after{content:' −'}
+.pq-more[open]{flex:1 0 100%}
+.pq-more>div{padding:2px 0 12px;max-width:46em;font-size:15px;line-height:1.55;color:var(--soft)}.pq-more>div p{margin:10px 0 0}.pq-more>div b{color:var(--ink);font-weight:500}
+.pq-more .pq-check,.pq-more .pq-src{font-size:14px}.pq-do{display:flex;flex-wrap:wrap;gap:0 22px}
+.pq-keys{margin-top:26px;font-size:16px}.pq-keys a{padding:4px 0}
+.pq-keys+.tally{margin:14px 0 0;max-width:56rem}
+.pq-ways{margin:0}.pq-ways .go{margin-top:26px}
+.pq-meta{margin:14px 0 0}.pq-jump{margin:12px 0 0;font-size:15px;line-height:2.1;color:var(--soft);max-width:40em}.pq-jump a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;color:var(--ink);padding:7px 0}
+.find-fold{margin-top:30px;max-width:60rem}.find-fold>summary{cursor:pointer;font:500 15px/1.3 'Inter Tight',sans-serif;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;padding:6px 0;list-style:none}.find-fold>summary::-webkit-details-marker{display:none}.find-fold>summary::after{content:' +'}.find-fold[open]>summary::after{content:' −'}
+.find-fold .find{margin-top:14px}.find-fold .tally-note{margin-top:16px;max-width:46em}
+#find-n:empty{display:none}#find-n{margin-top:18px}
+.pq-after{margin-top:34px;align-items:baseline}
+.lead-voice{margin-top:34px}
+.what{margin:0;padding:10px 32px;font-size:14px;line-height:1.45;color:var(--soft);border-bottom:1px solid var(--line)}.what a{color:var(--ink)}.what[hidden]{display:none}
+@media(max-width:760px){.what{padding:9px 18px;font-size:13px}.row.pq{padding:24px 0 10px}}
+@media(max-width:480px){.pq-acts{gap:0 16px;font-size:13.5px}.pq-wide{display:none}}
+@media(pointer:coarse){.pq-acts .src,.pq-more summary,.find-fold>summary{padding:11px 0}.pq-keys a{padding:9px 0}}
+@media print{.pq-acts button,.pq-more,.find-fold,.what,.pq-ways{display:none!important}.pq-acts a.src::after{content:' ' attr(href);font-size:8pt;word-break:break-all}.row.pq{padding:10pt 0}}
+.stars-go{max-width:36rem;margin-top:30px}.stars-go .row2{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:flex-end}.stars-go label{flex:1 1 12rem;margin-top:0}.stars-go .go{margin:0}.stars-go .small{margin-top:14px;line-height:1.5}
+.row.pq[hidden]{display:none}
