@@ -41,9 +41,14 @@ const LIVE_AT = Number(process.env.LIVE_AT) || 100;
     data.questions = data.questions.filter(q => !off.has(q.id));
     data.cards = data.cards.filter(c => !off.has(c.question));
     for (const c of data.cards) for (const k of Object.keys(c.readings || {})) if (off.has(k)) delete c.readings[k];
-    fs.writeFileSync(file, raw.slice(0, from) + JSON.stringify(data) + raw.slice(to));
     console.log(`Held back until they reach ${LIVE_AT} passages: ${held.map(id => `${id} (${count[id] || 0})`).join(', ')}.`);
   }
+  // 1c. Old printing set a space before ; : ! ? and scans keep it. English passages are shown without it;
+  //     the atlas keeps the words exactly as the source page has them.
+  let tidied = 0;
+  for (const c of data.cards) if (!c.translation && / [;:!?]/.test(c.excerpt)) { c.excerpt = c.excerpt.replace(/ +([;:!?])/g, '$1'); tidied++; }
+  if (tidied) console.log(`Closed the space before punctuation in ${tidied} English passages.`);
+  fs.writeFileSync(file, raw.slice(0, from) + JSON.stringify(data) + raw.slice(to));
 }
 
 // 2. page body
