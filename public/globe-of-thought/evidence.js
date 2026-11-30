@@ -5489,6 +5489,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "micah-forgiveness",
+      "question": "forgiveness",
+      "name": "Micah",
+      "short": "Micah",
+      "work": "Book of Micah 7:18",
+      "excerpt": "Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy.",
+      "period": "Book edited later; closing chapter probably after the 8th century BCE",
+      "dateShort": "c. 700 BCE",
+      "dateFull": "late eighth century BCE",
+      "sortYear": -700,
+      "sourceLabel": "King James Version (1611), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Micah",
+      "locator": "Chapter 7, verse 18.",
+      "place": "Moresheth, Judah (near Beit Guvrin, Israel)",
+      "lat": 31.6,
+      "lng": 34.9,
+      "anchorType": "Traditional association",
+      "placeNote": "The book’s first verse calls Micah ‘the Morasthite’, of Moresheth in the Judean lowlands; the site is usually sought near Beit Guvrin. Where the oracle was delivered is not recorded.",
+      "placeSource": "https://en.wikisource.org/wiki/Bible_(King_James)/Micah",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "God who pardons",
+          "why": "The prophet praises a God who pardons iniquity, passes over transgression and does not keep anger for ever, because he delights in mercy. Forgiveness is treated as the divine habit, with mercy preferred to prolonged anger.",
+          "limit": "A prayer-like passage in the 1611 King James translation, probably from a later addition to the book. It describes God’s pardon of a people and gives no rule for how a person should treat a wrong done to them.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "micah-hope",
+      "question": "hope",
+      "name": "Micah",
+      "short": "Micah",
+      "work": "Book of Micah 7:7-8",
+      "excerpt": "Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me.",
+      "period": "Book edited later; closing chapter probably after the 8th century BCE",
+      "dateShort": "c. 700 BCE",
+      "dateFull": "late eighth century BCE",
+      "sortYear": -700,
+      "sourceLabel": "King James Version (1611), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Micah",
+      "locator": "Chapter 7, verse 8.",
+      "place": "Moresheth, Judah (near Beit Guvrin, Israel)",
+      "lat": 31.6,
+      "lng": 34.9,
+      "anchorType": "Traditional association",
+      "placeNote": "The book’s first verse calls Micah ‘the Morasthite’, of Moresheth in the Judean lowlands; the site is usually sought near Beit Guvrin. Where the oracle was delivered is not recorded.",
+      "placeSource": "https://en.wikisource.org/wiki/Bible_(King_James)/Micah",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Waiting on God",
+          "why": "The speaker meets defeat with the claim that a fall will be followed by rising and that darkness will have a light. Trust in what is to come is given as a source of strength, stated without hedging.",
+          "limit": "A lament from the closing chapter of Micah in the 1611 King James translation, spoken by a personified community. The next verse admits that God’s anger must first be borne, so the hope is tied to a stated conviction of future rescue.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "micah-meaning",
       "question": "meaning",
       "name": "Micah",
@@ -7303,6 +7373,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "book-of-ezekiel-forgiveness",
+      "question": "forgiveness",
+      "name": "Book of Ezekiel",
+      "short": "Ezekiel",
+      "work": "Ezekiel 18:21-22",
+      "excerpt": "But if the wicked will turn from all his sins that he hath committed, and keep all my statutes, and do that which is lawful and right, he shall surely live, he shall not die.",
+      "period": "c. 590–570 BCE",
+      "dateShort": "c. 580 BCE",
+      "dateFull": "circa 580 BCE",
+      "sortYear": -580,
+      "sourceLabel": "King James Version, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Ezekiel",
+      "locator": "Ezekiel, chapter 18, verse 21.",
+      "place": "Tel Abib on the Chebar canal, Babylonia (present-day Iraq)",
+      "lat": 32.1,
+      "lng": 45.2,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The book places the prophet among the exiles by the river Chebar in Babylonia; the exact site is not known, so the pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Book_of_Ezekiel",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Pardon on repentance",
+          "why": "The passage offers the wicked a full pardon on condition that they turn from their sins and keep the statutes. Forgiveness here follows repentance and changed conduct rather than coming unconditionally or being refused.",
+          "limit": "The speaker is God addressing exiles, and the pardon is about divine judgment on a person’s life, not one person forgiving another. The English is the King James Version.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "book-of-ezekiel-relationships",
       "question": "relationships",
       "name": "Book of Ezekiel",
@@ -7370,6 +7475,111 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-21"
+      }
+    },
+    {
+      "id": "exodus-enough",
+      "question": "enough",
+      "name": "Book of Exodus",
+      "short": "Exodus",
+      "work": "Book of Exodus, chapter 3",
+      "excerpt": "he that gathered much had nothing over, and he that gathered little had no lack; they gathered every man according to his eating.",
+      "period": "Compiled c. 6th–5th century BCE from older traditions",
+      "dateShort": "c. 550 BCE",
+      "dateFull": "circa 550 BCE, as compiled",
+      "sortYear": -550,
+      "sourceLabel": "King James Version, English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Exodus",
+      "locator": "Chapter 16, verse 18.",
+      "place": "Wilderness of Sin, Sinai, Egypt",
+      "lat": 28.9,
+      "lng": 33.4,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The manna story is set in the wilderness of Sin, between Elim and Sinai; the place is given only as a traditional setting, and where the text was written is unknown.",
+      "placeSource": "https://en.wikisource.org/wiki/Bible_(King_James)/Exodus",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "a-fair-share",
+          "facet": "Manna gathered by need",
+          "why": "In the wilderness story each person's gathering turns out to match what he needs to eat: no surplus for the one who took much, no lack for the one who took little. Sufficiency, neither hoard nor want, places the passage at a fair share.",
+          "limit": "A narrative about the manna, a daily gift, not a rule for wages or property; the same chapter says manna kept overnight bred worms. The text is the 1611 King James translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "exodus-forgiveness",
+      "question": "forgiveness",
+      "name": "Book of Exodus",
+      "short": "Exodus",
+      "work": "Book of Exodus, chapter 3",
+      "excerpt": "Eye for eye, tooth for tooth, hand for hand, foot for foot",
+      "period": "Compiled c. 6th–5th century BCE from older traditions",
+      "dateShort": "c. 550 BCE",
+      "dateFull": "circa 550 BCE, as compiled",
+      "sortYear": -550,
+      "sourceLabel": "King James Version, English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Exodus",
+      "locator": "Chapter 21, verses 23 and 24.",
+      "place": "Mount Sinai (Jebel Musa), Sinai, Egypt",
+      "lat": 28.54,
+      "lng": 33.97,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The law is given in the Sinai covenant narrative, at the mountain of God; where the text was written is unknown.",
+      "placeSource": "https://en.wikisource.org/wiki/Bible_(King_James)/Exodus",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "Life for life, eye for eye",
+          "why": "The law answers an injury with an equal injury: life for life, eye for eye, tooth for tooth. Requital in kind, with no room for pardon, places the passage at justice first.",
+          "limit": "A rule for judges in the Covenant Code about harm to a pregnant woman; later Jewish law reads it as money compensation, and the same book elsewhere praises God as forgiving iniquity. The excerpt keeps the verse number 24 printed in the text, in the 1611 King James translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "exodus-love",
+      "question": "love",
+      "name": "Book of Exodus",
+      "short": "Exodus",
+      "work": "Book of Exodus, chapter 3",
+      "excerpt": "If thou see the ass of him that hateth thee lying under his burden, and wouldest forbear to help him, thou shalt surely help with him.",
+      "period": "Compiled c. 6th–5th century BCE from older traditions",
+      "dateShort": "c. 550 BCE",
+      "dateFull": "circa 550 BCE, as compiled",
+      "sortYear": -550,
+      "sourceLabel": "King James Version, English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Exodus",
+      "locator": "Chapter 23, verse 5.",
+      "place": "Mount Sinai (Jebel Musa), Sinai, Egypt",
+      "lat": 28.54,
+      "lng": 33.97,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The scene is set at “the mountain of God, even to Horeb”; its identification with Jebel Musa in Sinai is a later tradition, and where the text was written is unknown.",
+      "placeSource": "https://en.wikisource.org/wiki/Bible_(King_James)/Exodus",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Helping an enemy's animal",
+          "why": "The law orders a person to help the overloaded animal of someone who hates him, even when he would rather hold back. Care is owed to a hater as well as to a friend, which places the passage at everyone alike.",
+          "limit": "A case law in the Covenant Code, about straying and burdened animals, not a general doctrine of love; other laws in the same book distinguish Israelite from foreigner. The text is the 1611 King James translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -12301,6 +12511,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "zengzi-relationships",
+      "question": "relationships",
+      "name": "Zengzi (Tsang)",
+      "short": "Zengzi",
+      "work": "Analects, book 12, chapter 24",
+      "excerpt": "The superior man on grounds of culture meets with his friends, and by their friendship helps his virtue.",
+      "period": "c. 450 BCE (compiled later)",
+      "dateShort": "c. 450 BCE",
+      "dateFull": "circa 450 BCE, in a text compiled later",
+      "sortYear": -450,
+      "sourceLabel": "James Legge translation, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/3/3/3330/3330.txt",
+      "locator": "Analects, book 12, chapter 24.",
+      "place": "Qufu, Shandong, China",
+      "lat": 35.6,
+      "lng": 117,
+      "anchorType": "Traditional association",
+      "placeNote": "Zengzi is placed in the state of Lu, whose capital was Qufu, and the Analects were compiled later at no recorded place; the pin is traditional. The place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Zengzi",
+      "review": "draft",
+      "readings": {
+        "relationships": {
+          "score": "contributory",
+          "facet": "Friends as aid to virtue",
+          "why": "The saying says the superior man gathers friends for the sake of culture and that their friendship helps his virtue. Friends contribute to a good life, but the saying does not make them what constitutes it.",
+          "limit": "The words are one saying attributed to a disciple in a compiled collection, in Legge's nineteenth-century translation. It speaks of the educated man's friendships and does not treat family bonds.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -17990,6 +18235,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "kautilya-forgiveness",
+      "question": "forgiveness",
+      "name": "Kautilya",
+      "short": "Kautilya",
+      "work": "Arthashastra, Book I, chapter III",
+      "excerpt": "Harmlessness, truthfulness, purity, freedom from spite, abstinence from cruelty, and forgiveness are duties common to all.",
+      "period": "Core c. 3rd century BCE, compiled in the first centuries CE",
+      "dateShort": "c. 300 BCE",
+      "dateFull": "traditionally circa 300 BCE, compiled later",
+      "sortYear": -300,
+      "sourceLabel": "R. Shamasastry translation (1915), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Arthashastra/Book_I",
+      "locator": "Book I, chapter III (Determination of the Place of the Triple Vedas), on the duties of the four castes.",
+      "place": "Pataliputra (Patna), Bihar, India",
+      "lat": 25.6,
+      "lng": 85.14,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition identifies Kautilya with Chanakya, minister of Chandragupta Maurya at Pataliputra; the identification and date are disputed. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Arthashastra/Book_I",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Forgiveness as a common duty",
+          "why": "The text lists forgiveness among duties common to all people, alongside harmlessness and truthfulness, with no condition attached to it. It is presented as a standing duty.",
+          "limit": "A manual of statecraft in R. Shamasastry’s 1915 translation, listing duties of all castes; it is a bare list, and the same work prescribes harsh punishments for crimes and treats punishment as a king’s duty.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "kautilya-happiness",
       "question": "happiness",
       "name": "Kautilya",
@@ -18022,6 +18302,111 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "kautilya-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Kautilya",
+      "short": "Kautilya",
+      "work": "Arthashastra, Book I, chapter XIX",
+      "excerpt": "In the happiness of his subjects lies his happiness; in their welfare his welfare; whatever pleases himself he shall not consider as good, but whatever pleases his subjects he shall consider as good.",
+      "period": "Core c. 3rd century BCE, compiled in the first centuries CE",
+      "dateShort": "c. 300 BCE",
+      "dateFull": "traditionally circa 300 BCE, compiled later",
+      "sortYear": -300,
+      "sourceLabel": "R. Shamasastry translation (1915), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Arthashastra/Book_I",
+      "locator": "Book I, chapter XIX (The Duties of a King), near the end.",
+      "place": "Pataliputra (Patna), Bihar, India",
+      "lat": 25.6,
+      "lng": 85.14,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition identifies Kautilya with Chanakya, minister of Chandragupta Maurya at Pataliputra; the identification and date are disputed. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Arthashastra/Book_I",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "The king’s good is his subjects’",
+          "why": "The text tells the king to count his subjects’ pleasure and welfare as his own and to set aside what merely pleases himself. The good of others governs, even where it is bound up with the ruler’s own.",
+          "limit": "A manual of statecraft addressed to a king, in R. Shamasastry’s 1915 translation; the rule is for a ruler, whose own happiness is tied to his realm’s stability, so it may be prudence as much as selflessness.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "kautilya-wisdom",
+      "question": "wisdom",
+      "name": "Kautilya",
+      "short": "Kautilya",
+      "work": "Arthashastra, Book I, chapter V",
+      "excerpt": "Sciences shall be studied and their precepts strictly observed under the authority of specialist teachers.",
+      "period": "Core c. 3rd century BCE, compiled in the first centuries CE",
+      "dateShort": "c. 300 BCE",
+      "dateFull": "traditionally circa 300 BCE, compiled later",
+      "sortYear": -300,
+      "sourceLabel": "R. Shamasastry translation (1915), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Arthashastra/Book_I",
+      "locator": "Book I, chapter V (Association with the Aged), on the education of the king.",
+      "place": "Pataliputra (Patna), Bihar, India",
+      "lat": 25.6,
+      "lng": 85.14,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition identifies Kautilya with Chanakya, minister of Chandragupta Maurya at Pataliputra; the identification and date are disputed. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Arthashastra/Book_I",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Study under teachers",
+          "why": "The text lays down that the sciences are to be learnt under specialist teachers and their rules strictly followed. Knowledge is passed down from teachers and the texts they teach.",
+          "limit": "A manual of statecraft addressed to a king, in R. Shamasastry’s 1915 translation; the rule is about the training of a prince. Elsewhere the same chapter says that application and self-possession follow from learning, so the text does not rank experience.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "kautilya-work",
+      "question": "work",
+      "name": "Kautilya",
+      "short": "Kautilya",
+      "work": "Arthashastra, Book I, chapter XIX",
+      "excerpt": "the king shall ever be active and discharge his duties; the root of wealth is activity, and of evil its reverse.",
+      "period": "Core c. 3rd century BCE, compiled in the first centuries CE",
+      "dateShort": "c. 300 BCE",
+      "dateFull": "traditionally circa 300 BCE, compiled later",
+      "sortYear": -300,
+      "sourceLabel": "R. Shamasastry translation (1915), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Arthashastra/Book_I",
+      "locator": "Book I, chapter XIX (The Duties of a King), near the end.",
+      "place": "Pataliputra (Patna), Bihar, India",
+      "lat": 25.6,
+      "lng": 85.14,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition identifies Kautilya with Chanakya, minister of Chandragupta Maurya at Pataliputra; the identification and date are disputed. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Arthashastra/Book_I",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Activity as the root of wealth",
+          "why": "The text tells the king always to be active, because activity is the root of wealth and its absence the root of evil. Work is valued for what it produces and for the duties it discharges.",
+          "limit": "A manual of statecraft addressed to a king, in R. Shamasastry’s 1915 translation; “activity” renders the king’s official exertion, not labour in general. Duty is also named as a reason, so the passage leans toward means without being only that.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -20193,6 +20578,111 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-20"
+      }
+    },
+    {
+      "id": "ashoka-enough",
+      "question": "enough",
+      "name": "Ashoka",
+      "short": "Ashoka",
+      "work": "Rock Edict VI, in V. A. Smith’s Asoka",
+      "excerpt": "abstention from the slaughter of living creatures ; excellent is small expense with small accumulation.",
+      "period": "c. 257 BCE",
+      "dateShort": "c. 257 BCE",
+      "dateFull": "circa 257 BCE",
+      "sortYear": -257,
+      "sourceLabel": "Vincent A. Smith, Asoka, the Buddhist Emperor of India (1920 edition), scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/asokabuddhistemp00smitiala/asokabuddhistemp00smitiala_djvu.txt",
+      "locator": "Rock Edict III as translated in the section on the edicts; list beginning “An excellent thing is the hearkening to father and mother”. The scanned text contains recognition errors.",
+      "place": "Pataliputra (Patna), Bihar, India",
+      "lat": 25.6,
+      "lng": 85.13,
+      "anchorType": "Approximate issuing association",
+      "placeNote": "Ashoka’s edicts were issued from his capital at Pataliputra and cut at sites across his empire; the edict itself names no place of issue, so the pin marks the capital and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Small expense, small accumulation",
+          "why": "Among the duties Ashoka lists as excellent is spending little and accumulating little. Moderation in having is praised, which puts the passage at very little.",
+          "limit": "The words are one item in a list of virtues in a Rock Edict proclamation, quoted in V. A. Smith's early twentieth-century English version, and stand beside praise of giving to Brahmans and ascetics. The short phrase does not say how much is little. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ashoka-forgiveness",
+      "question": "forgiveness",
+      "name": "Ashoka",
+      "short": "Ashoka",
+      "work": "Rock Edict VI, in V. A. Smith’s Asoka",
+      "excerpt": "that too must be borne with by His Sacred Majesty, so far as it can possibly be borne with.",
+      "period": "c. 257 BCE",
+      "dateShort": "c. 257 BCE",
+      "dateFull": "circa 257 BCE",
+      "sortYear": -257,
+      "sourceLabel": "Vincent A. Smith, Asoka, the Buddhist Emperor of India (1920 edition), scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/asokabuddhistemp00smitiala/asokabuddhistemp00smitiala_djvu.txt",
+      "locator": "Rock Edict XIII as translated in the section on the edicts; sentence beginning “Moreover, should any one do him wrong”. The scanned text contains recognition errors.",
+      "place": "Pataliputra (Patna), Bihar, India",
+      "lat": 25.6,
+      "lng": 85.13,
+      "anchorType": "Approximate issuing association",
+      "placeNote": "Ashoka’s edicts were issued from his capital at Pataliputra and cut at sites across his empire; the edict itself names no place of issue, so the pin marks the capital and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Bearing a wrong within limits",
+          "why": "Ashoka says that a wrong done to him must be borne with only so far as it can possibly be borne. Forgiveness is given, but within a measure, which puts the passage at forgiveness on conditions.",
+          "limit": "A royal proclamation from Rock Edict XIII (on the Kalinga war); the sentence begins “Moreover, should any one do him wrong”, in V. A. Smith's early English rendering; the king speaks of himself and of the forest peoples, who are warned to turn from evil ways or be chastised. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ashoka-nature",
+      "question": "nature",
+      "name": "Ashoka",
+      "short": "Ashoka",
+      "work": "Rock Edict VI, in V. A. Smith’s Asoka",
+      "excerpt": "respect for living creatures must be firmly established ; truth must be spoken. These are the virtues of the Law which must be practised.",
+      "period": "c. 257 BCE",
+      "dateShort": "c. 257 BCE",
+      "dateFull": "circa 257 BCE",
+      "sortYear": -257,
+      "sourceLabel": "Vincent A. Smith, Asoka, the Buddhist Emperor of India (1920 edition), scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/asokabuddhistemp00smitiala/asokabuddhistemp00smitiala_djvu.txt",
+      "locator": "Minor Rock Edict II as translated in the section on the edicts; passage beginning “Father and mother must be hearkened to”. The scanned text contains recognition errors.",
+      "place": "Pataliputra (Patna), Bihar, India",
+      "lat": 25.6,
+      "lng": 85.13,
+      "anchorType": "Approximate issuing association",
+      "placeNote": "Ashoka’s edicts were issued from his capital at Pataliputra and cut at sites across his empire; the edict itself names no place of issue, so the pin marks the capital and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "its-keepers",
+          "facet": "Respect for living creatures as a duty",
+          "why": "Ashoka lists respect for living creatures among the virtues of the Law that people must practise, beside truth-speaking and honouring parents. Humans are given a duty of care for other creatures, not rule over them, which puts the passage at keepers.",
+          "limit": "A royal proclamation from Minor Rock Edict II in V. A. Smith's early English rendering, addressed to Ashoka's subjects; his own kitchen still slaughtered animals for a time, as another edict admits, and the text treats humans, not animals, as the moral agents. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -25000,6 +25490,146 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "book-of-daniel-hope",
+      "question": "hope",
+      "name": "Book of Daniel",
+      "short": "Daniel",
+      "work": "Book of Daniel",
+      "excerpt": "he will deliver us out of thine hand, O king. 3:18 But if not, be it known unto thee, O king, that we will not serve thy gods",
+      "period": "c. 165 BCE",
+      "dateShort": "c. 165 BCE",
+      "dateFull": "circa 165 BCE",
+      "sortYear": -165,
+      "sourceLabel": "King James Version, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/10/10-0.txt",
+      "locator": "Daniel 3:17-18.",
+      "place": "Jerusalem",
+      "lat": 31.78,
+      "lng": 35.22,
+      "anchorType": "Traditional association",
+      "placeNote": "The visions are set in Babylon and Persia, but the final chapters are generally thought to have been written in Judea during the Maccabean crisis; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/10/10-0.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "held-lightly",
+          "facet": "Trust in rescue, and “But if not”",
+          "why": "Shadrach, Meshach and Abednego voice confidence that God can and will rescue them, and add “But if not”, pledging loyalty even if no rescue comes. Hope is held, but not made the condition of their faith.",
+          "limit": "The speakers are characters in a legendary court tale facing death for refusing to worship an image. The verse number 3:18 is part of the printed text. The English is the King James Version.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "book-of-daniel-humiliation",
+      "question": "humiliation",
+      "name": "Book of Daniel",
+      "short": "Daniel",
+      "work": "Book of Daniel",
+      "excerpt": "all whose works are truth, and his ways judgment: and those that walk in pride he is able to abase.",
+      "period": "c. 165 BCE",
+      "dateShort": "c. 165 BCE",
+      "dateFull": "circa 165 BCE",
+      "sortYear": -165,
+      "sourceLabel": "King James Version, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/10/10-0.txt",
+      "locator": "Daniel 4:37.",
+      "place": "Jerusalem",
+      "lat": 31.78,
+      "lng": 35.22,
+      "anchorType": "Traditional association",
+      "placeNote": "The visions are set in Babylon and Persia, but the final chapters are generally thought to have been written in Judea during the Maccabean crisis; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/10/10-0.txt",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-teacher",
+          "facet": "The proud brought low",
+          "why": "Nebuchadnezzar, after being humbled, says that the King of heaven is able to abase those who walk in pride. Being brought low is presented as the right answer to pride and the way he came to see the truth.",
+          "limit": "The speaker is a king in a court tale, who has just recovered from a madness described as punishment for his pride, so the words come from one who was humbled and not from a general theory. The passage treats the abasing as God's act. The English is the King James Version.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "book-of-daniel-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Book of Daniel",
+      "short": "Daniel",
+      "work": "Book of Daniel",
+      "excerpt": "he is the living God, and stedfast for ever, and his kingdom that which shall not be destroyed, and his dominion shall be even unto the end.",
+      "period": "c. 165 BCE",
+      "dateShort": "c. 165 BCE",
+      "dateFull": "circa 165 BCE",
+      "sortYear": -165,
+      "sourceLabel": "King James Version, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/10/10-0.txt",
+      "locator": "Daniel 6:26.",
+      "place": "Jerusalem",
+      "lat": 31.78,
+      "lng": 35.22,
+      "anchorType": "Traditional association",
+      "placeNote": "The visions are set in Babylon and Persia, but the final chapters are generally thought to have been written in Judea during the Maccabean crisis; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/10/10-0.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "The living God and his kingdom",
+          "why": "King Darius, in a decree, affirms that the God of Daniel is the living God, steadfast for ever, whose kingdom cannot be destroyed. The passage affirms an ultimate reality outright.",
+          "limit": "The speaker is a foreign king in a court tale, so the confession is placed in the mouth of a ruler who has seen Daniel saved from the lions; it is a decree of praise, not an argument. The English is the King James Version.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "book-of-daniel-wisdom",
+      "question": "wisdom",
+      "name": "Book of Daniel",
+      "short": "Daniel",
+      "work": "Book of Daniel",
+      "excerpt": "I thank thee, and praise thee, O thou God of my fathers, who hast given me wisdom and might",
+      "period": "c. 165 BCE (court tales set in the sixth century BCE)",
+      "dateShort": "c. 165 BCE",
+      "dateFull": "circa 165 BCE",
+      "sortYear": -165,
+      "sourceLabel": "King James Version, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/10/10-0.txt",
+      "locator": "Daniel 2:23.",
+      "place": "Jerusalem",
+      "lat": 31.78,
+      "lng": 35.22,
+      "anchorType": "Traditional association",
+      "placeNote": "The visions are set in Babylon and Persia, but the final chapters are generally thought to have been written in Judea during the Maccabean crisis; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/10/10-0.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Wisdom given by the God of heaven",
+          "why": "Daniel thanks God for giving him wisdom and might, after the secret of the king's dream is made known to him in a night vision. Wisdom is described as a gift from above, not something earned from teachers or by experience.",
+          "limit": "The speaker is a character in a court tale, and the words are a thanksgiving after a revelation, so they speak of prophetic insight; the same chapter says God gives wisdom to the wise, which leaves room for study. The English is the King James Version.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "bhagavad-gita-free-will",
       "question": "free-will",
       "name": "Bhagavad Gita",
@@ -26026,6 +26656,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "khemaka-desire",
+      "question": "desire",
+      "name": "Khemaka (as reported in the Samyutta Nikaya)",
+      "short": "Khemaka",
+      "work": "Khemaka Sutta (Samyutta Nikaya 22.89)",
+      "excerpt": "As he keeps focusing on the arising & passing away of these five clinging-aggregates, the lingering residual 'I am' conceit, 'I am' desire, 'I am' obsession is fully obliterated.",
+      "period": "Compiled c. 1st century BCE",
+      "dateShort": "c. 1st c. BCE",
+      "dateFull": "compiled in the centuries after the Buddha, committed to writing in the 1st century BCE",
+      "sortYear": -100,
+      "sourceLabel": "Thanissaro Bhikkhu translation, Access to Insight",
+      "sourceUrl": "https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.089.than.html",
+      "locator": "Khemaka Sutta (SN 22.89), Khemaka's reply following the scent of the lotus.",
+      "place": "Kosambi, Uttar Pradesh, India",
+      "lat": 25.35,
+      "lng": 81.39,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The sutta places the exchange at Ghosita's monastery in Kosambi, where Khemaka lay ill in the Jujube Tree Park; the setting is stated in the text and no composition site is claimed.",
+      "placeSource": "https://www.accesstoinsight.org/tipitaka/sn/sn22/sn22.089.than.html",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "The “I am” desire obliterated",
+          "why": "Khemaka says that watching the arising and passing away of the five clinging-aggregates fully removes the residual “I am” conceit, desire and obsession. Desire of this kind is to be ended, not trained or followed.",
+          "limit": "The desire named is the subtle “I am” craving that remains in a noble disciple, not ordinary wants in general. The words are Khemaka's reply to elder monks in a Pali sutta, in Thanissaro Bhikkhu's translation, and the sutta places its removal late in the path.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -28403,6 +29068,111 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "sermon-on-the-mount-enough",
+      "question": "enough",
+      "name": "Jesus of Nazareth (Sermon on the Mount)",
+      "short": "Sermon on the Mount",
+      "work": "Gospel of Matthew, chapter 6",
+      "excerpt": "Lay not up for yourselves treasures upon earth, where moth and rust doth corrupt, and where thieves break through and steal",
+      "period": "Teaching of c. 30 CE; Gospel written c. 80–90 CE",
+      "dateShort": "c. 30 CE",
+      "dateFull": "circa 30 CE, written down circa 80 to 90 CE",
+      "sortYear": 30,
+      "sourceLabel": "King James Version, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Matthew",
+      "locator": "Chapter 6, verse 19.",
+      "place": "Galilee, near Capernaum (present-day Israel)",
+      "lat": 32.88,
+      "lng": 35.52,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Matthew sets the sermon on a mountain in Galilee; the site is not identified, and the hill near Capernaum is a traditional choice.",
+      "placeSource": "https://en.wikisource.org/wiki/Bible_(King_James)/Matthew",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Treasure on earth",
+          "why": "The saying forbids storing up earthly wealth, since it decays and is stolen, and the next verse directs hearers to treasure in heaven. The amount to keep is as little as possible.",
+          "limit": "A saying reported in a Gospel written decades later, in the King James Version of 1611. It is a command to disciples and the crowd, not a rule about a household’s needs; the same chapter says the Father knows what food and clothing are needed.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "sermon-on-the-mount-forgiveness",
+      "question": "forgiveness",
+      "name": "Jesus of Nazareth (Sermon on the Mount)",
+      "short": "Sermon on the Mount",
+      "work": "Gospel of Matthew, chapter 6",
+      "excerpt": "For if ye forgive men their trespasses, your heavenly Father will also forgive you",
+      "period": "Teaching of c. 30 CE; Gospel written c. 80–90 CE",
+      "dateShort": "c. 30 CE",
+      "dateFull": "circa 30 CE, written down circa 80 to 90 CE",
+      "sortYear": 30,
+      "sourceLabel": "King James Version, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Matthew",
+      "locator": "Chapter 6, verse 14.",
+      "place": "Galilee, near Capernaum (present-day Israel)",
+      "lat": 32.88,
+      "lng": 35.52,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Matthew sets the sermon on a mountain in Galilee; the site is not identified, and the hill near Capernaum is a traditional choice.",
+      "placeSource": "https://en.wikisource.org/wiki/Bible_(King_James)/Matthew",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Forgiving trespasses",
+          "why": "The saying tells hearers to forgive the wrongs of others, with no condition about repentance or amends attached to the wrongdoer. Forgiveness is the standing duty, and divine forgiveness is tied to it.",
+          "limit": "A saying reported in a Gospel written decades later, in the King James Version of 1611, following the Lord’s Prayer. It sets the duty to forgive but does not discuss crimes or repeated harm; the next verse states the warning in the negative.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "sermon-on-the-mount-love",
+      "question": "love",
+      "name": "Jesus of Nazareth (Sermon on the Mount)",
+      "short": "Sermon on the Mount",
+      "work": "Gospel of Matthew, chapter 5",
+      "excerpt": "Love your enemies, bless them that curse you, do good to them that hate you",
+      "period": "Teaching of c. 30 CE; Gospel written c. 80–90 CE",
+      "dateShort": "c. 30 CE",
+      "dateFull": "circa 30 CE, written down circa 80 to 90 CE",
+      "sortYear": 30,
+      "sourceLabel": "King James Version, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Bible_(King_James)/Matthew",
+      "locator": "Chapter 5, verse 44.",
+      "place": "Galilee, near Capernaum (present-day Israel)",
+      "lat": 32.88,
+      "lng": 35.52,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Matthew sets the sermon on a mountain in Galilee; the site is not identified, and the hill near Capernaum is a traditional choice.",
+      "placeSource": "https://en.wikisource.org/wiki/Bible_(King_James)/Matthew",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Loving enemies",
+          "why": "The saying extends love and good deeds to enemies and haters, the people furthest from any circle of kin or friends. Care is owed to all alike, not to those closest first.",
+          "limit": "A saying reported in a Gospel written decades later, in the King James Version of 1611. The next verses give the reason, imitating a Father who sends sun and rain on good and evil alike; the sermon also speaks of duties to a brother and a neighbour.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "philo-of-alexandria-inward-or-others",
       "question": "inward-or-others",
       "name": "Philo of Alexandria",
@@ -29345,6 +30115,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "seneca-cleanthes-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Seneca, quoting Cleanthes",
+      "short": "Seneca",
+      "work": "Moral Letters to Lucilius",
+      "excerpt": "Lead me, O Master of the lofty heavens, My Father, whithersoever thou shalt wish. I shall not falter, but obey with speed.",
+      "period": "c. 64 CE",
+      "dateShort": "c. 64",
+      "dateFull": "circa 64 CE",
+      "sortYear": 64,
+      "sourceLabel": "Richard M. Gummere translation (Loeb, 1925), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_107",
+      "locator": "Letter 107, section 11.",
+      "place": "Rome, Italy",
+      "lat": 41.9,
+      "lng": 12.55,
+      "anchorType": "Traditional association",
+      "placeNote": "The Moral Letters were composed in the last years of Seneca’s life, after his retirement from court in 62 CE, when he lived quietly on his country estates and seldom visited Rome; the source names no single estate, so the Rome pin is a general marker for central Italy.",
+      "placeSource": "https://en.wikipedia.org/wiki/Seneca_the_Younger",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "Addressing the Master of the heavens",
+          "why": "The verses address the Master of the heavens as a Father and pledge to follow wherever he leads. The prayer takes for granted a divine ruler of the world.",
+          "limit": "These are lines of the Stoic Cleanthes in Seneca's Latin rendering, and Gummere's English is a verse translation of that rendering; the ruler is addressed as Jupiter in Seneca's framing, and Stoic thought identified him with Fate and the order of the universe. The prayer assumes the divinity and does not argue for it.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -31657,6 +32462,41 @@ window.PILOT_EVIDENCE={
           "facet": "Children and kin as dearest",
           "why": "The speaker says nature itself makes one's own children and relations the dearest of all things, so care is owed first to one's own. The line is meant to rouse a hearer to defend them.",
           "limit": "This is a speech Tacitus composed for the Caledonian chief Calgacus, not a recorded utterance, and it serves a call to battle. It states where affection falls and does not say what is owed to strangers.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "asvaghosa-enough",
+      "question": "enough",
+      "name": "Aśvaghoṣa",
+      "short": "Aśvaghoṣa",
+      "work": "Buddha-karita, book 11 (the prince answers King Bimbisara, verse 48)",
+      "excerpt": "is all he needs, and just enough food to keep off hunger ; so only one bed, and only one seat ; all a king's other distinctions are only for pride.",
+      "period": "c. 100 CE",
+      "dateShort": "c. 100 CE",
+      "dateFull": "circa 100 CE",
+      "sortYear": 100,
+      "sourceLabel": "Sacred Books of the East vol. 49 (Oxford, 1894), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/buddhistmahy01asvauoft/buddhistmahy01asvauoft_djvu.txt",
+      "locator": "Book 11, verse 48. The scanned text contains recognition errors.",
+      "place": "Saketa (Ayodhya), India",
+      "lat": 26.8,
+      "lng": 82.2,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition links Aśvaghoṣa to Saketa and to the court of the Kushan emperor Kanishka, but both are uncertain and the date is approximate; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/A%C5%9Bvagho%E1%B9%A3a",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "What a king needs",
+          "why": "The prince, refusing a kingdom, argues that even a king needs only one set of clothes, enough food to keep off hunger, one bed and one seat, and that the rest is for pride. A very small measure is enough.",
+          "limit": "A speech in a Sanskrit court epic in E. B. Cowell’s 1894 translation, put in the mouth of the prince before his awakening, to justify leaving a throne; the next verses say the satisfaction sought is available without a kingdom. The passage begins mid-sentence after “one pair of garments” (split by a line break in the scan). The scanned text contains recognition errors.",
           "second": "agreed"
         }
       },
@@ -36495,6 +37335,114 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "zhuge-liang-work",
+      "question": "work",
+      "name": "Zhuge Liang",
+      "short": "Zhuge Liang",
+      "work": "Later Memorial on Deploying the Army (後出師表)",
+      "excerpt": "臣鞠躬盡瘁，死而後已，至於成敗利鈍，非臣之明所能逆覩也。",
+      "translation": "I will bend my body to the task and exhaust my strength, until death and no sooner; as for success or failure, gain or loss, it is not within my wit to foresee.",
+      "period": "c. 228 CE",
+      "dateShort": "c. 228 CE",
+      "dateFull": "circa 228 CE (attribution disputed)",
+      "sortYear": 228,
+      "sourceLabel": "Chinese Wikisource (public-domain text)",
+      "sourceUrl": "https://zh.wikisource.org/wiki/%E5%BE%8C%E5%87%BA%E5%B8%AB%E8%A1%A8",
+      "locator": "Near the end of the memorial.",
+      "place": "Hanzhong, Shu Han, China",
+      "lat": 33.07,
+      "lng": 107.03,
+      "anchorType": "Approximate writing association",
+      "placeNote": "The memorial is traditionally dated to 228 CE, when Zhuge Liang was at the northern front near Hanzhong; the linked text does not name the place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/%E5%BE%8C%E5%87%BA%E5%B8%AB%E8%A1%A8",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Service until death",
+          "why": "Zhuge Liang vows to bend himself wholly to his duty until death, and says he cannot foresee success or failure. Work is treated as a duty owed for its own sake, whatever the outcome.",
+          "limit": "The words come from a memorial on a military campaign, so the work is statecraft and war, not labour in general. The authenticity of this “Later Memorial” is disputed, and the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "zhuge-liang-desire",
+      "question": "desire",
+      "name": "Zhuge Liang",
+      "short": "Zhuge Liang",
+      "work": "Admonition to His Nephew (誡外甥書)",
+      "excerpt": "夫志當存高遠，慕先賢，絕情欲，棄疑滯，使庶幾之志，揭然有所存，惻然有所感",
+      "translation": "One’s aim should be high and far; admire the worthies of old, cut off the passions and desires, and cast off doubt and hesitation, so that the aim one hopes for stands out clearly and moves the heart.",
+      "period": "3rd century CE",
+      "dateShort": "3rd c. CE",
+      "dateFull": "3rd century CE (attribution uncertain)",
+      "sortYear": 230,
+      "sourceLabel": "Chinese Wikisource (public-domain text)",
+      "sourceUrl": "https://zh.wikisource.org/wiki/%E8%AA%A1%E5%A4%96%E7%94%A5%E6%9B%B8",
+      "locator": "Opening sentence of the short letter.",
+      "place": "Chengdu, Shu Han, China",
+      "lat": 30.66,
+      "lng": 104.06,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Zhuge Liang served as chancellor of Shu Han from Chengdu; the linked text does not name the place or date of the letter, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/%E8%AA%A1%E5%A4%96%E7%94%A5%E6%9B%B8",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Cut off desire",
+          "why": "Zhuge Liang tells his nephew to set his aim high, admire earlier worthies, cut off the passions and desires, and drop doubt and hesitation. Desire is to be cut away so that the aim can stand out.",
+          "limit": "Advice from an older relative to a young man, in a very short letter; “passions and desires” here are those that would pull the young man from his aim, and the letter does not condemn all wishes. Attribution to Zhuge Liang rests on later sources, and the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "zhuge-liang-enough",
+      "question": "enough",
+      "name": "Zhuge Liang",
+      "short": "Zhuge Liang",
+      "work": "Memorial Reporting to the Later Ruler (自表後主)",
+      "excerpt": "臣初奉先帝，資仰於官，不自治生。今成都有桑八百株，薄田十五頃，子弟衣食，自有餘饒。",
+      "translation": "When I first served the late emperor I lived on official support and did not manage a livelihood. Now at Chengdu I have eight hundred mulberry trees and fifteen qing of poor fields, and my sons and nephews have clothing and food and more than enough.",
+      "period": "c. 230s CE",
+      "dateShort": "c. 230s CE",
+      "dateFull": "circa 230s CE",
+      "sortYear": 234,
+      "sourceLabel": "Chinese Wikisource (public-domain text)",
+      "sourceUrl": "https://zh.wikisource.org/wiki/%E8%87%AA%E8%A1%A8%E5%BE%8C%E4%B8%BB",
+      "locator": "Whole short memorial, first sentences.",
+      "place": "Chengdu, Shu Han, China",
+      "lat": 30.66,
+      "lng": 104.06,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Zhuge Liang served as chancellor of Shu Han from Chengdu and the letter is traditionally dated to his last years (c. 234 CE); the linked text does not name the place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/%E8%87%AA%E8%A1%A8%E5%BE%8C%E4%B8%BB",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "a-fair-share",
+          "facet": "Wealth held to a minimum",
+          "why": "Zhuge Liang reports that his family’s mulberry trees and small fields already leave them with plenty, and he has not sought more. Contentment with a small holding puts the passage at very little. A second, independent reading moved this placement from “very little” to “a fair share”: The quoted words name a modest estate and call it more than enough for the household’s food and clothing.",
+          "limit": "This is an official report to the emperor, written partly to show his honesty in office, so it may be as much a claim of integrity as a view of wealth. The English is the atlas’s own unreviewed translation.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "zhuge-liang-given-or-made",
       "question": "given-or-made",
       "name": "Zhuge Liang",
@@ -39948,6 +40896,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "jerome-enough",
+      "question": "enough",
+      "name": "Jerome",
+      "short": "Jerome",
+      "work": "Letter 125 to Rusticus",
+      "excerpt": "he is rich enough who has bread sufficient for his need, and he is abundantly powerful who is not reduced to be a slave.",
+      "period": "411 CE",
+      "dateShort": "411 CE",
+      "dateFull": "411 CE",
+      "sortYear": 411,
+      "sourceLabel": "W. H. Fremantle translation (Nicene and Post-Nicene Fathers, series 2, vol. 6), New Advent",
+      "sourceUrl": "https://www.newadvent.org/fathers/3001125.htm",
+      "locator": "Letter 125, section 20, the sentence beginning “For the rest amid our present miseries”.",
+      "place": "Bethlehem, Judaea (present-day West Bank)",
+      "lat": 31.7,
+      "lng": 35.2,
+      "anchorType": "Documented residence",
+      "placeNote": "Jerome lived in a monastery at Bethlehem from 386 until his death in 420, and the letter belongs to those years; the linked page does not state the place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Jerome",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Bread sufficient for need",
+          "why": "Jerome calls a person rich enough who has bread sufficient for need, so that wealth beyond bare need is not required. The standard of enough is very low.",
+          "limit": "The remark comes in a letter praising renunciation of the world to a monk, written in the shadow of invasion and famine, and it is a rhetorical maxim not a rule of economics. The English is a nineteenth-century translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "jerome-solitude-or-company",
       "question": "solitude-or-company",
       "name": "Jerome",
@@ -39980,6 +40963,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "jerome-wisdom",
+      "question": "wisdom",
+      "name": "Jerome",
+      "short": "Jerome",
+      "work": "Letter 125 to Rusticus",
+      "excerpt": "No art is ever learned without a master. Even dumb animals and wild herds follow leaders of their own.",
+      "period": "411 CE",
+      "dateShort": "411 CE",
+      "dateFull": "411 CE",
+      "sortYear": 411,
+      "sourceLabel": "W. H. Fremantle translation (Nicene and Post-Nicene Fathers, series 2, vol. 6), New Advent",
+      "sourceUrl": "https://www.newadvent.org/fathers/3001125.htm",
+      "locator": "Letter 125, section 15, the sentence beginning “No art is ever learned without a master”.",
+      "place": "Bethlehem, Judaea (present-day West Bank)",
+      "lat": 31.7,
+      "lng": 35.2,
+      "anchorType": "Documented residence",
+      "placeNote": "Jerome lived in a monastery at Bethlehem from 386 until his death in 420, and the letter belongs to those years; the linked page does not state the place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Jerome",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "The need for a master",
+          "why": "Jerome states that no art is learned without a master and cites animals that follow leaders, then urges the young monk not to rely on his own discretion. Skill and judgment are said to come from a teacher.",
+          "limit": "The claim is made to defend life in a monastery under a superior against the solitary life, and concerns the discipline of monks. The English is a nineteenth-century translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "jerome-work",
+      "question": "work",
+      "name": "Jerome",
+      "short": "Jerome",
+      "work": "Letter 125 to Rusticus",
+      "excerpt": "they regard labour as necessary not only for the support of the body but also for the salvation of the soul.",
+      "period": "411 CE",
+      "dateShort": "411 CE",
+      "dateFull": "411 CE",
+      "sortYear": 411,
+      "sourceLabel": "W. H. Fremantle translation (Nicene and Post-Nicene Fathers, series 2, vol. 6), New Advent",
+      "sourceUrl": "https://www.newadvent.org/fathers/3001125.htm",
+      "locator": "Letter 125, section 11, the sentence beginning “In Egypt the monasteries make it a rule”.",
+      "place": "Bethlehem, Judaea (present-day West Bank)",
+      "lat": 31.7,
+      "lng": 35.2,
+      "anchorType": "Documented residence",
+      "placeNote": "Jerome lived in a monastery at Bethlehem from 386 until his death in 420, and the letter belongs to those years; the linked page does not state the place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Jerome",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Labour and the soul",
+          "why": "Jerome reports that the Egyptian monasteries take labour to serve the soul's salvation as well as the body's upkeep, and admit no one unwilling to work. Work is treated as part of the religious life, not only a way to earn bread.",
+          "limit": "Jerome describes the rule of Egyptian monasteries as advice to a young monk, so the view concerns monastic labour and is reported as other men's custom. The English is a nineteenth-century translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -40426,6 +41479,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "john-cassian-forgiveness",
+      "question": "forgiveness",
+      "name": "John Cassian",
+      "short": "Cassian",
+      "work": "The Conferences, Conference 9 (Abbot Isaac on prayer), chapter 22",
+      "excerpt": "Whoever then does not from his heart forgive his brother who has offended him, by this prayer calls down upon himself not forgiveness but condemnation",
+      "period": "c. 426–428",
+      "dateShort": "c. 426–28",
+      "dateFull": "circa 426–428",
+      "sortYear": 427,
+      "sourceLabel": "Edgar C. S. Gibson translation (Nicene and Post-Nicene Fathers), Christian Classics Ethereal Library",
+      "sourceUrl": "https://ccel.org/ccel/c/cassian/conferences/cache/conferences.txt",
+      "locator": "Conference 9, chapter 22 (on the clause \"Forgive us our debts, etc.\").",
+      "place": "Marseille, France",
+      "lat": 43.3,
+      "lng": 5.37,
+      "anchorType": "Documented writing location",
+      "placeNote": "Cassian founded monasteries at Marseille and wrote the Conferences there in the 420s, recalling teachers he had met in Egypt; the conversations themselves are set in the Egyptian desert.",
+      "placeSource": "https://en.wikipedia.org/wiki/John_Cassian",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Forgiving in order to be forgiven",
+          "why": "Cassian has Abbot Isaac say that anyone who withholds forgiveness from a brother brings condemnation on himself when praying the Lord's Prayer. Forgiveness is made a flat requirement, with no condition of repentance attached.",
+          "limit": "The sentence is an abbot's reading of the petition “Forgive us our debts” for monks, and its motive is to secure God's own mercy, so it is forgiveness tied to reciprocity rather than a general theory of justice. The English is the nineteenth-century Gibson translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "john-cassian-good-at-heart",
+      "question": "good-at-heart",
+      "name": "John Cassian",
+      "short": "Cassian",
+      "work": "The Conferences, Conference 13 (third conference of Abbot Chaeremon), chapter 12",
+      "excerpt": "It cannot then be doubted that there are by nature some seeds of goodness in every soul implanted by the kindness of the Creator",
+      "period": "c. 426–428",
+      "dateShort": "c. 426–28",
+      "dateFull": "circa 426–428",
+      "sortYear": 427,
+      "sourceLabel": "Edgar C. S. Gibson translation (Nicene and Post-Nicene Fathers), Christian Classics Ethereal Library",
+      "sourceUrl": "https://ccel.org/ccel/c/cassian/conferences/cache/conferences.txt",
+      "locator": "Conference 13, chapter 12.",
+      "place": "Marseille, France",
+      "lat": 43.3,
+      "lng": 5.37,
+      "anchorType": "Documented writing location",
+      "placeNote": "Cassian founded monasteries at Marseille and wrote the Conferences there in the 420s, recalling teachers he had met in Egypt; the conversations themselves are set in the Egyptian desert.",
+      "placeSource": "https://en.wikipedia.org/wiki/John_Cassian",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "good",
+          "facet": "Seeds of goodness in every soul",
+          "why": "Cassian says every soul has by nature some seeds of goodness planted by the Creator. He adds that they do not reach perfection unless God quickens them, so goodness is present but not complete by nature. A second, independent reading moved this placement from “it depends how they are raised” to “yes”: The quoted words say seeds of goodness are in every soul “by nature”.",
+          "limit": "The sentence belongs to an argument against the view that human effort alone, or grace alone, accounts for virtue, and the next lines say the seeds need divine help to grow. It is monastic teaching, later criticised as semi-Pelagian. The English is the Gibson translation.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "john-cassian-humiliation",
       "question": "humiliation",
       "name": "John Cassian",
@@ -40458,6 +41581,111 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "john-cassian-love",
+      "question": "love",
+      "name": "John Cassian",
+      "short": "Cassian",
+      "work": "The Conferences, Conference 11 (Abbot Chaeremon on perfection), chapter 9",
+      "excerpt": "always showing a calm love in its heart towards the good and evil, the just and the unjust, in imitation of God",
+      "period": "c. 426–428",
+      "dateShort": "c. 426–28",
+      "dateFull": "circa 426–428",
+      "sortYear": 427,
+      "sourceLabel": "Edgar C. S. Gibson translation (Nicene and Post-Nicene Fathers), Christian Classics Ethereal Library",
+      "sourceUrl": "https://ccel.org/ccel/c/cassian/conferences/cache/conferences.txt",
+      "locator": "Conference 11, chapter 9.",
+      "place": "Marseille, France",
+      "lat": 43.3,
+      "lng": 5.37,
+      "anchorType": "Documented writing location",
+      "placeNote": "Cassian founded monasteries at Marseille and wrote the Conferences there in the 420s, recalling teachers he had met in Egypt; the conversations themselves are set in the Egyptian desert.",
+      "placeSource": "https://en.wikipedia.org/wiki/John_Cassian",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Love toward good and evil alike",
+          "why": "Cassian describes the perfected soul as showing the same calm love to good and evil, just and unjust, in imitation of God, who sends sun and rain on both. Love is owed to all alike, enemies included.",
+          "limit": "This is the ideal of monastic perfection, described as something reached by humility and long discipline rather than a rule for everyday duties to family or friends; the clause follows a quotation of Matthew 5:44-45. The English is the Gibson translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "john-cassian-wisdom",
+      "question": "wisdom",
+      "name": "John Cassian",
+      "short": "Cassian",
+      "work": "The Conferences, Conference 2 (Abbot Moses on discretion), chapter 10",
+      "excerpt": "True discretion, said he, is only secured by true humility. And of this humility the first proof is given by reserving everything (not only what you do but also what you think), for the scrutiny of the elders",
+      "period": "c. 426–428",
+      "dateShort": "c. 426–28",
+      "dateFull": "circa 426–428",
+      "sortYear": 427,
+      "sourceLabel": "Edgar C. S. Gibson translation (Nicene and Post-Nicene Fathers), Christian Classics Ethereal Library",
+      "sourceUrl": "https://ccel.org/ccel/c/cassian/conferences/cache/conferences.txt",
+      "locator": "Conference 2, chapter 10 (“The answer how true discretion may be gained”).",
+      "place": "Marseille, France",
+      "lat": 43.3,
+      "lng": 5.37,
+      "anchorType": "Documented writing location",
+      "placeNote": "Cassian founded monasteries at Marseille and wrote the Conferences there in the 420s, recalling teachers he had met in Egypt; the conversations themselves are set in the Egyptian desert.",
+      "placeSource": "https://en.wikipedia.org/wiki/John_Cassian",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Discretion learned from the elders",
+          "why": "Abbot Moses says that true discretion is secured by humility, whose first proof is to submit every deed and thought to the scrutiny of the elders. Practical wisdom is received from elders and their tradition, not from one's own judgment.",
+          "limit": "Discretion here is the monastic skill of judging thoughts and actions, taught to young monks by an abbot in a work Cassian wrote from memory in southern Gaul. The English is the nineteenth-century Gibson translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "john-cassian-work",
+      "question": "work",
+      "name": "John Cassian",
+      "short": "Cassian",
+      "work": "The Conferences, Conference 24 (Abbot Abraham), chapter 12",
+      "excerpt": "have chosen to procure our daily bodily sustenance by our own exertions rather than rely on the sure provision made by our relations",
+      "period": "c. 426–428",
+      "dateShort": "c. 426–28",
+      "dateFull": "circa 426–428",
+      "sortYear": 427,
+      "sourceLabel": "Edgar C. S. Gibson translation (Nicene and Post-Nicene Fathers), Christian Classics Ethereal Library",
+      "sourceUrl": "https://ccel.org/ccel/c/cassian/conferences/cache/conferences.txt",
+      "locator": "Conference 24, chapter 12 (\"Of the value of work and the harm of idleness\").",
+      "place": "Marseille, France",
+      "lat": 43.3,
+      "lng": 5.37,
+      "anchorType": "Documented writing location",
+      "placeNote": "Cassian founded monasteries at Marseille and wrote the Conferences there in the 420s, recalling teachers he had met in Egypt; the conversations themselves are set in the Egyptian desert.",
+      "placeSource": "https://en.wikipedia.org/wiki/John_Cassian",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Living by one's own hands",
+          "why": "Cassian has the abbot say the monks earn their daily food by their own labour instead of living on the support of relatives. Work is treated as the honest way to gain a living and avoid dependence.",
+          "limit": "The speaker defends manual labour against idle reading, and the chapter ends by citing “If a man does not work, neither let him eat” and prizing a harsh, laborious poverty; the setting is the Egyptian desert as recalled by Cassian. The English is the Gibson translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -40496,6 +41724,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "eznik-of-kolb-forgiveness",
+      "question": "forgiveness",
+      "name": "Eznik of Kołb",
+      "short": "Eznik",
+      "work": "Against the Sects (De Deo)",
+      "excerpt": "Où es-tu, Adam ? de peur qu’en le saisissant il ne lui laisse pas le moyen de penser à la pénitence ; et, comme (Adam) ne vint pas à résipiscence, il encourut justement pour peine, la mort.",
+      "translation": "“Where art thou, Adam?” lest, seizing him, he should leave him no means of thinking of penitence; and since Adam did not come to repentance, he justly incurred death as his penalty.",
+      "period": "c. 450 CE",
+      "dateShort": "c. 450",
+      "dateFull": "circa 450 CE",
+      "sortYear": 450,
+      "sourceLabel": "French translation of the Armenian text, Wikisource",
+      "sourceUrl": "https://fr.wikisource.org/wiki/R%C3%A9futation_des_sectes/Texte_entier",
+      "locator": "Section 18, reply to the question why God did not simply pardon Adam’s transgression.",
+      "place": "Vagharshapat, Armenia",
+      "lat": 40.16,
+      "lng": 44.29,
+      "anchorType": "Approximate association",
+      "placeNote": "Eznik is traditionally linked with the Armenian church centre near Vagharshapat; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://fr.wikisource.org/wiki/R%C3%A9futation_des_sectes/Texte_entier",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Mercy that waits for repentance",
+          "why": "Eznik says God called gently to Adam to leave room for repentance, and that death came as a just penalty only because Adam did not repent. Mercy is offered but its fruit depends on repentance, which places forgiveness on conditions.",
+          "limit": "The sentence defends God’s justice against objectors and speaks of a single scriptural event, not of forgiveness between persons. The French is a nineteenth-century translation of the Armenian, and the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "eznik-of-kolb-free-will",
       "question": "free-will",
       "name": "Eznik of Kołb",
@@ -40529,6 +41793,218 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "eznik-of-kolb-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Eznik of Kołb",
+      "short": "Eznik",
+      "work": "Against the Sects (De Deo)",
+      "excerpt": "nous pouvons comprendre que la nature de l’homme est désireuse du bien et non des maux ; car le fornicateur qui commet la fornication, tandis qu’il est encore même en acte de fornication, si quelqu’un l’appelle fornicateur, il se fâche.",
+      "translation": "We can understand that the nature of man desires the good and not evils; for the fornicator, even while committing fornication, becomes angry if someone calls him a fornicator.",
+      "period": "c. 450 CE",
+      "dateShort": "c. 450",
+      "dateFull": "circa 450 CE",
+      "sortYear": 450,
+      "sourceLabel": "French translation of the Armenian text, Wikisource",
+      "sourceUrl": "https://fr.wikisource.org/wiki/R%C3%A9futation_des_sectes/Texte_entier",
+      "locator": "Section 15, reply to those who say evils exist by nature.",
+      "place": "Vagharshapat, Armenia",
+      "lat": 40.16,
+      "lng": 44.29,
+      "anchorType": "Approximate association",
+      "placeNote": "Eznik is traditionally linked with the Armenian church centre near Vagharshapat; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://fr.wikisource.org/wiki/R%C3%A9futation_des_sectes/Texte_entier",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "good",
+          "facet": "Human nature desires the good",
+          "why": "Eznik argues that human nature desires the good and not evil, because even wrongdoers resent being called by the name of their wrong. Goodness is placed in nature itself.",
+          "limit": "The argument is aimed at dualists who say evil exists by nature, and it appears within a Christian account of free will and the fall. The French is a nineteenth-century translation of the Armenian, and the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "eznik-of-kolb-nature",
+      "question": "nature",
+      "name": "Eznik of Kołb",
+      "short": "Eznik",
+      "work": "Against the Sects (De Deo)",
+      "excerpt": "qu’ils sachent que la moitié des brutes a été faite pour les besoins (de l’homme), comme le gros et le petit bétail, et tout ce qui est bon à manger et à porter.",
+      "translation": "Let them know that half of the animals were made for the needs of man, such as the large and small livestock and everything that is good to eat and to wear.",
+      "period": "c. 450 CE",
+      "dateShort": "c. 450",
+      "dateFull": "circa 450 CE",
+      "sortYear": 450,
+      "sourceLabel": "French translation of the Armenian text, Wikisource",
+      "sourceUrl": "https://fr.wikisource.org/wiki/R%C3%A9futation_des_sectes/Texte_entier",
+      "locator": "Section 15, reply to the view that fierce beasts are evil by nature.",
+      "place": "Vagharshapat, Armenia",
+      "lat": 40.16,
+      "lng": 44.29,
+      "anchorType": "Approximate association",
+      "placeNote": "Eznik is traditionally linked with the Armenian church centre near Vagharshapat; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://fr.wikisource.org/wiki/R%C3%A9futation_des_sectes/Texte_entier",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "set-above",
+          "facet": "Beasts made for human needs",
+          "why": "Eznik says that half of the animals were made for human needs, as livestock for food and clothing. Animals are treated as made for human use, with humans set above them.",
+          "limit": "The sentence answers dualists who call fierce beasts evil by nature; the other half of the animals, in Eznik’s account, exist to keep human pride in check. The French is a nineteenth-century translation of the Armenian, and the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "saint-patrick-enough",
+      "question": "enough",
+      "name": "Saint Patrick",
+      "short": "Patrick",
+      "work": "Confession of St. Patrick",
+      "excerpt": "I know that poverty and calamity are more suitable for me than riches and luxury. But even Christ the Lord was poor for us.",
+      "period": "5th century CE",
+      "dateShort": "5th c. CE",
+      "dateFull": "fifth century CE",
+      "sortYear": 450,
+      "sourceLabel": "James O’Leary translation (1880), English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Most_Ancient_Lives_of_Saint_Patrick/The_Confession_of_St._Patrick",
+      "locator": "Late in the Confession, in the paragraph beginning “Behold, I call God to witness on my soul”.",
+      "place": "Armagh, Northern Ireland",
+      "lat": 54.35,
+      "lng": -6.65,
+      "anchorType": "Traditional association",
+      "placeNote": "Patrick’s mission in Ireland is traditionally centred on Armagh; the Confession does not say where it was written, so the pin is a general marker for his Irish ministry. The place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Saint_Patrick",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Poverty over riches",
+          "why": "Patrick says that poverty suits him better than riches and luxury and points to the poverty of Christ. Wealth is set aside in favour of having very little.",
+          "limit": "A fifth-century Latin text in James O’Leary’s 1880 English translation. Patrick writes as a bishop defending his mission against accusations of profit, so the stress on poverty also answers a charge. The bracketed passages in the translation mark text found in only some manuscripts.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "saint-patrick-forgiveness",
+      "question": "forgiveness",
+      "name": "Saint Patrick",
+      "short": "Patrick",
+      "work": "Epistle to Coroticus",
+      "excerpt": "that you will neither eat nor drink with them, nor receive their alms, until they do penance with many tears, and liberate the servants of God",
+      "period": "5th century CE",
+      "dateShort": "5th c. CE",
+      "dateFull": "fifth century CE",
+      "sortYear": 450,
+      "sourceLabel": "James O’Leary translation (1880), English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Most_Ancient_Lives_of_Saint_Patrick/St._Patrick's_Epistle_to_Coroticus",
+      "locator": "In the paragraph beginning “I beseech you, therefore, who are the holy ones of God”.",
+      "place": "Armagh, Northern Ireland",
+      "lat": 54.35,
+      "lng": -6.65,
+      "anchorType": "Traditional association",
+      "placeNote": "Patrick’s mission in Ireland is traditionally centred on Armagh; the letter does not say where it was written, so the pin is a general marker for his Irish ministry. The place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Saint_Patrick",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Penance before welcome",
+          "why": "Patrick tells the faithful to shun the raiders of Coroticus until they do penance with many tears and free their captives. Fellowship is withheld until repentance and restitution are shown, which is forgiveness earned.",
+          "limit": "A fifth-century Latin letter in James O’Leary’s 1880 English translation, written after soldiers killed and enslaved newly baptised converts. The demand is for shunning, not for punishment, and the letter is one angry appeal that does not state Patrick’s whole view.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "saint-patrick-suffering",
+      "question": "suffering",
+      "name": "Saint Patrick",
+      "short": "Patrick",
+      "work": "Confession of St. Patrick",
+      "excerpt": "the great benefits and graces which the Lord has bestowed upon me in the land of my captivity, since the only return we can make for such benefits is, after God has reproved us, to extol and confess His wonders",
+      "period": "5th century CE",
+      "dateShort": "5th c. CE",
+      "dateFull": "fifth century CE",
+      "sortYear": 450,
+      "sourceLabel": "James O’Leary translation (1880), English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Most_Ancient_Lives_of_Saint_Patrick/The_Confession_of_St._Patrick",
+      "locator": "Opening section of the Confession, in the paragraph beginning “Therefore I cannot and ought not to be silent”.",
+      "place": "Armagh, Northern Ireland",
+      "lat": 54.35,
+      "lng": -6.65,
+      "anchorType": "Traditional association",
+      "placeNote": "Patrick’s mission in Ireland is traditionally centred on Armagh; the Confession does not say where it was written, so the pin is a general marker for his Irish ministry. The place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Saint_Patrick",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "has-meaning",
+          "facet": "Captivity as a grace",
+          "why": "Patrick calls his years as a slave in Ireland a time of great benefits and graces from the Lord, and says God had reproved him. His captivity is given a purpose within God’s dealings with him.",
+          "limit": "A fifth-century Latin text in James O’Leary’s 1880 English translation, written by an old bishop looking back on his enslavement as a youth. The passage reads captivity as discipline and favour and does not speak for people who suffered without that faith.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "saint-patrick-wisdom",
+      "question": "wisdom",
+      "name": "Saint Patrick",
+      "short": "Patrick",
+      "work": "Confession of St. Patrick",
+      "excerpt": "the divine voice very often admonished me to consider whence came this wisdom, which was not in me, who neither knew God nor the number of my days.",
+      "period": "5th century CE",
+      "dateShort": "5th c. CE",
+      "dateFull": "fifth century CE",
+      "sortYear": 450,
+      "sourceLabel": "James O’Leary translation (1880), English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Most_Ancient_Lives_of_Saint_Patrick/The_Confession_of_St._Patrick",
+      "locator": "In the paragraph beginning “I will briefly say how the good God often delivered me from slavery”.",
+      "place": "Armagh, Northern Ireland",
+      "lat": 54.35,
+      "lng": -6.65,
+      "anchorType": "Traditional association",
+      "placeNote": "Patrick’s mission in Ireland is traditionally centred on Armagh; the Confession does not say where it was written, so the pin is a general marker for his Irish ministry. The place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Saint_Patrick",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Wisdom given by God",
+          "why": "Patrick says the wisdom he came to have was not in him and asks where it came from. The answer the Confession gives is God, so wisdom comes from above and not from teachers or books.",
+          "limit": "A fifth-century Latin text in James O’Leary’s 1880 translation; the sentence sits inside a bracketed passage, which marks wording found in only some manuscripts. Patrick elsewhere admits he lacked formal schooling, which colours how he speaks of learning.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -42678,6 +44154,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "yan-zhitui-enough",
+      "question": "enough",
+      "name": "Yan Zhitui",
+      "short": "Yan Zhitui",
+      "work": "Family Instructions for the Yan Clan (顏氏家訓), chapter on governing the household",
+      "excerpt": "今有施則奢，儉則吝；如能施而不奢，儉而不吝，可矣。",
+      "translation": "Nowadays whoever gives freely becomes extravagant and whoever saves becomes miserly; if one can give without extravagance and save without meanness, that will do.",
+      "period": "c. 590 CE",
+      "dateShort": "c. 590 CE",
+      "dateFull": "circa 590 CE",
+      "sortYear": 590,
+      "sourceLabel": "Chinese text, Chinese Wikisource (original; English by the atlas)",
+      "sourceUrl": "https://zh.wikisource.org/wiki/顏氏家訓/卷第1",
+      "locator": "Chapter 治家第五 (Governing the Household), the sentence beginning “今有施則奢”.",
+      "place": "Chang'an (Xi'an), Shaanxi, China",
+      "lat": 34.27,
+      "lng": 108.95,
+      "anchorType": "Approximate writing location",
+      "placeNote": "The Family Instructions are conventionally dated to Yan Zhitui's last years under the Sui, around 590, when he lived at the capital; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/顏氏家訓",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "a-fair-share",
+          "facet": "Thrift without meanness",
+          "why": "Yan Zhitui describes a middle measure in household means: give without waste and save without stinginess. The words set neither poverty nor abundance as the aim but a moderate sufficiency.",
+          "limit": "A family-instruction text addressed to Yan's sons and grandsons, advising on household management, and drawing on a saying of Confucius just before this line. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "yan-zhitui-given-or-made",
       "question": "given-or-made",
       "name": "Yan Zhitui",
@@ -42711,6 +44223,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "yan-zhitui-work",
+      "question": "work",
+      "name": "Yan Zhitui",
+      "short": "Yan Zhitui",
+      "work": "Family Instructions for the Yan Clan (顏氏家訓), chapter on governing the household",
+      "excerpt": "生民之本，要當稼穡而食，桑麻以衣。蔬果之畜，園場之所產；雞豚之善，塒圈之所生。",
+      "translation": "The basis of the people's livelihood is to farm for food and to grow hemp and mulberry for clothes; vegetables and fruit come from the garden, and good chickens and pigs from the pen.",
+      "period": "c. 590 CE",
+      "dateShort": "c. 590 CE",
+      "dateFull": "circa 590 CE",
+      "sortYear": 590,
+      "sourceLabel": "Chinese text, Chinese Wikisource (original; English by the atlas)",
+      "sourceUrl": "https://zh.wikisource.org/wiki/顏氏家訓/卷第1",
+      "locator": "Chapter 治家第五 (Governing the Household), the sentence beginning “生民之本”.",
+      "place": "Chang'an (Xi'an), Shaanxi, China",
+      "lat": 34.27,
+      "lng": 108.95,
+      "anchorType": "Approximate writing location",
+      "placeNote": "The Family Instructions are conventionally dated to Yan Zhitui's last years under the Sui, around 590, when he lived at the capital; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/顏氏家訓",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Farming for food and clothing",
+          "why": "Yan Zhitui names tilling the soil and raising crops and animals as the base of a livelihood, so that a household can supply itself. Work here is the honest way to gain a living.",
+          "limit": "A family-instruction text for a gentry household, advising self-sufficiency in a time of war and shortage; it does not discuss whether work has worth beyond providing a living. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -43524,6 +45072,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "sengcan-desire",
+      "question": "desire",
+      "name": "Sengcan (attributed)",
+      "short": "Sengcan",
+      "work": "Xinxin Ming (Inscription on Faith in Mind)",
+      "excerpt": "迷生寂亂 悟無好惡 一切二邊 良由斟酌",
+      "translation": "Delusion breeds stillness and disorder; awakening has no liking or loathing. All the pairs of opposites come only from weighing and calculating.",
+      "period": "Attributed to Sengcan (d. 606); perhaps composed in the 8th century",
+      "dateShort": "c. 600 CE",
+      "dateFull": "circa 600 CE (traditional date)",
+      "sortYear": 600,
+      "sourceLabel": "Chinese text of the Xinxin Ming, Chinese Wikisource",
+      "sourceUrl": "https://zh.wikisource.org/wiki/%E4%BF%A1%E5%BF%83%E9%8A%98",
+      "locator": "Second half of the inscription, in the lines beginning “迷生寂亂”.",
+      "place": "Mount Tianzhu (Wangong Shan), Qianshan, Anhui, China",
+      "lat": 30.73,
+      "lng": 116.47,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition holds that Sengcan lived on Wangong Mountain in Anhui after receiving transmission and returned there before his death in 606; his authorship of the Xinxin Ming is itself only putative, so the pin is traditional.",
+      "placeSource": "https://en.wikipedia.org/wiki/Sengcan",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Dropping liking and loathing",
+          "why": "The poem says that awakening has no liking and no loathing, and that opposites such as these arise only from calculation. Preference is to be let go rather than followed, which puts the passage at giving up.",
+          "limit": "The target is grasping preference in the mind, not bodily need, and the poem elsewhere says not to hate the six sense-objects, so it does not call for flight from the world. The attribution to the Third Chan Patriarch is doubted; the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "sengcan-truth",
       "question": "truth",
       "name": "Sengcan (attributed)",
@@ -43557,6 +45141,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "sengcan-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Sengcan (attributed)",
+      "short": "Sengcan",
+      "work": "Xinxin Ming (Inscription on Faith in Mind)",
+      "excerpt": "非思量處 識情難測 真如法界 無他無自",
+      "translation": "It is not a place for reckoning by thought, and the feeling mind cannot fathom it; in the realm of true suchness there is no other and no self.",
+      "period": "Attributed to Sengcan (d. 606); perhaps composed in the 8th century",
+      "dateShort": "c. 600 CE",
+      "dateFull": "circa 600 CE (traditional date)",
+      "sortYear": 600,
+      "sourceLabel": "Chinese text of the Xinxin Ming, Chinese Wikisource",
+      "sourceUrl": "https://zh.wikisource.org/wiki/%E4%BF%A1%E5%BF%83%E9%8A%98",
+      "locator": "Near the end of the inscription, in the lines beginning “非思量處”.",
+      "place": "Mount Tianzhu (Wangong Shan), Qianshan, Anhui, China",
+      "lat": 30.73,
+      "lng": 116.47,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition holds that Sengcan lived on Wangong Mountain in Anhui after receiving transmission and returned there before his death in 606; his authorship of the Xinxin Ming is itself only putative, so the pin is traditional.",
+      "placeSource": "https://en.wikipedia.org/wiki/Sengcan",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "beyond-saying",
+          "facet": "Suchness beyond thought",
+          "why": "The poem says the realm of true suchness lies where thinking does not reach and ordinary awareness cannot measure it, with neither self nor other. The ultimate is affirmed but placed beyond thought and description.",
+          "limit": "The poem closes by saying the path of words is cut off, which fits this reading; the attribution to the Third Chan Patriarch is doubted and the text may be a Tang composition. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -48749,6 +50369,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "yuan-zhen-happiness",
+      "question": "happiness",
+      "name": "Yuan Zhen",
+      "short": "Yuan Zhen",
+      "work": "Three poems grieving (遣悲懷), second poem",
+      "excerpt": "誠知此恨人人有，貧賤夫妻百事哀。",
+      "translation": "I know well that everyone has this grief, but for a poor couple every matter brings sorrow.",
+      "period": "c. 810 CE",
+      "dateShort": "c. 810 CE",
+      "dateFull": "circa 810 CE",
+      "sortYear": 810,
+      "sourceLabel": "Chinese text, Chinese Wikisource (original; English by the atlas)",
+      "sourceUrl": "https://zh.wikisource.org/wiki/遣悲懷",
+      "locator": "Second poem, lines 7–8.",
+      "place": "Jiangling, Hubei, China",
+      "lat": 30.35,
+      "lng": 112.19,
+      "anchorType": "Approximate writing association",
+      "placeNote": "The poems are dated about 809–810, after his wife Wei Cong died; the linked page gives no place. The place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/遣悲懷",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-fortune",
+          "facet": "Poverty and sorrow",
+          "why": "The poet says that grief is common to all, yet a couple living in poverty meets sorrow in everything. Happiness is made to depend on means and station, which here were lacking.",
+          "limit": "A lyric of mourning for the poet’s dead wife, written when he had risen in rank and could look back on their early poverty; the English is the atlas’s own unreviewed translation. The line is a remembered hardship, not a theory of happiness.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "yuan-zhen-mourning",
       "question": "death",
       "name": "Yuan Zhen",
@@ -49966,6 +51622,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "al-farabi-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Abu Nasr al-Farabi",
+      "short": "al-Farabi",
+      "work": "On the Perfect State (Mabadi’ ara’ ahl al-madina al-fadila), chapter on mutual need, in Dieterici’s German version",
+      "excerpt": "Ein jeder Mensch ist darauf hin geschaffen, dass er zu seinem Bestehn und dazu , dass er die höchste Stufe der Vollkommenheit erreiche, vielerlei bedarf, was er, wenn er allein ist, nicht leisten kann",
+      "translation": "Every human being is made so that, to subsist and to reach the highest degree of perfection, he needs many things that he cannot provide when he is alone.",
+      "period": "c. 942–948 CE",
+      "dateShort": "c. 945",
+      "dateFull": "circa 945 CE",
+      "sortYear": 945,
+      "sourceLabel": "Friedrich Dieterici, Der Musterstaat von Alfarabi (1900), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/dermusterstaatau00farauoft/dermusterstaatau00farauoft_djvu.txt",
+      "locator": "Chapter XXVI, “Ueber das Bedürfniss zu einem gegenseitigen Beistand bei den Menschen”, first sentence. The scanned text contains recognition errors.",
+      "place": "Baghdad (present-day Iraq)",
+      "lat": 33.34,
+      "lng": 44.4,
+      "anchorType": "Approximate writing-period location",
+      "placeNote": "Al-Farabi, born in Transoxiana, studied in Baghdad and is said to have finished this book in Syria; where and when it was written needs an editor’s confirmation, and the linked page gives the text only.",
+      "placeSource": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/F%C4%81r%C4%81b%C4%AB",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "What one cannot do alone",
+          "why": "Al-Farabi says each person needs many things for survival and for reaching the highest perfection that cannot be supplied by someone alone. Being alone is treated as a lack, and life among others as what completes a person.",
+          "limit": "A passage from the opening of his argument for cities and larger communities, in Friedrich Dieterici’s German translation of 1900 from the Arabic; the English is the atlas’s own unreviewed translation. Its reasons are the division of labour and the path to perfection, not companionship as such, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "deor-suffering",
       "question": "suffering",
       "name": "Deor (Old English poem)",
@@ -50050,6 +51742,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "yoga-vasistha-enough",
+      "question": "enough",
+      "name": "The Yoga Vasistha",
+      "short": "Yoga Vasistha",
+      "work": "Yoga Vasistha, Book I (Vairagya), ch. XIII, “Vituperation of Riches”, verse 10",
+      "excerpt": "Riches do not conduce to one’s happiness, but redound to his woe and destruction, as the plant aconite when fostered, hides in itself the fata] poison.",
+      "period": "Composed in Sanskrit, probably between the 10th and 13th centuries; translation 1891",
+      "dateShort": "c. 10th c.",
+      "dateFull": "circa tenth century (date disputed)",
+      "sortYear": 950,
+      "sourceLabel": "Vihari-Lala Mitra translation (1891), vol. 1, scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/yoga-vasishtha-valmiki-mitra_202404/ebooks/VOL%201.%20Yoga%20Vasishtha%20Maharamayana_djvu.txt",
+      "locator": "Book I, Vairagya Khanda, chapter XIII, “Vituperation of Riches”, verse 10. The scanned text contains recognition errors.",
+      "place": "Srinagar, Kashmir",
+      "lat": 34.08,
+      "lng": 74.8,
+      "anchorType": "Scholarly attribution",
+      "placeNote": "Wikipedia states that, according to Slaje, the Mokṣopāya was written on the Pradyumna hill in Śrīnagar, Kashmir, in the 10th century, a dating accepted by Leslie, and that the Yogavāsiṣṭha is its later revision.",
+      "placeSource": "https://en.wikipedia.org/wiki/Yoga_Vasistha",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Riches bring woe, not happiness",
+          "why": "Rama says that riches bring woe and destruction, as a nursed aconite plant hides a fatal poison. Wealth is treated as a danger to be kept from, so the amount worth wanting is very little.",
+          "limit": "The speaker is the young prince Rama in a mood of despair at the start of the text, and the sage Vasistha goes on to teach a different, calmer view of life in the world. The English is Vihari-Lala Mitra’s 1891 translation, and the scanned text contains recognition errors (“fata]” for “fatal”).",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "yoga-vasistha-free-will",
       "question": "free-will",
       "name": "The Yoga Vasistha",
@@ -50082,6 +51809,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "yoga-vasistha-good-at-heart",
+      "question": "good-at-heart",
+      "name": "The Yoga Vasistha",
+      "short": "Yoga Vasistha",
+      "work": "Yoga Vasistha, Book I (Vairagya), ch. XIII, “Vituperation of Riches”, verse 10",
+      "excerpt": "Men (by nature) are gentle and kind hearted to friends and strangers, until they are hardheartened by their riches, which like blasts of wind, serves to stiffen (the liquid) frost.",
+      "period": "Composed in Sanskrit, probably between the 10th and 13th centuries; translation 1891",
+      "dateShort": "c. 10th c.",
+      "dateFull": "circa tenth century (date disputed)",
+      "sortYear": 950,
+      "sourceLabel": "Vihari-Lala Mitra translation (1891), vol. 1, scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/yoga-vasishtha-valmiki-mitra_202404/ebooks/VOL%201.%20Yoga%20Vasishtha%20Maharamayana_djvu.txt",
+      "locator": "Book I, Vairagya Khanda, chapter XIII, “Vituperation of Riches”, verse 8. The scanned text contains recognition errors.",
+      "place": "Srinagar, Kashmir",
+      "lat": 34.08,
+      "lng": 74.8,
+      "anchorType": "Scholarly attribution",
+      "placeNote": "Wikipedia states that, according to Slaje, the Mokṣopāya was written on the Pradyumna hill in Śrīnagar, Kashmir, in the 10th century, a dating accepted by Leslie, and that the Yogavāsiṣṭha is its later revision.",
+      "placeSource": "https://en.wikipedia.org/wiki/Yoga_Vasistha",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "good",
+          "facet": "Kind by nature until riches harden",
+          "why": "Rama says that men are by nature gentle and kind-hearted to friends and strangers alike and are hardened only later by riches. The goodness is the starting state, and the hardness is a later corruption.",
+          "limit": "The words are Rama's complaint against wealth early in the text, and the phrase “(by nature)” is the translator's bracketed addition. The passage also shows kindness being lost to circumstance, so a reader could take it as a view that depends on upbringing. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "yoga-vasistha-wisdom",
+      "question": "wisdom",
+      "name": "The Yoga Vasistha",
+      "short": "Yoga Vasistha",
+      "work": "Yoga Vasistha, Book II (Mumukshu), ch. XI, “On the Qualifications of the Inquirer and Lecturer”, verse 43",
+      "excerpt": "The intelligent man who has 2a mind to know the truth, must diligently serve his wise preceptor with loving regard.",
+      "period": "Composed in Sanskrit, probably between the 10th and 13th centuries; translation 1891",
+      "dateShort": "c. 10th c.",
+      "dateFull": "circa tenth century (date disputed)",
+      "sortYear": 950,
+      "sourceLabel": "Vihari-Lala Mitra translation (1891), vol. 1, scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/yoga-vasishtha-valmiki-mitra_202404/ebooks/VOL%201.%20Yoga%20Vasishtha%20Maharamayana_djvu.txt",
+      "locator": "Book II, Mumukshu Khanda, chapter XI, verse 43. The scanned text contains recognition errors.",
+      "place": "Srinagar, Kashmir",
+      "lat": 34.08,
+      "lng": 74.8,
+      "anchorType": "Scholarly attribution",
+      "placeNote": "Wikipedia states that, according to Slaje, the Mokṣopāya was written on the Pradyumna hill in Śrīnagar, Kashmir, in the 10th century, a dating accepted by Leslie, and that the Yogavāsiṣṭha is its later revision.",
+      "placeSource": "https://en.wikipedia.org/wiki/Yoga_Vasistha",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Serving a wise preceptor",
+          "why": "The verse says that anyone who wants to know the truth must diligently serve a wise teacher. Knowledge is passed on by a preceptor and not found alone.",
+          "limit": "The text elsewhere says that liberation also comes from one’s own reasoning and effort and that some knowledge arrives by intuition, so this verse gives one of several sources. The English is Vihari-Lala Mitra’s 1891 translation and the scanned text contains recognition errors (“2a” for “a”).",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -50335,6 +52132,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "avicenna-wisdom",
+      "question": "wisdom",
+      "name": "Avicenna (Ibn Sina)",
+      "short": "Avicenna",
+      "work": "A Compendium on the Soul (Risala fi al-nafs), argument on the source of first principles",
+      "excerpt": "Consequently both the latter as well as the former [certainty] are gained from a godly outflow reaching unto the rational soul, and the rational soul reaching unto it",
+      "period": "early 11th century",
+      "dateShort": "c. 1020",
+      "dateFull": "circa 1020",
+      "sortYear": 1020,
+      "sourceLabel": "Edward Abbott van Dyck translation (1906), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/5/8/1/8/58186/58186-0.txt",
+      "locator": "Argument on the mental essence and its source, near the end of the section on the rational soul.",
+      "place": "Isfahan, Iran",
+      "lat": 32.65,
+      "lng": 51.67,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Avicenna spent his last fourteen years or so in Isfahan, where much of his work was composed; the date and place of this short treatise are not stated on the linked page, so the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "placeSource": "https://gutenberg.pglaf.org/5/8/1/8/58186/58186-0.txt",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "First principles from a divine outflow",
+          "why": "Avicenna argues that certainty about self-evident truths cannot come from sense, experience or study, and is given by a divine outflow that the rational soul reaches. Knowledge at its base is thus traced to a source above the learner.",
+          "limit": "The sentence concerns the first principles of reasoning (for example that a whole is greater than a part), not practical wisdom, and it sits inside an argument for the soul’s survival. The text is a 1906 English translation of the Compendium on the Soul, with bracketed additions by the translator.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -51059,6 +52891,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "marpa-the-translator-enough",
+      "question": "enough",
+      "name": "Marpa the Translator",
+      "short": "Marpa",
+      "work": "Song at the parting from his disciple Milarepa, as reported in Tibet’s Great Yogi Milarepa",
+      "excerpt": "That which enricheth the heart is the Sacred Wealth ; Desirest thou wealth? then store thou this.",
+      "period": "c. 1090s; the Life was written in the 15th century",
+      "dateShort": "c. 1090s",
+      "dateFull": "sung in the late 11th century (attributed), life compiled in the 15th century",
+      "sortYear": 1095,
+      "sourceLabel": "Kazi Dawa-Samdup translation, ed. W. Y. Evans-Wentz (1928), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "locator": "Part II, chapter 8 (The Parting from the Guru), the song beginning “Obeisance! Adoration to the Kind and Gracious Lord!”.",
+      "place": "Lhodrak, southern Tibet",
+      "lat": 28.4,
+      "lng": 91,
+      "anchorType": "Traditional association",
+      "placeNote": "Marpa’s home and school were in Lhodrak, southern Tibet, near the Bhutan border; the exact spot of this farewell is not given in the passage and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Wealth of the heart",
+          "why": "Marpa tells his disciple that the only wealth worth storing is what enriches the heart, the teaching. Material riches are not what he points the seeker toward, so little is enough.",
+          "limit": "A song put in Marpa’s mouth by his disciple’s biographer, in an early twentieth-century English version, addressed to a monk and not a householder. It redefines wealth rather than saying how much property a person needs.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "man-giac-death",
       "question": "death",
       "name": "Mãn Giác",
@@ -51162,6 +53029,181 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "milarepa-enough",
+      "question": "enough",
+      "name": "Milarepa",
+      "short": "Milarepa",
+      "work": "Tibet’s Great Yogi Milarepa (the Life of Milarepa), The Nirvana, reply to his disciples",
+      "excerpt": "acquisitions end in dispersion ; buildings, in destruction; meetings, in separation ; births, in death. Knowing this, one should, from the very first, renounce acquisition and heaping-up",
+      "period": "Composed c. 1100; the Life was written in the 15th century",
+      "dateShort": "c. 1100",
+      "dateFull": "spoken c. 1100 (attributed), life compiled in the 15th century",
+      "sortYear": 1100,
+      "sourceLabel": "Kazi Dawa-Samdup translation, ed. W. Y. Evans-Wentz (1928), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "locator": "Part II, chapter 12 (The Nirvana), the reply beginning “So be it. All worldly pursuits have but the one unavoidable and inevitable end”.",
+      "place": "Drin (Tingri), southern Tibet",
+      "lat": 28.63,
+      "lng": 87.1,
+      "anchorType": "Traditional association",
+      "placeNote": "The Life sets Milarepa’s last teachings in the Drin (Tingri) region of southern Tibet; the exact site of this discourse is not named in the passage and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Renouncing acquisition",
+          "why": "Milarepa says that every acquisition ends in dispersion and tells his disciples to renounce acquisition and heaping-up from the start. Possessions beyond bare need are treated as a loss in waiting.",
+          "limit": "A deathbed discourse in a prose life compiled long after him, in an early twentieth-century English version. It is addressed to disciples who had already left the household, and it is about renunciation more than about how much property a householder needs.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "milarepa-happiness",
+      "question": "happiness",
+      "name": "Milarepa",
+      "short": "Milarepa",
+      "work": "Tibet’s Great Yogi Milarepa (the Life of Milarepa), The Meditation in Solitude, reply to the hunters",
+      "excerpt": "Ye all seem to think me very miserable, but there is no one in the world who is so happy as myself, nor one who can boast of greater sense or a nobler and more successful life",
+      "period": "Composed c. 1100; the Life was written in the 15th century",
+      "dateShort": "c. 1100",
+      "dateFull": "spoken c. 1100 (attributed), life compiled in the 15th century",
+      "sortYear": 1100,
+      "sourceLabel": "Kazi Dawa-Samdup translation, ed. W. Y. Evans-Wentz (1928), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "locator": "Part II, chapter 10 (The Meditation in Solitude), the section on Asceticism versus Worldliness, before the hymn of a Yogi’s Race.",
+      "place": "Southwestern Tibet (Milarepa’s hermitage country)",
+      "lat": 28.4,
+      "lng": 85.9,
+      "anchorType": "Traditional association",
+      "placeNote": "The Life sets his years of solitary meditation in mountain caves of southwestern Tibet near the Nepal border; the exact cave is not given in the passage and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-oneself",
+          "facet": "Happiness in poverty",
+          "why": "Milarepa, naked and starving in a cave, tells the hunters who pity him that no one is happier than he is. His happiness does not depend on food, clothing or any outward comfort.",
+          "limit": "Told in the first person in a prose life compiled long after him, in an early twentieth-century English version, and aimed at a hunters’ offer of a worldly career. The happiness he claims is that of a yogi’s practice, not of an ordinary householder.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "milarepa-humiliation",
+      "question": "humiliation",
+      "name": "Milarepa",
+      "short": "Milarepa",
+      "work": "Tibet’s Great Yogi Milarepa (the Life of Milarepa), Meditation in Solitude, song on the sale of his field",
+      "excerpt": "By compassion I subdue the demons ; All blame I scatter to the wind, And upward turn my face.",
+      "period": "Composed c. 1100; the Life was written in the 15th century",
+      "dateShort": "c. 1100",
+      "dateFull": "sung c. 1100 (attributed), life compiled in the 15th century",
+      "sortYear": 1100,
+      "sourceLabel": "Kazi Dawa-Samdup translation, ed. W. Y. Evans-Wentz (1928), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "locator": "Part II, chapter 10 (The Meditation in Solitude), the song to his aunt that includes the lines “Take all, O aunt, and therewith happy be”.",
+      "place": "Tsa, Gungthang, southwestern Tibet",
+      "lat": 28.7,
+      "lng": 85.3,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The Life sets Milarepa’s return to his ruined home in Tsa, in the Gungthang district of southwestern Tibet; the coordinates are approximate for the district and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "an-opinion",
+          "facet": "Scattering blame to the wind",
+          "why": "Milarepa answers the blame of his relatives by scattering it to the wind and turning his face up. The insult is something he declines to carry, so its hold depends on his own response.",
+          "limit": "A song in a prose life compiled long after the saint’s death, in an early twentieth-century English version. It answers a specific family quarrel over stolen property, and the same life shows him wounded by earlier slights.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "milarepa-love",
+      "question": "love",
+      "name": "Milarepa",
+      "short": "Milarepa",
+      "work": "Tibet’s Great Yogi Milarepa (the Life of Milarepa), Song to the Geshe",
+      "excerpt": "Accustomed long to contemplating Love and Pity, I have forgot all difference between myself and others.",
+      "period": "Composed c. 1100; the Life was written in the 15th century",
+      "dateShort": "c. 1100",
+      "dateFull": "sung c. 1100 (attributed), life compiled in the 15th century",
+      "sortYear": 1100,
+      "sourceLabel": "Kazi Dawa-Samdup translation, ed. W. Y. Evans-Wentz (1928), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "locator": "Part II, chapter 12, the song beginning “Accustomed, as I’ve been, to the study of the Common Science”.",
+      "place": "Drin (Tingri), southern Tibet",
+      "lat": 28.63,
+      "lng": 87.1,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The chapter places the song at a feast in Brin (Drin), the Tingri region of southern Tibet. The song’s attribution to the historical Milarepa rests on the later Life.",
+      "placeSource": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "No difference between self and others",
+          "why": "Milarepa says long practice of love and pity has dissolved any distinction between himself and others, so that care is not ranked by closeness. Love is owed to all alike.",
+          "limit": "A song within a prose life written down by a disciple after the saint’s death, in an early twentieth-century English version by a Sikkimese translator. It is a claim about the singer’s own training, not an instruction about whom to help first.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "milarepa-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Milarepa",
+      "short": "Milarepa",
+      "work": "Tibet’s Great Yogi Milarepa (the Life of Milarepa), Meditation in Solitude",
+      "excerpt": "My happiness unknown unto my relatives, My sorrowing unknown unto mine enemies— Could thus I die, amid this Solitude, Contented would I be, I the devotee.",
+      "period": "Composed c. 1100; the Life was written in the 15th century",
+      "dateShort": "c. 1100",
+      "dateFull": "sung c. 1100 (attributed), life compiled in the 15th century",
+      "sortYear": 1100,
+      "sourceLabel": "Kazi Dawa-Samdup translation, ed. W. Y. Evans-Wentz (1928), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "locator": "Part II, chapter 10 (The Meditation in Solitude), the song of the Satisfactions that follows the visit of his sister Peta.",
+      "place": "Southwestern Tibet (Milarepa’s hermitage country)",
+      "lat": 28.4,
+      "lng": 85.9,
+      "anchorType": "Traditional association",
+      "placeNote": "The Life sets his early years of solitary meditation in mountain caves of southwestern Tibet near the Nepal border; the exact cave is not given in the passage and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/dli.ministry.06735/11677.E14458_Tibets_Great_Yogi_Milarepa_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "Dying alone in solitude",
+          "why": "Milarepa prays to live and die unseen by relatives and enemies alike, and calls that solitude his contentment. Being alone is what he commends.",
+          "limit": "A song in a prose life compiled long after him, in an early twentieth-century English version. It is the wish of a hermit-yogi, set against the visits of relatives who urge him to beg and eat with others, not general advice.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -52643,6 +54685,114 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "bernard-of-clairvaux-enough",
+      "question": "enough",
+      "name": "Bernard of Clairvaux",
+      "short": "Bernard",
+      "work": "Sermons on the Song of Songs, sermon 21",
+      "excerpt": "Ergo avarus terrena esurit ut mendicus, fidelis contemnit ut dominus. Ille possidendo mendicat, iste contemnendo servat.",
+      "translation": "So the miser hungers for earthly things like a beggar, the faithful man despises them like a master. The one begs by possessing, the other keeps by despising.",
+      "period": "c. 1140s",
+      "dateShort": "c. 1140s",
+      "dateFull": "circa 1140s",
+      "sortYear": 1140,
+      "sourceLabel": "Wikisource (la), Sermones in Canticum Canticorum (Patrologia Latina text)",
+      "sourceUrl": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_21",
+      "locator": "Sermon 21, section 8, the paragraph beginning “Ergo avarus terrena esurit ut mendicus”.",
+      "place": "Clairvaux Abbey, Champagne, France",
+      "lat": 48.14,
+      "lng": 4.79,
+      "anchorType": "Documented teaching location",
+      "placeNote": "Bernard was abbot of Clairvaux from 1115 until his death in 1153 and preached the Song of Songs sermons to the monks there, mostly in the 1130s and 1140s; the date of this sermon is a scholarly estimate.",
+      "placeSource": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_21",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "The miser as beggar",
+          "why": "The sentence says the one who clings to possessions is a beggar while the one who disdains them is the master. Wealth held beyond need enslaves, which places the passage at very little.",
+          "limit": "A monastic preacher speaking to monks who had left property; the contrast is between avarice and faith, and the passage does not say how much a householder may keep. The English in the translation field is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "bernard-of-clairvaux-forgiveness",
+      "question": "forgiveness",
+      "name": "Bernard of Clairvaux",
+      "short": "Bernard",
+      "work": "Sermons on the Song of Songs, sermon 3",
+      "excerpt": "Si dixerit mihi Jesus: Dimittuntur tibi peccata tua; nisi ego peccare desiero, quid proderit? Exui tunicam meam; si reinduero eam, quantum profeci?",
+      "translation": "If Jesus should say to me, Your sins are forgiven, unless I stop sinning, what good will it do? I have taken off my tunic; if I put it on again, how far have I got?",
+      "period": "c. 1140s",
+      "dateShort": "c. 1140s",
+      "dateFull": "circa 1140s",
+      "sortYear": 1140,
+      "sourceLabel": "Wikisource (la), Sermones in Canticum Canticorum (Patrologia Latina text)",
+      "sourceUrl": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_3",
+      "locator": "Sermon 3, section 3, the paragraph beginning “Sumpto itaque ad pedes primo osculo”.",
+      "place": "Clairvaux Abbey, Champagne, France",
+      "lat": 48.14,
+      "lng": 4.79,
+      "anchorType": "Documented teaching location",
+      "placeNote": "Bernard was abbot of Clairvaux from 1115 until his death in 1153 and preached the Song of Songs sermons to the monks there, mostly in the 1130s and 1140s; the date of this sermon is a scholarly estimate.",
+      "placeSource": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_3",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Forgiveness that must be followed by amendment",
+          "why": "The preacher says that being told his sins are forgiven helps him only if he stops sinning, and asks what he gains if he puts the old garment on again. Pardon is tied to a change of life, which places the passage at when earned.",
+          "limit": "A monastic sermon about the soul's progress on the kiss of Christ's feet, hand and mouth; it concerns God's pardon of the speaker's own sins, not how one person should treat another's wrong. The English in the translation field is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "bernard-of-clairvaux-hope",
+      "question": "hope",
+      "name": "Bernard of Clairvaux",
+      "short": "Bernard",
+      "work": "Sermons on the Song of Songs, sermon 51",
+      "excerpt": "est locus inter timorem et securitatem, tanquam inter laevam et dexteram, media videlicet spes, in qua mens et conscientia, molli nimirum supposito charitatis stratu, suavissime requiescit.",
+      "translation": "there is a place between fear and security, as between left and right, namely hope in the middle, in which the mind and conscience, with the soft bed of charity laid beneath, rest most sweetly.",
+      "period": "c. 1140s",
+      "dateShort": "c. 1140s",
+      "dateFull": "circa 1140s",
+      "sortYear": 1140,
+      "sourceLabel": "Wikisource (la), Sermones in Canticum Canticorum (Patrologia Latina text)",
+      "sourceUrl": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_51",
+      "locator": "Sermon 51, section 10, the paragraph beginning “Si dormiatis, inquit, inter medios cleros”.",
+      "place": "Clairvaux Abbey, Champagne, France",
+      "lat": 48.14,
+      "lng": 4.79,
+      "anchorType": "Documented teaching location",
+      "placeNote": "Bernard was abbot of Clairvaux from 1115 until his death in 1153 and preached the Song of Songs sermons to the monks there, mostly in the 1130s and 1140s; the date of this sermon is a scholarly estimate.",
+      "placeSource": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_51",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope as the resting place between fear and security",
+          "why": "The preacher places hope between fear and security as the spot where mind and conscience rest most sweetly on a bed of charity. Hope is treated as a settled good of the soul, which places the passage at a strength.",
+          "limit": "A monastic sermon that reads the Psalm verse about sleeping among the lots as an allegory of the soul's stages, in which hope gives way to charity driving out fear; it speaks of hope in God, not of hope in general. The English in the translation field is the atlas’s own unreviewed translation.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "bernard-of-clairvaux-humiliation",
       "question": "humiliation",
       "name": "Bernard of Clairvaux",
@@ -52676,6 +54826,78 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "bernard-of-clairvaux-love",
+      "question": "love",
+      "name": "Bernard of Clairvaux",
+      "short": "Bernard",
+      "work": "Sermons on the Song of Songs, sermon 12",
+      "excerpt": "liberalem benignumque exhibeas, non tantum parentibus sive cognatis tuis, aut quos tibi vel benefactores tenes, vel benefacturos speras: nam et ethnici hoc faciunt (Matth. V, 47); sed, iuxta Pauli consilium, studeas operari bonum ad omnes",
+      "translation": "Show yourself generous and kind, not only to your parents or kin, or to those you hold as benefactors or hope will be, for even the heathen do that; but, following Paul's counsel, strive to do good to all.",
+      "period": "c. 1140s",
+      "dateShort": "c. 1140s",
+      "dateFull": "circa 1140s",
+      "sortYear": 1140,
+      "sourceLabel": "Wikisource (la), Sermones in Canticum Canticorum (Patrologia Latina text)",
+      "sourceUrl": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_12",
+      "locator": "Sermon 12, section 7, the paragraph beginning “Tu quoque si te induas viscera misericordiae”.",
+      "place": "Clairvaux Abbey, Champagne, France",
+      "lat": 48.14,
+      "lng": 4.79,
+      "anchorType": "Documented teaching location",
+      "placeNote": "Bernard was abbot of Clairvaux from 1115 until his death in 1153 and preached the Song of Songs sermons to the monks there, mostly in the 1130s and 1140s; the date of this sermon is a scholarly estimate.",
+      "placeSource": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_12",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Kindness beyond kin and benefactors",
+          "why": "The preacher tells his monks that kindness limited to kin and benefactors is no better than the heathen's, and bids them do good to all. The words reject a nearer-first rule, which places the passage at everyone alike.",
+          "limit": "A sermon addressed to monks, drawing on Matthew and Galatians; the sentence goes on to name even the enemy, but the “all” is owed for God's sake, within a Christian frame. The English in the translation field is the atlas’s own unreviewed translation, and the Latin keeps the page’s scripture references.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "bernard-of-clairvaux-wisdom",
+      "question": "wisdom",
+      "name": "Bernard of Clairvaux",
+      "short": "Bernard",
+      "work": "Sermons on the Song of Songs, sermon 28",
+      "excerpt": "Non quaeras sapientiam in oculo carnis, quia caro et sanguis non revelat eam, sed spiritus",
+      "translation": "Do not look for wisdom in the eye of the flesh, for flesh and blood do not reveal it, but the spirit.",
+      "period": "c. 1140s",
+      "dateShort": "c. 1140s",
+      "dateFull": "circa 1140s",
+      "sortYear": 1140,
+      "sourceLabel": "Wikisource (la), Sermones in Canticum Canticorum (Patrologia Latina text)",
+      "sourceUrl": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_28",
+      "locator": "Sermon 28, section 8, the paragraph beginning “Bona et vera sapientia trahitur de occultis”.",
+      "place": "Clairvaux Abbey, Champagne, France",
+      "lat": 48.14,
+      "lng": 4.79,
+      "anchorType": "Documented teaching location",
+      "placeNote": "Bernard was abbot of Clairvaux from 1115 until his death in 1153 and preached the Song of Songs sermons to the monks there, mostly in the 1130s and 1140s; the date of this sermon is a scholarly estimate.",
+      "placeSource": "https://la.wikisource.org/wiki/Sermones_in_Canticum_Canticorum/Sermo_28",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Wisdom revealed by spirit, not senses",
+          "why": "The preacher says wisdom is not found by the senses, and that flesh and blood do not reveal it; the spirit does. Wisdom comes from a source above ordinary perception, which places the passage at within or above.",
+          "limit": "The sentence echoes Matthew 16:17 and is aimed at trusting sight over the word of God, in a sermon on the Magdalene meeting the risen Christ; it is not a general theory of learning. The English in the translation field is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -52837,6 +55059,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "basavanna-inward-or-others",
+      "question": "inward-or-others",
+      "work": "Vachana “Uḷḷavaru śivālaya māḍiharu”",
+      "excerpt": "ಉಳ್ಳವರು ಶಿವಾಲಯ ಮಾಡಿಹರು, ನಾನೇನ ಮಾಡುವೆ ಬಡವನಯ್ಯಾ. ಎನ್ನ ಕಾಲೇ ಕಂಬ, ದೇಹವೇ ದೇಗುಲ, ಶಿರ ಹೊನ್ನ ಕಲಶವಯ್ಯಾ.",
+      "translation": "The rich make temples for Shiva; what shall I do, a poor man? My legs are the pillars, my body the shrine, my head the golden pinnacle.",
+      "period": "12th century",
+      "dateShort": "12th c.",
+      "dateFull": "12th century (traditionally c. 1150)",
+      "sortYear": 1150,
+      "sourceLabel": "Kannada Wikisource, Basavanna’s vachanas",
+      "sourceUrl": "https://kn.wikisource.org/wiki/%E0%B2%89%E0%B2%B3%E0%B3%8D%E0%B2%B3%E0%B2%B5%E0%B2%B0%E0%B3%81_%E0%B2%B6%E0%B2%BF%E0%B2%B5%E0%B2%BE%E0%B2%B2%E0%B2%AF_%E0%B2%AE%E0%B2%BE%E0%B2%A1%E0%B2%BF%E0%B2%B9%E0%B2%B0%E0%B3%81",
+      "locator": "The vachana beginning “ಉಳ್ಳವರು ಶಿವಾಲಯ ಮಾಡಿಹರು”.",
+      "name": "Basavaṇṇa",
+      "short": "Basavaṇṇa",
+      "place": "Kalyāṇa (Basavakalyan), Karnataka, India",
+      "lat": 17.87,
+      "lng": 76.95,
+      "anchorType": "Traditional association",
+      "placeNote": "Basavanna’s work is traditionally placed at Kalyana, where he served at the court and gathered the devotees of the Anubhava Mantapa. The Wikisource page gives the text without a place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://kn.wikisource.org/wiki/%E0%B2%89%E0%B2%B3%E0%B3%8D%E0%B2%B3%E0%B2%B5%E0%B2%B0%E0%B3%81_%E0%B2%B6%E0%B2%BF%E0%B2%B5%E0%B2%BE%E0%B2%B2%E0%B2%AF_%E0%B2%AE%E0%B2%BE%E0%B2%A1%E0%B2%BF%E0%B2%B9%E0%B2%B0%E0%B3%81",
+      "review": "draft",
+      "readings": {
+        "inward-or-others": {
+          "score": "inward",
+          "facet": "The body as temple",
+          "why": "The poet answers the rich man’s stone temple by making his own legs the pillars, his body the shrine and his head the golden pinnacle. The place to worship is found in oneself, not in a building or through others.",
+          "limit": "A short devotional vachana, which goes on to say that standing temples decay while the moving, living devotee does not, so it also praises serving living devotees. The English is the atlas’s own unreviewed translation, and the Wikisource text gives the vachana without a date.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -53904,6 +56162,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "attar-hope",
+      "question": "hope",
+      "name": "Farid al-Din ʿAttar",
+      "short": "Attar",
+      "work": "The Conference of the Birds (FitzGerald’s Bird Parliament)",
+      "excerpt": "In Hope and Faith, and leave to Him the rest, For He who fix'd the Race, and knew its Length And Danger, also knew the Runner's Strength.",
+      "period": "Persian poem c. 1177; English version published 1889",
+      "dateShort": "c. 1177",
+      "dateFull": "circa 1177",
+      "sortYear": 1177,
+      "sourceLabel": "Edward FitzGerald version, scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/BirdParliamentEnglishFareeduddinAttaarFitzgerald/bird-parliament-english%20Fareeduddin%20Attar%20Fitzgerald_djvu.txt",
+      "locator": "Early in the poem, where the hoopoe urges the doubtful birds to set out (around line 640). The scanned text contains recognition errors.",
+      "place": "Nishapur (present-day Iran)",
+      "lat": 36.21,
+      "lng": 58.8,
+      "anchorType": "Approximate home association",
+      "placeNote": "Attar lived and worked as an apothecary at Nishapur. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/BirdParliamentEnglishFareeduddinAttaarFitzgerald/bird-parliament-english%20Fareeduddin%20Attar%20Fitzgerald_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope and faith on the road",
+          "why": "The wise leader tells the birds to do their best in hope and faith and leave the rest to God, who set the race and knew the runner’s strength. Hope is joined to trust and sends the travellers on, which makes it a strength.",
+          "limit": "FitzGerald’s free 1889 abridgement of Attar’s Persian poem, in which the lines are his own wording of the hoopoe’s exhortation to the birds before their journey. Elsewhere the poem shows hope turned to despair on the road, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "attar-lasting-self",
       "question": "lasting-self",
       "name": "Farid al-Din ʿAttar",
@@ -54529,6 +56822,185 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "giraldus-cambrensis-enough",
+      "question": "enough",
+      "name": "Giraldus Cambrensis",
+      "short": "Giraldus",
+      "work": "The Description of Wales, preface to Stephen Langton",
+      "excerpt": "With these gratifying ideas I rest contented and delighted, valuing moderation more than intemperance, and an honourable sufficiency more than superfluity",
+      "period": "c. 1194",
+      "dateShort": "c. 1194",
+      "dateFull": "circa 1194",
+      "sortYear": 1194,
+      "sourceLabel": "Sir Richard Colt Hoare translation (1806), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/0/9/1092/1092-0.txt",
+      "locator": "Preface to Stephen Langton, Archbishop of Canterbury, at the end of the preface and before the contents.",
+      "place": "Brecon, Wales",
+      "lat": 51.95,
+      "lng": -3.39,
+      "anchorType": "Traditional association",
+      "placeNote": "Giraldus was archdeacon of Brecon from about 1175 and drew on his Welsh travels, but he is thought to have finished the Description in about 1194 while withdrawn to study, possibly at Lincoln; the linked text does not state where it was written, so the pin is a general marker for his Welsh base and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Gerald_of_Wales",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "a-fair-share",
+          "facet": "Sufficiency over excess",
+          "why": "Giraldus says he is content with an honourable sufficiency and values it above superfluity. Enough is a modest, decent measure, neither bare subsistence nor as much as can be had.",
+          "limit": "A preface by a Welsh-Norman churchman defending his scholarly life against the pursuit of wealth, in Sir Richard Colt Hoare’s 1806 translation of the Latin. He wrote as a cleric who sought high church office, so the praise of moderation is partly a statement of how he wished to be seen.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "avvaiyar-enough",
+      "question": "enough",
+      "work": "Nalvazhi, verse 28",
+      "excerpt": "உண்பது நாழி; உடுப்பது நான்கு முழம்; எண்பது கோடி நினைந்து எண்ணுவன; கண் புதைந்த மாந்தர் குடிவாழ்க்கை, மண்ணின் கலம் போல,",
+      "translation": "One eats a measure of rice and wears four cubits of cloth, yet the mind plans for eighty crores; the household life of such blind people is, like a clay pot, grief until death.",
+      "sourceLabel": "Tamil Wikisource, Nalvazhi (Neethik Kalanjiyam)",
+      "sourceUrl": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%B4%E0%AE%BF",
+      "locator": "Verse 28, beginning “உண்பது நாழி”.",
+      "placeSource": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%B4%E0%AE%BF",
+      "name": "Avvaiyar",
+      "short": "Avvaiyar",
+      "period": "c. 12th to 14th century (traditional attribution)",
+      "dateShort": "c. 12th–14th c.",
+      "dateFull": "traditionally the 12th century; the dating of the Avvaiyar texts is uncertain",
+      "sortYear": 1200,
+      "place": "Madurai, Tamil Nadu, India",
+      "lat": 9.93,
+      "lng": 78.12,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition links the poet Avvaiyar to the Tamil country and the Pandya and Chola courts; the texts do not name where each work was composed, and several women poets bear the name. The pin is a general Tamil Nadu association, and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "What a body needs",
+          "why": "The verse sets what a person actually consumes, a measure of rice and four cubits of cloth, against the eighty crores the mind plans for, and calls that striving a life of unrest. Little is needed, and the wish for more is the burden.",
+          "limit": "Nalvazhi is a collection of moral verses attributed to Avvaiyar, whose dating is uncertain. The English is the atlas’s own unreviewed translation, and the verse is a warning against greed, not a rule about any amount.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "avvaiyar-forgiveness",
+      "question": "forgiveness",
+      "work": "Moodurai (Vakkundam), verse 31",
+      "excerpt": "சாந்தனையும் தீயனவே செய்திடினும் தாம்அவரை ஆந்தனையும் காப்பர் அறிவுடையோர் - மாந்தர் குறைக்கும் தனையும் குளிர்நிழலைத் தந்து மறைக்குமாம் கண்டீர் மரம்.",
+      "translation": "Even if people do them nothing but harm until death, the wise protect them as long as they can; look, the tree gives cool shade even to those who cut it down.",
+      "sourceLabel": "Tamil Wikisource, Moodurai",
+      "sourceUrl": "https://ta.wikisource.org/wiki/%E0%AE%AE%E0%AF%82%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+      "locator": "Verse 31, beginning “சாந்தனையும் தீயனவே செய்திடினும்”.",
+      "placeSource": "https://ta.wikisource.org/wiki/%E0%AE%AE%E0%AF%82%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+      "name": "Avvaiyar",
+      "short": "Avvaiyar",
+      "period": "c. 12th to 14th century (traditional attribution)",
+      "dateShort": "c. 12th–14th c.",
+      "dateFull": "traditionally the 12th century; the dating of the Avvaiyar texts is uncertain",
+      "sortYear": 1200,
+      "place": "Madurai, Tamil Nadu, India",
+      "lat": 9.93,
+      "lng": 78.12,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition links the poet Avvaiyar to the Tamil country and the Pandya and Chola courts; the texts do not name where each work was composed, and several women poets bear the name. The pin is a general Tamil Nadu association, and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Good for harm",
+          "why": "The verse says the wise protect those who do them harm for as long as they can, as a tree shades the people cutting it down. Wrongs are met with care, with no condition set.",
+          "limit": "Moodurai is a short didactic poem attributed to Avvaiyar, and an earlier verse in it says kindness done to people without compassion is wasted, so its wider teaching is more guarded. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "avvaiyar-free-will",
+      "question": "free-will",
+      "work": "Nalvazhi, verse 37",
+      "excerpt": "வினைப் பயனை வெல்வதற்கு வேதம் முதலாம் அனைத்து ஆய நூலகத்தும் இல்லை; நினைப்பது எனக் கண்ணுறுவது அல்லால், கவலை படேல்; நெஞ்சே!",
+      "translation": "To overcome the fruit of one’s deeds there is nothing in all the books, the Vedas and the rest; do not worry, heart, about anything except what you meet as it comes.",
+      "sourceLabel": "Tamil Wikisource, Nalvazhi (Neethik Kalanjiyam)",
+      "sourceUrl": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%B4%E0%AE%BF",
+      "locator": "Verse 37, beginning “வினைப் பயனை வெல்வதற்கு”.",
+      "placeSource": "https://ta.wikisource.org/wiki/%E0%AE%A8%E0%AF%80%E0%AE%A4%E0%AE%BF%E0%AE%95%E0%AF%8D_%E0%AE%95%E0%AE%B3%E0%AE%9E%E0%AF%8D%E0%AE%9A%E0%AE%BF%E0%AE%AF%E0%AE%AE%E0%AF%8D/%E0%AE%A8%E0%AE%B2%E0%AF%8D%E0%AE%B5%E0%AE%B4%E0%AE%BF",
+      "name": "Avvaiyar",
+      "short": "Avvaiyar",
+      "period": "c. 12th to 14th century (traditional attribution)",
+      "dateShort": "c. 12th–14th c.",
+      "dateFull": "traditionally the 12th century; the dating of the Avvaiyar texts is uncertain",
+      "sortYear": 1200,
+      "place": "Madurai, Tamil Nadu, India",
+      "lat": 9.93,
+      "lng": 78.12,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition links the poet Avvaiyar to the Tamil country and the Pandya and Chola courts; the texts do not name where each work was composed, and several women poets bear the name. The pin is a general Tamil Nadu association, and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "The fruit of deeds",
+          "why": "The verse says that no scripture, not even the Vedas, can overcome the result of past deeds, and advises the heart to take what comes without worry. What befalls a person is treated as fixed by earlier action.",
+          "limit": "The verse ends by saying that fate does not touch those who reach heaven, so it excepts liberation. The text is a collection of moral verses attributed to Avvaiyar, and the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "avvaiyar-wisdom",
+      "question": "wisdom",
+      "work": "Moodurai (Vakkundam), verse 8",
+      "excerpt": "நீர்அளவே ஆகுமாம் நீர்ஆம்பல் தான்கற்ற நூல்அளவே ஆகுமாம் நுண்அறிவு - மேலைத் தவத்தளவே ஆகுமாம் தான்பெற்ற செல்வம் குலத்தளவே ஆகுங் குணம்",
+      "translation": "The water lily grows only to the depth of the water; fine understanding is only as much as the books one has learned; wealth is as much as past merit; character is as the family.",
+      "sourceLabel": "Tamil Wikisource, Moodurai",
+      "sourceUrl": "https://ta.wikisource.org/wiki/%E0%AE%AE%E0%AF%82%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+      "locator": "Verse 8, beginning “நீர்அளவே ஆகுமாம் நீர்ஆம்பல்”.",
+      "placeSource": "https://ta.wikisource.org/wiki/%E0%AE%AE%E0%AF%82%E0%AE%A4%E0%AF%81%E0%AE%B0%E0%AF%88",
+      "name": "Avvaiyar",
+      "short": "Avvaiyar",
+      "period": "c. 12th to 14th century (traditional attribution)",
+      "dateShort": "c. 12th–14th c.",
+      "dateFull": "traditionally the 12th century; the dating of the Avvaiyar texts is uncertain",
+      "sortYear": 1200,
+      "place": "Madurai, Tamil Nadu, India",
+      "lat": 9.93,
+      "lng": 78.12,
+      "anchorType": "Traditional association",
+      "placeNote": "Tradition links the poet Avvaiyar to the Tamil country and the Pandya and Chola courts; the texts do not name where each work was composed, and several women poets bear the name. The pin is a general Tamil Nadu association, and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Learning and understanding",
+          "why": "The verse compares understanding to a water lily that rises only as high as the water is deep, and says fine intelligence is only as great as the books a person has learned. Wisdom is made by study.",
+          "limit": "Moodurai is a short didactic poem attributed to Avvaiyar. The same verse ties wealth to past merit and character to family, so its view of what shapes a person is wider than study. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "havamal-death",
       "question": "death",
       "name": "Hávamál (the Sayings of the High One)",
@@ -54844,6 +57316,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "rustaveli-enough",
+      "question": "enough",
+      "name": "Shota Rustaveli",
+      "short": "Rustaveli",
+      "work": "The Man in the Panther’s Skin, introductory quatrains",
+      "excerpt": "With what Fate gives to a man, therewithal should he be content, and so (? contentedly) speak of it.",
+      "period": "c. 1200",
+      "dateShort": "c. 1200",
+      "dateFull": "circa 1200",
+      "sortYear": 1200,
+      "sourceLabel": "Marjory Wardrop translation (1912), Internet Archive full text",
+      "sourceUrl": "https://archive.org/download/maninpanthersski0000shot/maninpanthersski0000shot_djvu.txt",
+      "locator": "Introductory quatrain 18. The scanned text contains recognition errors.",
+      "place": "Tbilisi, Georgia",
+      "lat": 41.72,
+      "lng": 44.8,
+      "anchorType": "Traditional association",
+      "placeNote": "Rustaveli is traditionally associated with the court of Queen Tamar, whose capital was Tbilisi; the poem’s place of writing is not documented. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/download/maninpanthersski0000shot/maninpanthersski0000shot_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Contentment with one’s lot",
+          "why": "The poet counsels being content with whatever fate has given and speaking of it contentedly. This puts the measure of enough at what one has received, not at what could be gained.",
+          "limit": "A poet’s general maxim in the opening stanzas of a medieval verse romance, with no figures or example of wealth; the bracketed query is the translator’s. Marjory Wardrop’s 1912 English prose; the scanned text may contain recognition errors.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "rustaveli-forgiveness",
       "question": "forgiveness",
       "name": "Shota Rustaveli",
@@ -54911,6 +57418,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "rustaveli-love",
+      "question": "love",
+      "name": "Shota Rustaveli",
+      "short": "Rustaveli",
+      "work": "The Man in the Panther’s Skin, King Rostevan’s counsel to his daughter",
+      "excerpt": "Since the sun shines alike on roses and middens, be not thou weary of mercy to great and small.",
+      "period": "c. 1200",
+      "dateShort": "c. 1200",
+      "dateFull": "circa 1200",
+      "sortYear": 1200,
+      "sourceLabel": "Marjory Wardrop translation (1912), English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Man_in_the_Panther%27s_Skin/Chapter_1",
+      "locator": "Chapter 1, stanza 49, in the king’s counsel when he makes Tinatin ruler.",
+      "place": "Tbilisi, Georgia",
+      "lat": 41.72,
+      "lng": 44.8,
+      "anchorType": "Traditional association",
+      "placeNote": "Rustaveli is traditionally associated with the court of Queen Tamar, whose capital was Tbilisi; the poem’s place of writing is not documented. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/The_Man_in_the_Panther%27s_Skin/Chapter_1",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Mercy to great and small",
+          "why": "The king tells the new ruler to show mercy to high and low without tiring, and gives the sun shining alike on roses and dung-heaps as the reason. Care is owed to all, not first to one’s own.",
+          "limit": "Advice by a king to his daughter inside a medieval verse romance, aimed at a ruler’s duties of generosity and justice, so it speaks of mercy in office more than of private love. Marjory Wardrop’s 1912 English prose.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -55709,6 +58251,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "sakya-pandita-enough",
+      "question": "enough",
+      "name": "Sakya Pandita",
+      "short": "Sakya Pandita",
+      "work": "Subhashita Ratna Nidhi (Treasury of Elegant Sayings), as rendered by Alexander Csoma de Kőrös",
+      "excerpt": "The wealth of a man who is contented with little, is inexhaustible; he who seeks always and is never satisfied, will have a continual rain of sorrow.",
+      "period": "13th century (Csoma’s paper written 1833)",
+      "dateShort": "13th c.",
+      "dateFull": "the 13th century, in the time of Chinggis Khan’s successors",
+      "sortYear": 1250,
+      "sourceLabel": "Theodore Duka, Life and Works of Alexander Csoma de Körös (1885), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/4/0/5/74056/74056-0.txt",
+      "locator": "Chapter XV, “A Brief Notice of Subháshita Ratna Nidhi of Saskya Pandita”, the aphorism after the list of chapters.",
+      "place": "Sakya Monastery, Tsang, Tibet",
+      "lat": 28.9,
+      "lng": 88.02,
+      "anchorType": "Documented writing location",
+      "placeNote": "Csoma’s notice, printed at the linked page, says the author resided in the Sa-skya Monastery in the province of Ts’ang, central Tibet. The coordinates are those of Sakya town.",
+      "placeSource": "https://gutenberg.pglaf.org/7/4/0/5/74056/74056-0.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Contentment with little",
+          "why": "The saying calls the wealth of a man content with little inexhaustible and says the one who is never satisfied will have a rain of sorrow. Little is enough, and craving more brings grief.",
+          "limit": "A verse aphorism from a 13th-century Tibetan collection of moral maxims, known here only through Csoma de Kőrös’s summary of his own paper, printed in Duka’s 1885 biography. The wording is Csoma’s English, and Duka says only 234 of the 454 verses were given.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "shaikh-farid-desire",
       "question": "desire",
       "name": "Shaikh Farid",
@@ -56056,6 +58633,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "the-mabinogion-hope",
+      "question": "hope",
+      "name": "The Mabinogion",
+      "short": "Mabinogion",
+      "work": "The Dream of Maxen Wledig, in Lady Charlotte Guest’s translation",
+      "excerpt": "And as thou knowest not what day or what night good news may come to thee, the hope thereof will support thee.",
+      "period": "c. 1100–1400 CE",
+      "dateShort": "c. 12th–14th c. CE",
+      "dateFull": "compiled between the twelfth and fourteenth centuries CE, from older Welsh tales",
+      "sortYear": 1250,
+      "sourceLabel": "Lady Charlotte Guest translation (1849), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/5/1/6/5160/5160-0.txt",
+      "locator": "The Dream of Maxen Wledig, in the reply of the wise men of Rome after the emperor describes his dream.",
+      "place": "Mid Wales",
+      "lat": 52.4,
+      "lng": -3.8,
+      "anchorType": "Approximate regional association",
+      "placeNote": "The tales were written down in Welsh in the Middle Ages and survive in manuscripts of the thirteenth to fourteenth centuries; the exact place of composition is unknown, so the pin marks mid Wales as a general region and still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Mabinogion",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope as support",
+          "why": "The wise men of Rome tell the emperor that, because good news may come on any day or night, hope will support him while he searches. Hope is named as a source of strength during a long wait.",
+          "limit": "Advice spoken by a group of counsellors inside a medieval Welsh tale, not an author’s own statement, in a nineteenth-century English rendering. The tale then shows the emperor’s dream coming true, which the sentence assumes.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -58370,6 +60982,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "njals-saga-forgiveness",
+      "name": "Njál’s Saga (anonymous)",
+      "short": "Njál’s Saga",
+      "work": "The Story of Burnt Njal, ch. 110",
+      "excerpt": "Hauskuld said these words when he fell-- \"God help me, and forgive you!\"",
+      "period": "c. 1280",
+      "dateShort": "c. 1280",
+      "dateFull": "c. 1280",
+      "sortYear": 1280,
+      "sourceLabel": "George Webbe Dasent translation (1861), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/7/9/1/17919/17919.txt",
+      "locator": "Chapter CX, the slaying of Hauskuld, the Priest Whiteness.",
+      "place": "Southern Iceland",
+      "lat": 63.8,
+      "lng": -20.2,
+      "anchorType": "Approximate region of composition",
+      "placeNote": "The saga is set in the south of Iceland and is thought to have been written there by an unknown author. The pin is a rough marker and still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/7/9/1/17919/17919.txt",
+      "review": "draft",
+      "question": "forgiveness",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Last words of a slain man",
+          "why": "Hauskuld, struck down by Njal's sons, prays for his killers to be forgiven as he falls. The words ask pardon for the wrong done to him with no demand for amends.",
+          "limit": "A character's dying words in a saga, set among a feud culture in which revenge was a duty; the forgiveness is voiced as a prayer to God and the saga's own people do not follow it. The English is Dasent's 1861 translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "njals-saga-hope",
+      "name": "Njál’s Saga (anonymous)",
+      "short": "Njál’s Saga",
+      "work": "The Story of Burnt Njal, ch. 128",
+      "excerpt": "put your faith in God, and believe that He is so merciful that He will not let us burn both in this world and the next.",
+      "period": "c. 1280",
+      "dateShort": "c. 1280",
+      "dateFull": "c. 1280",
+      "sortYear": 1280,
+      "sourceLabel": "George Webbe Dasent translation (1861), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/7/9/1/17919/17919.txt",
+      "locator": "Chapter CXXVIII, Njal’s words to the women inside the burning house.",
+      "place": "Southern Iceland",
+      "lat": 63.8,
+      "lng": -20.2,
+      "anchorType": "Approximate region of composition",
+      "placeNote": "The saga is set in the south of Iceland and is thought to have been written there by an unknown author. The pin is a rough marker and still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/7/9/1/17919/17919.txt",
+      "review": "draft",
+      "question": "hope",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Faith in mercy under attack",
+          "why": "Njal urges the household trapped in the burning house to keep faith in God's mercy and not to shriek. The words hold trust as a power that is to be kept even as the fire closes in.",
+          "limit": "The words are spoken by a character in a thirteenth-century saga, and the narrator's own view is not stated. The speaker is facing certain death, so the hope is for the next world and not for escape. The English is Dasent's 1861 translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "njals-saga",
       "name": "Njál’s Saga (anonymous)",
       "short": "Njál’s Saga",
@@ -59228,6 +61910,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "shabistari-wisdom",
+      "question": "wisdom",
+      "name": "Mahmud Shabistari",
+      "short": "Shabistari",
+      "work": "Gulshan-i Raz (The Mystic Rose Garden), answer to the first question",
+      "excerpt": "To him, whom God guides not into the road, It will not be disclosed by use of logic.",
+      "period": "1311 CE",
+      "dateShort": "1311",
+      "dateFull": "1311 CE",
+      "sortYear": 1311,
+      "sourceLabel": "E. H. Whinfield translation (Gulshan i raz, 1880), scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/gulshanirazmysti00shabuoft/gulshanirazmysti00shabuoft_djvu.txt",
+      "locator": "Answer I, couplets around number 85, the couplet after \"The lightning of divine guidance illumines us\". The scanned text contains recognition errors.",
+      "place": "Tabriz, Iran",
+      "lat": 38.08,
+      "lng": 46.29,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Shabistari lived near Tabriz; the poem is dated 1311 and was written in answer to questions sent from Khorasan, but the linked text does not state where it was composed, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Mahmud_Shabistari",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Guidance that logic cannot give",
+          "why": "The couplet says that whoever is not set on the road by God will not have the truth disclosed by logic. Wisdom is given by divine guidance, not reached by argument or by study.",
+          "limit": "A Sufi poem of 1311 in Whinfield's 1880 rhymed English version, for which the scanned text has recognition errors. The poem still uses reasoning, and the couplet sits among lines that call logic a bondage of forms rather than something to discard in all cases.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -60141,6 +62858,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "ashiq-pasha-desire",
+      "question": "desire",
+      "name": "Ashiq Pasha",
+      "short": "Ashiq Pasha",
+      "work": "A History of Ottoman Poetry, vol. I, Latifi’s report of a saying of Ashiq Pasha",
+      "excerpt": "dervishhood is the plucking from the heart the love of ' the all beside,' ' and the freeing of the soul from the fetters of the world",
+      "period": "saying reported in the sixteenth century; Ashiq died c. 1333",
+      "dateShort": "c. 1330s",
+      "dateFull": "early fourteenth century, reported c. 1546",
+      "sortYear": 1330,
+      "sourceLabel": "E. J. W. Gibb, A History of Ottoman Poetry (1900–04), volume I, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/historyofottoman01gibbuoft/historyofottoman01gibbuoft_djvu.txt",
+      "locator": "Volume I, chapter on Ashiq Pasha, the saying beginning “the dervish ... who renounceth the world”. The scanned text contains recognition errors.",
+      "place": "Kırşehir, Turkey",
+      "lat": 39.15,
+      "lng": 34.16,
+      "anchorType": "Documented residence",
+      "placeNote": "Gibb, citing Tash-kopri-zade, says Ashiq Pasha settled at Qir-Shehri (Kırşehir), where he died and was buried; the poem’s date of composition is not given, so the pin marks his town. The place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/historyofottoman01gibbuoft/historyofottoman01gibbuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Plucking the love of the world from the heart",
+          "why": "In a saying reported of him, Ashiq Pasha defines dervishhood as plucking from the heart the love of everything besides God and freeing the soul from the fetters of the world. Attachment is to be removed, not trained.",
+          "limit": "The words are not from the Gharib-Name but a saying that the sixteenth-century biographer Latifi reports Ashiq as having said, given in Gibb's English, so the wording is at two removes. The saying aims at inward renunciation, and says outward poverty or riches settle nothing.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "ashiq-pasha-meaning",
       "question": "meaning",
       "name": "Ashiq Pasha",
@@ -60173,6 +62925,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "ashiq-pasha-nature",
+      "question": "nature",
+      "name": "Ashiq Pasha",
+      "short": "Ashiq Pasha",
+      "work": "Gharib-Name (The Book of the Stranger), Fourth Chapter, First Legend",
+      "excerpt": "Earth and Water, Air and Fire in worship bowed; Ready to thy service these arose straightway. Full surrender to thy greatness offered they.",
+      "period": "c. 1330",
+      "dateShort": "c. 1330",
+      "dateFull": "circa 1330",
+      "sortYear": 1330,
+      "sourceLabel": "E. J. W. Gibb, A History of Ottoman Poetry (1900–04), volume I, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/historyofottoman01gibbuoft/historyofottoman01gibbuoft_djvu.txt",
+      "locator": "[10] in Gibb’s numbering, the First Legend of the Fourth Chapter, the lines on the four elements bowing in worship. The scanned text contains recognition errors.",
+      "place": "Kırşehir, Turkey",
+      "lat": 39.15,
+      "lng": 34.16,
+      "anchorType": "Documented residence",
+      "placeNote": "Gibb, citing Tash-kopri-zade, says Ashiq Pasha settled at Qir-Shehri (Kırşehir), where he died and was buried; the poem’s date of composition is not given, so the pin marks his town. The place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/historyofottoman01gibbuoft/historyofottoman01gibbuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "unscored",
+          "facet": "The elements bow to serve man",
+          "why": "The poet says the four elements bowed to man when God gave him existence, and rose to his service in full surrender to his greatness. Man is placed above the natural world, which exists to serve him. A second, independent reading moved this placement from “set above it” to “unscored”: The quoted words show the four elements bowing in service and do not say where human beings stand among them.",
+          "limit": "A didactic mystic poem addressed to the reader, in which the elements serve man only so that man may give thanks to God, and the soul itself is to serve the Lord and not be a slave to its servants. Gibb's note says the elements are inferior to man, the crown of creation. The English is Gibb's verse rendering, which keeps the rhyme at some cost to literalness.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -60652,6 +63439,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-21"
+      }
+    },
+    {
+      "id": "bardo-thodol-death",
+      "question": "death",
+      "name": "Bardo Thodol (The Tibetan Book of the Dead)",
+      "short": "Bardo Thodol",
+      "work": "Bardo Thodol, the reading for the deceased at the Clear Light of the first bardo",
+      "excerpt": "Thine own consciousness, shining, void, and inseparable from the Great Body of Radiance, hath no birth, nor death, and is the Immutable Light—Buddha Amitabha.",
+      "period": "Compiled in the 14th century",
+      "dateShort": "14th c.",
+      "dateFull": "the 14th century, revealed by Karma Lingpa",
+      "sortYear": 1350,
+      "sourceLabel": "Kazi Dawa-Samdup translation, ed. W. Y. Evans-Wentz (1927), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/the-tibetan-book-of-the-dead_202401/the%20tibetan%20book%20of%20the%20dead_djvu.txt",
+      "locator": "Part I, the First Bardo, the instruction beginning “O nobly-born, thy present intellect, in real nature void”.",
+      "place": "Central Tibet",
+      "lat": 29.65,
+      "lng": 91.1,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Tradition says Karma Lingpa revealed the text in the Gampo hills of central Tibet in the 14th century. The pin is a general central-Tibet one, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/the-tibetan-book-of-the-dead_202401/the%20tibetan%20book%20of%20the%20dead_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Consciousness without birth or death",
+          "why": "The text tells the dead person that the consciousness is without birth or death and is the immutable light. What is essential in a person is said to go on, unbroken by dying.",
+          "limit": "A funerary liturgy read aloud to the dying and dead, a 14th-century treasure text in the Nyingma tradition, here in a 1927 English version with a doctrinal slant from its editor. It speaks to the deceased in the intermediate state and also teaches that ordinary beings are driven on to rebirth.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "bardo-thodol-desire",
+      "question": "desire",
+      "name": "Bardo Thodol (The Tibetan Book of the Dead)",
+      "short": "Bardo Thodol",
+      "work": "Bardo Thodol, the reading for the deceased at the moment of death",
+      "excerpt": "Do not cling, in fondness and weakness, to this life. Even though thou clingest out of weakness, thou hast not the power to remain here.",
+      "period": "Compiled in the 14th century",
+      "dateShort": "14th c.",
+      "dateFull": "the 14th century, revealed by Karma Lingpa",
+      "sortYear": 1350,
+      "sourceLabel": "Kazi Dawa-Samdup translation, ed. W. Y. Evans-Wentz (1927), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/the-tibetan-book-of-the-dead_202401/the%20tibetan%20book%20of%20the%20dead_djvu.txt",
+      "locator": "Part I, the instruction to the dying beginning “O nobly-born, that which is called death hath now come”.",
+      "place": "Central Tibet",
+      "lat": 29.65,
+      "lng": 91.1,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Tradition says Karma Lingpa revealed the text in the Gampo hills of central Tibet in the 14th century. The pin is a general central-Tibet one, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/the-tibetan-book-of-the-dead_202401/the%20tibetan%20book%20of%20the%20dead_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Clinging to life",
+          "why": "The reader tells the dying person not to cling to this life out of fondness, since clinging cannot keep one here. Attachment is to be let go, not satisfied.",
+          "limit": "A funerary liturgy addressed to the dying, a 14th-century treasure text, in a 1927 English version. The instruction is for the moment of death, and the same text also tells the dead to feel devotion and compassion.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -61208,6 +64065,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "ibn-battuta-forgiveness",
+      "question": "forgiveness",
+      "name": "Ibn Battuta",
+      "short": "Ibn Battuta",
+      "work": "Voyages d’Ibn Batoutah, account of the empire of Mâlli (Rihla)",
+      "excerpt": "Le petit nombre d’actes d’injustice que l’on y observe; car les nègres sont de tous les peuples celui qui l’abhorre le plus. Leur sultan ne pardonne point à quiconque se rend coupable d’injustice.",
+      "translation": "The small number of unjust acts seen there; for the black peoples abhor injustice more than any other. Their sultan pardons no one who is guilty of injustice.",
+      "period": "1352–1353 (written down 1355)",
+      "dateShort": "1352–53",
+      "dateFull": "journey of 1352–1353, dictated in 1355",
+      "sortYear": 1353,
+      "sourceLabel": "Defrémery and Sanguinetti’s French translation (1858), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/ldpd_5998008_003/ldpd_5998008_003_djvu.txt",
+      "locator": "Volume IV, section “De ce que j’ai trouvé de louable dans la conduite des nègres”, first of the good qualities listed. The scanned text contains recognition errors.",
+      "place": "Mali empire capital, Mali",
+      "lat": 12.4,
+      "lng": -8.2,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Ibn Battuta stayed in Mâlli, the capital of Mansa Sulayman, for about eight months in 1352–53; the site of the capital is disputed, so the pin is a general marker for the upper Niger, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/ldpd_5998008_003/ldpd_5998008_003_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "The ruler who does not pardon injustice",
+          "why": "Ibn Battuta praises the people of Mâlli for hating injustice and says their sultan pardons no one guilty of it. Wrongdoing is answered with justice and not forgiveness, which puts the passage at justice-first.",
+          "limit": "A traveller’s praise of the Mali court, written down by a scribe from his memory after 1355, in Defrémery and Sanguinetti’s 1858 French translation; the English here is the atlas’s own unreviewed translation. It describes a ruler’s practice and a people’s habit, not a general rule on forgiveness, and the older term for the people reflects the translator’s era.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "karma-lingpa-death",
       "question": "death",
       "name": "Karma Lingpa (revealer)",
@@ -61486,6 +64379,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "hafez-truth",
+      "question": "truth",
+      "name": "Hafez of Shiraz",
+      "short": "Hafez",
+      "work": "Divan, Bell’s Poem V",
+      "excerpt": "The key to the Hidden ’twere vain to seek; No wisdom of ours has unlocked that gate, And locked to our wisdom it still shall be.",
+      "period": "c. 1370",
+      "dateShort": "c. 1370",
+      "dateFull": "circa 1370",
+      "sortYear": 1370,
+      "sourceLabel": "Gertrude Lowthian Bell translation (1897), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/4/8/8/74883/74883-0.txt",
+      "locator": "Bell’s Poem V, the second stanza of the poem beginning “Brave tales of singers and wine relate”.",
+      "place": "Shiraz, Iran",
+      "lat": 29.61,
+      "lng": 52.54,
+      "anchorType": "Traditional association",
+      "placeNote": "Hafez spent almost his whole life at Shiraz, where his poems were composed and where he is buried. Bell’s translation and introduction give the poems and a life; the dating of single poems is not recorded, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/4/8/8/74883/74883-0.txt",
+      "review": "draft",
+      "readings": {
+        "truth": {
+          "score": "not-knowable",
+          "facet": "The locked gate of the Hidden",
+          "why": "The poet says it is vain to seek the key to the Hidden, since no human wisdom has opened that gate and none will. Ultimate truth is placed beyond what knowledge can reach, which puts the view at not knowable.",
+          "limit": "A stanza in Gertrude Bell’s 1897 verse rendering, which turns Persian ghazals into rhymed English stanzas and is not a literal text. The poem goes on to praise song and love, and Hafez’s wider teaching leans on mystical insight, so the words do not rule out knowledge by love or grace.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -62889,6 +65817,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "synaxarium-ethiopian-church-enough",
+      "question": "enough",
+      "name": "Book of the Saints of the Ethiopian Church (Synaxarium)",
+      "short": "Ethiopic Synaxarium",
+      "work": "Ethiopic Synaxarium, Maskaram (first month), life of Abba Melk",
+      "excerpt": "The money which he had he distributed among the poor and needy, and his horse he gave to a certain poor man, and he had nothing left except the clothes which were on him.",
+      "period": "Ethiopic version c. 14th–15th century; English translation 1928",
+      "dateShort": "c. 1400",
+      "dateFull": "circa 1400 CE (Ethiopic text), translated 1928",
+      "sortYear": 1400,
+      "sourceLabel": "E. A. Wallis Budge, The Book of the Saints of the Ethiopian Church, vol. 1 (Cambridge, 1928), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/bookofsaintsofet0001sire/bookofsaintsofet0001sire_djvu.txt",
+      "locator": "Volume 1, first month Maskaram, the entry for Abba Melk, the sentences beginning “The money which he had he distributed among the poor and needy”. The scanned text contains recognition errors.",
+      "place": "Ethiopian highlands, Ethiopia",
+      "lat": 11,
+      "lng": 38.5,
+      "anchorType": "Approximate compilation association",
+      "placeNote": "The Ethiopic Synaxarium was translated into Ge'ez from the Arabic of the Coptic Church in the later Middle Ages; the linked page names no town, so the pin marks the Ethiopian highlands only, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/bookofsaintsofet0001sire/bookofsaintsofet0001sire_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Giving away everything",
+          "why": "The saint, born to a family rich in gold and silver, gives away his money and his horse and keeps only the clothes he wears. The account holds up having almost nothing as the proper measure for a holy life.",
+          "limit": "A hagiographic entry read out in the Ethiopian church, praising renunciation, with the saint’s own opinion on wealth only implied by his act. The English is Budge’s 1928 translation. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "synaxarium-ethiopian-church-forgiveness",
+      "question": "forgiveness",
+      "name": "Book of the Saints of the Ethiopian Church (Synaxarium)",
+      "short": "Ethiopic Synaxarium",
+      "work": "Ethiopic Synaxarium, Tekemt (second month), life of Abba Joseph, archbishop of Alexandria",
+      "excerpt": "Our Lord Christ in the Holy Gospel commanded us to do good in return for evil.",
+      "period": "Ethiopic version c. 14th–15th century; English translation 1928",
+      "dateShort": "c. 1400",
+      "dateFull": "circa 1400 CE (Ethiopic text), translated 1928",
+      "sortYear": 1400,
+      "sourceLabel": "E. A. Wallis Budge, The Book of the Saints of the Ethiopian Church, vol. 1 (Cambridge, 1928), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/bookofsaintsofet0001sire/bookofsaintsofet0001sire_djvu.txt",
+      "locator": "Volume 1, second month Tekemt (8 October to 6 November), the entry for Abba Joseph, the archbishop’s words to the king, beginning “Our Lord Christ in the Holy Gospel”. The scanned text contains recognition errors.",
+      "place": "Ethiopian highlands, Ethiopia",
+      "lat": 11,
+      "lng": 38.5,
+      "anchorType": "Approximate compilation association",
+      "placeNote": "The Ethiopic Synaxarium was translated into Ge'ez from the Arabic of the Coptic Church in the later Middle Ages; the linked page names no town, so the pin marks the Ethiopian highlands only, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/bookofsaintsofet0001sire/bookofsaintsofet0001sire_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Good in return for evil",
+          "why": "The archbishop pleads for the lives of the two bishops who had falsely accused him and gives as his reason that Christ commands good to be returned for evil. The saint answers a serious wrong with mercy toward the wrongdoers, which puts forgiveness without conditions.",
+          "limit": "A saint’s life, held up as a model in the Ethiopian church, and the speech is reported by the compiler, not recorded. The wrongdoers have not repented in the account, but the king has already judged them guilty. The English is Budge’s 1928 translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "tsongkhapa-desire",
       "question": "desire",
       "name": "Je Tsongkhapa",
@@ -63156,6 +66154,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "suleyman-chelebi-death",
+      "question": "death",
+      "name": "Suleyman Chelebi",
+      "short": "Suleyman Chelebi",
+      "work": "Mevlid-i Nebi (Hymn on the Prophet’s Nativity)",
+      "excerpt": "Come then, and for death prepare, be ready dight. That your faces in the Presence there be white.",
+      "period": "1409",
+      "dateShort": "1409",
+      "dateFull": "1409",
+      "sortYear": 1409,
+      "sourceLabel": "E. J. W. Gibb, A History of Ottoman Poetry (1900–04), volume I, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/historyofottoman01gibbuoft/historyofottoman01gibbuoft_djvu.txt",
+      "locator": "Close of the hymn, in the farewell to the Prophet, about pages 248 to 249 of Gibb’s History. The scanned text contains recognition errors.",
+      "place": "Bursa, Turkey",
+      "lat": 40.19,
+      "lng": 29.06,
+      "anchorType": "Documented writing location",
+      "placeNote": "Gibb says Suleyman Chelebi was imam of the Ulu Jami in Brusa (Bursa) and wrote the Mevlid there; the date is given from the poet’s own verses. The place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/historyofottoman01gibbuoft/historyofottoman01gibbuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Preparing to meet God",
+          "why": "The hymn bids hearers prepare for death so that their faces will be white in God's Presence. A person is expected to stand before God after dying, which places the passage at continues.",
+          "limit": "A devotional hymn recited at birth-of-the-Prophet gatherings, in the part that bids farewell to Muhammad after his death; it assumes the Islamic judgment and argues nothing about it. The English is E. J. W. Gibb’s rhymed verse rendering, which keeps the rhyme scheme at some cost to literalness.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "suleyman-chelebi-forgiveness",
+      "question": "forgiveness",
+      "name": "Suleyman Chelebi",
+      "short": "Suleyman Chelebi",
+      "work": "Mevlid-i Nebi (Hymn on the Prophet’s Nativity)",
+      "excerpt": "Yonder Gracious, yonder Ruthful, yonder Lord. He Omniscient, He the Pardoner of ill, He the Builder, Placable, Forgiving still.",
+      "period": "1409",
+      "dateShort": "1409",
+      "dateFull": "1409",
+      "sortYear": 1409,
+      "sourceLabel": "E. J. W. Gibb, A History of Ottoman Poetry (1900–04), volume I, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/historyofottoman01gibbuoft/historyofottoman01gibbuoft_djvu.txt",
+      "locator": "[36] in Gibb’s numbering, the opening section on the names of God. The scanned text contains recognition errors.",
+      "place": "Bursa, Turkey",
+      "lat": 40.19,
+      "lng": 29.06,
+      "anchorType": "Documented writing location",
+      "placeNote": "Gibb says Suleyman Chelebi was imam of the Ulu Jami in Brusa (Bursa) and wrote the Mevlid there; the date is given from the poet’s own verses. The place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/historyofottoman01gibbuoft/historyofottoman01gibbuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "unscored",
+          "facet": "God as pardoner of ill",
+          "why": "The hymn names God as the Pardoner of ill, placable and forgiving still. Pardon is given as a standing character of the divine, with no condition stated in these lines, which places the passage at always. A second, independent reading moved this placement from “always” to “unscored”: The quoted words praise God as pardoner and say nothing of whether wrongs should be forgiven.",
+          "limit": "A devotional hymn praising God's names, not a rule for human conduct: it says God pardons, not that people should forgive one another. The English is E. J. W. Gibb’s rhymed verse rendering, which keeps the rhyme scheme at some cost to literalness.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "suleyman-chelebi-ultimate-reality",
       "question": "ultimate-reality",
       "name": "Suleyman Chelebi",
@@ -63188,6 +66256,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "hus-death",
+      "question": "death",
+      "name": "Jan Hus",
+      "short": "Hus",
+      "work": "Letter to his friends, mid-March 1415",
+      "excerpt": "but I shall be in better health after death, if I keep God’s commands to the end.",
+      "period": "1414–1415",
+      "dateShort": "1414–1415",
+      "dateFull": "1414–1415",
+      "sortYear": 1414,
+      "sourceLabel": "Herbert B. Workman and R. Martin Pope translation (1904), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/lettersofjohnhus00husjuoft/lettersofjohnhus00husjuoft_djvu.txt",
+      "locator": "Letter beginning “To his friends”, dated mid-March 1415, in the paragraph beginning “I rejoice that you stand together”.",
+      "place": "Constance, Germany",
+      "lat": 47.66,
+      "lng": 9.18,
+      "anchorType": "Documented writing location",
+      "placeNote": "Hus was imprisoned at Constance, first in the Dominican monastery and then in a castle, during the Council in 1415. The place is that of the prison named in the editors’ notes; this city lies just outside the area, because Hus wrote the letter in exile from Bohemia.",
+      "placeSource": "https://archive.org/stream/lettersofjohnhus00husjuoft/lettersofjohnhus00husjuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Better health after death",
+          "why": "Writing from prison, the author says his health will be better after death, on condition that he keeps God’s commands to the end. Something of the person is taken to survive and to be restored.",
+          "limit": "A letter from a prisoner awaiting trial at Constance, who expected to be condemned; the hope is conditional on keeping the commands, and is stated in passing. The 1904 English is a translation, and the scan contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "hus-suffering",
+      "question": "suffering",
+      "name": "Jan Hus",
+      "short": "Hus",
+      "work": "Letter to his Bohemian friends on starting for Constance, 12 October 1414",
+      "excerpt": "In truth our suffering by His grace is our cleansing from sins and our deliverance from eternal torments.",
+      "period": "1414–1415",
+      "dateShort": "1414–1415",
+      "dateFull": "1414–1415",
+      "sortYear": 1414,
+      "sourceLabel": "Herbert B. Workman and R. Martin Pope translation (1904), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/lettersofjohnhus00husjuoft/lettersofjohnhus00husjuoft_djvu.txt",
+      "locator": "Letter beginning “Master John Hus, in hope a priest and servant of the Lord Jesus Christ”, near the end, before “Surely it cannot fall to the lot of His faithful servant”.",
+      "place": "Krakovec, Bohemia, Czech Republic",
+      "lat": 50,
+      "lng": 13.84,
+      "anchorType": "Documented writing location",
+      "placeNote": "The letter is headed as written near Krakovec, where Hus had been sheltered by Bohemian nobles, on 12 October 1414 as he set out for Constance. The place is given in the editors’ heading; the coordinates are approximate.",
+      "placeSource": "https://archive.org/stream/lettersofjohnhus00husjuoft/lettersofjohnhus00husjuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "has-meaning",
+          "facet": "Suffering as cleansing",
+          "why": "The letter says that suffering, borne by God’s grace, cleanses from sin and delivers from eternal torment. Suffering is placed within God’s purposes and so given a meaning.",
+          "limit": "A private letter by a Bohemian priest facing trial and, as it proved, burning at Constance, written for friends; the argument is Christian and rests on Christ’s own suffering as the example. The 1904 English is a translation from Latin and Czech sources, and the scan contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -64085,6 +67223,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "gendun-drub-love",
+      "question": "love",
+      "name": "Gendun Drub, the First Dalai Lama",
+      "short": "Gendun Drub",
+      "work": "The Song of the Eastern Snow-Mountain, stanza 11",
+      "excerpt": "Think of all embodied beings in general with kindness, But saintly thoughts especially of all who devote themselves to the Doctrine.",
+      "period": "15th century (before 1474)",
+      "dateShort": "15th c.",
+      "dateFull": "the 15th century, before 1474",
+      "sortYear": 1450,
+      "sourceLabel": "Johan van Manen, Minor Tibetan Texts I (Asiatic Society of Bengal, 1919), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/6/7/4/5/67451/67451-0.txt",
+      "locator": "Part D, Translation, section IV (His Pupils), stanza 11.",
+      "place": "Tashilhunpo Monastery, Shigatse, Tibet",
+      "lat": 29.27,
+      "lng": 88.87,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Gendun Drub founded Tashilhunpo and taught in Tsang in the 15th century, and van Manen says the poem is learned by heart at Tashilhunpo. The text does not say where it was composed; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/6/7/4/5/67451/67451-0.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "widening",
+          "facet": "Kindness to all, closeness to the devout",
+          "why": "The verse asks the disciples to hold all embodied beings in kindness and then, in a special degree, those devoted to the teaching. Love goes out to everyone but is not given in equal measure.",
+          "limit": "A devotional poem in praise of teachers, in a 1919 English version by Johan van Manen, a monk’s counsel to his own pupils. Its warm wish for ‘all beings’ stands beside sharp words about rival monks, and the attribution rests on the poem’s colophon.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -65439,6 +68612,111 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "everyman-death",
+      "question": "death",
+      "name": "Everyman (anonymous morality play)",
+      "short": "Everyman",
+      "work": "Everyman, epilogue",
+      "excerpt": "And he that hath his account whole and sound, High in heaven he shall be crowned; Unto which place God bring us all thither",
+      "period": "Late 15th century; printed c. 1510–30",
+      "dateShort": "c. 1495",
+      "dateFull": "c. 1495",
+      "sortYear": 1495,
+      "sourceLabel": "Project Gutenberg text (mirror)",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/9/4/8/19481/19481-0.txt",
+      "locator": "Epilogue, the Doctor’s speech beginning “This moral men may have in mind”.",
+      "place": "London, England",
+      "lat": 51.513,
+      "lng": -0.09,
+      "anchorType": "Where the play was first printed",
+      "placeNote": "The surviving copies were printed in London. Where the play was written, and whether it was adapted from a Dutch original, is uncertain and still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/9/4/8/19481/19481-0.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Judgment and heaven after death",
+          "why": "The Doctor ends the play by saying that the one whose account is sound will be crowned high in heaven, and he prays that all may come there. Death is a passage to judgment and a life after.",
+          "limit": "The words are the closing moral of a medieval Christian morality play, spoken by a preacher figure to the audience; the same speech warns that without a clear reckoning the soul is damned. They are not a general claim about all dying.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "everyman-enough",
+      "question": "enough",
+      "name": "Everyman (anonymous morality play)",
+      "short": "Everyman",
+      "work": "Everyman, Goods' speech",
+      "excerpt": "But if thou had me loved moderately during, As, to the poor give part of me, Then shouldst thou not in this dolour be",
+      "period": "Late 15th century; printed c. 1510–30",
+      "dateShort": "c. 1495",
+      "dateFull": "c. 1495",
+      "sortYear": 1495,
+      "sourceLabel": "Project Gutenberg text (mirror)",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/9/4/8/19481/19481-0.txt",
+      "locator": "Goods' reply when Everyman asks for help, beginning \"That is to thy damnation without lesing\".",
+      "place": "London, England",
+      "lat": 51.513,
+      "lng": -0.09,
+      "anchorType": "Where the play was first printed",
+      "placeNote": "The surviving copies were printed in London. Where the play was written, and whether it was adapted from a Dutch original, is uncertain and still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/9/4/8/19481/19481-0.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "a-fair-share",
+          "facet": "Goods held moderately",
+          "why": "Goods says that wealth loved moderately, with a part of it given to the poor, would have spared Everyman his sorrow. Neither poverty nor hoarding is praised, but a measured use that shares.",
+          "limit": "The speaker is the personified figure Goods in a medieval morality play, speaking to a man who has hoarded; the lesson is about the soul's reckoning at death, not about economics. Spelling and verse lines are as in the Project Gutenberg text.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "everyman-forgiveness",
+      "question": "forgiveness",
+      "name": "Everyman (anonymous morality play)",
+      "short": "Everyman",
+      "work": "Everyman, Knowledge's counsel",
+      "excerpt": "When with the scourge of penance man doth him bind, The oil of forgiveness then shall he find.",
+      "period": "Late 15th century; printed c. 1510–30",
+      "dateShort": "c. 1495",
+      "dateFull": "c. 1495",
+      "sortYear": 1495,
+      "sourceLabel": "Project Gutenberg text (mirror)",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/9/4/8/19481/19481-0.txt",
+      "locator": "Knowledge's speech to Everyman before he goes to Confession, shortly after the line \"Ask God mercy, and He will grant truly\".",
+      "place": "London, England",
+      "lat": 51.513,
+      "lng": -0.09,
+      "anchorType": "Where the play was first printed",
+      "placeNote": "The surviving copies were printed in London. Where the play was written, and whether it was adapted from a Dutch original, is uncertain and still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/9/4/8/19481/19481-0.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Penance before forgiveness",
+          "why": "The lines make forgiveness follow penance: it is found when a person binds himself with the scourge of penance. Pardon is offered on the condition of contrition and amends, not given unconditionally.",
+          "limit": "The speaker is the allegorical figure Knowledge in a late medieval morality play, setting out the doctrine of penance for a Christian audience. The same play also holds that mercy is available to the one who asks God for it.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "everyman",
       "name": "Everyman (anonymous morality play)",
       "short": "Everyman",
@@ -65478,6 +68756,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-21"
+      }
+    },
+    {
+      "id": "ali-shir-nava-i-wisdom",
+      "question": "wisdom",
+      "name": "Ali-Shir Nava'i",
+      "short": "Nava'i",
+      "work": "Mahbub ul-qulub, author’s preface (in Vámbéry’s Čagataische Sprachstudien)",
+      "excerpt": "Wer Honig nie gekostet, wie soll der wissen, dass jenes gleich dem Wiedersehen süss, dieses bitter ist?",
+      "translation": "Who has never tasted honey, how is he to know that it is sweet like a reunion, and the other bitter?",
+      "period": "c. 1500",
+      "dateShort": "c. 1500",
+      "dateFull": "circa 1500 CE",
+      "sortYear": 1500,
+      "sourceLabel": "Hermann Vámbéry, Čagataische Sprachstudien (1867), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/10522453bsb/10522453bsb_djvu.txt",
+      "locator": "Chrestomathy, “Nevai. a) Aus Mahbub ul-kulub”, the preface, verse after the paragraph beginning “Der Zweck dieser Einleitung”. The scanned text contains recognition errors.",
+      "place": "Herat, Afghanistan",
+      "lat": 34.35,
+      "lng": 62.2,
+      "anchorType": "Approximate writing-period location",
+      "placeNote": "Nava'i lived and held office at the Timurid court of Herat, where the Mahbub ul-qulub is said to have been written in his last years; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/10522453bsb/10522453bsb_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "Knowing by tasting",
+          "why": "Nava'i asks how anyone who has never tasted honey could know its sweetness or the bitterness of its opposite. Knowing is made to come from having lived through the thing, which is the reason he gives for passing on what he has learned.",
+          "limit": "A verse inside Nava'i’s prose preface, in Hermann Vámbéry’s German rendering of 1867 from the Chagatai Turkic; the English is the atlas’s own unreviewed translation. In the same preface he also says he learned from scholars, so the saying is stressed on lived experience, not on books alone. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -65796,6 +69110,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "erasmus-enough",
+      "question": "enough",
+      "name": "Desiderius Erasmus",
+      "short": "Erasmus",
+      "work": "The Praise of Folly",
+      "excerpt": "riches ought not to be at all possessed by such as boast themselves successors to the apostles, who were poor, needy, and destitute",
+      "period": "1509, written; 1511 printed",
+      "dateShort": "1509",
+      "dateFull": "1509 (written; first printed 1511)",
+      "sortYear": 1509,
+      "sourceLabel": "English translation in the Reeves and Turner edition (London, 1876), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/0/2/0/30201/30201-0.txt",
+      "locator": "Passage on bishops and popes, beginning with the duties of “teaching, exhorting, comforting, reproving, admonishing”.",
+      "place": "London, England",
+      "lat": 51.51,
+      "lng": -0.1,
+      "anchorType": "Documented writing location",
+      "placeNote": "Erasmus states that the work was originally written in about a week while staying at Thomas More's house in Bucklersbury in the City of London; it was revised and extended afterward and first printed in 1511.",
+      "placeSource": "https://en.wikipedia.org/wiki/The_Praise_of_Folly",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Riches and the clergy",
+          "why": "Folly says that riches should not be held at all by those who claim to follow the apostles, who lived in poverty. The words set a standard of very little wealth, though for the clergy.",
+          "limit": "The speaker is Folly, in a satire of bishops and popes, and the rule is stated for the clergy and not for everyone. The English is an older translation of unnamed authorship.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "erasmus-happiness",
       "question": "happiness",
       "name": "Desiderius Erasmus",
@@ -65828,6 +69177,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "erasmus-wisdom",
+      "question": "wisdom",
+      "name": "Desiderius Erasmus",
+      "short": "Erasmus",
+      "work": "The Praise of Folly",
+      "excerpt": "there was then no other sort of learning but what was naturally collected from every man's common sense, improved by an easy experience.",
+      "period": "1509, written; 1511 printed",
+      "dateShort": "1509",
+      "dateFull": "1509 (written; first printed 1511)",
+      "sortYear": 1509,
+      "sourceLabel": "English translation in the Reeves and Turner edition (London, 1876), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/0/2/0/30201/30201-0.txt",
+      "locator": "Passage on the golden age and the arts and sciences, beginning “In the first golden age of the world there was no need of these perplexities”.",
+      "place": "London, England",
+      "lat": 51.51,
+      "lng": -0.1,
+      "anchorType": "Documented writing location",
+      "placeNote": "Erasmus states that the work was originally written in about a week while staying at Thomas More's house in Bucklersbury in the City of London; it was revised and extended afterward and first printed in 1511.",
+      "placeSource": "https://en.wikipedia.org/wiki/The_Praise_of_Folly",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "Learning from common sense and experience",
+          "why": "The speaker describes the golden age as a time when all learning was gathered from common sense and sharpened by experience, with no grammar, logic or schools. Wisdom here comes from living, not from teachers or books.",
+          "limit": "The speaker is Folly, who praises this simple age to mock scholars and schoolmen, so the point is satirical and the golden age is a literary device. The English is an older translation of unnamed authorship.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -66076,6 +69460,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "thomas-more-enough",
+      "question": "enough",
+      "name": "Thomas More",
+      "short": "More",
+      "work": "Utopia, Book 2, \"Of their Traffic\" (Hythloday speaking)",
+      "excerpt": "The folly of men has enhanced the value of gold and silver because of their scarcity; whereas, on the contrary, it is their opinion that Nature, as an indulgent parent, has freely given us all the best things",
+      "period": "1516, Latin original; this translation 1684",
+      "dateShort": "1516",
+      "dateFull": "1516 (Latin first edition)",
+      "sortYear": 1516,
+      "sourceLabel": "Gilbert Burnet translation, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/2/1/3/2130/2130-0.txt",
+      "locator": "Book 2, \"Of their Traffic\", paragraph beginning \"It is certain that all things appear incredible to us\" and continuing to the remark that iron is more useful than gold or silver.",
+      "place": "Antwerp, Flanders (now Belgium)",
+      "lat": 51.22,
+      "lng": 4.4,
+      "anchorType": "Documented writing location",
+      "placeNote": "More wrote Utopia in 1515 to 1516 partly in Antwerp and partly in London; the pin follows the Antwerp frame of the dialogue, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/2/1/3/2130/2130-0.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Gold and silver as useless",
+          "why": "The speaker holds that the worth set on gold and silver is folly, and that Nature has freely given the things that matter, so that a store of precious metal is not needed. Wealth beyond what supplies need is treated as vain.",
+          "limit": "The words are Hythloday's description of the Utopians, an imaginary people, in Gilbert Burnet's 1684 translation, and More's own view stays ambiguous. In Utopia the common stock supplies every household, so the passage speaks of a society without private wealth.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "thomas-more-happiness",
       "question": "happiness",
       "name": "Thomas More",
@@ -66108,6 +69527,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "thomas-more-love",
+      "question": "love",
+      "name": "Thomas More",
+      "short": "More",
+      "work": "Utopia, Book 2, \"Of their Philosophy\"",
+      "excerpt": "we should consider ourselves as bound by the ties of good-nature and humanity to use our utmost endeavours to help forward the happiness of all other persons",
+      "period": "1516, Latin original; this translation 1684",
+      "dateShort": "1516",
+      "dateFull": "1516 (Latin first edition)",
+      "sortYear": 1516,
+      "sourceLabel": "Gilbert Burnet translation, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/2/1/3/2130/2130-0.txt",
+      "locator": "Book 2, discourse on the Utopians' philosophy, in the passage on virtue and reason, just after the sentence ending “all that we can ever hope for”.",
+      "place": "Antwerp, Flanders (now Belgium)",
+      "lat": 51.22,
+      "lng": 4.4,
+      "anchorType": "Documented writing location",
+      "placeNote": "More wrote Utopia in 1515 to 1516 partly in Antwerp and partly in London; the pin follows the Antwerp frame of the dialogue, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/2/1/3/2130/2130-0.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Humanity toward all persons",
+          "why": "The passage says reason binds a person by good-nature and humanity to work for the happiness of all other persons. Care is owed to everyone, with no one's own circle placed first.",
+          "limit": "The words describe the reasoning of the Utopians, an imaginary people, as told by Hythloday in Gilbert Burnet's 1684 translation, and More's own view is left ambiguous. The Utopians also hold that no one should neglect their own conveniences, and their laws favour their own towns.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -67449,6 +70903,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "sur-das-relationships",
+      "question": "relationships",
+      "name": "Sur Das",
+      "short": "Sur Das",
+      "work": "Sarang hymn of Sur Das in the Granth Sahib of Bhai Banno, “O man, abandon the society”",
+      "excerpt": "O man, abandon the society of those who turn away from God ; In association with them evil desires are produced, and devotion is interrupted.",
+      "period": "Born 1528 CE (Macauliffe)",
+      "dateShort": "1528 CE",
+      "dateFull": "1528 CE",
+      "sortYear": 1528,
+      "sourceLabel": "Max Arthur Macauliffe translation, “The Sikh Religion”, volume 6 (1909), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/sikhreligionitsg06unse/sikhreligionitsg06unse_djvu.txt",
+      "locator": "Hymn in the Sarang measure from Bhai Banno’s Granth Sahib, in the Sur Das section near the end of the volume. The scanned text contains recognition errors.",
+      "place": "Banaras (Varanasi), Uttar Pradesh, India",
+      "lat": 25.32,
+      "lng": 82.99,
+      "anchorType": "Traditional association",
+      "placeNote": "Macauliffe says Sur Das spent the rest of his life in forest tracts near Banaras, where his shrine is. The hymn has no stated place; the pin marks Banaras; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/sikhreligionitsg06unse/sikhreligionitsg06unse_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "relationships": {
+          "score": "contributory",
+          "facet": "Evil company",
+          "why": "The hymn says that keeping company with people who turn from God breeds evil desires and breaks devotion, so company is to be left. Others shape a person, here for the worse, though not entirely.",
+          "limit": "A devotional hymn in the Sikh scripture tradition, in Macauliffe’s English; Macauliffe says it was copied into one Granth Sahib and later erased, and it does not appear in the ordinary text. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "francois-rabelais-love",
       "question": "love",
       "name": "François Rabelais",
@@ -68685,6 +72174,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "nguyen-binh-khiem-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Nguyễn Bỉnh Khiêm",
+      "short": "Nguyễn Bỉnh Khiêm",
+      "work": "Poem known as “Nhàn” (Leisure), lines 3-4",
+      "excerpt": "Ta dại, ta tìm nơi vắng vẻ, Người khôn, người đến chốn lao xao.",
+      "translation": "I am foolish: I look for a quiet, lonely place; the clever go to the noisy crowd.",
+      "period": "16th century, after his retirement from court in 1542",
+      "dateShort": "c. 1550",
+      "dateFull": "circa 1550",
+      "sortYear": 1550,
+      "sourceLabel": "Vietnamese text, Vietnamese Wikisource",
+      "sourceUrl": "https://vi.wikisource.org/wiki/Nh%C3%A0n",
+      "locator": "Lines 3 and 4 of the eight-line poem.",
+      "place": "Bạch Vân hermitage, Vĩnh Bảo, Hải Phòng, Vietnam",
+      "lat": 20.69,
+      "lng": 106.48,
+      "anchorType": "Approximate home association",
+      "placeNote": "After leaving the Mạc court Nguyễn Bỉnh Khiêm lived and taught at his Bạch Vân hermitage in his home village of Trung Am. The linked page does not place the poem; the place still needs an editor’s confirmation.",
+      "placeSource": "https://vi.wikisource.org/wiki/Nh%C3%A0n",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "The quiet place and the busy one",
+          "why": "The poet calls himself foolish for seeking a quiet, empty place while the “wise” go to where the crowd is busy. His choice, stated with irony, is for solitude over company.",
+          "limit": "A regulated eight-line poem written in retirement, in which the speaker praises his own choice with irony; the English is the atlas’s own unreviewed translation. The poet also kept students and correspondents at his hermitage, so the retreat was not total.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -70176,6 +73701,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "sep-szarzynski-hope",
+      "question": "hope",
+      "name": "Mikołaj Sęp Szarzyński",
+      "short": "Sęp Szarzyński",
+      "work": "Rytmy abo wiersze polskie, Sonet IV, “O wojnie naszej”",
+      "excerpt": "Cóż będę czynił w tak straszliwym boju, Wątły, niebaczny, rozdwojony w sobie? Królu powszechny, prawdziwy pokoju Zbawienia mego, jest nadzieja w tobie!",
+      "translation": "What shall I do in so terrible a battle, weak, heedless, divided in myself? Universal King, true peace of my salvation, my hope is in you!",
+      "period": "c. 1570-1580",
+      "dateShort": "c. 1575",
+      "dateFull": "written in the 1570s, printed 1601",
+      "sortYear": 1575,
+      "sourceLabel": "Polish Wikisource, 1919 edition of Poezye",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Miko%C5%82aja_S%C4%99pa_Szarzy%C5%84skiego_Poezye/Sonet_IV._O_wojnie_naszej%2C_kt%C3%B3r%C4%85_wiedziemy_z_szatanem%2C_%C5%9Bwiatem_i_cia%C5%82em",
+      "locator": "Sonet IV, the closing tercet and the lines before it, beginning “Cóż będę czynił w tak straszliwym boju”.",
+      "place": "Kraków, Poland",
+      "lat": 50.06,
+      "lng": 19.94,
+      "anchorType": "Approximate association",
+      "placeNote": "Sęp Szarzyński lived in Lesser Poland and studied and served in the region around Kraków and Lwów; the sonnets cannot be tied to one place, and the linked page gives text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Miko%C5%82aja_S%C4%99pa_Szarzy%C5%84skiego_Poezye/Sonet_IV._O_wojnie_naszej%2C_kt%C3%B3r%C4%85_wiedziemy_z_szatanem%2C_%C5%9Bwiatem_i_cia%C5%82em",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope placed in God amid inner war",
+          "why": "Facing a war with the world, the flesh and the devil, the speaker feels weak and divided and answers that his hope is in God, asking to be kept close. Hope is the support that lets him go on fighting.",
+          "limit": "A Baroque devotional sonnet by a Catholic poet, written as prayer; hope is placed wholly in God and the poem does not discuss hope in worldly things. The English is the atlas's own unreviewed translation of the sixteenth-century Polish.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "teresa-of-avila-desire",
       "question": "desire",
       "name": "Teresa of Ávila",
@@ -70608,6 +74169,114 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "kochanowski-death",
+      "question": "death",
+      "name": "Jan Kochanowski",
+      "short": "Kochanowski",
+      "work": "Treny (Laments), Tren X",
+      "excerpt": "Czyś po śmierci tam poszła, kędyś pierwej była, Niżeś się na mą ciężką żałość urodziła? Gdzieśkolwiek jest, jeśliś jest, lituj mej żałości,",
+      "translation": "Did you go after death to where you were before you were born to my heavy grief? Wherever you are, if you are, take pity on my sorrow.",
+      "period": "1579-1580",
+      "dateShort": "1580",
+      "dateFull": "written after the death of his daughter Urszula, about 1579-1580",
+      "sortYear": 1580,
+      "sourceLabel": "Polish Wikisource, Lorentowicz edition of 1919",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Treny/Tren_X",
+      "locator": "Tren X, the final lines of the first stanza-run beginning “Orszulo moja wdzięczna, gdzieś mi się podziała?”.",
+      "place": "Czarnolas, Poland",
+      "lat": 51.38,
+      "lng": 21.62,
+      "anchorType": "Traditional association",
+      "placeNote": "The Laments are traditionally tied to the poet's estate at Czarnolas, where Urszula died; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Treny/Tren_X",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unknown",
+          "facet": "Where the dead child has gone",
+          "why": "The father asks his dead daughter Urszula whether she is in heaven, on the Isles of the Blessed, in purgatory, or back where she was before birth, and ends on “wherever you are, if you are”. The question is deliberately left open.",
+          "limit": "A funeral lament by a grieving father, in a sequence that moves through many moods and ends in consolation; the doubt belongs to this poem. The English is the atlas's own unreviewed translation of the Polish.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "kochanowski-suffering",
+      "question": "suffering",
+      "name": "Jan Kochanowski",
+      "short": "Kochanowski",
+      "work": "Treny (Laments), Tren XI",
+      "excerpt": "Kogo dobroć przypadku złego uchowała? Nieznajomy wróg jakiś miesza ludzkie rzeczy, Nie mając ani dobrych, ani złych na pieczy.",
+      "translation": "Whom has goodness saved from evil chance? Some unknown enemy stirs up human affairs, with no care for either the good or the bad.",
+      "period": "1579-1580",
+      "dateShort": "1580",
+      "dateFull": "written after the death of his daughter Urszula, about 1579-1580",
+      "sortYear": 1580,
+      "sourceLabel": "Polish Wikisource, Lorentowicz edition of 1919",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Treny/Tren_XI",
+      "locator": "Tren XI, the lines beginning “Kogo dobroć przypadku złego uchowała?”.",
+      "place": "Czarnolas, Poland",
+      "lat": 51.38,
+      "lng": 21.62,
+      "anchorType": "Traditional association",
+      "placeNote": "The Laments are traditionally tied to the poet's estate at Czarnolas, where Urszula died; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Treny/Tren_XI",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "no-purpose",
+          "facet": "Misfortune that strikes without regard to merit",
+          "why": "The poet asks whom goodness has ever spared from misfortune, and answers that an unknown force disturbs human affairs without regard to who is good or bad. Suffering falls on all alike and has no purpose of its own.",
+          "limit": "A father's lament at his daughter's death, spoken at a moment of near-despair; the sequence later turns to consolation and trust in God. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "kochanowski-truth",
+      "question": "truth",
+      "name": "Jan Kochanowski",
+      "short": "Kochanowski",
+      "work": "Treny (Laments), Tren XI",
+      "excerpt": "Wspinamy się do nieba, Boże tajemnice Upatrując: ale wzrok śmiertelnej źrzenice Tępy na to: sny lekkie, sny płoche nas bawią, Które się nam podobno nigdy nie wyjawią.",
+      "translation": "We climb toward heaven, looking for God's mysteries, but the sight of a mortal eye is dull to them: light dreams and idle dreams entertain us, which will perhaps never be revealed to us.",
+      "period": "1579-1580",
+      "dateShort": "1580",
+      "dateFull": "written after the death of his daughter Urszula, about 1579-1580",
+      "sortYear": 1580,
+      "sourceLabel": "Polish Wikisource, Lorentowicz edition of 1919",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Treny/Tren_XI",
+      "locator": "Tren XI, the lines beginning “Wspinamy się do nieba”.",
+      "place": "Czarnolas, Poland",
+      "lat": 51.38,
+      "lng": 21.62,
+      "anchorType": "Traditional association",
+      "placeNote": "The Laments are traditionally tied to the poet's estate at Czarnolas, where Urszula died; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Treny/Tren_XI",
+      "review": "draft",
+      "readings": {
+        "truth": {
+          "score": "not-knowable",
+          "facet": "Human sight and divine mysteries",
+          "why": "The poet says people reach for the mysteries of God, but mortal sight is too dull for them, and what people amuse themselves with are dreams that may never be made plain. The deepest truths are put beyond human knowing.",
+          "limit": "A grieving father's lament in which reason has failed to console him; the doubt is tied to this moment, and elsewhere the Laments end in trust in God. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -71241,6 +74910,114 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "kochanowski-enough",
+      "question": "enough",
+      "name": "Jan Kochanowski",
+      "short": "Kochanowski",
+      "work": "Pieśni (Songs), Book II, song 4",
+      "excerpt": "ludziom wielożądnym Wiela i niedostawa; niech przyjmuje z dzięką, Komu ścisłą, co dosyć, Bóg udzielił ręką.",
+      "translation": "People who want much lack much; let him take with thanks to whom God has given with a close hand just what is enough.",
+      "period": "1570s-1586",
+      "dateShort": "1586",
+      "dateFull": "printed 1586 (written in the 1570s-80s)",
+      "sortYear": 1586,
+      "sourceLabel": "Polish Wikisource, Lorentowicz edition of 1919",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Pie%C5%9Bni/Ksi%C4%99gi_wt%C3%B3re/Pie%C5%9B%C5%84_IV",
+      "locator": "Księgi wtóre, Pieśń IV, closing lines.",
+      "place": "Czarnolas, Poland",
+      "lat": 51.38,
+      "lng": 21.62,
+      "anchorType": "Traditional association",
+      "placeNote": "Kochanowski lived on his estate at Czarnolas from about 1575 and wrote most of the Songs there or at Kraków; the linked page gives text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Pie%C5%9Bni/Ksi%C4%99gi_wt%C3%B3re/Pie%C5%9B%C5%84_IV",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "a-fair-share",
+          "facet": "Wanting much and lacking much",
+          "why": "The song says those who want much lack much and that whoever has been given just enough should accept it with thanks. A sufficiency is set above both want and a great fortune.",
+          "limit": "A lyric in which the poet declines to swap his small estate for rich lands; a landowner's view of modest wealth, not a rule for the poor. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "kochanowski-happiness",
+      "question": "happiness",
+      "name": "Jan Kochanowski",
+      "short": "Kochanowski",
+      "work": "Pieśni (Songs), Book I, song 9",
+      "excerpt": "A nigdy nie zabłądzi, Kto tak umysł narządzi, Jakoby umiał szczęście i nieszczęście znosić, Temu mężnie wytrzymać, w owem się nie wznosić.",
+      "translation": "He never goes astray who sets his mind so that he can bear good and ill fortune, enduring the one bravely and not being lifted up by the other.",
+      "period": "1570s-1586",
+      "dateShort": "1586",
+      "dateFull": "printed 1586 (written in the 1570s-80s)",
+      "sortYear": 1586,
+      "sourceLabel": "Polish Wikisource, Lorentowicz edition of 1919",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Pie%C5%9Bni/Ksi%C4%99gi_pierwsze/Pie%C5%9B%C5%84_IX",
+      "locator": "Księgi pierwsze, Pieśń IX, stanza beginning “A nigdy nie zabłądzi”.",
+      "place": "Czarnolas, Poland",
+      "lat": 51.38,
+      "lng": 21.62,
+      "anchorType": "Traditional association",
+      "placeNote": "Kochanowski lived on his estate at Czarnolas from about 1575 and wrote most of the Songs there or at Kraków; the linked page gives text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Pie%C5%9Bni/Ksi%C4%99gi_pierwsze/Pie%C5%9B%C5%84_IX",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-oneself",
+          "facet": "Bearing good and bad fortune",
+          "why": "The song says a person who trains the mind to bear both fortune and misfortune evenly never goes wrong. Steadiness is placed in the mind's own discipline, whatever fortune brings.",
+          "limit": "A Horatian drinking song that also says only God knows the future and that fortune rules outward things; the passage speaks of equanimity, not of happiness by name. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "kochanowski-hope",
+      "question": "hope",
+      "name": "Jan Kochanowski",
+      "short": "Kochanowski",
+      "work": "Pieśni (Songs), Book II, song 9",
+      "excerpt": "Nie porzucaj nadzieje, Jakoć się kolwiek dzieje: Bo nie już słońce ostatnie zachodzi, A po złej chwili piękny dzień przychodzi.",
+      "translation": "Do not abandon hope, however things go: for this is not the last sunset, and after a bad hour a fair day comes.",
+      "period": "1570s-1586",
+      "dateShort": "1586",
+      "dateFull": "printed 1586 (written in the 1570s-80s)",
+      "sortYear": 1586,
+      "sourceLabel": "Polish Wikisource, Lorentowicz edition of 1919",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Pie%C5%9Bni/Ksi%C4%99gi_wt%C3%B3re/Pie%C5%9B%C5%84_IX",
+      "locator": "Księgi wtóre, Pieśń IX, opening stanza.",
+      "place": "Czarnolas, Poland",
+      "lat": 51.38,
+      "lng": 21.62,
+      "anchorType": "Traditional association",
+      "placeNote": "Kochanowski lived on his estate at Czarnolas from about 1575 and wrote most of the Songs there or at Kraków; the linked page gives text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Jana_Kochanowskiego_Dzie%C5%82a_polskie_(1919)/Pie%C5%9Bni/Ksi%C4%99gi_wt%C3%B3re/Pie%C5%9B%C5%84_IX",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope through bad times",
+          "why": "The song opens with a command not to give up hope and backs it with the turning of day and season: bad hours pass and good ones return. Hope is treated as a duty and a steadying power.",
+          "limit": "A courtly lyric in the manner of Horace, written as advice to a friend; the song also urges an even temper in good fortune, and ends by trusting God. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "michel-de-montaigne-enough",
       "question": "enough",
       "name": "Michel de Montaigne",
@@ -71483,6 +75260,78 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "skarga-love",
+      "question": "love",
+      "name": "Piotr Skarga",
+      "short": "Skarga",
+      "work": "Kazania sejmowe (Sejm Sermons), second sermon, on love of the fatherland",
+      "excerpt": "Bóg matkę czcić rozkazał. Przeklęty, kto zasmuca matkę swoje. A która jest pierwsza i zasłużeńsza matka, jako ojczyzna, od której imię macie i wszytko, co macie, od niej jest?",
+      "translation": "God commanded that a mother be honoured. Cursed is he who grieves his mother. And which is the first and most deserving mother, if not the fatherland, from which you have your name and everything you have?",
+      "period": "1597",
+      "dateShort": "1597",
+      "dateFull": "preached to the Sejm and printed 1597",
+      "sortYear": 1597,
+      "sourceLabel": "Polish Wikisource, 1924 Lwów-Złoczów edition of Kazania sejmowe",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Kazania_sejmowe/Kazanie_drugie",
+      "locator": "Second sermon, “O miłości ku ojczyźnie”, the passage beginning “Jako namilejszej matki swej miłować”.",
+      "place": "Warsaw, Poland",
+      "lat": 52.23,
+      "lng": 21.01,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Skarga was court preacher to King Sigismund III Vasa and the sermons were given at the Sejm in 1597, which met in Warsaw; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Kazania_sejmowe/Kazanie_drugie",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "closest-first",
+          "facet": "The homeland as first mother",
+          "why": "The preacher argues from the commandment to honour a mother to the claim that the fatherland is the first and most deserving mother, to which love and honour are owed before others. Care is placed first with one's own country and people.",
+          "limit": "A Jesuit sermon to the Polish diet, aimed at its members' duties to the Commonwealth; it also urges broad love of the brethren, and the argument is addressed to nobles. The English is the atlas's own unreviewed translation of the sixteenth-century Polish.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "skarga-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Piotr Skarga",
+      "short": "Skarga",
+      "work": "Kazania sejmowe (Sejm Sermons), second sermon, on love of the fatherland",
+      "excerpt": "słuszna rzecz jednemu dla wszytkiej rzpltej szkodę mieć, aby się ich wiele zachowało. Wiedzieli, iż ręka na obronę głowy rada ranę i ucięcie cierpi, aby wszytko ciało nie umierało.",
+      "translation": "It is right that one suffer harm for the whole commonwealth so that many may be saved. They knew that the hand, to defend the head, gladly bears a wound or cutting off, so that the whole body may not die.",
+      "period": "1597",
+      "dateShort": "1597",
+      "dateFull": "preached to the Sejm and printed 1597",
+      "sortYear": 1597,
+      "sourceLabel": "Polish Wikisource, 1924 Lwów-Złoczów edition of Kazania sejmowe",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Kazania_sejmowe/Kazanie_drugie",
+      "locator": "Second sermon, “O miłości ku ojczyźnie”, the passage beginning “Cóż wżdy czynim? Izali się z tego pogaństwa”.",
+      "place": "Warsaw, Poland",
+      "lat": 52.23,
+      "lng": 21.01,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Skarga was court preacher to King Sigismund III Vasa and the sermons were given at the Sejm in 1597, which met in Warsaw; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Kazania_sejmowe/Kazanie_drugie",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "The hand and the body",
+          "why": "The preacher says it is right for one person to bear harm so that many are kept safe, and compares the hand that accepts a wound to guard the head. The good of the whole commonwealth is put ahead of the individual's own.",
+          "limit": "The sentence is the preacher's report of what pagan Romans and Greeks understood by natural reason, held up to shame his Christian hearers; the sermon's wider aim is political and religious. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -72399,6 +76248,150 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "yuan-liaofan-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Yuan Liaofan (Yuan Huang)",
+      "short": "Yuan Liaofan",
+      "work": "Liaofan’s Four Lessons (Liaofan si xun), first lesson",
+      "excerpt": "凡人之所以為人者，惟此惻隱之心而已；求仁者求此，積德者積此。",
+      "translation": "What makes a person a human being is only this heart of compassion; those who seek goodness seek this, and those who store up virtue store up this.",
+      "period": "Written c. 1602; the conversation it reports took place in 1569",
+      "dateShort": "c. 1602",
+      "dateFull": "circa 1602",
+      "sortYear": 1602,
+      "sourceLabel": "Chinese text of the Liaofan si xun, Chinese Wikisource",
+      "sourceUrl": "https://zh.wikisource.org/wiki/%E4%BA%86%E5%87%A1%E5%9B%9B%E8%A8%93",
+      "locator": "Third lesson (積善之方), the last of the ten kinds of good deed, paragraph beginning “何謂愛惜物命”.",
+      "place": "Jiashan, Zhejiang, China",
+      "lat": 30.84,
+      "lng": 120.92,
+      "anchorType": "Approximate home association",
+      "placeNote": "Yuan Huang came from Jiashan and wrote the lessons for his son late in life; the meeting with Yungu is set at Mount Qixia near Nanjing. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/%E4%BA%86%E5%87%A1%E5%9B%9B%E8%A8%93",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "good",
+          "facet": "Compassion as what makes a person human",
+          "why": "Yuan says that what makes someone human is the heart of compassion, which seekers of goodness look for and store up. Goodness is placed in the human heart itself, so the passage sits at good.",
+          "limit": "The line echoes Mencius on the compassionate heart and is part of an argument for sparing animal life; the same book also tells readers they must reform faults and warns that worldly life easily drowns the conscience. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "yuan-liaofan-humiliation",
+      "question": "humiliation",
+      "name": "Yuan Liaofan (Yuan Huang)",
+      "short": "Yuan Liaofan",
+      "work": "Liaofan’s Four Lessons (Liaofan si xun), first lesson",
+      "excerpt": "則謗毀之來，皆磨煉玉成之地；我將歡然受賜，何怒之有？",
+      "translation": "Then when slander and abuse come, they are all ground for being polished and perfected; I shall gladly accept them as a gift, so why be angry?",
+      "period": "Written c. 1602; the conversation it reports took place in 1569",
+      "dateShort": "c. 1602",
+      "dateFull": "circa 1602",
+      "sortYear": 1602,
+      "sourceLabel": "Chinese text of the Liaofan si xun, Chinese Wikisource",
+      "sourceUrl": "https://zh.wikisource.org/wiki/%E4%BA%86%E5%87%A1%E5%9B%9B%E8%A8%93",
+      "locator": "Second lesson (改過之法), section on repenting by shame and fear, paragraph beginning “又思：天下無自是之豪傑”.",
+      "place": "Jiashan, Zhejiang, China",
+      "lat": 30.84,
+      "lng": 120.92,
+      "anchorType": "Approximate home association",
+      "placeNote": "Yuan Huang came from Jiashan and wrote the lessons for his son late in life; the meeting with Yungu is set at Mount Qixia near Nanjing. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/%E4%BA%86%E5%87%A1%E5%9B%9B%E8%A8%93",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-teacher",
+          "facet": "Slander as polishing",
+          "why": "Yuan says that abuse and slander are the ground on which a person is polished and perfected, to be received as a gift without anger. Being brought low is treated as good for the one who meets it, which puts the passage at a teacher.",
+          "limit": "The reasoning follows his rule that every failure is one’s own lack of virtue, so the hearer is told to blame himself, not the slanderer; it is advice for a scholar who seeks merit, and it ignores injury done to the powerless. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "yuan-liaofan-love",
+      "question": "love",
+      "name": "Yuan Liaofan (Yuan Huang)",
+      "short": "Yuan Liaofan",
+      "work": "Liaofan’s Four Lessons (Liaofan si xun), first lesson",
+      "excerpt": "蓋人有親疏貴賤，有智愚賢不肖；萬品不齊，皆吾同胞，皆吾一體，孰非當敬愛者？",
+      "translation": "People differ as near or distant, high or low, wise or foolish, and no two kinds are alike, yet all are my fellows and one body with me; who is not owed respect and love?",
+      "period": "Written c. 1602; the conversation it reports took place in 1569",
+      "dateShort": "c. 1602",
+      "dateFull": "circa 1602",
+      "sortYear": 1602,
+      "sourceLabel": "Chinese text of the Liaofan si xun, Chinese Wikisource",
+      "sourceUrl": "https://zh.wikisource.org/wiki/%E4%BA%86%E5%87%A1%E5%9B%9B%E8%A8%93",
+      "locator": "Third lesson (積善之方), the second of the ten kinds of good deed, paragraph beginning “何謂愛敬存心”.",
+      "place": "Jiashan, Zhejiang, China",
+      "lat": 30.84,
+      "lng": 120.92,
+      "anchorType": "Approximate home association",
+      "placeNote": "Yuan Huang came from Jiashan and wrote the lessons for his son late in life; the meeting with Yungu is set at Mount Qixia near Nanjing. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/%E4%BA%86%E5%87%A1%E5%9B%9B%E8%A8%93",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Love and respect for all people",
+          "why": "Yuan says that although people differ in closeness, rank and wit, all are fellows and one body, so none is excluded from respect and love. Care is owed to everyone alike.",
+          "limit": "A father’s book of moral advice to his son, set in a Confucian and Buddhist frame, and the passage describes the gentleman’s attitude rather than a rule that equal love is practised in the same way toward kin and strangers. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "yuan-liaofan-wisdom",
+      "question": "wisdom",
+      "name": "Yuan Liaofan (Yuan Huang)",
+      "short": "Yuan Liaofan",
+      "work": "Liaofan’s Four Lessons (Liaofan si xun), first lesson",
+      "excerpt": "凡天將發斯人也，未發其福，先發其慧；此慧一發，則浮者自實，肆者自斂",
+      "translation": "When Heaven is about to raise a person, before it raises his fortune it first opens his wisdom; once that wisdom opens, the shallow become solid and the careless become restrained.",
+      "period": "Written c. 1602; the conversation it reports took place in 1569",
+      "dateShort": "c. 1602",
+      "dateFull": "circa 1602",
+      "sortYear": 1602,
+      "sourceLabel": "Chinese text of the Liaofan si xun, Chinese Wikisource",
+      "sourceUrl": "https://zh.wikisource.org/wiki/%E4%BA%86%E5%87%A1%E5%9B%9B%E8%A8%93",
+      "locator": "Fourth lesson (謙德之效), paragraph beginning “壬辰歲，予入覲”.",
+      "place": "Jiashan, Zhejiang, China",
+      "lat": 30.84,
+      "lng": 120.92,
+      "anchorType": "Approximate home association",
+      "placeNote": "Yuan Huang came from Jiashan and wrote the lessons for his son late in life; the meeting with Yungu is set at Mount Qixia near Nanjing. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://zh.wikisource.org/wiki/%E4%BA%86%E5%87%A1%E5%9B%9B%E8%A8%93",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Heaven grants wisdom first",
+          "why": "Yuan says that when Heaven is about to raise someone, it first opens his wisdom, before any good fortune. Wisdom is given from above, so the passage sits at within or above.",
+          "limit": "Yuan is describing what he saw in a humble candidate before an examination, and the claim is part of his teaching that Heaven rewards modesty; he elsewhere urges study and self-examination. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -73497,6 +77490,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "comenius-enough",
+      "question": "enough",
+      "name": "Jan Amos Comenius (Komenský)",
+      "short": "Comenius",
+      "work": "The Labyrinth of the World, chapter 9",
+      "excerpt": "For as the human body can certainly be sustained by little and very simple food and drink, as it can be clothed with few and very simple garments, and sheltered by a small and very simple building",
+      "period": "1623 (printed 1631)",
+      "dateShort": "1623",
+      "dateFull": "written 1623, printed in 1631",
+      "sortYear": 1623,
+      "sourceLabel": "Count Lützow translation (1901), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/labyrinthofworld00come/labyrinthofworld00come_djvu.txt",
+      "locator": "Chapter IX, “The pilgrim examines the order of the tradesmen”, the section headed “Vain and Unnecessary Striving”.",
+      "place": "Brandýs nad Orlicí, Bohemia, Czech Republic",
+      "lat": 50,
+      "lng": 16.28,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Comenius is generally said to have written the Labyrinth in 1623 at Brandýs nad Orlicí, under the protection of Karel ze Žerotína. The linked English text does not state the place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/labyrinthofworld00come/labyrinthofworld00come_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "What the body needs is small",
+          "why": "The pilgrim concludes that the body needs only little and simple food, clothing and shelter, and calls the trades that supply more “vanity and useless folly”. Wealth beyond this small need is treated as a burden.",
+          "limit": "An allegory in which the pilgrim, not the author directly, observes the trades; the passage is one of the pilgrim’s early, sharply critical verdicts, in Count Lützow’s 1901 English from the Czech. The work later sets the true good in God, which colours the contempt for worldly goods. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "comenius-free-will",
       "question": "free-will",
       "name": "Jan Amos Comenius (Komenský)",
@@ -73566,6 +77594,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "galileo-wisdom",
+      "question": "wisdom",
+      "name": "Galileo Galilei",
+      "short": "Galileo",
+      "work": "Il Saggiatore (The Assayer), section 21",
+      "excerpt": "onde si ridusse a tanta diffidenza del suo sapere, che domandato come si generavano i suoni, generosamente rispondeva di sapere alcuni modi, ma che teneva per fermo potervene essere cento altri incogniti ed inopinabili.",
+      "translation": "so that he came to such distrust of his own knowledge that, asked how sounds are made, he generously answered that he knew some ways, but held it certain that there might be a hundred others unknown and unthinkable.",
+      "period": "1623",
+      "dateShort": "1623 CE",
+      "dateFull": "1623 CE",
+      "sortYear": 1623,
+      "sourceLabel": "Italian text, Italian Wikisource",
+      "sourceUrl": "https://it.wikisource.org/wiki/Il_Saggiatore/21",
+      "locator": "Section 21, the fable of the man who studied the making of sounds, ending with the cicada.",
+      "place": "Rome, Italy",
+      "lat": 41.9,
+      "lng": 12.5,
+      "anchorType": "Documented writing location",
+      "placeNote": "The Assayer was written as a letter to Virginio Cesarini in Rome and printed there in 1623 by the Accademia dei Lincei; Galileo was then staying in Florence, so the pin marks the place of publication and the place still needs an editor’s confirmation.",
+      "placeSource": "https://it.wikisource.org/wiki/Il_Saggiatore/21",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "unscored",
+          "facet": "Knowing less after more trials",
+          "why": "After a man tries instrument after instrument and still meets a new way of making sound, he ends distrusting his knowledge and sure that more unknown ways exist. Wisdom here is the humility that long experience brings, which places the passage at experience. A second, independent reading moved this placement from “experience” to “unscored”: The quoted words tell of a man who came to distrust his own knowledge and do not say where wisdom comes from.",
+          "limit": "A fable told against an opponent who thought the causes of comets were settled; the man's trials are with sounds, and the point is about not claiming to know the cause of a comet. The English in the translation field is the atlas’s own unreviewed translation of the Italian original.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -74493,6 +78557,216 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "comenius-given-or-made",
+      "question": "given-or-made",
+      "name": "Jan Amos Comenius (Komenský)",
+      "short": "Comenius",
+      "work": "The Great Didactic, chapter 6",
+      "excerpt": "The seeds of knowledge, of virtue, and of piety are, as we have seen, naturally implanted in us ; but the actual knowledge, virtue, and piety are not so given.",
+      "period": "1632 (Latin text 1657)",
+      "dateShort": "1632",
+      "dateFull": "written 1632, printed in Latin in 1657",
+      "sortYear": 1632,
+      "sourceLabel": "M. W. Keatinge translation (1896), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/greatdidacticofj00come/greatdidacticofj00come_djvu.txt",
+      "locator": "Chapter VI, “If a man is to be produced, it is necessary that he be formed by education”, section 1.",
+      "place": "Leszno, Poland",
+      "lat": 51.84,
+      "lng": 16.57,
+      "anchorType": "Documented writing location",
+      "placeNote": "Comenius wrote the Great Didactic (first in Czech) during his exile among the Czech Brethren at Leszno (Lissa); this lies just outside the Czech lands, where he could no longer live. The linked scan does not state the place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/greatdidacticofj00come/greatdidacticofj00come_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "both",
+          "facet": "Seeds that must be developed",
+          "why": "The passage says the capacity for knowledge, virtue and piety is born in people, but the real thing has to be acquired. That gives both an endowment and a making a part.",
+          "limit": "A Protestant educator’s treatise in Keatinge’s 1896 English. The next lines go further and say a person cannot truly be a man without training, which leans toward made. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "comenius-love",
+      "question": "love",
+      "name": "Jan Amos Comenius (Komenský)",
+      "short": "Comenius",
+      "work": "The Great Didactic, chapter 9",
+      "excerpt": "if, while we admit some to the culture of the intellect, we exclude others, we commit an injury not only against those who share the same nature as ourselves, but against God Himself",
+      "period": "1632 (Latin text 1657)",
+      "dateShort": "1632",
+      "dateFull": "written 1632, printed in Latin in 1657",
+      "sortYear": 1632,
+      "sourceLabel": "M. W. Keatinge translation (1896), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/greatdidacticofj00come/greatdidacticofj00come_djvu.txt",
+      "locator": "Chapter IX, “All the young of both sexes should be sent to school”, section 2.",
+      "place": "Leszno, Poland",
+      "lat": 51.84,
+      "lng": 16.57,
+      "anchorType": "Documented writing location",
+      "placeNote": "Comenius wrote the Great Didactic (first in Czech) during his exile among the Czech Brethren at Leszno (Lissa); this lies just outside the Czech lands, where he could no longer live. The linked scan does not state the place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/greatdidacticofj00come/greatdidacticofj00come_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Teaching owed to every child",
+          "why": "The passage says that to give schooling to some and withhold it from others wrongs those who share the same nature and wrongs God. The care of teaching is owed to all alike, rich and poor, with no respect of persons.",
+          "limit": "The care in question is education, argued in a school-reform treatise, not love in a wider sense; the English is Keatinge’s 1896 translation. The chapter adds that the weaker pupil needs more help, which still sets no limit on who is owed it. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "comenius-nature",
+      "question": "nature",
+      "name": "Jan Amos Comenius (Komenský)",
+      "short": "Comenius",
+      "work": "The Great Didactic, chapter 1",
+      "excerpt": "I have made thee to have dominion over the works of My hands. I have placed all things under thy feet, sheep and oxen and the beasts of the field, the fowl of the air",
+      "period": "1632 (Latin text 1657)",
+      "dateShort": "1632",
+      "dateFull": "written 1632, printed in Latin in 1657",
+      "sortYear": 1632,
+      "sourceLabel": "M. W. Keatinge translation (1896), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/greatdidacticofj00come/greatdidacticofj00come_djvu.txt",
+      "locator": "Chapter I, “Man is the highest, the most absolute, and the most excellent of things created”, section 3.",
+      "place": "Leszno, Poland",
+      "lat": 51.84,
+      "lng": 16.57,
+      "anchorType": "Documented writing location",
+      "placeNote": "Comenius wrote the Great Didactic (first in Czech) during his exile among the Czech Brethren at Leszno (Lissa); this lies just outside the Czech lands, where he could no longer live. The linked scan does not state the place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/greatdidacticofj00come/greatdidacticofj00come_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "set-above",
+          "facet": "Dominion over created things",
+          "why": "God is made to tell man that he has dominion over all created works, with all things placed under his feet, from beasts to birds. Human beings are set above the rest of nature as its lord, not placed within it.",
+          "limit": "The words are God’s address to man, written by the author as a rhetorical paraphrase of Psalm 8 and Genesis in the opening chapter of a school treatise. The English is Keatinge’s 1896 translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "comenius-wisdom",
+      "question": "wisdom",
+      "name": "Jan Amos Comenius (Komenský)",
+      "short": "Comenius",
+      "work": "The Great Didactic, chapter 17",
+      "excerpt": "men must, as far as is possible, be taught to become wise by studying the heavens, the earth, oaks, and beeches, but not by studying books",
+      "period": "1632 (Latin text 1657)",
+      "dateShort": "1632",
+      "dateFull": "written 1632, printed in Latin in 1657",
+      "sortYear": 1632,
+      "sourceLabel": "M. W. Keatinge translation (1896), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/greatdidacticofj00come/greatdidacticofj00come_djvu.txt",
+      "locator": "Chapter XVII, “The principles of facility in teaching and in learning”, section 28, “Rectification”.",
+      "place": "Leszno, Poland",
+      "lat": 51.84,
+      "lng": 16.57,
+      "anchorType": "Documented writing location",
+      "placeNote": "Comenius wrote the Great Didactic (first in Czech) during his exile among the Czech Brethren at Leszno (Lissa); this lies just outside the Czech lands, where he could no longer live. The linked scan does not state the place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/greatdidacticofj00come/greatdidacticofj00come_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "Learning from things, not books",
+          "why": "The passage says wisdom is to be gained by studying the heavens, the earth and trees at first hand and not from books. That puts its source in direct experience of things.",
+          "limit": "A school-reform treatise, so the claim is about how to teach children, in a nineteenth-century English translation. Elsewhere the author prizes books and teachers as aids. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "george-herbert-enough",
+      "question": "enough",
+      "name": "George Herbert",
+      "short": "Herbert",
+      "work": "The Temple, “The Church-porch”",
+      "excerpt": "For wealth without contentment, climbes a hill To feel those tempests, which fly over ditches. But if thy sonne can make ten pound his measure, Then all thou addest may be call’d his treasure.",
+      "period": "c. 1633",
+      "dateShort": "c. 1633",
+      "dateFull": "c. 1633 (published posthumously)",
+      "sortYear": 1633,
+      "sourceLabel": "Wikisource, The Temple (1633)",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Temple:_Sacred_Poems_and_Private_Ejaculations/The_Church-porch",
+      "locator": "The Church-porch, the stanza beginning “The way to make thy sonne rich, is to fill”.",
+      "place": "Bemerton, near Salisbury, England",
+      "lat": 51.08,
+      "lng": -1.84,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Herbert was rector of Bemerton from 1630 until his death in 1633, and The Temple was handed to his friend Nicholas Ferrar shortly before he died; the poem’s composition date and place are not recorded, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/George_Herbert",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Contentment as the measure of riches",
+          "why": "The stanza says wealth without contentment only climbs to a more exposed height, and that a son who can take ten pounds as his measure counts everything beyond it as treasure. Enough is set at a very small sum, with contentment doing the work that more money cannot.",
+          "limit": "A didactic poem of advice to a young man, in seventeenth-century spelling, with the speaker’s own proverb-like tone. Other stanzas allow gold to be touched safely and advise thrift and rule, so the poem does not forbid wealth outright.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "george-herbert-forgiveness",
+      "question": "forgiveness",
+      "name": "George Herbert",
+      "short": "Herbert",
+      "work": "The Temple, “The Church-porch”",
+      "excerpt": "Frailtie gets pardon by submissivenesse; But he that boasts, shuts that out of his storie. He makes flat warre with God, and doth defie With his poore clod of earth the spacious skie.",
+      "period": "c. 1633",
+      "dateShort": "c. 1633",
+      "dateFull": "c. 1633 (published posthumously)",
+      "sortYear": 1633,
+      "sourceLabel": "Wikisource, The Temple (1633)",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Temple:_Sacred_Poems_and_Private_Ejaculations/The_Church-porch",
+      "locator": "The Church-porch, the stanza beginning “Yet, if thou sinne in wine or wantonnesse”.",
+      "place": "Bemerton, near Salisbury, England",
+      "lat": 51.08,
+      "lng": -1.84,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Herbert was rector of Bemerton from 1630 until his death in 1633, and The Temple was handed to his friend Nicholas Ferrar shortly before he died; the poem’s composition date and place are not recorded, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/George_Herbert",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Pardon through submission",
+          "why": "The stanza says frailty obtains pardon through submissiveness, while the man who boasts of his sin shuts pardon out. Forgiveness depends on the wrongdoer’s humility rather than being given regardless or withheld for justice.",
+          "limit": "The pardon spoken of is God’s toward a young man’s sins of wine and wantonness, within a poem of moral advice, not forgiveness between people. The spelling is that of the 1633 text.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "george-herbert-humiliation",
       "question": "humiliation",
       "name": "George Herbert",
@@ -75041,6 +79315,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "tukaram-enough",
+      "question": "enough",
+      "work": "Abhangas, section “The conditions of acceptation”",
+      "excerpt": "If God gave him wealth, he would be puffed up; so he brings him to beggary.",
+      "locator": "Abhanga 3188, in the section “The conditions of acceptation”, about page 155. The scanned text contains recognition errors.",
+      "name": "Tukaram",
+      "short": "Tukaram",
+      "period": "c. 1630–1650",
+      "dateShort": "c. 1640",
+      "dateFull": "circa 1630 to 1650 (English version published 1909)",
+      "sortYear": 1640,
+      "sourceLabel": "Fraser and Marathe translation, Poems of Tukarama (1909), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/poemstukrma00maragoog/poemstukrma00maragoog_djvu.txt",
+      "placeSource": "https://archive.org/stream/poemstukrma00maragoog/poemstukrma00maragoog_djvu.txt",
+      "place": "Dehu, Maharashtra, India",
+      "lat": 18.72,
+      "lng": 73.77,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Tukaram lived and sang in Dehu, but the individual abhangas are undated and not tied to a place, so the date and pin are approximate. The linked scan is the translation and does not itself state the place, so the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Wealth as a snare",
+          "why": "The saint says God, who wants his worshipper to be free of worldly affairs, takes wealth away because it would make the man puffed up, and so brings him to beggary. Wealth is treated as a harm to be spared, not a good to seek.",
+          "limit": "The verse speaks of what happens to a devotee under God’s care, and is a devotional claim, not advice on household finance. It reads through an early twentieth-century English version of a Marathi abhanga, and the scan contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "tukaram-hope",
+      "question": "hope",
+      "work": "Abhangas, “The sense of sin” section",
+      "excerpt": "Hopes and projects are full of sin ; they have ruined me altogether. Tuka says, O Bearer of the Disc, why dost thou still delay ?",
+      "locator": "Abhanga in the section “The sense of sin”, near the passage beginning “Hopes and projects are full of sin”. The scanned text contains recognition errors.",
+      "name": "Tukaram",
+      "short": "Tukaram",
+      "period": "c. 1630–1650",
+      "dateShort": "c. 1640",
+      "dateFull": "circa 1630 to 1650 (English version published 1909)",
+      "sortYear": 1640,
+      "sourceLabel": "Fraser and Marathe translation, Poems of Tukarama (1909), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/poemstukrma00maragoog/poemstukrma00maragoog_djvu.txt",
+      "placeSource": "https://archive.org/stream/poemstukrma00maragoog/poemstukrma00maragoog_djvu.txt",
+      "place": "Dehu, Maharashtra, India",
+      "lat": 18.72,
+      "lng": 73.76,
+      "anchorType": "Traditional association",
+      "placeNote": "Tukaram lived and composed his abhangas at Dehu near Pune, a fact given in standard accounts. The linked scan is the translation and does not itself state the place of each abhanga, so the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-trap",
+          "facet": "Worldly hopes",
+          "why": "The poet says hopes and projects are full of sin and have ruined him altogether, and asks God why he still delays. Hope is set down as what binds a person to the world and does harm.",
+          "limit": "The hopes meant are worldly plans and wishes, set against waiting on God, so the verse does not reject every kind of hope. The abhanga is a devotional song in an early twentieth-century English version, and the scan contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "elisabeth-of-bohemia-relationships",
       "question": "relationships",
       "name": "Elisabeth of Bohemia",
@@ -75503,6 +79847,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "henry-vaughan-death",
+      "question": "death",
+      "name": "Henry Vaughan",
+      "short": "Vaughan",
+      "work": "The Retreat",
+      "excerpt": "Some men a forward motion love, But I by backward steps would move; And when this dust falls to the urn, In that state I came, return.",
+      "period": "1650",
+      "dateShort": "1650",
+      "dateFull": "1650",
+      "sortYear": 1650,
+      "sourceLabel": "English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Retreat_(Vaughan)",
+      "locator": "Closing lines of the poem, after “But ah! my soul with too much stay”.",
+      "place": "Llansantffraed, Brecknockshire, Wales",
+      "lat": 51.93,
+      "lng": -3.27,
+      "anchorType": "Traditional association",
+      "placeNote": "Vaughan lived and practised as a physician in the Usk valley near Llansantffraed (Scethrog), Brecknockshire, and published Silex Scintillans, which contains this poem, in 1650. The linked page does not give the place of writing; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Henry_Vaughan",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Return to a first state",
+          "why": "The speaker says that when his dust falls to the urn he will return to the state in which he came, the soul going back to its origin. Death is not an end but a return.",
+          "limit": "The closing lines of a devotional poem that looks back to childhood innocence and ties return to God to a Christian hope. It states a wish and expectation within a religious frame and does not argue for them.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "henry-vaughan-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Henry Vaughan",
+      "short": "Vaughan",
+      "work": "The Retreat",
+      "excerpt": "Before I taught my tongue to wound My conscience with a sinful sound, Or had the black art to dispense A several sin to every sense, But felt through all this fleshy dress Bright shoots of everlastingness.",
+      "period": "1650",
+      "dateShort": "1650",
+      "dateFull": "1650",
+      "sortYear": 1650,
+      "sourceLabel": "English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Retreat_(Vaughan)",
+      "locator": "Second half of the first section of the poem, after “Happy those early days, when I”.",
+      "place": "Llansantffraed, Brecknockshire, Wales",
+      "lat": 51.93,
+      "lng": -3.27,
+      "anchorType": "Traditional association",
+      "placeNote": "Vaughan lived and practised as a physician in the Usk valley near Llansantffraed (Scethrog), Brecknockshire, and published Silex Scintillans, which contains this poem, in 1650. The linked page does not give the place of writing; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Henry_Vaughan",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "good",
+          "facet": "Innocence before sin",
+          "why": "The speaker recalls childhood as a time before he learned sin, when he felt bright shoots of everlastingness. Wrongdoing is something taught later, and the child is by nature good.",
+          "limit": "A devotional lyric about the poet’s own memory of childhood, in which innocence is a state close to God and lost with growing up. It is a poem’s picture, not an argument, and it sits within a Christian view that the adult is fallen.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "jeremy-taylor-humiliation",
       "question": "humiliation",
       "name": "Jeremy Taylor",
@@ -75748,6 +80162,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "niyazi-love",
+      "question": "love",
+      "name": "Niyazi",
+      "short": "Niyazi",
+      "work": "Poem [295], the ‘Spiritual City’, in Gibb’s numbering",
+      "excerpt": "Among them is nor strife nor fight nor envying nor hate nor spite; Friends all, there is no stranger wight, but each to each is brother dear.",
+      "period": "c. 1650",
+      "dateShort": "c. 1650",
+      "dateFull": "circa 1650",
+      "sortYear": 1650,
+      "sourceLabel": "E. J. W. Gibb, A History of Ottoman Poetry (1900–04), volume III, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/historyofottoman03gibb/historyofottoman03gibb_djvu.txt",
+      "locator": "Poem [295], the ‘Spiritual City’, the stanza beginning “Among them is nor strife nor fight”. The scanned text contains recognition errors.",
+      "place": "Bursa, Turkey",
+      "lat": 40.19,
+      "lng": 29.06,
+      "anchorType": "Approximate association",
+      "placeNote": "Gibb places Niyazi’s life in Brusa (Bursa) and notes a period spent in Cairo, whence his second pen-name Misri; the poem is undated and its place of writing is not recorded. The place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/historyofottoman03gibb/historyofottoman03gibb_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "A city where none is a stranger",
+          "why": "The poem describes the people of the mystic city as friends all, with no stranger among them and each dear to each as a brother. Care is owed to all alike, with no inner circle set above the rest.",
+          "limit": "This describes an ideal city of the mystics, the realm of the soul, and is not a rule for how people in this world should treat one another. It is Gibb’s Victorian verse translation of a Turkish poem by a Sufi poet. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "niyazi-wisdom",
+      "question": "wisdom",
+      "name": "Niyazi",
+      "short": "Niyazi",
+      "work": "Ghazel [294], in Gibb’s numbering",
+      "excerpt": "I'm the life of earth, and I the treasuries of Truth explore. Mid within me lie the secrets of the Mysteries' Mystery ;",
+      "period": "c. 1650",
+      "dateShort": "c. 1650",
+      "dateFull": "circa 1650",
+      "sortYear": 1650,
+      "sourceLabel": "E. J. W. Gibb, A History of Ottoman Poetry (1900–04), volume III, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/historyofottoman03gibb/historyofottoman03gibb_djvu.txt",
+      "locator": "Ghazel [294], the second couplet beginning “I’m the life of earth, and I the treasuries of Truth explore” and the line that follows. The scanned text contains recognition errors.",
+      "place": "Bursa, Turkey",
+      "lat": 40.19,
+      "lng": 29.06,
+      "anchorType": "Approximate association",
+      "placeNote": "Gibb places Niyazi’s life in Brusa (Bursa) and notes a period spent in Cairo, whence his second pen-name Misri; the poem is undated and its place of writing is not recorded. The place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/historyofottoman03gibb/historyofottoman03gibb_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Knowledge found within the self",
+          "why": "The speaker says that the secrets of the Mysteries' Mystery lie within him and that he explores the treasuries of Truth himself. Wisdom is found in the self, as a mystic discovery, and is not learned from teachers or books.",
+          "limit": "A mystical ghazel in which the poet speaks in the voice of the realised soul, so the claim of inner knowledge is boastful and theological, not a plain statement about how people learn. It is Gibb’s Victorian verse translation. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -76929,6 +81413,146 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "khushal-khan-khattak-enough",
+      "question": "enough",
+      "name": "Khushal Khan Khattak",
+      "short": "Khushal Khan",
+      "work": "Poems (Diwan), Poem XVII",
+      "excerpt": "He who hath riches, with it hath vexation and misfortune mix'd up ; Hence the wise so act, that they may not their troubles increase.",
+      "period": "c. 1660",
+      "dateShort": "c. 1660",
+      "dateFull": "circa 1660",
+      "sortYear": 1660,
+      "sourceLabel": "H. G. Raverty, Selections from the Poetry of the Afghans (1862), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "locator": "Poem XVII in the Khushhal Khan section, the couplet on Moses possessing but a rod and Karun possessing boundless wealth. The scanned text contains recognition errors.",
+      "place": "Akora Khattak, near Nowshera, Pakistan",
+      "lat": 33.99,
+      "lng": 72.05,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Khushal Khan was chief of the Khattak tribe, whose seat was Akora; Raverty gives his life but not the place or year of this poem. The date is an approximate midpoint of his poetic career and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Riches bring vexation",
+          "why": "The couplets say that riches come mixed with vexation and misfortune and that the wise therefore avoid adding to their troubles. Wealth is treated as a burden to keep small, not something to gather.",
+          "limit": "A short didactic poem in Raverty’s Victorian English verse rendering of the Pashto, set beside the story of Karun who had boundless wealth and met calamity. Khushal Khan was himself a rich tribal chief and wrote on other occasions of bounty and generosity as the use of wealth. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "khushal-khan-khattak-forgiveness",
+      "question": "forgiveness",
+      "name": "Khushal Khan Khattak",
+      "short": "Khushal Khan",
+      "work": "Poems (Diwan), Poem VIII",
+      "excerpt": "Neither will I pardon the enoiinities of the degenerate, N'nr will the Almighty forgive tlie fallen angel his sins.",
+      "period": "c. 1660",
+      "dateShort": "c. 1660",
+      "dateFull": "circa 1660",
+      "sortYear": 1660,
+      "sourceLabel": "H. G. Raverty, Selections from the Poetry of the Afghans (1862), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "locator": "Poem VIII in the Khushhal Khan section, the couplet following “When towards his father a son acteth perfidiously”. The scanned text contains recognition errors.",
+      "place": "Akora Khattak, near Nowshera, Pakistan",
+      "lat": 33.99,
+      "lng": 72.05,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Khushal Khan was chief of the Khattak tribe, whose seat was Akora; Raverty gives his life but not the place or year of this poem. The date is an approximate midpoint of his poetic career and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "No pardon for the degenerate",
+          "why": "The speaker refuses to pardon the enormities of the degenerate and says that not even the Almighty forgave the fallen angel. Wrongs are met with a firm refusal rather than a pardon.",
+          "limit": "The couplet comes from a poem of anger at a treacherous son and a hostile Mughal court, written by a warrior-chief in exile, so the refusal is personal and not a general rule. The English is Raverty’s verse rendering, and the scanned text contains recognition errors that are copied exactly in the excerpt.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "khushal-khan-khattak-hope",
+      "question": "hope",
+      "name": "Khushal Khan Khattak",
+      "short": "Khushal Khan",
+      "work": "Poems (Diwan), Poem XV",
+      "excerpt": "I am happy in hope of future joy, tho' now in sorrow plunged ; For the day ever followeth, in rotation, after the darkness of night.",
+      "period": "c. 1660",
+      "dateShort": "c. 1660",
+      "dateFull": "circa 1660",
+      "sortYear": 1660,
+      "sourceLabel": "H. G. Raverty, Selections from the Poetry of the Afghans (1862), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "locator": "Poem XV in the Khushhal Khan section, the couplet beginning “I am happy in hope of future joy”. The scanned text contains recognition errors.",
+      "place": "Akora Khattak, near Nowshera, Pakistan",
+      "lat": 33.99,
+      "lng": 72.05,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Khushal Khan was chief of the Khattak tribe, whose seat was Akora; Raverty gives his life but not the place or year of this poem. The date is an approximate midpoint of his poetic career and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope in sorrow",
+          "why": "The speaker says that hope of future joy makes him happy even while sorrowing, because day always follows night. Hope is what carries him through present grief, which makes it a strength.",
+          "limit": "A couplet in Raverty’s English verse rendering, spoken in the voice of a poet in conflict with the Mughals; the same poems also call worldly hopes vain. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "khushal-khan-khattak-love",
+      "question": "love",
+      "name": "Khushal Khan Khattak",
+      "short": "Khushal Khan",
+      "work": "Poems (Diwan), Poem LVI",
+      "excerpt": "They, who treat both friend and foe, with gentleness and humanity, The lives of those men arc, indeed, admirably and worthily passed.",
+      "period": "c. 1660",
+      "dateShort": "c. 1660",
+      "dateFull": "circa 1660",
+      "sortYear": 1660,
+      "sourceLabel": "H. G. Raverty, Selections from the Poetry of the Afghans (1862), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "locator": "Poem LVI in the Khushhal Khan section, the couplet beginning “They, who treat both friend and foe”. The scanned text contains recognition errors.",
+      "place": "Akora Khattak, near Nowshera, Pakistan",
+      "lat": 33.99,
+      "lng": 72.05,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Khushal Khan was chief of the Khattak tribe, whose seat was Akora; Raverty gives his life but not the place or year of this poem. The date is an approximate midpoint of his poetic career and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Gentleness to friend and foe",
+          "why": "The couplet praises those who treat friend and foe alike with gentleness and humanity. Kindness is owed to the enemy as to the friend, with no circle drawn around those closest.",
+          "limit": "A verse of moral praise from a poet who elsewhere writes of war and vengeance against the Mughals, so it states an ideal and does not describe his own conduct. The English is Raverty’s Victorian verse rendering and the scanned text contains recognition errors, including “arc” for “are”.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "khushal-khan-khattak-solitude-or-company",
       "question": "solitude-or-company",
       "name": "Khushal Khan Khattak",
@@ -76961,6 +81585,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "khushal-khan-khattak-work",
+      "question": "work",
+      "name": "Khushal Khan Khattak",
+      "short": "Khushal Khan",
+      "work": "Poems (Diwan), Poem XXX",
+      "excerpt": "The sick and infirm, if they do not work, are to be excused ; But wherefore should not the hale man his living earn 1",
+      "period": "c. 1660",
+      "dateShort": "c. 1660",
+      "dateFull": "circa 1660",
+      "sortYear": 1660,
+      "sourceLabel": "H. G. Raverty, Selections from the Poetry of the Afghans (1862), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "locator": "Poem XXX in the Khushhal Khan section, the couplet beginning “The sick and infirm, if they do not work”. The scanned text contains recognition errors.",
+      "place": "Akora Khattak, near Nowshera, Pakistan",
+      "lat": 33.99,
+      "lng": 72.05,
+      "anchorType": "Approximate residence association",
+      "placeNote": "Khushal Khan was chief of the Khattak tribe, whose seat was Akora; Raverty gives his life but not the place or year of this poem. The date is an approximate midpoint of his poetic career and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/selectionsfrompo00raverich/selectionsfrompo00raverich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Earning a living",
+          "why": "The couplet excuses the sick and infirm from work but asks why a healthy man should not earn his living. Work is treated as the way a person who is able supports himself.",
+          "limit": "The words are Raverty’s English verse for a Pashto poem, and the same poem says that idleness is worse than labouring for nothing, which adds a note of reproach that this couplet leaves out. The scanned text contains recognition errors, and the closing question mark is printed as a numeral one.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -78432,6 +83091,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "george-fox-forgiveness",
+      "question": "forgiveness",
+      "name": "George Fox",
+      "short": "Fox",
+      "work": "The Journal of George Fox, chapter IV (1650-1651)",
+      "excerpt": "I was not at liberty to tell him anything of that kind, but was to forgive all",
+      "period": "event c. 1651; dictated 1674 to 1675",
+      "dateShort": "c. 1675",
+      "dateFull": "circa 1675, dictated; the experience dated to 1647",
+      "sortYear": 1675,
+      "sourceLabel": "Journal of George Fox, vol. 1, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/5/5/5/75559/75559-0.txt",
+      "locator": "Chapter IV, visit to Patrington, paragraph beginning “Then I returned to PATRINGTON again”.",
+      "place": "Patrington, Yorkshire, England",
+      "lat": 53.69,
+      "lng": -0.03,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The Journal places Fox at Patrington in Holderness, East Yorkshire, in 1651, when this exchange with the justice happened; the pin is approximate and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "placeSource": "https://gutenberg.pglaf.org/7/5/5/5/75559/75559-0.txt",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Forgiving all who abuse him",
+          "why": "Fox says that when a magistrate asked whether anyone had abused him, he felt bound not to name them but to forgive all. The words set no condition of repentance or amends on the pardon.",
+          "limit": "Fox is describing his own conduct in 1651, directed as he believed by inward leading, not laying down a rule for courts. In the same passage he also warns those who wronged him to turn to the Lord and amend their lives, and he writes up the episode some twenty years later.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "george-fox-good-at-heart",
+      "question": "good-at-heart",
+      "name": "George Fox",
+      "short": "Fox",
+      "work": "The Journal of George Fox, chapter II (1648-1649)",
+      "excerpt": "they came to see the nature of wild Ishmael in themselves; the nature of Cain, of Esau, of Korah, of Balaam, and of the son of perdition in themselves",
+      "period": "experience c. 1648; dictated 1674 to 1675",
+      "dateShort": "c. 1675",
+      "dateFull": "circa 1675, dictated; the experience dated to 1647",
+      "sortYear": 1675,
+      "sourceLabel": "Journal of George Fox, vol. 1, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/5/5/5/75559/75559-0.txt",
+      "locator": "Chapter II, paragraph beginning “I saw the state of those, both priests and people”.",
+      "place": "Leicestershire, England",
+      "lat": 52.82,
+      "lng": -0.94,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The Journal sets these openings in the Midlands in 1648, shortly before he travels to Nottingham and Clawson in the Vale of Belvoir; the pin is approximate and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "placeSource": "https://gutenberg.pglaf.org/7/5/5/5/75559/75559-0.txt",
+      "readings": {
+        "good-at-heart": {
+          "score": "not-good",
+          "facet": "The nature of Cain in oneself",
+          "why": "Fox describes people who blame Cain, Esau and Judas, and who come by the light to see those same natures in themselves. Human beings are shown as carrying bad natures within, which they would rather see only in others.",
+          "limit": "The Journal is a retrospective account dictated in the 1670s. Fox elsewhere teaches that there is “that of God” in every person, so this passage speaks of the fallen nature seen when people look into themselves, not of the whole of what a person is.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "george-fox-truth",
       "question": "truth",
       "name": "George Fox",
@@ -78464,6 +83193,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "george-fox-wisdom",
+      "question": "wisdom",
+      "name": "George Fox",
+      "short": "Fox",
+      "work": "The Journal of George Fox, chapter II (1648-1649)",
+      "excerpt": "as people come into subjection to the Spirit of God, and grow up in the image and power of the Almighty, they may receive the Word of Wisdom, that opens all things",
+      "period": "experience c. 1648; dictated 1674 to 1675",
+      "dateShort": "c. 1675",
+      "dateFull": "circa 1675, dictated; the experience dated to 1647",
+      "sortYear": 1675,
+      "sourceLabel": "Journal of George Fox, vol. 1, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/5/5/5/75559/75559-0.txt",
+      "locator": "Chapter II, paragraph beginning “Great things did the Lord lead me into”.",
+      "place": "Leicestershire, England",
+      "lat": 52.82,
+      "lng": -0.94,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The Journal sets these openings in the Midlands in 1648, shortly before he travels to Nottingham and Clawson in the Vale of Belvoir; the pin is approximate and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "placeSource": "https://gutenberg.pglaf.org/7/5/5/5/75559/75559-0.txt",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "The Word of Wisdom received in the Spirit",
+          "why": "Fox says that wisdom is received, by those who submit to the Spirit of God, as a Word that opens all things. It comes from God directly, not from study or from other people.",
+          "limit": "The Journal is a testimony dictated in the 1670s about openings said to have come in 1648, and the wisdom meant is a religious knowledge of creation and of God. Fox elsewhere values the scriptures and the fellowship of Friends, which this sentence leaves aside.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -81596,6 +86360,216 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "jonathan-swift-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Jonathan Swift",
+      "short": "Swift",
+      "work": "Thoughts on Various Subjects, Moral and Diverting",
+      "excerpt": "the cause of most actions, good or bad, may be resolved into the love of ourselves: but the self-love of some men, inclines them to please others",
+      "period": "by 1726",
+      "dateShort": "by 1726",
+      "dateFull": "collected by 1726",
+      "sortYear": 1720,
+      "sourceLabel": "The Works of the Rev. Jonathan Swift, vol. 5, English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Works_of_the_Rev._Jonathan_Swift/Volume_5/Thoughts_on_Various_Subjects",
+      "locator": "One of the unnumbered maxims, beginning “The motives of the best actions will not bear too strict an inquiry”.",
+      "place": "Dublin, Ireland",
+      "lat": 53.34,
+      "lng": -6.27,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Swift gathered these maxims over many years; the linked page gives no place or date for this one, and the Dublin pin follows his later residence as Dean of St Patrick’s, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "depends",
+          "facet": "Self-love that serves or harms",
+          "why": "Swift says self-love lies behind most actions, good or bad, and that in some men it inclines them to please others. Whether people turn out good thus depends on how the same self-regard is directed.",
+          "limit": "A single maxim from a collection of aphorisms, in the voice of a satirist known for a dark view of human beings. The next sentences say the self-love of other men is wholly spent on pleasing themselves, and name religion as the best motive.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "jonathan-swift-love",
+      "question": "love",
+      "name": "Jonathan Swift",
+      "short": "Swift",
+      "work": "A Sermon on Doing Good, on the occasion of Wood’s project",
+      "excerpt": "there is yet a duty of a more large extensive nature incumbent on us; which is, our love to our neighbour in his publick capacity, as he is a member of that great body the commonwealth",
+      "period": "1724",
+      "dateShort": "1724",
+      "dateFull": "1724",
+      "sortYear": 1724,
+      "sourceLabel": "The Works of the Rev. Jonathan Swift, vol. 10, English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Works_of_the_Rev._Jonathan_Swift/Volume_10/On_doing_Good",
+      "locator": "Second paragraph of the sermon, beginning “But, beside this love we owe to every man in his particular capacity”.",
+      "place": "Dublin, Ireland",
+      "lat": 53.34,
+      "lng": -6.27,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Swift was Dean of St Patrick’s Cathedral in Dublin from 1713 and preached there, and the sermon concerns the Irish dispute over Wood’s halfpence; the text does not name the church where it was delivered, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "widening",
+          "facet": "Love of the public",
+          "why": "Swift adds to love of the individual neighbour a wider duty of love toward the neighbour as a member of the commonwealth. Care is owed first nearby and then outward to the whole public.",
+          "limit": "A sermon preached in 1724 during the Irish protest against Wood’s halfpence, so the widening is aimed at civic duty to the Irish kingdom, not at all humanity. The same sermon first says a person may put his own good ahead of a neighbour’s.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "jonathan-swift-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Jonathan Swift",
+      "short": "Swift",
+      "work": "A Sermon on Doing Good, on the occasion of Wood’s project",
+      "excerpt": "NATURE directs every one of us, and God permits us, to consult our own private good, before the private good of any other person whatsoever.",
+      "period": "1724",
+      "dateShort": "1724",
+      "dateFull": "1724",
+      "sortYear": 1724,
+      "sourceLabel": "The Works of the Rev. Jonathan Swift, vol. 10, English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Works_of_the_Rev._Jonathan_Swift/Volume_10/On_doing_Good",
+      "locator": "Opening sentence of the sermon, after the text from Galatians vi, 10.",
+      "place": "Dublin, Ireland",
+      "lat": 53.34,
+      "lng": -6.27,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Swift was Dean of St Patrick’s Cathedral in Dublin from 1713 and preached there; the text does not name the church where it was delivered, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "self",
+          "facet": "Self before neighbour",
+          "why": "Swift states that nature and God allow each person to look to his own private good before that of anyone else. The words put the self first, though the sermon goes on to bind duty to the public.",
+          "limit": "The sentence opens a sermon that then argues for a stricter duty to the commonwealth than to oneself, so the full text leans more to others than this line does. Wording is from the eighteenth-century printed Works.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "francis-hutcheson-love",
+      "question": "love",
+      "name": "Francis Hutcheson",
+      "short": "Hutcheson",
+      "work": "An Inquiry into the Original of our Ideas of Beauty and Virtue, Treatise II",
+      "excerpt": "Now this proves benevolence to be in some degree extended to all mankind, where there is no interfering interest",
+      "period": "1725",
+      "dateShort": "1725",
+      "dateFull": "1725, here from the fourth edition",
+      "sortYear": 1725,
+      "sourceLabel": "Fourth edition (1772), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/bim_eighteenth-century_an-inquiry-into-the-orig_hutcheson-francis_1772/bim_eighteenth-century_an-inquiry-into-the-orig_hutcheson-francis_1772_djvu.txt",
+      "locator": "Treatise II, Concerning Moral Good and Evil, in the discussion of benevolence toward family, country and strangers, shortly before the paragraph beginning “And had we any notions of rational agents”. The scanned text contains recognition errors.",
+      "place": "Dublin, Ireland",
+      "lat": 53.34,
+      "lng": -6.26,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Hutcheson ran a dissenting academy in Dublin from 1719 and wrote the Inquiry while living there; it was printed in 1725. The linked text does not state a place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Francis_Hutcheson_(philosopher)",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "widening",
+          "facet": "Benevolence beyond family",
+          "why": "Hutcheson argues that benevolence reaches, in some degree, to all mankind when no rival interest blocks it. Care is strongest nearby and extends outward without being equal for everyone.",
+          "limit": "A philosophical treatise of 1725 by a Dublin moral philosopher, reasoning from imagined cases of family, friends and country to a moral sense. The words say benevolence is natural and wide in reach, not that people owe equal care to all, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "jonathan-swift-enough",
+      "question": "enough",
+      "name": "Jonathan Swift",
+      "short": "Swift",
+      "work": "A Sermon on the Poor Man’s Contentment",
+      "excerpt": "for these endeavour only at the necessaries of life, which make them happy, and they think no farther: but the desire of power and wealth is endless, and therefore impossible to be satisfied with any acquisitions.",
+      "period": "1726",
+      "dateShort": "1726",
+      "dateFull": "1726, as dated in the printed Works",
+      "sortYear": 1726,
+      "sourceLabel": "The Works of the Rev. Jonathan Swift, vol. 10, English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Works_of_the_Rev._Jonathan_Swift/Volume_10/On_the_poor_Man's_Contentment",
+      "locator": "Part of the sermon comparing the wants of rich and poor, in the paragraph beginning “It is a great mistake to imagine, that the rich want but few things”.",
+      "place": "Dublin, Ireland",
+      "lat": 53.34,
+      "lng": -6.27,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Swift was Dean of St Patrick’s Cathedral in Dublin from 1713 and preached there, but the linked text does not state where this sermon was delivered; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "The endless wish for wealth",
+          "why": "Swift says the poor are made happy by the bare necessaries of life, while the wish for wealth has no end and cannot be satisfied by any amount. Enough, on this view, is very little.",
+          "limit": "A sermon of the Dean of St Patrick’s, printed in the eighteenth-century Works and dated 1726 on Wikisource. It comforts the labouring poor and also defends the existing order of rank, so it speaks to a preacher’s purpose as much as to wealth in general.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "jonathan-swift-hope",
+      "question": "hope",
+      "name": "Jonathan Swift",
+      "short": "Swift",
+      "work": "A Sermon on the Wisdom of this World",
+      "excerpt": "human nature is so constituted, that we can never pursue any thing heartily, but upon hopes of a reward. If we run a race, it is in expectation of a prize",
+      "period": "1726",
+      "dateShort": "1726",
+      "dateFull": "1726, as dated in the printed Works",
+      "sortYear": 1726,
+      "sourceLabel": "The Works of the Rev. Jonathan Swift, vol. 10, English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Works_of_the_Rev._Jonathan_Swift/Volume_10/On_the_Wisdom_of_this_World",
+      "locator": "Second main division of the sermon, on the defects of heathen philosophy, in the paragraph beginning “The second great defect in the Gentile philosophy”.",
+      "place": "Dublin, Ireland",
+      "lat": 53.34,
+      "lng": -6.27,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Swift was Dean of St Patrick’s Cathedral in Dublin from 1713 and preached there; the text does not name the church where this sermon was delivered, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Jonathan_Swift",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope as the spur to effort",
+          "why": "Swift says people cannot pursue anything wholeheartedly without hope of a reward, and compares this to running a race for a prize. Hope is the source of effort and so counts as a strength.",
+          "limit": "A sermon arguing that Christian teaching is better than pagan philosophy because it offers a reward for virtue, so the hope in view is hope of heavenly reward. Wikisource dates it 1726; the printed Works do not give the church or occasion.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "joseph-butler-good-at-heart",
       "name": "Joseph Butler",
       "short": "Butler",
@@ -82034,6 +87008,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "george-berkeley-enough",
+      "question": "enough",
+      "name": "George Berkeley",
+      "short": "Berkeley",
+      "work": "The Querist, query 18",
+      "excerpt": "Whether frugal fashions in the upper rank, and comfortable living in the lower, be not the means to multiply inhabitants?",
+      "period": "1735–1737",
+      "dateShort": "1735",
+      "dateFull": "1735 to 1737",
+      "sortYear": 1735,
+      "sourceLabel": "English Wikisource (Querist in three parts, collected edition)",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Querist",
+      "locator": "Query 18, among the early queries on fashions, wants and industry.",
+      "place": "Cloyne, County Cork, Ireland",
+      "lat": 51.86,
+      "lng": -8.12,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Berkeley became Bishop of Cloyne in 1734 and the Querist was published in Dublin from 1735; the linked page says only that it was published in Dublin, so the Cloyne pin is an inference and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/George_Berkeley",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "a-fair-share",
+          "facet": "Frugal rich, comfortable poor",
+          "why": "Berkeley asks, as a leading question, whether the upper ranks should live frugally and the lower ranks comfortably. The measure is a decent living for everyone, with restraint at the top, not the most wealth possible.",
+          "limit": "A rhetorical question in a book of several hundred queries on the Irish economy, so it hints at a view and does not argue it. It is also about what serves a nation’s population, and the Wikisource text notes that its source edition is not known.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "george-berkeley-work",
+      "question": "work",
+      "name": "George Berkeley",
+      "short": "Berkeley",
+      "work": "The Querist, query 42",
+      "excerpt": "Whether, if human labour be the true source of wealth, it doth not follow that idleness should of all things be discouraged in a wise State?",
+      "period": "1735–1737",
+      "dateShort": "1735",
+      "dateFull": "1735 to 1737",
+      "sortYear": 1735,
+      "sourceLabel": "English Wikisource (Querist in three parts, collected edition)",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Querist",
+      "locator": "Query 42, among the early queries on labour and wealth.",
+      "place": "Cloyne, County Cork, Ireland",
+      "lat": 51.86,
+      "lng": -8.12,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Berkeley became Bishop of Cloyne in 1734 and the Querist was published in Dublin from 1735; the linked page says only that it was published in Dublin, so the Cloyne pin is an inference and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/George_Berkeley",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Labour as the source of wealth",
+          "why": "Berkeley treats human labour as the true source of wealth and concludes that a wise state should discourage idleness above all. Work is valued for what it produces for the person and the nation.",
+          "limit": "A rhetorical question in a book of queries on Ireland’s poverty, urging workhouses and employment; later queries propose compulsory labour for beggars and criminals, which shows the harsher side of this view. The Wikisource text notes that its source edition is not known.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -83399,6 +88443,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "john-woolman-enough",
+      "question": "enough",
+      "name": "John Woolman",
+      "short": "Woolman",
+      "work": "Journal, Mount Holly years",
+      "excerpt": "I saw that a humble man, with the blessing of the Lord, might live on a little : and that where the heart was set on greatness, success in business did not satisfy the craving",
+      "period": "Journal begun 1756",
+      "dateShort": "1756",
+      "dateFull": "begun in 1756",
+      "sortYear": 1756,
+      "sourceLabel": "Journal of John Woolman, 1845 edition, Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/journaloflifego00wool/journaloflifego00wool_djvu.txt",
+      "locator": "Chapter 2 (Mount Holly), paragraph beginning “I saw that a humble man”. The scanned text contains recognition errors.",
+      "place": "Mount Holly, New Jersey, United States",
+      "lat": 39.99,
+      "lng": -74.79,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Woolman lived and farmed at Mount Holly, New Jersey, and began his Journal there in 1756; the linked scan does not state where this passage was written, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/John_Woolman",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Living on a little",
+          "why": "Woolman says a humble person can live on a little, and that success in business does not satisfy a heart set on greatness. Little is enough, and more wealth only feeds the wish for more.",
+          "limit": "A first-person account by a Quaker tradesman of his choice, in his twenties, to keep his business small; it describes his own practice, and he later preached against luxury more widely. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "john-woolman-inward-or-others",
       "question": "inward-or-others",
       "name": "John Woolman",
@@ -83431,6 +88510,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "john-woolman-nature",
+      "question": "nature",
+      "name": "John Woolman",
+      "short": "Woolman",
+      "work": "Journal, early life",
+      "excerpt": "to say we love God as unseen, and, at the same time, exercise cruelty toward the least creature moving by his life, or by life derived from him, is a contradiction in itself.",
+      "period": "Journal begun 1756",
+      "dateShort": "1756",
+      "dateFull": "begun in 1756",
+      "sortYear": 1756,
+      "sourceLabel": "Journal of John Woolman, 1845 edition, Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/journaloflifego00wool/journaloflifego00wool_djvu.txt",
+      "locator": "Chapter 1, paragraph beginning “That as the mind is moved by an inward principle”. The scanned text contains recognition errors.",
+      "place": "Mount Holly, New Jersey, United States",
+      "lat": 39.99,
+      "lng": -74.79,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Woolman lived and farmed at Mount Holly, New Jersey, and began his Journal there in 1756; the linked scan does not state where this passage was written, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/John_Woolman",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "its-keepers",
+          "facet": "Cruelty to creatures",
+          "why": "Woolman holds that one life from God animates all sensible creatures, so that cruelty toward the least of them contradicts love of God. People are bound to care for the creatures, not to use them as they please.",
+          "limit": "A first-person spiritual memoir from a Quaker minister, written for readers of his own faith; the argument rests on the claim that God’s breath animates all living things. The passage speaks of cruelty to animals, not of the wider natural world. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "john-woolman-wisdom",
+      "question": "wisdom",
+      "name": "John Woolman",
+      "short": "Woolman",
+      "work": "Journal, Mount Holly years",
+      "excerpt": "and, at these times, I cried to the Lord in secret for wisdom and strength",
+      "period": "Journal begun 1756",
+      "dateShort": "1756",
+      "dateFull": "begun in 1756",
+      "sortYear": 1756,
+      "sourceLabel": "Journal of John Woolman, 1845 edition, Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/journaloflifego00wool/journaloflifego00wool_djvu.txt",
+      "locator": "Chapter 1, paragraph beginning “After my settlement here”. The scanned text contains recognition errors.",
+      "place": "Mount Holly, New Jersey, United States",
+      "lat": 39.99,
+      "lng": -74.79,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Woolman lived and farmed at Mount Holly, New Jersey, and began his Journal there in 1756; the linked scan does not state where this passage was written, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/John_Woolman",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Crying out for wisdom",
+          "why": "Woolman records that when tempted by old companions he asked God in secret for wisdom and strength. Wisdom is sought as a gift from above, not from teachers, books or his own experience.",
+          "limit": "A first-person spiritual memoir by a young Quaker; it shows where he turned for help, not a general account of how wisdom is gained, and elsewhere the Journal also praises counsel from Friends. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -85356,6 +90505,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "apu-ollantay-forgiveness",
+      "question": "forgiveness",
+      "name": "Apu Ollantay",
+      "short": "Ollantay",
+      "work": "Apu Ollantay, Act III (speech of the Inca Tupac Yupanqui)",
+      "excerpt": "Now thou hast seen death very near, You that have shown ingratitude, Learn how mercy flows from my heart; I will raise thee higher than before.",
+      "period": "Colonial-era Quechua drama, manuscripts of the 18th century",
+      "dateShort": "18th c.",
+      "dateFull": "manuscripts of the 18th century",
+      "sortYear": 1770,
+      "sourceLabel": "Clements R. Markham translation, Ollanta: An Ancient Ynca Drama (1871), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/9/0/6/9068/9068-0.txt",
+      "locator": "Closing scene of the play, the Inca’s speech after the sentence, beginning “Rise from thy knees; come to my side”.",
+      "place": "Cuzco, Peru",
+      "lat": -13.52,
+      "lng": -71.97,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The drama is set at the Inca court in Cuzco and was preserved in manuscripts from the Cuzco region; where it was composed is unknown. The linked page gives the translation only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/9/0/6/9068/9068-0.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Mercy for the ungrateful",
+          "why": "The Inca, having let the rebels believe they would be put to death, pardons them in spite of their ingratitude and raises Ollantay to higher office. Mercy is given with no payment or penance asked, so the words sit at forgiving without condition.",
+          "limit": "A king’s speech in a colonial-era Quechua drama, in Markham’s free English verse of 1871 (revised 1910), so the wording is a translator’s. The pardon follows the rebels’ confession and a priest’s plea for mercy, which a reader could take as a condition, and it is also an act of royal policy.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "baron-d-holbach-death",
       "question": "death",
       "name": "Paul-Henri Thiry, Baron d’Holbach",
@@ -85598,6 +90782,78 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "donelaitis-enough",
+      "question": "enough",
+      "name": "Kristijonas Donelaitis",
+      "short": "Donelaitis",
+      "work": "Metai (The Seasons), “Pavasario linksmybės”",
+      "excerpt": "Kas iš to, kad Diksas nuogs pas kupiną skrynę Klūpodams ir vis vaitodams garbina skarbus! O nei grašio sau, kad reik, išimti nedrįsta,",
+      "translation": "What good is it that Diks, naked beside a full chest, kneels and groans and worships his treasures, yet dares not take out a single groat for himself when he must?",
+      "period": "c. 1765-1775",
+      "dateShort": "c. 1770",
+      "dateFull": "written about 1765-1775, first printed 1818",
+      "sortYear": 1770,
+      "sourceLabel": "Lithuanian Wikisource, text of Metai",
+      "sourceUrl": "https://lt.wikisource.org/wiki/Metai",
+      "locator": "Pavasario linksmybės, the passage beginning “Kas iš to, kad Diksas nuogs pas kupiną skrynę”.",
+      "place": "Tolminkiemis (Chistye Prudy), Lithuania Minor",
+      "lat": 54.65,
+      "lng": 22.3,
+      "anchorType": "Documented writing location",
+      "placeNote": "Donelaitis was pastor at Tolminkiemis in East Prussia (now Chistye Prudy, Russia) for most of his adult life and wrote the poem there; the coordinates are approximate, and the linked page does not state the place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://lt.wikisource.org/wiki/Metai",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "The hoarder beside a full chest",
+          "why": "The village elder asks what use it is for a man to worship a full chest of money while going naked and not daring to spend. Wealth hoarded beyond need brings no good, and a poor peasant with his health is set against it.",
+          "limit": "The words are spoken by the peasant elder Pričkus inside a verse epic about the year of Prussian Lithuanian serfs, a character close to the poet's own voice. The English is the atlas's own unreviewed translation of the Lithuanian.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "donelaitis-work",
+      "question": "work",
+      "name": "Kristijonas Donelaitis",
+      "short": "Donelaitis",
+      "work": "Metai (The Seasons), “Pavasario linksmybės”",
+      "excerpt": "Rods sveiks kūns, kurs vis šokinėdams nutveria darbus, Yr didžiausi bei brangiausi dovana dievo. Tas žmogus, kurs daug trūsinėjęs bei prisivargęs Savo prastus valgius vis su pasimėgimu valgo,",
+      "translation": "A healthy body that keeps leaping up to take its work is the greatest and dearest gift of God. The man who has toiled and wearied eats his plain food with relish.",
+      "period": "c. 1765-1775",
+      "dateShort": "c. 1770",
+      "dateFull": "written about 1765-1775, first printed 1818",
+      "sortYear": 1770,
+      "sourceLabel": "Lithuanian Wikisource, text of Metai",
+      "sourceUrl": "https://lt.wikisource.org/wiki/Metai",
+      "locator": "Pavasario linksmybės, the passage beginning “Rods sveiks kūns, kurs vis šokinėdams nutveria darbus”.",
+      "place": "Tolminkiemis (Chistye Prudy), Lithuania Minor",
+      "lat": 54.65,
+      "lng": 22.3,
+      "anchorType": "Documented writing location",
+      "placeNote": "Donelaitis was pastor at Tolminkiemis in East Prussia (now Chistye Prudy, Russia) for most of his adult life and wrote the poem there; the coordinates are approximate, and the linked page does not state the place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://lt.wikisource.org/wiki/Metai",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Work as health and a gift",
+          "why": "The speaker calls a body that keeps taking up work a great gift of God, and shows the worker eating plain food with relish. Work is treated as a good that belongs to a healthy, thankful life.",
+          "limit": "The words are the peasant elder Pričkus teaching his neighbours in a verse epic, and the stress falls on health and thankfulness more than on work as a duty. The English is the atlas's own unreviewed translation of the Lithuanian.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -85952,6 +91208,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "logan-mingo-forgiveness",
+      "question": "forgiveness",
+      "name": "Logan (Mingo, as reported by Thomas Jefferson)",
+      "short": "Logan",
+      "work": "Logan's speech of 1774, as printed in Drake's Book of the Indians",
+      "excerpt": "There runs not a drop of my blood in the veins of any living creature. This called on me for revenge. I have sought it. I have killed many. I have fully glutted my vengeance.",
+      "period": "Spoken 1774; printed by Drake in the 1830s",
+      "dateShort": "1774",
+      "dateFull": "sent to Lord Dunmore in 1774, printed in the 1830s",
+      "sortYear": 1774,
+      "sourceLabel": "Samuel G. Drake, The Book of the Indians of North America, Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/bookofindiansorb00drakrich/bookofindiansorb00drakrich_djvu.txt",
+      "locator": "Biography of Logan, the quoted speech, third paragraph from its end. The scanned text contains recognition errors.",
+      "place": "Scioto valley, near Chillicothe, Ohio, United States",
+      "lat": 39.33,
+      "lng": -83,
+      "anchorType": "Approximate association",
+      "placeNote": "The speech is traditionally said to have been delivered to a messenger at the Mingo towns on the Scioto River in Ohio in autumn 1774; the coordinates are approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/bookofindiansorb00drakrich/bookofindiansorb00drakrich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "Revenge for murdered kin",
+          "why": "The speaker, whose family was murdered, says the loss demanded revenge, that he sought it and killed many. The wrong is answered by retaliation, not forgiveness, and he states his vengeance is now satisfied.",
+          "limit": "The speech was sent in 1774 by a messenger to Lord Dunmore, translated at second hand and made famous by Thomas Jefferson, and its exact wording and some of its facts (the blame placed on Michael Cresap) were disputed even then. The same speech says he had earlier been a friend to white men and rejoices in peace.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "adam-smith-given-or-made",
       "question": "given-or-made",
       "name": "Adam Smith",
@@ -86210,6 +91501,114 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "krasicki-enough",
+      "question": "enough",
+      "name": "Ignacy Krasicki",
+      "short": "Krasicki",
+      "work": "Bajki i przypowieści (Fables and Parables), “Ojciec łakomy, syn rozrzutny”",
+      "excerpt": "Zawżdy się zbytek kończy doświadczeniem smutnem. Płakał ojciec łakomy nad synem rozrzutnym, Umarli oba z głodu; każdy z nich zasłużył: Syn, że nadto używał, ojciec, że nie użył.",
+      "translation": "Excess always ends in sad experience. The miserly father wept over his spendthrift son; both died of hunger, and each deserved it: the son for using too much, the father for not using.",
+      "period": "1779",
+      "dateShort": "1779",
+      "dateFull": "first published 1779",
+      "sortYear": 1779,
+      "sourceLabel": "Turowski edition of 1856 (Sanok), Polish Wikisource",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Bajki_i_przypowie%C5%9Bci_%281856%29/Ojciec_%C5%82akomy%2C_syn_rozrzutny",
+      "locator": "Fable VII, “Ojciec łakomy, syn rozrzutny”, the whole fable.",
+      "place": "Lidzbark Warmiński, Poland",
+      "lat": 54.13,
+      "lng": 20.58,
+      "anchorType": "Traditional association",
+      "placeNote": "Krasicki, Prince-Bishop of Warmia, lived at Lidzbark Warmiński when the Fables and Parables appeared in 1779; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Bajki_i_przypowie%C5%9Bci_%281856%29/Ojciec_%C5%82akomy%2C_syn_rozrzutny",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "a-fair-share",
+          "facet": "Miser and spendthrift",
+          "why": "The fable puts both the hoarder and the waster to the same end, hunger, for using too much or too little of what they had. Wealth is right when it is used in measure.",
+          "limit": "A four-line fable by a bishop and satirist, with a moral drawn by the narrator; it speaks of using goods, not of how much a household should own. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "krasicki-wisdom",
+      "question": "wisdom",
+      "name": "Ignacy Krasicki",
+      "short": "Krasicki",
+      "work": "Bajki i przypowieści (Fables and Parables), “Filozof i chłop”",
+      "excerpt": "A chłop w śmiech: Moje księgi, rzekł, wszystkie na dworze. Wół, co orze, Sposobi mnie do pracy, uczy cierpliwości, Pszczoła pilności, Koń, jak bydź zręcznym, Pies, jak wiernym i wdzięcznym",
+      "translation": "The peasant laughed: my books are all out of doors. The ox that ploughs prepares me for work and teaches patience, the bee diligence, the horse how to be skilful, the dog how to be faithful and grateful.",
+      "period": "1779",
+      "dateShort": "1779",
+      "dateFull": "first published 1779",
+      "sortYear": 1779,
+      "sourceLabel": "Turowski edition of 1856 (Sanok), Polish Wikisource",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Bajki_i_przypowie%C5%9Bci_%281856%29/Filozof_i_ch%C5%82op",
+      "locator": "Fable CLXXII, “Filozof i chłop”, the peasant's reply.",
+      "place": "Lidzbark Warmiński, Poland",
+      "lat": 54.13,
+      "lng": 20.58,
+      "anchorType": "Traditional association",
+      "placeNote": "Krasicki, Prince-Bishop of Warmia, lived at Lidzbark Warmiński when the Fables and Parables appeared in 1779; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Bajki_i_przypowie%C5%9Bci_%281856%29/Filozof_i_ch%C5%82op",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "Learning from animals and work",
+          "why": "A peasant who cannot read tells a learned philosopher that his books are outdoors: the animals and his daily labour teach him patience, diligence, skill and loyalty. Wisdom is drawn from living and working, not from texts.",
+          "limit": "The speaker is the peasant in an Enlightenment fable, and the fable makes the philosopher the butt of a joke; Krasicki himself was a bookish bishop and writer. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "krasicki-work",
+      "question": "work",
+      "name": "Ignacy Krasicki",
+      "short": "Krasicki",
+      "work": "Bajki i przypowieści (Fables and Parables), “Wół i mrówki”",
+      "excerpt": "Wół się śmiał, widząc mrówki w małej pracy skrzętne; Wtem usłyszał od jednej te słowa pamiętne: Z umysłu pracujących — szacunek roboty, Ty pracujesz, bo musisz; my mrówki z ochoty.",
+      "translation": "The ox laughed, seeing the ants busy at their small labour, and one of them answered: the worth of work lies in the mind of those who work; you work because you must, we ants from willingness.",
+      "period": "1779",
+      "dateShort": "1779",
+      "dateFull": "first published 1779",
+      "sortYear": 1779,
+      "sourceLabel": "Turowski edition of 1856 (Sanok), Polish Wikisource",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Bajki_i_przypowie%C5%9Bci_%281856%29/W%C3%B3%C5%82_i_mr%C3%B3wki",
+      "locator": "Fable LXXV, “Wół i mrówki”, the whole fable.",
+      "place": "Lidzbark Warmiński, Poland",
+      "lat": 54.13,
+      "lng": 20.58,
+      "anchorType": "Traditional association",
+      "placeNote": "Krasicki, Prince-Bishop of Warmia, lived at Lidzbark Warmiński when the Fables and Parables appeared in 1779; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Bajki_i_przypowie%C5%9Bci_%281856%29/W%C3%B3%C5%82_i_mr%C3%B3wki",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Work done willingly",
+          "why": "An ant tells the ox that the worth of work lies in the spirit of the worker, and that willing labour differs from labour done under compulsion. Work is valued as good when it is chosen and taken up gladly.",
+          "limit": "The words are an ant's reply inside a four-line fable, not Krasicki's treatise; the fable does not say what the work is for. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -87187,6 +92586,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "olaudah-equiano-enough",
+      "question": "enough",
+      "name": "Olaudah Equiano",
+      "short": "Equiano",
+      "work": "The Interesting Narrative, chapter 1",
+      "excerpt": "As we live in a country where nature is prodigal of her favours, our wants are few and easily supplied; of course we have few manufactures.",
+      "period": "1789",
+      "dateShort": "1789",
+      "dateFull": "1789",
+      "sortYear": 1789,
+      "sourceLabel": "1789 Narrative, Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/5/3/9/15399/15399-0.txt",
+      "locator": "Chapter 1, the paragraph on trade and manufactures, beginning “As we live in a country where nature is prodigal of her favours”.",
+      "place": "Essaka, Igbo country (now southeastern Nigeria)",
+      "lat": 6.4,
+      "lng": 7.5,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The passage describes Equiano’s childhood home, which he calls Essaka in the Eboe (Igbo) country; its exact site is disputed, so the pin marks the Igbo heartland. He wrote the book in England, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/5/3/9/15399/15399-0.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Few wants, easily supplied",
+          "why": "The passage says that where nature gives freely, wants are few and easily met, so that little manufacture and little money are needed. Enough is described as very little, because the community needs little beyond what the land gives.",
+          "limit": "This is Equiano’s adult description of his boyhood home, written in England in 1789 to argue against slavery and to answer racist views of Africans. The few wants are put down to the richness of the land, so the passage does not recommend simplicity as a choice.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "olaudah-equiano-forgiveness",
       "question": "forgiveness",
       "name": "Olaudah Equiano",
@@ -87749,6 +93183,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "tomas-antonio-gonzaga-hope",
+      "question": "hope",
+      "name": "Tomás Antônio Gonzaga",
+      "short": "Gonzaga",
+      "work": "Marília de Dirceu, Part I, Lira XIV",
+      "excerpt": "Que havemos de esperar, Marília bela? Que vão passando os florescentes dias? As glórias, que vêm tarde, já vêm frias; E pode enfim mudar-se a nossa estrela.",
+      "translation": "What are we to wait for, lovely Marília? For the flowering days to go by? Glories that come late come cold, and our star may change in the end.",
+      "period": "before 1789",
+      "dateShort": "before 1789",
+      "dateFull": "before 1789",
+      "sortYear": 1789,
+      "sourceLabel": "Portuguese Wikisource",
+      "sourceUrl": "https://pt.wikisource.org/wiki/Mar%C3%ADlia_de_Dirceu/I/XIV",
+      "locator": "Sixth (last) stanza.",
+      "place": "Vila Rica (Ouro Preto), Minas Gerais, Brazil",
+      "lat": -20.39,
+      "lng": -43.5,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Gonzaga lived in Vila Rica as a magistrate and wrote the first part of the lyrics there before his arrest in 1789; the linked page does not date or place this lira, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Tom%C3%A1s_Ant%C3%B4nio_Gonzaga",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-trap",
+          "facet": "Waiting for better days",
+          "why": "The shepherd asks what there is to wait for while the best days pass, and warns that rewards arriving late arrive cold and that fortune may turn. Waiting in hope is treated as a way of losing the present.",
+          "limit": "A pastoral love lyric in the voice of the shepherd Dirceu, urging a lover to seize the moment; it is a literary convention and not a worked theory, and the English is the atlas’s own unreviewed translation.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "edmund-burke",
       "name": "Edmund Burke",
       "short": "Burke",
@@ -87824,6 +93294,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "sheykh-ghalib-enough",
+      "question": "enough",
+      "name": "Şeyh Gâlib",
+      "short": "Gâlib",
+      "work": "Ghazel [410]",
+      "excerpt": "From torment’s furnace let them issue forth mid sweat of pain, Out on them all, these regal pearls, these rubies pure and rare!",
+      "period": "late 18th century (Gâlib d. 1799)",
+      "dateShort": "c. 1790",
+      "dateFull": "circa 1790",
+      "sortYear": 1790,
+      "sourceLabel": "E. J. W. Gibb, A History of Ottoman Poetry, vol. 4 (1905), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/AHistoryOfOttomanPoetryVolIv/AHistoryOfOttomanPoetryVolIv_djvu.txt",
+      "locator": "Gibb’s English version of Sheykh Ghalib’s Ghazel [410], seventh couplet.",
+      "place": "Istanbul (Galata), Turkey",
+      "lat": 41.2,
+      "lng": 28.9,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Gâlib was the head of the Mevlevi lodge at Galata in Istanbul from 1791 until his death in 1799; Gibb does not date or place this ghazel, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/AHistoryOfOttomanPoetryVolIv/AHistoryOfOttomanPoetryVolIv_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Jewels and show rejected",
+          "why": "The poet says that pearls and rubies come out of torment and sweat, and cries out against them, and the ghazel goes on to tell him to seek poverty’s retreat. Wealth and show are cast off as worthless, which places the passage at very little.",
+          "limit": "This is a Sufi poem in an early twentieth-century English verse rendering by Gibb, which follows the refrain “out on” and may bend the sense for rhyme. The speaker is a Mevlevi dervish sheikh, so the rejection of riches belongs to a religious ideal and not to a plain economic claim. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -88730,6 +94235,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "bambara-women-song-love",
+      "question": "love",
+      "name": "Bambara women’s song (recorded by Mungo Park)",
+      "short": "Bambara song",
+      "work": "Travels in the Interior Districts of Africa, chapter on Sego (the song of the winds and rains)",
+      "excerpt": "The poor white man, faint and weary, Came and sat under our tree. He has no mother to bring him milk; No wife to grind his corn.",
+      "period": "July 1796",
+      "dateShort": "1796",
+      "dateFull": "sung in July 1796",
+      "sortYear": 1796,
+      "sourceLabel": "Mungo Park, Travels, Project Gutenberg text (EBook #8564)",
+      "sourceUrl": "https://gutenberg.pglaf.org/8/5/6/8564/8564-8.txt",
+      "locator": "Account of Park’s night in a village near Sego, just before the line “July 21st”; the song is set off in verse.",
+      "place": "Ségou, Mali",
+      "lat": 13.43,
+      "lng": -6.27,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Park says the song was sung in a village where the king’s officer sent him to lodge, near Sego on the Niger; the text does not name the village, so the pin is placed at the city.",
+      "placeSource": "https://gutenberg.pglaf.org/8/5/6/8564/8564-8.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "unscored",
+          "facet": "Care for a stranger",
+          "why": "The singers take in a worn-out foreigner with no kin near him and sing of his need as a reason to feed and shelter him. Care is given to a stranger from another land, with no tie of family or place. A second, independent reading moved this placement from “everyone alike” to “unscored”: The song pities a stranger who has no mother or wife to care for him; it states no rule about who is owed care.",
+          "limit": "A sung chorus made up on the spot about Park, taken down by him and rendered in English by an interpreter, so the wording is his. It shows the hospitality of one household; the same book records harsher treatment of him elsewhere.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "jean-paul-ultimate-reality",
       "question": "ultimate-reality",
       "name": "Jean Paul",
@@ -88834,6 +94374,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "mandinka-informants-death",
+      "question": "death",
+      "name": "Mandinka informants (recorded by Mungo Park)",
+      "short": "Mandinka informants",
+      "work": "Travels in the Interior Districts of Africa, chapter on the religion of the Negroes",
+      "excerpt": "concerning their ideas of a future state, they express themselves with great reverence, but endeavour to shorten the discussion by observing--_mo o mo inta allo_, \"no man knows any thing about it.\"",
+      "period": "1795–1797",
+      "dateShort": "1795–97",
+      "dateFull": "recorded between 1795 and 1797",
+      "sortYear": 1796,
+      "sourceLabel": "Mungo Park, Travels, Project Gutenberg text (EBook #8564)",
+      "sourceUrl": "https://gutenberg.pglaf.org/8/5/6/8564/8564-8.txt",
+      "locator": "Chapter on the Mandingo country and its religion, paragraph beginning “Some of the religious opinions of the Negroes”, second paragraph after the opening.",
+      "place": "Kamalia, Mali",
+      "lat": 11.95,
+      "lng": -8.2,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Park gathered his notes on Mandingo customs during seven months at Kamalia in 1796–97 and on the road; the exact spot of the conversations is not given, and the Kamalia pin is approximate, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/8/5/6/8564/8564-8.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unknown",
+          "facet": "The future state",
+          "why": "Asked about a future state, the people Park questioned answer that no one knows anything about it. The words leave what follows death open and decline to say more.",
+          "limit": "Park, a Scottish surgeon, reports the answer in his own English and in the same chapter says that belief in one God and a future state is universal among them, so the reply shows reticence, not disbelief. The speakers are unnamed and the place is a general one.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -89114,6 +94689,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "name": "Handsome Lake (Ganioda'yo)",
+      "short": "Handsome Lake",
+      "period": "Taught from 1799; recorded and published 1913",
+      "dateShort": "c. 1800",
+      "dateFull": "taught from 1799, published in English in 1913",
+      "sortYear": 1800,
+      "sourceLabel": "Arthur C. Parker, The Code of Handsome Lake, the Seneca Prophet (1913), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/codeofhandsomela01hand/codeofhandsomela01hand_djvu.txt",
+      "place": "Cornplanter's Town, Allegheny River, Pennsylvania, United States",
+      "lat": 41.95,
+      "lng": -78.95,
+      "anchorType": "Traditional association",
+      "placeNote": "Handsome Lake received his visions in 1799 and began teaching at his half-brother Cornplanter's settlement on the Allegheny; the coordinates are approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/codeofhandsomela01hand/codeofhandsomela01hand_djvu.txt",
+      "id": "handsome-lake-love",
+      "question": "love",
+      "work": "The Code of Handsome Lake (Gaiwiio), section 23",
+      "excerpt": "He has ordained that human creatures should be kind one to the other and help each other.",
+      "locator": "Section 23, paragraph beginning “Now the Creator has ordained another way”. The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Kindness among all people",
+          "why": "The message says the Creator ordained that human creatures, without limit by family or lodge, be kind to one another and help each other. Care is owed to people as such.",
+          "limit": "Spoken as the Creator's command, in a passage about household conduct, gossip and visiting between women, so the application is to neighbours in a community. The Code was passed on orally by Seneca preachers for a century; this version was recited by Edward Cornplanter, translated by William Bluesky and edited by Arthur C. Parker in 1913, so its closeness to the prophet's own words cannot be known.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "name": "Handsome Lake (Ganioda'yo)",
+      "short": "Handsome Lake",
+      "period": "Taught from 1799; recorded and published 1913",
+      "dateShort": "c. 1800",
+      "dateFull": "taught from 1799, published in English in 1913",
+      "sortYear": 1800,
+      "sourceLabel": "Arthur C. Parker, The Code of Handsome Lake, the Seneca Prophet (1913), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/codeofhandsomela01hand/codeofhandsomela01hand_djvu.txt",
+      "place": "Cornplanter's Town, Allegheny River, Pennsylvania, United States",
+      "lat": 41.95,
+      "lng": -78.95,
+      "anchorType": "Traditional association",
+      "placeNote": "Handsome Lake received his visions in 1799 and began teaching at his half-brother Cornplanter's settlement on the Allegheny; the coordinates are approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/codeofhandsomela01hand/codeofhandsomela01hand_djvu.txt",
+      "id": "handsome-lake-work",
+      "question": "work",
+      "work": "The Code of Handsome Lake (Gaiwiio), section 25",
+      "excerpt": "The white man works on a tract of cultivated ground and harvests food for his family. So if he should die they still have the ground for help.",
+      "locator": "Section 25, paragraph beginning “Now, the first. The white man works”. The scanned text contains recognition errors.",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Cultivation as support for family",
+          "why": "Work on the land is praised here as a means of providing for a family, including after the worker's death. It is presented as useful and acceptable so long as it brings no pride.",
+          "limit": "The messengers hold up the farming practice of white neighbours as one of three things worth following, a reflection of the Seneca turn to farming in the early 1800s; the same section warns that pride in such work is sin. The Code was passed on orally by Seneca preachers for a century; this version was recited by Edward Cornplanter, translated by William Bluesky and edited by Arthur C. Parker in 1913, so its closeness to the prophet's own words cannot be known.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -90370,6 +96015,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "pompee-valentin-vastey-love",
+      "question": "love",
+      "name": "Pompée-Valentin Vastey",
+      "short": "Vastey",
+      "work": "Le système colonial dévoilé",
+      "excerpt": "qui porte tous les hommes à pratiquer cette maxime fondamentale , de tous les âges et de tous les peuples : Ne fais pas aux autres ce que tu ne voirdrais pas qu'on, te fasse à toi-même.",
+      "translation": "which leads all men to practise that fundamental maxim of all ages and all peoples: Do not do to others what you would not have done to yourself.",
+      "period": "1814",
+      "dateShort": "1814",
+      "dateFull": "1814",
+      "sortYear": 1814,
+      "sourceLabel": "1814 edition, scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/lesystemecolonia00vast/lesystemecolonia00vast_djvu.txt",
+      "locator": "Passage on what the colonists’ religion and humanity should have taught them, beginning “Si nos ennemis avaient été plus religieux”. The scanned text contains recognition errors.",
+      "place": "Milot, Haiti",
+      "lat": 19.61,
+      "lng": -72.22,
+      "anchorType": "Approximate residence",
+      "placeNote": "Vastey served at the court of Henry Christophe at Sans-Souci near Milot in northern Haiti, where the book was printed in 1814; the linked scan does not state the place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/lesystemecolonia00vast/lesystemecolonia00vast_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "The golden rule owed to all peoples",
+          "why": "Vastey says a good and feeling heart leads all men to follow the maxim of all ages and peoples, not to do to others what one would not have done to oneself. The duty of fair treatment is owed to every person without distinction, which puts it at everyone alike.",
+          "limit": "Vastey, a Haitian official at the court of King Henry Christophe, uses the maxim as a charge against European slaveholders who broke it, so the line is part of an indictment and not a systematic account of love. The English is the atlas’s own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "mariano-melgar-solitude-or-company",
       "question": "solitude-or-company",
       "name": "Mariano Melgar",
@@ -90651,6 +96332,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "finau-ulukalala-enough",
+      "question": "enough",
+      "name": "Finau ʻUlukālala (recorded by William Mariner and John Martin)",
+      "short": "Finau ʻUlukālala",
+      "work": "An Account of the Natives of the Tonga Islands (1817), the chief Finau on money",
+      "excerpt": "people will store it up, instead of sharing it out, as a chief ought to do, and thus become selfish",
+      "period": "spoken c. 1808-1810, published 1817",
+      "dateShort": "1817",
+      "dateFull": "spoken about 1808 to 1810, published 1817",
+      "sortYear": 1817,
+      "sourceLabel": "Scanned text of the 1817 London edition, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/anaccountnative01martgoog/anaccountnative01martgoog_djvu.txt",
+      "locator": "Volume I, chapter on the stay at Foa and Vavaʻu, in the conversation on the value and circulation of money. The scanned text contains recognition errors.",
+      "place": "Vavaʻu, Tonga",
+      "lat": -18.65,
+      "lng": -173.98,
+      "smallIsland": true,
+      "anchorType": "Approximate association",
+      "placeNote": "Finau ʻUlukālala ruled from Vavaʻu and Haʻapai while Mariner lived with him. The exact spot of this conversation is not fixed in the text used here, so the pin is a general Vavaʻu location. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/anaccountnative01martgoog/anaccountnative01martgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "unscored",
+          "facet": "Hoarded money and selfishness",
+          "why": "The Tongan chief objects that money, unlike food, does not spoil, so it tempts people to store it up and not share it. Wealth kept beyond use is said to make a person selfish, which puts the passage with little being needed and surplus doing harm. A second, independent reading moved this placement from “very little” to “unscored”: The quoted words fault money because people store it and grow selfish instead of sharing; they do not say how much is enough.",
+          "limit": "The chief’s words were spoken in Tongan to the English sailor William Mariner, who lived in Tonga from 1806 to 1810, and were written down in English years later by the physician John Martin from Mariner’s account, so the wording is not Finau’s own. Finau was a ruling chief who also took tribute and plunder, and the remark is about hoarding money, not about a general limit on wealth.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -91256,6 +96973,78 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "mickiewicz-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Adam Mickiewicz",
+      "short": "Mickiewicz",
+      "work": "“Oda do młodości” (Ode to Youth)",
+      "excerpt": "I ten szczęśliwy, kto padł wśród zawodu, Jeżeli poległem ciałem Dał innym szczebel do sławy grodu.",
+      "translation": "And happy is he who fell in the struggle, if by his fallen body he gave others a step toward the city of glory.",
+      "period": "1820",
+      "dateShort": "1820",
+      "dateFull": "written 1820",
+      "sortYear": 1820,
+      "sourceLabel": "Polish Wikisource, 1929 Lwów edition of Poezje",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Oda_do_m%C5%82odo%C5%9Bci_%28Mickiewicz%2C_1929%29",
+      "locator": "The stanza after the refrain “Razem, młodzi przyjaciele!”, beginning “I ten szczęśliwy, kto padł wśród zawodu”.",
+      "place": "Kaunas, Lithuania",
+      "lat": 54.9,
+      "lng": 23.89,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Mickiewicz taught at the district school in Kowno (Kaunas) from 1819 to 1823, when the Ode to Youth and Romanticism were written; the linked page gives text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Oda_do_m%C5%82odo%C5%9Bci_%28Mickiewicz%2C_1929%29",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "Dying for others' advance",
+          "why": "The ode calls a person happy who falls in the struggle if the body becomes a step for others. The common cause, and others' rise, is placed above one's own survival.",
+          "limit": "A youth's call to arms in the Philomath circle, a rhetorical ode that praises sacrifice in a political cause; the same poem condemns self-lovers, but this line is not a general rule of ethics. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "mickiewicz-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Adam Mickiewicz",
+      "short": "Mickiewicz",
+      "work": "“Oda do młodości” (Ode to Youth)",
+      "excerpt": "Nikt nie znał jego życia, nie zna jego zguby: To samoluby! Młodości! tobie nektar żywota Natenczas słodki, gdy z innymi dzielę:",
+      "translation": "No one knew its life, no one knows its end: such are the self-lovers! Youth, the nectar of life is sweet to you only when I share it with others.",
+      "period": "1820",
+      "dateShort": "1820",
+      "dateFull": "written 1820",
+      "sortYear": 1820,
+      "sourceLabel": "Polish Wikisource, 1929 Lwów edition of Poezje",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Oda_do_m%C5%82odo%C5%9Bci_%28Mickiewicz%2C_1929%29",
+      "locator": "The stanza after “Patrz, jak nad jej wody trupie”, ending at “gdy z innymi dzielę”.",
+      "place": "Kaunas, Lithuania",
+      "lat": 54.9,
+      "lng": 23.89,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Mickiewicz taught at the district school in Kowno (Kaunas) from 1819 to 1823, when the Ode to Youth was written; the linked page gives text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Oda_do_m%C5%82odo%C5%9Bci_%28Mickiewicz%2C_1929%29",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "Life shared and life alone",
+          "why": "The ode pictures a creature that sails alone, unknown in life and in death, and calls such beings self-lovers; it then says life is sweet only when shared with others. Being alone is treated as a poverty.",
+          "limit": "A rhetorical ode of 1820 written for a circle of student friends, so the case for company is bound up with a call for common action; the image of the lonely creature is a figure, not an argument. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "jose-maria-heredia-ultimate-reality",
       "question": "ultimate-reality",
       "name": "José María Heredia",
@@ -91289,6 +97078,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "mickiewicz-truth",
+      "question": "truth",
+      "name": "Adam Mickiewicz",
+      "short": "Mickiewicz",
+      "work": "Ballady i romanse, “Romantyczność”",
+      "excerpt": "Czucie i wiara silniej mówi do mnie, Niż mędrca szkiełko i oko. «Martwe znasz prawdy, nieznane dla ludu, Widzisz świat w proszku, w każdej gwiazd iskierce; Nie znasz prawd żywych, nie obaczysz cudu! Miej serce i patrzaj w serce!»",
+      "translation": "Feeling and faith speak to me more strongly than the scholar's lens and eye. You know dead truths, unknown to the people; you see the world in dust, in every spark of the stars; you do not know living truths and will not see the wonder. Have a heart and look into the heart.",
+      "period": "1821-1822",
+      "dateShort": "1822",
+      "dateFull": "written about 1821, printed 1822",
+      "sortYear": 1822,
+      "sourceLabel": "Polish Wikisource, 1929 Lwów edition of Poezje",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Romantyczno%C5%9B%C4%87_%28Mickiewicz%2C_1929%29",
+      "locator": "The reply of the speaker to the old man, beginning “Dziewczyna czuje — odpowiadam skromnie”.",
+      "place": "Kaunas, Lithuania",
+      "lat": 54.9,
+      "lng": 23.89,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Mickiewicz taught at the district school in Kowno (Kaunas) from 1819 to 1823, when the Ode to Youth and Romanticism were written; the linked page gives text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Romantyczno%C5%9B%C4%87_%28Mickiewicz%2C_1929%29",
+      "review": "draft",
+      "readings": {
+        "truth": {
+          "score": "knowable",
+          "facet": "Living truths known by heart",
+          "why": "The poem sets the scholar's lens against feeling and faith, and says instruments give only dead truths while living truths are seen by the heart. The deepest truth is held to be knowable, through feeling and faith.",
+          "limit": "A Romantic ballad with a speaker, a grieving girl and an old man, so the argument is dramatic and partly in the old man's words; it opposes the Enlightenment but is not a worked-out theory of knowledge. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -92139,6 +97964,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "william-apess-forgiveness",
+      "question": "forgiveness",
+      "name": "William Apess",
+      "short": "Apess",
+      "work": "A Son of the Forest (1831)",
+      "excerpt": "I forgive the poor man for all the injury he attempted to do me, and I hope the righteous judge of all men, will also forgive him.",
+      "period": "Published 1831",
+      "dateShort": "1831",
+      "dateFull": "published in 1831",
+      "sortYear": 1831,
+      "sourceLabel": "William Apes, A Son of the Forest, second edition (New York, 1831), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/sonofforest00apes/sonofforest00apes_djvu.txt",
+      "locator": "Account of his preaching at Newburyport, in the paragraph ending “will also forgive him”. The scanned text contains recognition errors.",
+      "place": "New York, New York, United States",
+      "lat": 40.73,
+      "lng": -74,
+      "anchorType": "Place of publication",
+      "placeNote": "The second edition was published by the author in New York in 1831; the title page gives that place. Where it was written is not stated in the linked text, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/sonofforest00apes/sonofforest00apes_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Forgiving an unrepentant persecutor",
+          "why": "After saying he had tried for reconciliation and been refused, the writer forgives his persecutor outright and hopes God will too. Forgiveness is given without any sign of regret from the wrongdoer.",
+          "limit": "A religious autobiography written by a Pequot Methodist preacher, with a conversion narrative in view, so forgiveness is tied to Christian duty. He also says he gave the man no cause for offence, and the sentence is about one personal quarrel, not a general rule for wrongs between peoples.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "alfred-tennyson-mourning",
       "question": "death",
       "name": "Alfred, Lord Tennyson",
@@ -92350,6 +98210,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "thomas-carlyle-happiness",
+      "question": "happiness",
+      "name": "Thomas Carlyle",
+      "short": "Carlyle",
+      "work": "Sartor Resartus, Book 2, chapter 9",
+      "excerpt": "Fancy that thou deservest to be hanged (as is most likely), thou wilt feel it happiness to be only shot: fancy that thou deservest to be hanged in a hair-halter, it will be a luxury to die in hemp.",
+      "period": "1833–1834",
+      "dateShort": "1833",
+      "dateFull": "serialised 1833 to 1834",
+      "sortYear": 1833,
+      "sourceLabel": "Project Gutenberg text of Sartor Resartus",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/0/5/1051/1051-0.txt",
+      "locator": "Book 2, chapter 9, “The Everlasting Yea”, the paragraph beginning “But the whim we have of Happiness is somewhat thus”.",
+      "place": "Craigenputtock, Dumfriesshire, Scotland",
+      "lat": 55.17,
+      "lng": -3.84,
+      "anchorType": "Documented writing location",
+      "placeNote": "Carlyle wrote Sartor Resartus in 1830 and 1831 while living at Craigenputtock, his wife’s farm in Dumfriesshire. The linked page does not state this; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/0/5/1051/1051-0.txt",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-oneself",
+          "facet": "Happiness measured by one's own claims",
+          "why": "The speaker says what a person feels as happiness or misery depends on what he fancies he deserves: a person who thinks himself fit to be hanged finds being shot a happiness. Happiness is set by the person's own claims, not by his lot, which places the passage at on oneself.",
+          "limit": "A comic, hyperbolic aside by the fictional professor Teufelsdröckh, who goes on to say that lowering one's claim of wages to zero gives the world; the stress falls on renunciation and vanity, and external goods are not discussed.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "thomas-carlyle-hope",
+      "question": "hope",
+      "name": "Thomas Carlyle",
+      "short": "Carlyle",
+      "work": "Sartor Resartus, Book 2, chapter 9",
+      "excerpt": "Men is, properly speaking, based upon Hope, he has no other possession but Hope; this world of his is emphatically the Place of Hope.",
+      "period": "1833–1834",
+      "dateShort": "1833",
+      "dateFull": "serialised 1833 to 1834",
+      "sortYear": 1833,
+      "sourceLabel": "Project Gutenberg text of Sartor Resartus",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/0/5/1051/1051-0.txt",
+      "locator": "Book 2, chapter 7, “The Everlasting No”, the paragraph beginning “He himself says once, with more justness than originality”.",
+      "place": "Craigenputtock, Dumfriesshire, Scotland",
+      "lat": 55.17,
+      "lng": -3.84,
+      "anchorType": "Documented writing location",
+      "placeNote": "Carlyle wrote Sartor Resartus in 1830 and 1831 while living at Craigenputtock, his wife’s farm in Dumfriesshire. The linked page does not state this; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/0/5/1051/1051-0.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope as man's only possession",
+          "why": "The quoted words make hope the foundation and the only possession of a human being, and the world his place of hope. Hope is treated as what a person stands on, which places it as a strength.",
+          "limit": "The line is quoted by the editor-narrator from Teufelsdröckh, and the editor then shows him “shut out from Hope” in his despair, so the novel tests the claim rather than simply endorsing it. The printed text reads “Men is”.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "thomas-carlyle-lasting-self",
       "question": "lasting-self",
       "name": "Thomas Carlyle",
@@ -92385,6 +98315,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "thomas-carlyle-love",
+      "question": "love",
+      "name": "Thomas Carlyle",
+      "short": "Carlyle",
+      "work": "Sartor Resartus, Book 2, chapter 9",
+      "excerpt": "With other eyes, too, could I now look upon my fellowman: with an infinite Love, an infinite Pity. Poor, wandering, wayward man! Art thou not tried, and beaten with stripes, even as I am?",
+      "period": "1833–1834",
+      "dateShort": "1833",
+      "dateFull": "serialised 1833 to 1834",
+      "sortYear": 1833,
+      "sourceLabel": "Project Gutenberg text of Sartor Resartus",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/0/5/1051/1051-0.txt",
+      "locator": "Book 2, chapter 9, “The Everlasting Yea”, the paragraph beginning “With other eyes, too, could I now look upon my fellowman”.",
+      "place": "Craigenputtock, Dumfriesshire, Scotland",
+      "lat": 55.17,
+      "lng": -3.84,
+      "anchorType": "Documented writing location",
+      "placeNote": "Carlyle wrote Sartor Resartus in 1830 and 1831 while living at Craigenputtock, his wife’s farm in Dumfriesshire. The linked page does not state this; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/0/5/1051/1051-0.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Love for the fellow man",
+          "why": "The speaker turns to the fellow man in general, king or beggar alike, and gives him infinite love and pity because he shares the same trials. No nearer circle is preferred, which places the passage at everyone alike.",
+          "limit": "A fictional professor describes his own change of heart after despair, in a satirical novel; it is a confession of feeling, not a rule about duties to kin or neighbours. The same chapter links the love to a new faith in God.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "thomas-carlyle-meaning",
       "question": "meaning",
       "name": "Thomas Carlyle",
@@ -92417,6 +98382,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "thomas-carlyle-work",
+      "question": "work",
+      "name": "Thomas Carlyle",
+      "short": "Carlyle",
+      "work": "Sartor Resartus, Book 2, chapter 9",
+      "excerpt": "Whatsoever thy hand findeth to do, do it with thy whole might. Work while it is called To-day; for the Night cometh, wherein no man can work.",
+      "period": "1833–1834",
+      "dateShort": "1833",
+      "dateFull": "serialised 1833 to 1834",
+      "sortYear": 1833,
+      "sourceLabel": "Project Gutenberg text of Sartor Resartus",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/0/5/1051/1051-0.txt",
+      "locator": "Book 2, chapter 9, “The Everlasting Yea”, the paragraph beginning “I too could now say to myself”.",
+      "place": "Craigenputtock, Dumfriesshire, Scotland",
+      "lat": 55.17,
+      "lng": -3.84,
+      "anchorType": "Documented writing location",
+      "placeNote": "Carlyle wrote Sartor Resartus in 1830 and 1831 while living at Craigenputtock, his wife’s farm in Dumfriesshire. The linked page does not state this; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/0/5/1051/1051-0.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Work as a duty to be done at once",
+          "why": "The passage orders action with the whole strength and without delay, because the time for work ends. Work is treated as the person's task and duty, not as a means to a living, which places it at a calling.",
+          "limit": "Teufelsdröckh, a fictional professor, speaks here, and the second sentence echoes the Gospel of John; it is rhetoric in a satirical novel, not a treatise on labour. The same chapter's call to “Produce!” concerns any product, not paid work.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -92665,6 +98665,149 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "macha-death",
+      "question": "death",
+      "name": "Karel Hynek Mácha",
+      "short": "Mácha",
+      "work": "Máj, canto 2 (the prisoner’s night)",
+      "excerpt": "Bez konce ticho — žádný hlas — bez konce místo — noc — i čas — — — to smrtelný je mysle sen, toť, co se ‚nic‘ nazývá.",
+      "translation": "Endless silence, no voice, endless space, night and time: that is the mortal dream of the mind, that which is called “nothing”.",
+      "period": "1836",
+      "dateShort": "1836",
+      "dateFull": "1836",
+      "sortYear": 1836,
+      "sourceLabel": "Czech Wikisource, original text",
+      "sourceUrl": "https://cs.wikisource.org/wiki/M%C3%A1j_(M%C3%A1cha)/2",
+      "locator": "Canto II, Vilém’s speech in his prison cell, beginning “Temnější noc!”.",
+      "place": "Litoměřice, Bohemia, Czech Republic",
+      "lat": 50.53,
+      "lng": 14.13,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Mácha wrote Máj in 1835 to 1836 in Prague and Litoměřice, where he lived and worked in 1836 and where he died that November. The linked page gives the text only; the place of writing this canto still needs an editor’s confirmation.",
+      "placeSource": "https://cs.wikisource.org/wiki/M%C3%A1j_(M%C3%A1cha)/2",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "ends",
+          "facet": "Death as nothing",
+          "why": "The prisoner awaiting execution describes what lies beyond death as endless silence and space with no voice, goal or day, and names it “nothing”. Nothing of the person is said to go on.",
+          "limit": "The speaker is the condemned Vilém in the long Czech Romantic poem Máj, on the night before his execution, not the poet in his own voice; the English is the atlas’s own unreviewed translation. The poem’s later cantos, in the narrator’s voice, leave the matter more open.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "william-apess-meaning",
+      "question": "meaning",
+      "name": "William Apess",
+      "short": "Apess",
+      "work": "Eulogy on King Philip (1836)",
+      "excerpt": "frail man was made for a nobler purpose — to live, to love and adore his God, and do good to his brother",
+      "period": "Delivered 8 January 1836; printed 1837",
+      "dateShort": "1836",
+      "dateFull": "delivered 8 January 1836, second edition 1837",
+      "sortYear": 1836,
+      "sourceLabel": "William Apess, Eulogy on King Philip (Boston, 1837), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/eulogyonkingphil00apes/eulogyonkingphil00apes_djvu.txt",
+      "locator": "Early paragraph on the laws of nature and warfare, ending “I am not a beast”. The scanned text contains recognition errors.",
+      "place": "Odeon, Federal Street, Boston, Massachusetts, United States",
+      "lat": 42.355,
+      "lng": -71.057,
+      "anchorType": "Documented delivery location",
+      "placeNote": "The title page says the eulogy was pronounced at the Odeon in Federal Street, Boston, on 8 January 1836. The pin is approximate within downtown Boston.",
+      "placeSource": "https://archive.org/stream/eulogyonkingphil00apes/eulogyonkingphil00apes_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "meaning": {
+          "score": "meaning-given",
+          "facet": "Humanity's purpose under God",
+          "why": "The speaker says humans were made for a purpose higher than self-defence: to love and worship God and do good to a brother. Meaning is set for people by their Maker.",
+          "limit": "A Pequot Methodist minister's lecture in Boston, delivered to a white audience and printed by him in 1837. The sentence is a Christian argument that warfare, including Philip's, is a natural but lower thing than man's calling; it is not a Pequot teaching in its own terms.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "georg-buchner-free-will",
+      "question": "free-will",
+      "name": "Georg Büchner",
+      "short": "Büchner",
+      "work": "Woyzeck, scene with the Doctor",
+      "excerpt": "Die Natur! Wozzeck! Der Mensch ist frei! In dem Menschen verklärt sich die Individualität zur Freiheit!",
+      "translation": "Nature! Woyzeck! Man is free! In man, individuality is transfigured into freedom!",
+      "period": "1836–1837",
+      "dateShort": "1837",
+      "dateFull": "written 1836 to 1837, unfinished at his death",
+      "sortYear": 1837,
+      "sourceLabel": "German original, Wikisource",
+      "sourceUrl": "https://de.wikisource.org/wiki/Woyzeck",
+      "locator": "Scene in the Doctor's study, the Doctor's reply to Woyzeck’s “wenn Einem die Natur kommt”.",
+      "place": "Zürich, Switzerland",
+      "lat": 47.37,
+      "lng": 8.54,
+      "anchorType": "Documented writing location",
+      "placeNote": "Büchner wrote Woyzeck in exile in Zürich in the last months before his death there in February 1837; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://de.wikisource.org/wiki/Woyzeck",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "free",
+          "facet": "Man is free, says the Doctor",
+          "why": "The Doctor insists that man is free and that individuality turns into freedom in him, and he scolds Woyzeck for being unable to hold his water. Choice is taken to belong to the person's will.",
+          "limit": "The speaker is a cold, comic experimenter who uses Woyzeck as a subject, and the play invites the reader to distrust him; Woyzeck's own answer is that nature overcomes him. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "georg-buchner-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Georg Büchner",
+      "short": "Büchner",
+      "work": "Woyzeck, scene with the Captain",
+      "excerpt": "Aber wenn ich ein Herr wär und hätt’ einen Hut und eine Uhr und ein Augenglas und könnt’ vornehm reden, ich wollt’ schon tugendhaft sein.",
+      "translation": "But if I were a gentleman, with a hat and a watch and an eyeglass, and could talk in a refined way, I would gladly be virtuous.",
+      "period": "1836–1837",
+      "dateShort": "1837",
+      "dateFull": "written 1836 to 1837, unfinished at his death",
+      "sortYear": 1837,
+      "sourceLabel": "German original, Wikisource",
+      "sourceUrl": "https://de.wikisource.org/wiki/Woyzeck",
+      "locator": "Scene between Woyzeck and the Hauptmann, Woyzeck’s reply beginning “Ja, Herr Hauptmann, die Tugend — ich hab’s noch nicht so aus”.",
+      "place": "Zürich, Switzerland",
+      "lat": 47.37,
+      "lng": 8.54,
+      "anchorType": "Documented writing location",
+      "placeNote": "Büchner wrote Woyzeck in exile in Zürich in the last months before his death there in February 1837; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://de.wikisource.org/wiki/Woyzeck",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "depends",
+          "facet": "Virtue as a matter of means",
+          "why": "Woyzeck says that common people have no virtue and that a man with a gentleman's means could well be virtuous. Goodness is made to depend on station and circumstances, not on nature alone.",
+          "limit": "The speaker is a poor soldier answering a Captain who has just lectured him on morals, and the English is the atlas's own unreviewed translation. The play does not endorse one view of human nature; the Captain's own virtue is shown as hollow.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "georg-buchner-meaning",
       "question": "meaning",
       "name": "Georg Büchner",
@@ -92698,6 +98841,114 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "georg-buchner-nature",
+      "question": "nature",
+      "name": "Georg Büchner",
+      "short": "Büchner",
+      "work": "Woyzeck, the fairground scene",
+      "excerpt": "Was ist der Unterschied zwischen einem Menschen und einem Esel? Staub, Sand, Dreck sind Beide. Nur das Ausdrücken ist verschieden.",
+      "translation": "What is the difference between a man and an ass? Both are dust, sand, dirt. Only the way of expressing it differs.",
+      "period": "1836–1837",
+      "dateShort": "1837",
+      "dateFull": "written 1836 to 1837, unfinished at his death",
+      "sortYear": 1837,
+      "sourceLabel": "German original, Wikisource",
+      "sourceUrl": "https://de.wikisource.org/wiki/Woyzeck",
+      "locator": "Fairground scene (Jahrmarkt, Buden), the Ausrufer’s speech presenting the learned donkey, after “Zeig dein Talent!”.",
+      "place": "Zürich, Switzerland",
+      "lat": 47.37,
+      "lng": 8.54,
+      "anchorType": "Documented writing location",
+      "placeNote": "Büchner wrote Woyzeck in exile in Zürich in the last months before his death there in February 1837; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://de.wikisource.org/wiki/Woyzeck",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "Man and ass alike dust",
+          "why": "The showman answers his own question by saying man and ass are both dust, sand and dirt, differing only in how they express themselves. Human beings are set in one rank with the animals and the earth.",
+          "limit": "The speaker is a fairground barker praising a performing donkey, so the lines are comic and satirical, and the English is the atlas's own unreviewed translation. The play uses the scene to mock human pretension, which fits the view but is not a stated doctrine.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "georg-buchner-suffering",
+      "question": "suffering",
+      "name": "Georg Büchner",
+      "short": "Büchner",
+      "work": "Woyzeck, scene with Andres",
+      "excerpt": "Leiden sei all mein Gewinnst, Leiden sei mein Gottesdienst, Herr! wie Dein Leib war roth und wund, So laß mein Herz sein alle Stund.",
+      "translation": "Let suffering be all my gain, let suffering be my service to God. Lord, as your body was red and wounded, so let my heart be at every hour.",
+      "period": "1836–1837",
+      "dateShort": "1837",
+      "dateFull": "written 1836 to 1837, unfinished at his death",
+      "sortYear": 1837,
+      "sourceLabel": "German original, Wikisource",
+      "sourceUrl": "https://de.wikisource.org/wiki/Woyzeck",
+      "locator": "Scene in which Woyzeck gives Andres his keepsakes, beginning “Das Kamisölchen, Andres, gehört nit zur Montur”.",
+      "place": "Zürich, Switzerland",
+      "lat": 47.37,
+      "lng": 8.54,
+      "anchorType": "Documented writing location",
+      "placeNote": "Büchner wrote Woyzeck in exile in Zürich in the last months before his death there in February 1837; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://de.wikisource.org/wiki/Woyzeck",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "has-meaning",
+          "facet": "Suffering as worship",
+          "why": "The verse Woyzeck reads in his mother's Bible asks that suffering be his gain and his service of God, in likeness to Christ's wounds. Suffering is welcomed as sent and as sharing in a larger good.",
+          "limit": "The words are a devotional rhyme found in the Bible of the character's mother, not Woyzeck's own view or the author's, and the play's course gives them little support. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "georg-buchner-work",
+      "question": "work",
+      "name": "Georg Büchner",
+      "short": "Büchner",
+      "work": "Woyzeck, scene in Marie's room",
+      "excerpt": "Die hellen Tropfen stehen ihm auf der Stirn … Alles Arbeit unter der Sonne, sogar Schweiß im Schlaf. Wir arme Leut!",
+      "translation": "The bright drops stand on his forehead … All is labour under the sun, even sweat in sleep. We poor people!",
+      "period": "1836–1837",
+      "dateShort": "1837",
+      "dateFull": "written 1836 to 1837, unfinished at his death",
+      "sortYear": 1837,
+      "sourceLabel": "German original, Wikisource",
+      "sourceUrl": "https://de.wikisource.org/wiki/Woyzeck",
+      "locator": "Scene in which Woyzeck brings Marie money and looks at the sleeping child, beginning “’s ist gut, Marie. — Was der Bub schläft!”.",
+      "place": "Zürich, Switzerland",
+      "lat": 47.37,
+      "lng": 8.54,
+      "anchorType": "Documented writing location",
+      "placeNote": "Büchner wrote Woyzeck in exile in Zürich in the last months before his death there in February 1837; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://de.wikisource.org/wiki/Woyzeck",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-burden",
+          "facet": "Labour even in sleep",
+          "why": "Woyzeck looks at his sleeping child and says that everything under the sun is labour, even sweat in sleep, and groans for the poor. Work is a toil that poor people cannot escape.",
+          "limit": "A line from a fragmentary play, spoken by a soldier who works for pay and takes extra jobs, and the English is the atlas's own unreviewed translation. It echoes Ecclesiastes and states a lament, not a considered view of work.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -92944,6 +99195,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "david-malo-wisdom",
+      "question": "wisdom",
+      "name": "Davida Malo",
+      "short": "Malo",
+      "work": "Hawaiian Antiquities (Moolelo Hawaii), chapter XVIII",
+      "excerpt": "were regarded as being most profoundly skilled in state-craft, from the fact that they had had experience with many kings and knew wherein one king had failed and wherein another had succeeded.",
+      "period": "Written c. 1840; English translation published 1903",
+      "dateShort": "c. 1840",
+      "dateFull": "written about 1840, translated 1903",
+      "sortYear": 1840,
+      "sourceLabel": "N. B. Emerson translation (Honolulu, 1903), Internet Archive",
+      "sourceUrl": "https://archive.org/stream/hawaiianantiquit00malo/hawaiianantiquit00malo_djvu.txt",
+      "locator": "Chapter XVIII, section 74, on the three ranks of the kalaimoku, counsellors of state. The scanned text contains recognition errors.",
+      "place": "Lahainaluna, Maui, Hawaii",
+      "lat": 20.89,
+      "lng": -156.66,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Wikipedia states that Malo was a member of the first class at the Lahainaluna School on Maui and later its schoolmaster, and that his grave lies above the school. The page does not say where the Hawaiian Antiquities were written, so Lahainaluna is the place of his school association.",
+      "placeSource": "https://en.wikipedia.org/wiki/David_Malo",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "Counsellors skilled by long service",
+          "why": "The passage says the royal counsellors who had served the most kings were held the most skilled in statecraft, because they had seen what failed and what succeeded under each. Their skill is traced to what they had lived through, not to a teacher or a book.",
+          "limit": "Malo is describing how Hawaiian counsellors (kalaimoku) were ranked by the number of kings served, not stating a general theory of wisdom. The Hawaiian manuscript was written about 1840 and survives here in N. B. Emerson’s 1903 English version, with its own notes and some scan errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -93229,6 +99515,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "mikhail-lermontov-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Mikhail Lermontov",
+      "short": "Lermontov",
+      "work": "“Prorok” (The Prophet), 1841",
+      "excerpt": "С тех пор как Вечный Судия Мне дал всеведенье пророка, В очах людей читаю я Страницы злобы и порока.",
+      "translation": "Since the Eternal Judge gave me a prophet's all-knowing sight, in people's eyes I read pages of malice and vice.",
+      "period": "Written 1841",
+      "dateShort": "1841",
+      "dateFull": "1841",
+      "sortYear": 1841,
+      "sourceLabel": "Russian Wikisource",
+      "sourceUrl": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA_(%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2)",
+      "locator": "Opening quatrain of the poem.",
+      "place": "Saint Petersburg, Russia",
+      "lat": 59.93,
+      "lng": 30.34,
+      "anchorType": "Approximate writing location",
+      "placeNote": "The poem is dated 1841, and Lermontov is generally said to have written it in Saint Petersburg in early 1841, before his last exile to the Caucasus. The linked page gives the date but not the place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://ru.wikisource.org/wiki/%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA_(%D0%9B%D0%B5%D1%80%D0%BC%D0%BE%D0%BD%D1%82%D0%BE%D0%B2)",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "not-good",
+          "facet": "Malice and vice in every face",
+          "why": "The prophet of the poem says that, with God-given insight, he reads malice and vice in people's eyes. Human nature is seen as bad, which places the passage at not good.",
+          "limit": "The speaker is a persecuted prophet in a poem of 1841, and the poem goes on to show him stoned for preaching love and truth, so the view is partly the voice of a wounded outsider. The English in the translation field is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -93885,6 +100207,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "nikolai-gogol-forgiveness",
+      "question": "forgiveness",
+      "name": "Nikolai Gogol",
+      "short": "Gogol",
+      "work": "The Overcoat (The Mantle)",
+      "excerpt": "At last I have you--by the collar! I need your cloak. You did not trouble about me when I was in distress; you thought it necessary to reprimand me. Now give me your cloak.",
+      "period": "1842",
+      "dateShort": "1842",
+      "dateFull": "1842",
+      "sortYear": 1842,
+      "sourceLabel": "Claud Field translation, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/6/2/3/36238/36238.txt",
+      "locator": "Late in the story, the ghost's words to the Superintendent (the “significant personage”) in the street at night, paragraph beginning “The titular councillor opened his mouth”.",
+      "place": "Saint Petersburg, Russia",
+      "lat": 59.93,
+      "lng": 30.32,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The story is set in Saint Petersburg and was published there in 1842; Gogol wrote parts of it abroad, so the writing place is uncertain. The place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/3/6/2/3/36238/36238.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "A ghost's requital",
+          "why": "The ghost of the dead clerk seizes the official who reprimanded him and takes his cloak in return for the wrong. The injury is answered by requital, not forgiveness, and the story shows the official changed by it.",
+          "limit": "A ghost's words in a fantastic short story, so the requital is a literary device; the tale ends with the official reformed and the ghost no longer seen, and its narrator pities the victim. The English is Claud Field's early twentieth-century translation, titled “The Mantle”.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "nikolai-gogol-humiliation",
       "question": "humiliation",
       "name": "Nikolai Gogol",
@@ -93917,6 +100274,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "nikolai-gogol-work",
+      "question": "work",
+      "name": "Nikolai Gogol",
+      "short": "Gogol",
+      "work": "The Overcoat (The Mantle)",
+      "excerpt": "Never was there an official who did his work so zealously as Akaki Akakievitch. \"Zealously,\" do I say? He worked with a passionate love of his task.",
+      "period": "1842",
+      "dateShort": "1842",
+      "dateFull": "1842",
+      "sortYear": 1842,
+      "sourceLabel": "Claud Field translation, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/6/2/3/36238/36238.txt",
+      "locator": "Early in the story, paragraph beginning “Never was there an official who did his work so zealously”.",
+      "place": "Saint Petersburg, Russia",
+      "lat": 59.93,
+      "lng": 30.32,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The story is set in Saint Petersburg and was published there in 1842; Gogol wrote parts of it abroad, so the writing place is uncertain. The place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/3/6/2/3/36238/36238.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Copying as a passion",
+          "why": "The narrator says the clerk Akaki worked with passionate love of his task, finding delight in it for its own sake. Work is shown as good in itself, not only as a way to a wage.",
+          "limit": "A narrator's description of a fictional copyist, written with gentle irony; the story shows how narrow and pitiable such devotion is, so the passage is not simple praise. The English is Claud Field's early twentieth-century translation, titled “The Mantle”.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -94130,6 +100522,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "kierkegaard-hope",
+      "question": "hope",
+      "name": "Søren Kierkegaard",
+      "short": "Kierkegaard",
+      "work": "Fear and Trembling (Selections), Eulogy on Abraham",
+      "excerpt": "One became great by hoping for the possible; another, by hoping for the eternal; but he who hoped for the impossible, he became greater than all of these.",
+      "period": "1843",
+      "dateShort": "1843",
+      "dateFull": "1843",
+      "sortYear": 1843,
+      "sourceLabel": "Lee Milton Hollander translation (1923), English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
+      "locator": "Selections, Fear and Trembling, the Eulogy on Abraham, paragraph ending “he became greater than all of these”.",
+      "place": "Copenhagen, Denmark",
+      "lat": 55.68,
+      "lng": 12.57,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Kierkegaard published Fear and Trembling in Copenhagen in 1843, where he lived; the linked page does not state where it was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hoping for the impossible",
+          "why": "The passage ranks the greatness of persons by their hope: for the possible, for the eternal, and greatest of all, for the impossible. Hope is a power that makes a person great and is to be kept.",
+          "limit": "The speaker is the pseudonym Johannes de Silentio, praising Abraham's faith; the hope meant is a religious hope held against reason, not an ordinary expectation. The same book warns that he who always hopes for the best is deceived by life.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "kierkegaard-meaning",
       "question": "meaning",
       "name": "Søren Kierkegaard",
@@ -94162,6 +100589,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "kierkegaard-wisdom",
+      "question": "wisdom",
+      "name": "Søren Kierkegaard",
+      "short": "Kierkegaard",
+      "work": "Fear and Trembling (Selections), Preliminary Expectoration",
+      "excerpt": "It is thought that to know about great men and great deeds is quite sufficient, and that other exertion is not necessary. And therefore this learning shall not eat, but shall perish of hunger",
+      "period": "1843",
+      "dateShort": "1843",
+      "dateFull": "1843",
+      "sortYear": 1843,
+      "sourceLabel": "Lee Milton Hollander translation (1923), English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
+      "locator": "Selections, Fear and Trembling, “Preliminary Expectoration”, the paragraph beginning “There is a kind of learning”.",
+      "place": "Copenhagen, Denmark",
+      "lat": 55.68,
+      "lng": 12.57,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Kierkegaard published Fear and Trembling in Copenhagen in 1843, where he lived; the linked page does not state where it was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Selections_from_the_writings_of_Kierkegaard/Fear_and_Trembling",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "Learning without exertion",
+          "why": "The passage says that knowing about great men and deeds is not enough, and that learning which spares itself other exertion will starve. Understanding is held to come by one's own labour and trial, not by knowledge taken from others.",
+          "limit": "The speaker is the pseudonym Johannes de Silentio, writing of the story of Abraham, and the target is a kind of scholarly learning; the passage does not say what the exertion should be or where it leads.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -94232,6 +100694,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-20"
+      }
+    },
+    {
+      "id": "thomas-davis-hope",
+      "question": "hope",
+      "name": "Thomas Davis",
+      "short": "Davis",
+      "work": "Our Own Again, in The Poems of Thomas Davis",
+      "excerpt": "Bravely hope, and wisely wait, Toil, join, and educate ; Man is master of his fate ; We'll enjoy our own again.",
+      "period": "c. 1843",
+      "dateShort": "c. 1843",
+      "dateFull": "circa 1843",
+      "sortYear": 1843,
+      "sourceLabel": "The Poems of Thomas Davis (Dublin, 1846 edition), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/poemsofthomasdav00davi/poemsofthomasdav00davi_djvu.txt",
+      "locator": "Fourth stanza of the ballad “Our Own Again”, in the Ballads and Songs section. The scanned text contains recognition errors.",
+      "place": "Dublin, Ireland",
+      "lat": 53.34,
+      "lng": -6.26,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Davis lived in Dublin and wrote for The Nation, the Young Ireland newspaper he co-founded there in 1842; the linked text does not state where the ballad was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Thomas_Davis_(poet)",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope joined to patient work",
+          "why": "The poem tells readers to hope bravely and wait wisely, pairing hope with work, organising and education. Hope is treated as a force that drives a nation toward its goal.",
+          "limit": "A political ballad by a leader of the Young Ireland movement, written to rally support for Irish self-government. It speaks of a national cause, not of personal hope, and the stanza leans on confidence that the cause will succeed.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -95333,6 +101830,146 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "petofi-death",
+      "question": "death",
+      "name": "Sándor Petőfi",
+      "short": "Petőfi",
+      "work": "What Is the End of Man? (Az ember ugyan hova lesz?), in Selected Lyrics",
+      "excerpt": "This can not be; and yet... and yet; Could we a glance of the hereafter get!",
+      "period": "c. 1844–1847",
+      "dateShort": "c. 1845",
+      "dateFull": "circa 1844 to 1847",
+      "sortYear": 1845,
+      "sourceLabel": "William N. Loew translation (1909), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/alexanderpetfiap00peto/alexanderpetfiap00peto_djvu.txt",
+      "locator": "Poem “What is the end of man?”, final two lines, in the “Selected Lyrics”.",
+      "place": "Pest (Budapest), Hungary",
+      "lat": 47.5,
+      "lng": 19.08,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Petőfi lived and worked chiefly in Pest in the mid-1840s, when his lyrics of this kind were written. The linked English text gives no place or date for this poem; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/alexanderpetfiap00peto/alexanderpetfiap00peto_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unknown",
+          "facet": "Wondering about the hereafter",
+          "why": "The poet asks whether Socrates and his murderer could go to the same place, finds that “can not be”, yet cannot settle it, and wishes for a glance of the hereafter. What follows death is left open.",
+          "limit": "A short epigram-like lyric in William N. Loew’s 1909 English verse, which rhymes freely and may have altered the sense of the Hungarian. The excerpt is the last two lines, and “This” points back to the Socrates question in the lines before it. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "petofi-nature",
+      "question": "nature",
+      "name": "Sándor Petőfi",
+      "short": "Petőfi",
+      "work": "I (Én), in Selected Lyrics",
+      "excerpt": "The world is the garden of God. And man — the weed and flower from its sod — Is the crop.",
+      "period": "c. 1844–1847",
+      "dateShort": "c. 1845",
+      "dateFull": "circa 1844 to 1847",
+      "sortYear": 1845,
+      "sourceLabel": "William N. Loew translation (1909), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/alexanderpetfiap00peto/alexanderpetfiap00peto_djvu.txt",
+      "locator": "Poem “I” (Én), first stanza, in the “Selected Lyrics”.",
+      "place": "Pest (Budapest), Hungary",
+      "lat": 47.5,
+      "lng": 19.08,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Petőfi lived and worked chiefly in Pest in the mid-1840s, when his lyrics of this kind were written. The linked English text gives no place or date for this poem; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/alexanderpetfiap00peto/alexanderpetfiap00peto_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "Man as the crop of God’s garden",
+          "why": "The poem calls the world the garden of God and man its crop, the weed and flower grown from its soil. People are placed inside the natural world as one of its products, not apart from it.",
+          "limit": "A short lyric in William N. Loew’s 1909 English verse, with the rhymes and wording partly his; the garden is a religious image, and the poet goes on to speak of his own hope not to grow into a weed. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "taras-shevchenko-hope",
+      "question": "hope",
+      "name": "Taras Shevchenko",
+      "short": "Shevchenko",
+      "work": "“Caucasus” (1845), in Hunter’s verse translation",
+      "excerpt": "’Tis not for us to challenge Thee, Though life rolls on in toil and tears; Though we Thy purpose cannot see We cling to hope ’mid doubts and fears.",
+      "period": "1845",
+      "dateShort": "1845",
+      "dateFull": "written 18 November 1845",
+      "sortYear": 1845,
+      "sourceLabel": "Alexander Jardine Hunter, The Kobzar of the Ukraine (Winnipeg, 1922), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/6/8/4/8/68486/68486-0.txt",
+      "locator": "Poem “Caucasus”, the stanza beginning “’Tis not for us to challenge Thee”.",
+      "place": "Pereiaslav, Ukraine",
+      "lat": 50.07,
+      "lng": 31.45,
+      "anchorType": "Approximate writing association",
+      "placeNote": "The poem is dated November 1845 and is commonly said to have been written at Pereiaslav, where Shevchenko was staying. The linked page gives the English translation and does not state the place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/6/8/4/8/68486/68486-0.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Clinging to hope amid doubt",
+          "why": "The speaker says that though life is toil and tears and God’s purpose is hidden, the people cling to hope. Hope is held as a duty and a support through oppression, not given up.",
+          "limit": "The lines are a rendering into rhymed English verse by a Canadian translator, so wording and rhyme are partly his; the Ukrainian original is a long political poem against Russian rule in the Caucasus, and this stanza is only one voice in it.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "taras-shevchenko-wisdom",
+      "question": "wisdom",
+      "name": "Taras Shevchenko",
+      "short": "Shevchenko",
+      "work": "Epistle “To the dead, and the living, and the unborn countrymen of mine” (1845), in Hunter’s translation",
+      "excerpt": "To study then, my brothers, Think and read, Learn from the foreigner Despise not your own.",
+      "period": "1845",
+      "dateShort": "1845",
+      "dateFull": "written 14 December 1845",
+      "sortYear": 1845,
+      "sourceLabel": "Alexander Jardine Hunter, The Kobzar of the Ukraine (Winnipeg, 1922), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/6/8/4/8/68486/68486-0.txt",
+      "locator": "Poem “To the Dead and the Living and the Unborn Countrymen of Mine”, near the end, lines beginning “To study then, my brothers”.",
+      "place": "Poltava region, Ukraine",
+      "lat": 49.6,
+      "lng": 34.55,
+      "anchorType": "Approximate writing association",
+      "placeNote": "The epistle is dated December 1845 and is commonly said to have been written on a stay in the Poltava region. The linked page gives the English translation without the place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/6/8/4/8/68486/68486-0.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Study, reading and learning from others",
+          "why": "The speaker urges his countrymen to study, to read and to learn from foreigners as well as from their own tradition. Wisdom is placed in study and in what others have taught.",
+          "limit": "The lines come from an English verse rendering of a long, angry poem addressed to his countrymen, and the translator’s line breaks and wording are his own. The call to study is one turn in a poem that mostly denounces Ukrainian self-satisfaction.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "margaret-fuller",
       "name": "Margaret Fuller",
       "short": "Fuller",
@@ -95582,6 +102219,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "njegos-suffering",
+      "question": "suffering",
+      "name": "Petar II Petrović-Njegoš",
+      "short": "Njegoš",
+      "work": "Горски вијенац (The Mountain Wreath), speech of Abbot Stefan",
+      "excerpt": "Страдање је крста добродјетељ; прекаљена искушењем душа рани т'јело огњем електризма, а надежда веже душу с небом",
+      "translation": "Suffering is the virtue of the cross; a soul tempered by trial feeds the body with the fire of electricity, and hope binds the soul to heaven.",
+      "period": "1846",
+      "dateShort": "1846",
+      "dateFull": "1846",
+      "sortYear": 1846,
+      "sourceLabel": "Serbian Wikisource, original text",
+      "sourceUrl": "https://sr.wikisource.org/wiki/%D0%93%D0%BE%D1%80%D1%81%D0%BA%D0%B8_%D0%B2%D0%B8%D1%98%D0%B5%D0%BD%D0%B0%D1%86",
+      "locator": "The Abbot Stefan’s long speech beginning “Ја имадем осамдесет љетах”, about three-quarters through the poem.",
+      "place": "Cetinje, Montenegro",
+      "lat": 42.39,
+      "lng": 18.92,
+      "anchorType": "Documented writing location",
+      "placeNote": "Njegoš wrote the Mountain Wreath at Cetinje, where he was prince-bishop of Montenegro, and published it there in 1847. The linked page gives only the text; the place still needs an editor’s confirmation.",
+      "placeSource": "https://sr.wikisource.org/wiki/%D0%93%D0%BE%D1%80%D1%81%D0%BA%D0%B8_%D0%B2%D0%B8%D1%98%D0%B5%D0%BD%D0%B0%D1%86",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "can-be-used",
+          "facet": "Trial tempering the soul",
+          "why": "The speaker calls suffering the virtue of the cross and says a soul tempered by trial gives the body new strength. Suffering is not wished for but is turned to strengthen the person, which fits “can be used”.",
+          "limit": "A speech by the old blind Abbot Stefan in Njegoš’s verse drama, not a statement in the poet’s own voice, though the passage is often read as his. The English is the atlas’s own unreviewed translation, and “electricity” is the poem’s own scientific image.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -96111,6 +102784,78 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "nisia-floresta-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Nísia Floresta",
+      "short": "Nísia Floresta",
+      "work": "Discurso que a suas educandas dirigio",
+      "excerpt": "A mulher, sendo destinada pelo Creador, para amenisar a existencia de seu semelhante, tem para com Aquelle contrahido a mais sagrada das obrigações",
+      "translation": "Woman, being destined by the Creator to ease the existence of her fellow, has contracted toward Him the most sacred of obligations",
+      "period": "18 December 1847",
+      "dateShort": "1847",
+      "dateFull": "18 December 1847",
+      "sortYear": 1847,
+      "sourceLabel": "Portuguese Wikisource transcription of the 1847 printing",
+      "sourceUrl": "https://pt.wikisource.org/wiki/Discurso_que_%C3%A0s_suas_educandas_dirigiu_N%C3%ADsia_Floresta_Brasileira_Augusta",
+      "locator": "Third paragraph of the speech, beginning “A mulher, sendo destinada pelo Creador”.",
+      "place": "Rio de Janeiro, Brazil",
+      "lat": -22.92,
+      "lng": -43.35,
+      "anchorType": "Documented delivery location",
+      "placeNote": "The printed title page gives the speech to the pupils of the Colégio Augusto, Rio de Janeiro, on 18 December 1847; the exact site of the school within the city is not stated, so the pin is approximate.",
+      "placeSource": "https://pt.wikisource.org/wiki/Discurso_que_%C3%A0s_suas_educandas_dirigiu_N%C3%ADsia_Floresta_Brasileira_Augusta",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "Woman destined to ease others’ lives",
+          "why": "Floresta says woman is destined by the Creator to make the lives of others easier, and so owes Him the most sacred of obligations. The duty to others comes first and is stated as a charge, not a choice.",
+          "limit": "A school-leaving speech of 1847 that confines women to a mission of consolation and peace, a view that the same author's other writings on women's education complicate. “Semelhante” is a fellow human being, taken here in a general sense. The English in the translation field is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "nisia-floresta-wisdom",
+      "question": "wisdom",
+      "name": "Nísia Floresta",
+      "short": "Nísia Floresta",
+      "work": "Discurso que a suas educandas dirigio",
+      "excerpt": "não inutiliseis os esforços, que pela vossa educação se tem feito, deixando-vos de applicar ao estudo de bons livros nas horas vagas",
+      "translation": "do not waste the efforts that have been made for your education, by failing to apply yourselves to the study of good books in your free hours",
+      "period": "18 December 1847",
+      "dateShort": "1847",
+      "dateFull": "18 December 1847",
+      "sortYear": 1847,
+      "sourceLabel": "Portuguese Wikisource transcription of the 1847 printing",
+      "sourceUrl": "https://pt.wikisource.org/wiki/Discurso_que_%C3%A0s_suas_educandas_dirigiu_N%C3%ADsia_Floresta_Brasileira_Augusta",
+      "locator": "Fifth paragraph of the speech, beginning “Bem-dizei pois a Providencia”.",
+      "place": "Rio de Janeiro, Brazil",
+      "lat": -22.92,
+      "lng": -43.35,
+      "anchorType": "Documented delivery location",
+      "placeNote": "The printed title page gives the speech to the pupils of the Colégio Augusto, Rio de Janeiro, on 18 December 1847; the exact site of the school within the city is not stated, so the pin is approximate.",
+      "placeSource": "https://pt.wikisource.org/wiki/Discurso_que_%C3%A0s_suas_educandas_dirigiu_N%C3%ADsia_Floresta_Brasileira_Augusta",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Studying good books",
+          "why": "Floresta urges her departing pupils to keep studying good books in their spare hours, so that the effort of their teachers is not wasted. Learning is to come from instruction and reading.",
+          "limit": "A school-leaving speech to girls, ending with a quotation from Fénelon, in which study is meant to prepare women for virtue, modesty and service to others. The English in the translation field is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "victor-hugo-mourning",
       "question": "death",
       "name": "Victor Hugo",
@@ -96389,6 +103134,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "james-clarence-mangan-suffering",
+      "question": "suffering",
+      "name": "James Clarence Mangan",
+      "short": "Mangan",
+      "work": "The Nameless One",
+      "excerpt": "And tell how trampled, derided, hated, And worn by weakness, disease, and wrong, He fled for shelter to God, who mated His soul with song",
+      "period": "1849",
+      "dateShort": "1849",
+      "dateFull": "1849",
+      "sortYear": 1849,
+      "sourceLabel": "James Clarence Mangan, His Selected Poems (1897), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/jamesclarenceman00manguoft/jamesclarenceman00manguoft_djvu.txt",
+      "locator": "Fourth stanza of “The Nameless One”, the last poem in the selection. The scanned text contains recognition errors.",
+      "place": "Dublin, Ireland",
+      "lat": 53.34,
+      "lng": -6.26,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Mangan lived in Dublin all his life and died there in 1849, and the poem is usually dated to his last years; the linked text does not give a place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/James_Clarence_Mangan",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "can-be-used",
+          "facet": "Pain turned into song",
+          "why": "The poet tells of a man trampled, hated and worn by illness and wrong who found shelter in God and was given song. His pain is not explained away but becomes the ground from which his verse comes.",
+          "limit": "A poem written in the third person about the poet himself, shortly before his death in 1849, and shaped by poetic self-pity and a Romantic picture of the suffering artist. It reports what he made of his pain and does not claim that suffering has a meaning in itself.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -96671,6 +103451,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "armenian-proverbs-wisdom",
+      "question": "wisdom",
+      "name": "Armenian proverbs (translated by F. B. Collins)",
+      "short": "Armenian proverbs",
+      "work": "Armenian proverbs and folk-lore, in the anthology Armenian Literature (1901)",
+      "excerpt": "Begin with small things, that you may achieve great. A devil with experience is better than an angel without.",
+      "period": "collected before 1901",
+      "dateShort": "before 1901",
+      "dateFull": "collected before 1901",
+      "sortYear": 1850,
+      "sourceLabel": "F. B. Collins translation, Armenian Literature (Colonial Press, 1901), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/armenianliteratu00arnouoft/armenianliteratu00arnouoft_djvu.txt",
+      "locator": "Opening section “Proverbs and Folk-Lore”, the list of sayings before the tale “The Sheep-Brother”. The scanned text contains recognition errors.",
+      "place": "Yerevan, Armenia",
+      "lat": 40.18,
+      "lng": 44.51,
+      "anchorType": "Approximate regional association",
+      "placeNote": "The sayings are given as Armenian folk proverbs with no town or date, so the pin marks the Armenian homeland generally, at its capital. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/armenianliteratu00arnouoft/armenianliteratu00arnouoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "Experience over innocence",
+          "why": "The second proverb ranks a seasoned rogue above an innocent who has not been tested, and the first has the learner start small and work up. Knowing how things go is put ahead of good character or instruction.",
+          "limit": "Two anonymous folk sayings from an English anthology of 1901, translated by F. B. Collins from a collection the volume does not date or name; wording and order may have been shaped in translation. The proverbs are a list and give no setting.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -96997,6 +103812,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "ghalib-hope",
+      "question": "hope",
+      "name": "Mirza Ghalib",
+      "short": "Ghalib",
+      "work": "Divan-e-Ghalib, ghazal beginning “Āp ne massanī al-ẓurru kahā hai to sahī”",
+      "excerpt": "ہے غنیمت کہ بہ اُمّید گزر جاۓ گی عُمر نہ ملے داد، مگر روزِ جزا ہے تو سہی",
+      "translation": "It is a mercy that life will pass in hope: if no justice is given now, still the Day of Judgement exists.",
+      "period": "19th century, date not recorded",
+      "dateShort": "19th c.",
+      "dateFull": "nineteenth century, exact date not recorded",
+      "sortYear": 1850,
+      "sourceLabel": "Urdu Wikisource (Divan-e-Ghalib, public-domain text)",
+      "sourceUrl": "https://ur.wikisource.org/wiki/%D8%AF%DB%8C%D9%88%D8%A7%D9%86_%D8%BA%D8%A7%D9%84%D8%A8/%D8%BA%D8%B2%D9%84%DB%8C%D8%A7%D8%AA/%D8%B1%D8%AF%DB%8C%D9%81_%DB%92",
+      "locator": "Ghazal of the radif ے (“ہے تو سہی”), the couplet beginning “ہے غنیمت کہ بہ اُمّید”.",
+      "place": "Delhi, India",
+      "lat": 28.65,
+      "lng": 77.23,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Ghalib lived in Delhi for most of his adult life, but the date and place of this ghazal are not recorded on the linked page; the place still needs an editor’s confirmation.",
+      "placeSource": "https://ur.wikisource.org/wiki/%D8%AF%DB%8C%D9%88%D8%A7%D9%86_%D8%BA%D8%A7%D9%84%D8%A8/%D8%BA%D8%B2%D9%84%DB%8C%D8%A7%D8%AA/%D8%B1%D8%AF%DB%8C%D9%81_%DB%92",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "held-lightly",
+          "facet": "Living on hope of the Day of Reckoning",
+          "why": "The couplet counts it a small mercy that life can be lived in hope, since the Day of Judgement at least exists to answer wrongs left unanswered now. Hope is welcomed as a help, but in the modest tone of “at least” and not as something to rely on.",
+          "limit": "A single couplet from a ghazal whose other couplets complain to God and to the beloved, and the tone may be ironic as much as consoling; the verse form does not argue a position. The English is the atlas's own unreviewed translation.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "jose-de-la-luz-y-caballero-desire",
       "question": "desire",
       "work": "Aforismos (quoted in Rodríguez, Vida de Don José de la Luz y Caballero)",
@@ -97210,6 +104061,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "nathaniel-hawthorne-forgiveness",
+      "question": "forgiveness",
+      "name": "Nathaniel Hawthorne",
+      "short": "Hawthorne",
+      "work": "The Scarlet Letter, ch. 14 (Hester and the Physician)",
+      "excerpt": "Wilt thou yet purge it out of thee, and be once more human? If not for his sake, then doubly for thine own! Forgive, and leave his further retribution to the Power that claims it!",
+      "period": "1850",
+      "dateShort": "1850",
+      "dateFull": "1850",
+      "sortYear": 1850,
+      "sourceLabel": "Project Gutenberg edition",
+      "sourceUrl": "https://gutenberg.pglaf.org/2/5/3/4/25344/25344-0.txt",
+      "locator": "Chapter 14 (Hester and the Physician), Hester’s plea to Chillingworth.",
+      "place": "Salem, Massachusetts, USA",
+      "lat": 42.52,
+      "lng": -70.9,
+      "anchorType": "Documented writing location",
+      "placeNote": "Hawthorne wrote most of the novel in Salem in 1849 and early 1850, before moving to Lenox; the setting of the story is Boston. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/2/5/3/4/25344/25344-0.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Pardon over vengeance",
+          "why": "Hester urges Chillingworth to forgive the wrong done to him and leave punishment to a higher power. The appeal is unconditional and treats forgiveness as what makes him human again.",
+          "limit": "These are the words of a character in a novel, spoken in an argument she loses; Chillingworth refuses and the narrator does not endorse her plea outright. Dimmesdale’s later forgiveness of Hester in the same book is offered under different terms.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "nathaniel-hawthorne-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Nathaniel Hawthorne",
+      "short": "Hawthorne",
+      "work": "The Scarlet Letter, ch. 13 (Another View of Hester)",
+      "excerpt": "It is to the credit of human nature, that, except where its selfishness is brought into play, it loves more readily than it hates.",
+      "period": "1850",
+      "dateShort": "1850",
+      "dateFull": "1850",
+      "sortYear": 1850,
+      "sourceLabel": "Project Gutenberg edition",
+      "sourceUrl": "https://gutenberg.pglaf.org/2/5/3/4/25344/25344-0.txt",
+      "locator": "Chapter 13 (Another View of Hester), paragraph on the town’s growing regard for her.",
+      "place": "Salem, Massachusetts, USA",
+      "lat": 42.52,
+      "lng": -70.9,
+      "anchorType": "Documented writing location",
+      "placeNote": "Hawthorne wrote most of the novel in Salem in 1849 and early 1850, before moving to Lenox; the setting of the story is Boston. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/2/5/3/4/25344/25344-0.txt",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "depends",
+          "facet": "Love and hatred in human nature",
+          "why": "The narrator credits people with a readiness to love, but names selfishness as the exception. Human nature is shown as leaning kindly while liable to turn hostile when its own interest is touched.",
+          "limit": "A narrator’s general remark about a fictional Puritan town and its changing view of Hester Prynne; the same chapter notes a propensity to “tell the very worst” of others. It is a literary observation, not a systematic doctrine.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -98273,6 +105194,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "matthew-arnold-inward-or-others",
+      "question": "inward-or-others",
+      "name": "Matthew Arnold",
+      "short": "Arnold",
+      "work": "Self-Dependence",
+      "excerpt": "Resolve to be thyself; and know, that he Who finds himself loses his misery!",
+      "period": "Published 1852",
+      "dateShort": "1852",
+      "dateFull": "published 1852",
+      "sortYear": 1852,
+      "sourceLabel": "The Poetical Works of Matthew Arnold, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_poetical_works_of_Matthew_Arnold/Self-Dependence",
+      "locator": "Last stanza of the poem “Self-Dependence”.",
+      "place": "England",
+      "lat": 51.5,
+      "lng": -0.12,
+      "anchorType": "Approximate association",
+      "placeNote": "Arnold lived in London in the early 1850s while working as a school inspector and publishing the volume of 1852; the linked page does not state where this poem was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/The_poetical_works_of_Matthew_Arnold/Self-Dependence",
+      "review": "draft",
+      "readings": {
+        "inward-or-others": {
+          "score": "inward",
+          "facet": "Resolve to be oneself",
+          "why": "The poem ends on a voice in the speaker's own heart telling him to resolve to be himself, and promising that whoever finds himself loses misery. The answer sends the person inward and away from the sympathy of others.",
+          "limit": "A lyric in which stars and sea answer the speaker; the poem also says they live \"self-poised\" and need no sympathy, which is a poetic image and not an argued claim. The pin is a rough marker and the poem was published with others of 1852.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "matthew-arnold-work",
+      "question": "work",
+      "name": "Matthew Arnold",
+      "short": "Arnold",
+      "work": "Morality",
+      "excerpt": "With aching hands and bleeding feet We dig and heap, lay stone on stone; We bear the burden and the heat Of the long day, and wish 'twere done.",
+      "period": "Published 1852",
+      "dateShort": "1852",
+      "dateFull": "published 1852",
+      "sortYear": 1852,
+      "sourceLabel": "The Poetical Works of Matthew Arnold, Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_poetical_works_of_Matthew_Arnold/Morality",
+      "locator": "Second stanza of the poem “Morality”.",
+      "place": "England",
+      "lat": 51.5,
+      "lng": -0.12,
+      "anchorType": "Approximate association",
+      "placeNote": "Arnold lived in London in the early 1850s while working as a school inspector and publishing the volume of 1852; the linked page does not state where this poem was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/The_poetical_works_of_Matthew_Arnold/Morality",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-burden",
+          "facet": "Toil under the long day",
+          "why": "The speaker pictures labour as digging and heaping stone with aching hands, bearing the burden and heat of the long day and wishing it done. Work is a toil to be endured until the light returns.",
+          "limit": "The stanza is a figure for the moral struggle of life, not a description of paid work, and the next lines say that the finished building is seen later in clear hours. The poem ends by saying such striving is not nature's.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "susanna-moodie-happiness",
       "question": "happiness",
       "work": "Roughing It in the Bush, chapter “The ‘Ould Dhragoon’”",
@@ -99164,6 +106155,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "kanuri-proverbs-koelle-wisdom",
+      "question": "wisdom",
+      "name": "Kanuri proverbs (collected by S. W. Koelle)",
+      "short": "Kanuri proverbs",
+      "work": "African Native Literature, Proverbs and Sayings, no. 24",
+      "excerpt": "he who does not believe what old people say, will not believe the sayings of the book; and he who does not believe the sayings of the book will not believe what our Lord says.",
+      "period": "Collected c. 1850; published 1854",
+      "dateShort": "1854",
+      "dateFull": "published 1854",
+      "sortYear": 1854,
+      "sourceLabel": "S. W. Koelle, African Native Literature (1854), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/africannativelit00koeliala/africannativelit00koeliala_djvu.txt",
+      "locator": "Proverbs and Sayings, no. 24, English rendering after the Kanuri line. The scanned text contains recognition errors.",
+      "place": "Freetown, Sierra Leone",
+      "lat": 8.4,
+      "lng": -13,
+      "anchorType": "Documented writing location",
+      "placeNote": "Koelle worked at Fourah Bay in Freetown and took the sayings down from Kanuri speakers living in Sierra Leone, as the book’s preface describes; the place still needs an editor’s confirmation for this particular saying.",
+      "placeSource": "https://archive.org/stream/africannativelit00koeliala/africannativelit00koeliala_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Trust in elders and in books",
+          "why": "The saying makes belief a chain that runs from what old people say, to what the book says, to what the Lord says. Learning to trust elders and written teaching comes first, so wisdom is placed in what is handed down.",
+          "limit": "An anonymous Kanuri saying noted down by a German missionary linguist in the 1850s from Kanuri speakers in Sierra Leone, and given in his own English. The reference to the book and the Lord may reflect a Muslim or a Christian framing, and the text does not say which.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "kanuri-proverbs-self-or-others-first",
       "question": "self-or-others-first",
       "name": "Kanuri proverbs (in Richard Burton’s Wit and Wisdom from West Africa)",
@@ -99196,6 +106222,149 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "tiyo-soga-hope",
+      "question": "hope",
+      "name": "Tiyo Soga",
+      "short": "Soga",
+      "work": "Note-book entry of 20 December 1854, in J. A. Chalmers, Tiyo Soga: A Page of South African Mission Work",
+      "excerpt": "I hope I shall. Well, but hope is not certainty; and though it often realizes its object, it is as often disappointed.",
+      "period": "1854; printed 1877",
+      "dateShort": "1854",
+      "dateFull": "written 20 December 1854, printed 1877",
+      "sortYear": 1854,
+      "sourceLabel": "John A. Chalmers, Tiyo Soga: A Page of South African Mission Work (1877), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/tiyosogapageofso00chal/tiyosogapageofso00chal_djvu.txt",
+      "locator": "Chapter “Tiyo’s second visit to Scotland”, note-book entry dated December 20th, 1854. The scanned text contains recognition errors.",
+      "place": "Glasgow, Scotland",
+      "lat": 55.87,
+      "lng": -4.27,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Soga studied in Glasgow in the 1850s and Chalmers places the note-book among his college papers; the page does not name the place of writing, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/tiyosogapageofso00chal/tiyosogapageofso00chal_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "held-lightly",
+          "facet": "Hope is not certainty",
+          "why": "Soga, asking whether he will see another year, allows himself to hope and then qualifies it: hope often succeeds and as often fails, so it cannot be treated as a guarantee. This places hope as useful but to be held with measure.",
+          "limit": "A private note-book reflection by a young Xhosa student in Scotland, printed by Chalmers in 1877 and given in the context of a meditation on mortality and Christian assurance. It speaks of personal hope for survival, not of hope for his people.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "abdelkader-enough",
+      "question": "enough",
+      "name": "Emir Abdelkader",
+      "short": "Abdelkader",
+      "work": "Rappel à l’intelligent, avis à l’indifférent (Le Livre d’Abd-el-Kader)",
+      "excerpt": "Celui qui, sans en donner aux pauvres une quantité fixée, thésaurise l'or et l'argent, viole la loi supérieure qui lui en a fait l'obligation",
+      "translation": "Whoever hoards gold and silver without giving the poor a fixed share breaks the higher law that obliges him to give it.",
+      "period": "c. 1855 (French translation 1858)",
+      "dateShort": "c. 1855",
+      "dateFull": "written about 1855, translated into French in 1858",
+      "sortYear": 1855,
+      "sourceLabel": "Gustave Dugat’s French translation (1858), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/lelivredabdelka00mascgoog/lelivredabdelka00mascgoog_djvu.txt",
+      "locator": "Section on the divine laws and reason, the passage on hoarding gold and silver, around page 78 of the translation.",
+      "place": "Bursa, Turkey",
+      "lat": 40.19,
+      "lng": 29.06,
+      "anchorType": "Documented writing location",
+      "placeNote": "Abdelkader, the Algerian emir and resistance leader, lived in exile at Bursa from 1853 and wrote the book there before moving to Damascus in 1855; the date and place come from general knowledge and the linked page does not state them, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abdelkader_El_Djezairi",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "unscored",
+          "facet": "Hoarding and the poor",
+          "why": "The passage holds that wealth is not for keeping but for circulating, and that a fixed share belongs to the poor. It does not condemn having wealth; it condemns keeping it back, which puts it at a fair share. A second, independent reading moved this placement from “a fair share” to “unscored”: The quoted words condemn hoarding without the fixed share owed to the poor; they state a duty of alms and no measure of enough.",
+          "limit": "The Arabic book was written by Abdelkader in exile; this is Gustave Dugat’s 1858 French translation, from a scan with some recognition errors, and the English here is the atlas’s own unreviewed translation. The argument is religious: it defends the legal duty of alms against objectors.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "abdelkader-given-or-made",
+      "question": "given-or-made",
+      "name": "Emir Abdelkader",
+      "short": "Abdelkader",
+      "work": "Rappel à l’intelligent, avis à l’indifférent (Le Livre d’Abd-el-Kader)",
+      "excerpt": "Cette distinction tient aux diverses natures du sol. Il en est de même des âmes, leur différence est dans la faculté innée de l'esprit.",
+      "translation": "This difference comes from the different natures of the soil. It is the same with souls: their difference lies in the innate faculty of the mind.",
+      "period": "c. 1855 (French translation 1858)",
+      "dateShort": "c. 1855",
+      "dateFull": "written about 1855, translated into French in 1858",
+      "sortYear": 1855,
+      "sourceLabel": "Gustave Dugat’s French translation (1858), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/lelivredabdelka00mascgoog/lelivredabdelka00mascgoog_djvu.txt",
+      "locator": "Section on the division of men by understanding, around page 40 of the translation.",
+      "place": "Bursa, Turkey",
+      "lat": 40.19,
+      "lng": 29.06,
+      "anchorType": "Documented writing location",
+      "placeNote": "Abdelkader, the Algerian emir and resistance leader, lived in exile at Bursa from 1853 and wrote the book there before moving to Damascus in 1855; the date and place come from general knowledge and the linked page does not state them, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abdelkader_El_Djezairi",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "given",
+          "facet": "Innate quickness of mind",
+          "why": "After comparing minds to ground, some with springs of their own and some needing to be dug, the passage says the difference between people lies in an innate faculty. That places what a person is as given.",
+          "limit": "Gustave Dugat’s 1858 French translation of Abdelkader’s Arabic book, from a scan; the English here is the atlas’s own unreviewed translation. The same passage grants that many need teaching, so it does not deny that instruction matters.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "abdelkader-happiness",
+      "question": "happiness",
+      "name": "Emir Abdelkader",
+      "short": "Abdelkader",
+      "work": "Rappel à l’intelligent, avis à l’indifférent (Le Livre d’Abd-el-Kader)",
+      "excerpt": "on vole, on brûle la richesse, on dépose le pouvoir; mais la main du voleur ne s'avance jamais pour ravir le savoir, ni la main des sultans pour le déposer. L'homme de science est toujours en pleine sécurité.",
+      "translation": "Wealth is stolen or burned and power is taken away, but no thief’s hand reaches to steal knowledge, nor the hand of sultans to remove it. The man of knowledge is always entirely secure.",
+      "period": "c. 1855 (French translation 1858)",
+      "dateShort": "c. 1855",
+      "dateFull": "written about 1855, translated into French in 1858",
+      "sortYear": 1855,
+      "sourceLabel": "Gustave Dugat’s French translation (1858), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/lelivredabdelka00mascgoog/lelivredabdelka00mascgoog_djvu.txt",
+      "locator": "Section praising the pleasure of knowledge, around page 24 of the translation.",
+      "place": "Bursa, Turkey",
+      "lat": 40.19,
+      "lng": 29.06,
+      "anchorType": "Documented writing location",
+      "placeNote": "Abdelkader, the Algerian emir and resistance leader, lived in exile at Bursa from 1853 and wrote the book there before moving to Damascus in 1855; the date and place come from general knowledge and the linked page does not state them, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abdelkader_El_Djezairi",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-oneself",
+          "facet": "Joy of knowledge",
+          "why": "The passage sets wealth and power, which can be stolen or removed, against knowledge, which cannot. It places the lasting good of a person in what the mind holds, so it rests on oneself and not on fortune.",
+          "limit": "Gustave Dugat’s 1858 French translation of Abdelkader’s Arabic book, from a scan; the English here is the atlas’s own unreviewed translation. The passage speaks of the pleasure of knowledge and security, not of happiness in general terms.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -99794,6 +106963,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "browning-work",
+      "question": "work",
+      "name": "Elizabeth Barrett Browning",
+      "short": "Browning",
+      "work": "Aurora Leigh, Third Book",
+      "excerpt": "Get leave to work In this world,—’tis the best you get at all; For God, in cursing, gives us better gifts Than men in benediction.",
+      "period": "1856, written; 1857 published",
+      "dateShort": "1856",
+      "dateFull": "written 1856, first published 1856–57",
+      "sortYear": 1856,
+      "sourceLabel": "Aurora Leigh (third edition, 1857), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Aurora_Leigh/Third_Book",
+      "locator": "Third Book, the speech beginning “Get leave to work”, in which Aurora describes her three years of work in Kensington.",
+      "place": "Florence, Italy",
+      "lat": 43.77,
+      "lng": 11.25,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Barrett Browning lived in Florence from 1847 and the poem is usually said to have been finished there in 1856; the linked page does not state this, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Aurora_Leigh",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Leave to work",
+          "why": "The speaker, a woman poet, tells the reader to get leave to work, calling it the best that the world gives and a better gift than any human blessing. Work is valued as a good in itself, even though it comes as God's curse of sweat.",
+          "limit": "Aurora Leigh is a poet-heroine speaking in a verse novel, in the context of a woman winning the right to work at her art, so the words are in a character's voice and concern vocation. The wider speech sets sweat against crowns and adds that work should be better than what it earns.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "dolores-veintimilla-humiliation",
       "question": "humiliation",
       "name": "Dolores Veintimilla",
@@ -99961,6 +107165,76 @@ window.PILOT_EVIDENCE={
           "facet": "Wisdom not taught in schools",
           "why": "Whitman says wisdom cannot be handed from one person to another and is not tested in schools; it belongs to the soul and proves itself. Its source is placed within the person.",
           "limit": "A poem in the voice of an open-road speaker, so the claim is declaimed, not argued; the sentence does not rule out learning from others in other poems. Text from the 1892 edition.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "name": "Kwena rain-doctor (recorded by David Livingstone)",
+      "short": "Rain-doctor",
+      "period": "1840s to 1850s; printed 1857",
+      "dateShort": "1857",
+      "dateFull": "printed 1857, about the 1840s and 1850s",
+      "sortYear": 1857,
+      "sourceLabel": "David Livingstone, Missionary Travels and Researches in South Africa (1857), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/missionarytrave00livi/missionarytrave00livi_djvu.txt",
+      "work": "Missionary Travels and Researches in South Africa, chapter I, “Conversation on rain-making”",
+      "locator": "Chapter I, the dialogue headed “Conversation on rain-making” between a Medical Doctor and a Rain Doctor. The scanned text contains recognition errors.",
+      "place": "Kolobeng, Botswana",
+      "lat": -24.7,
+      "lng": 25.6,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Livingstone sets the rain-making dispute among the Bakwain (Kwena) at Chonuane and Kolobeng, where he lived in the late 1840s; the dialogue itself is not dated or placed on the page, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/missionarytrave00livi/missionarytrave00livi_djvu.txt",
+      "review": "draft",
+      "id": "kwena-rain-doctor-good-at-heart",
+      "question": "good-at-heart",
+      "excerpt": "But toward us He had no heart. He gave us nothing except the assegai, and cattle, and rain-making ; and He did not give us hearts like yours. We never love each other.",
+      "readings": {
+        "good-at-heart": {
+          "score": "not-good",
+          "facet": "Hearts of black and white men",
+          "why": "The rain-doctor says God gave his people no good heart and that they never love one another, so he describes his own people as lacking goodness in their nature. The cause he gives is God's gift, not their choice.",
+          "limit": "The dialogue is Livingstone’s own written “specimen” of how rain-doctors reason, with the missionary as “Medical Doctor”, so the speaker is unnamed and the English is his rendering, probably shortened and shaped to suit his argument. It is not a verbatim record of one conversation. The words are also a defence of rain-making set against white men's gifts, and Livingstone gives no sign whether he thought them sincere.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "name": "Kwena rain-doctor (recorded by David Livingstone)",
+      "short": "Rain-doctor",
+      "period": "1840s to 1850s; printed 1857",
+      "dateShort": "1857",
+      "dateFull": "printed 1857, about the 1840s and 1850s",
+      "sortYear": 1857,
+      "sourceLabel": "David Livingstone, Missionary Travels and Researches in South Africa (1857), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/missionarytrave00livi/missionarytrave00livi_djvu.txt",
+      "work": "Missionary Travels and Researches in South Africa, chapter I, “Conversation on rain-making”",
+      "locator": "Chapter I, the dialogue headed “Conversation on rain-making” between a Medical Doctor and a Rain Doctor. The scanned text contains recognition errors.",
+      "place": "Kolobeng, Botswana",
+      "lat": -24.7,
+      "lng": 25.6,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Livingstone sets the rain-making dispute among the Bakwain (Kwena) at Chonuane and Kolobeng, where he lived in the late 1840s; the dialogue itself is not dated or placed on the page, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/missionarytrave00livi/missionarytrave00livi_djvu.txt",
+      "review": "draft",
+      "id": "kwena-rain-doctor-ultimate-reality",
+      "question": "ultimate-reality",
+      "excerpt": "It is God that makes the rain, but I pray to Him by means of these medicines, and, the rain coming, of course it is then mine.",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "God and rain-making",
+          "why": "The rain-doctor agrees that God, and not the rain-maker, makes the rain, and says his medicines are a way of praying to Him. God is affirmed as the real power behind the rain.",
+          "limit": "The dialogue is Livingstone’s own written “specimen” of how rain-doctors reason, with the missionary as “Medical Doctor”, so the speaker is unnamed and the English is his rendering, probably shortened and shaped to suit his argument. It is not a verbatim record of one conversation.",
           "second": "agreed"
         }
       },
@@ -100180,6 +107454,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "sechele-death",
+      "question": "death",
+      "name": "Sechele (recorded by David Livingstone)",
+      "short": "Sechele",
+      "work": "Missionary Travels and Researches in South Africa, chapter I, on Livingstone’s talks with Sechele",
+      "excerpt": "my forefathers were living at the same time yours were, and how is it that they did not send them word about these terrible things sooner? They all passed away into darkness without knowing whither they were going.",
+      "period": "1840s; printed 1857",
+      "dateShort": "1857",
+      "dateFull": "said in the 1840s, printed 1857",
+      "sortYear": 1857,
+      "sourceLabel": "David Livingstone, Missionary Travels and Researches in South Africa (1857), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/missionarytrave00livi/missionarytrave00livi_djvu.txt",
+      "locator": "Chapter I, paragraph beginning “Sechele remarked that it was the custom of his nation to put questions”. The scanned text contains recognition errors.",
+      "place": "Chonuane, near Molepolole, Botswana",
+      "lat": -24.42,
+      "lng": 25.45,
+      "anchorType": "Approximate setting",
+      "placeNote": "Livingstone lived and taught among the Kwena at Chonuane and then Kolobeng in the 1840s; the page does not state where this particular talk took place, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/missionarytrave00livi/missionarytrave00livi_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unknown",
+          "facet": "Ancestors who died in ignorance",
+          "why": "Sechele, the chief of the Kwena, answers a missionary's account of a coming judgment by saying that his forefathers died in darkness, not knowing where they were going. Where the dead go is treated as something no one had told them, so it stands as unknown to them.",
+          "limit": "Livingstone gives this reply as part of the missionary's own story of Sechele's questioning, in English and from memory, years later. It is partly an objection to the message he had just heard, and it speaks of the ancestors' ignorance, not of Sechele's own settled view.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "tiyo-soga-suffering",
       "question": "suffering",
       "name": "Tiyo Soga",
@@ -100212,6 +107521,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "tswana-chief-recorded-by-david-livingstone-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Tswana chief (recorded by David Livingstone)",
+      "short": "Tswana chief",
+      "work": "Missionary Travels and Researches in South Africa, chapter V, on the Kuruman converts",
+      "excerpt": "You white men have no idea how wicked we are; we know each other better than you",
+      "period": "1850s; printed 1857",
+      "dateShort": "1857",
+      "dateFull": "printed 1857, about events of the 1840s and 1850s",
+      "sortYear": 1857,
+      "sourceLabel": "David Livingstone, Missionary Travels and Researches in South Africa (1857), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/missionarytrave00livi/missionarytrave00livi_djvu.txt",
+      "locator": "Chapter V, passage on Kuruman beginning “On asking an intelligent chief what he thought of the converts”. The scanned text contains recognition errors.",
+      "place": "Kuruman, Northern Cape, South Africa",
+      "lat": -27.46,
+      "lng": 23.43,
+      "anchorType": "Approximate setting",
+      "placeNote": "Livingstone places the exchange in his account of the Kuruman mission among the Tswana; the page does not name the chief or the exact place of the talk, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/missionarytrave00livi/missionarytrave00livi_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "not-good",
+          "facet": "How wicked people are",
+          "why": "Asked what he thought of the mission converts, the chief says that the missionaries do not see how wicked people are and that his own people know it of one another. This puts people as not good by nature, and professions of faith as often self-serving.",
+          "limit": "The chief is not named; Livingstone gives the reply from memory in English, calls it “very nearly correct”, and prints it as a comment on conversion, so the wording and the sharpness may have been shaped by the missionary who reported it. It is a remark about a community's motives, not a general doctrine of human nature.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -100627,6 +107971,41 @@ window.PILOT_EVIDENCE={
           "why": "Williams reports that an offender is forgiven through a soro, a gift or act of atonement offered to the injured party, a practice he calls acknowledged throughout Fiji. Forgiveness here follows the offering, which places it at when earned.",
           "limit": "A missionary's description of Fijian custom in the 1840s, not a statement in the words of the Fijian speakers, and shaped by his own categories. The same chapter records strangling and revenge for other wrongs, so the soro was one route among several.",
           "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "fijian-proverbs-williams-enough",
+      "question": "enough",
+      "name": "Fijian proverbs (collected by Thomas Williams)",
+      "short": "Fijian proverbs",
+      "work": "Fiji and the Fijians (1858), chapter on the people, the Fijian proverbs",
+      "excerpt": "Your evil eye esteems your share too small. And prompts you greedily to aim at all.",
+      "period": "collected 1840-1853, published 1858",
+      "dateShort": "1858",
+      "dateFull": "collected 1840 to 1853, published 1858",
+      "sortYear": 1858,
+      "sourceLabel": "Fiji and the Fijians, scanned text of the 1858 London edition, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/fijiandfijians00calvgoog/fijiandfijians00calvgoog_djvu.txt",
+      "locator": "Volume I, chapter V (The People), paragraph beginning “The following proverbial saying is often heard”. The scanned text contains recognition errors.",
+      "place": "Vanua Levu, Fiji",
+      "lat": -16.6,
+      "lng": 179,
+      "anchorType": "Approximate recording association",
+      "placeNote": "Williams served as a missionary in Fiji from 1840 to 1853 (Somosomo, Rewa and Bua); the book was published in London. The pin is a region, not a specific village. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/fijiandfijians00calvgoog/fijiandfijians00calvgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "a-fair-share",
+          "facet": "Greed over one’s share",
+          "why": "The couplet rebukes the person who thinks a fair portion too little and reaches for everything. Greed is condemned and a share is treated as the proper measure, which places it with a fair share and not with the more the better.",
+          "limit": "A Fijian couplet given by the Methodist missionary Thomas Williams only as his own English verse paraphrase (\"may be thus paraphrased\"); the Fijian original he prints beside it is not quoted here. Williams chose which proverbs to print and says many lose their force in translation.",
+          "second": "settled"
         }
       },
       "check": {
@@ -103001,6 +110380,294 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "russian-proverbs-dal-enough",
+      "question": "enough",
+      "name": "Russian proverbs (collected by Vladimir Dal)",
+      "short": "Russian proverbs",
+      "work": "Proverbs of the Russian People, section “Bogatstvo — Dostatok (Wealth — Sufficiency)”",
+      "excerpt": "Лишние деньги — лишняя забота.",
+      "translation": "Surplus money is surplus worry.",
+      "period": "Collected and published 1862",
+      "dateShort": "1862",
+      "dateFull": "collected over decades, published in Moscow in 1862",
+      "sortYear": 1862,
+      "sourceLabel": "Russian Wikisource, Dal’s collection (Moscow, 1862)",
+      "sourceUrl": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Богатство_—_Достаток",
+      "locator": "Section “Bogatstvo — Dostatok (Wealth — Sufficiency)”, the entry quoted.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Publication location of the collection",
+      "placeNote": "Dal gathered the proverbs over decades of travel and service in the Russian Empire, and the collection came out in Moscow in 1862. The proverbs themselves are not tied to a place; the pin marks the publication, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Богатство_—_Достаток",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Surplus money as a burden",
+          "why": "The saying counts money beyond need as an added care. Enough is set low, with wealth past need treated as a burden.",
+          "limit": "A proverb handed down orally and printed in Vladimir Dal’s collection of 1862, so it has no single author and no fixed date of origin; Dal arranged and sometimes added glosses. Other sayings in the same section also warn that wealth brings fear and pride, so this entry is one of many on the theme. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "russian-proverbs-dal-forgiveness",
+      "question": "forgiveness",
+      "name": "Russian proverbs (collected by Vladimir Dal)",
+      "short": "Russian proverbs",
+      "work": "Proverbs of the Russian People, section “Dobro — Milost — Zlo (Good — Mercy — Evil)”",
+      "excerpt": "Суди Бог обидчика (грешника), а человек прощает.",
+      "translation": "Let God judge the wrongdoer (the sinner), but a person forgives.",
+      "period": "Collected and published 1862",
+      "dateShort": "1862",
+      "dateFull": "collected over decades, published in Moscow in 1862",
+      "sortYear": 1862,
+      "sourceLabel": "Russian Wikisource, Dal’s collection (Moscow, 1862)",
+      "sourceUrl": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Добро_—_Милость_—_Зло",
+      "locator": "Section “Dobro — Milost — Zlo (Good — Mercy — Evil)”, the entry quoted.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Publication location of the collection",
+      "placeNote": "Dal gathered the proverbs over decades of travel and service in the Russian Empire, and the collection came out in Moscow in 1862. The proverbs themselves are not tied to a place; the pin marks the publication, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Добро_—_Милость_—_Зло",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Leaving judgment to God",
+          "why": "The saying hands judgment of the offender to God and leaves forgiveness to the person wronged, with no condition attached. That puts forgiveness as the human part, whatever the wrong.",
+          "limit": "A proverb handed down orally and printed in Vladimir Dal’s collection of 1862, so it has no single author and no fixed date of origin; Dal arranged and sometimes added glosses. Neighbouring entries in the section also note that holding a grudge weighs on the one who keeps it, and the collection as a whole is not uniform on the point. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "russian-proverbs-dal-free-will",
+      "question": "free-will",
+      "name": "Russian proverbs (collected by Vladimir Dal)",
+      "short": "Russian proverbs",
+      "work": "Proverbs of the Russian People, section “Sudba — Terpenie — Nadezhda (Fate — Patience — Hope)”",
+      "excerpt": "От судьбы не уйдешь. Никто от своего року не уйдет.",
+      "translation": "You cannot get away from fate. No one escapes his own doom.",
+      "period": "Collected and published 1862",
+      "dateShort": "1862",
+      "dateFull": "collected over decades, published in Moscow in 1862",
+      "sortYear": 1862,
+      "sourceLabel": "Russian Wikisource, Dal’s collection (Moscow, 1862)",
+      "sourceUrl": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Судьба_—_Терпение_—_Надежда",
+      "locator": "Section “Sudba — Terpenie — Nadezhda (Fate — Patience — Hope)”, the entry quoted.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Publication location of the collection",
+      "placeNote": "Dal gathered the proverbs over decades of travel and service in the Russian Empire, and the collection came out in Moscow in 1862. The proverbs themselves are not tied to a place; the pin marks the publication, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Судьба_—_Терпение_—_Надежда",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "No escape from fate",
+          "why": "The saying says no one can escape the lot fixed for them. Events and the end of a life are treated as set, leaving little room for choice.",
+          "limit": "A proverb handed down orally and printed in Vladimir Dal’s collection of 1862, so it has no single author and no fixed date of origin; Dal arranged and sometimes added glosses. The section also gives sayings that urge effort and patience, so the collection does not speak with one voice on fate. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "russian-proverbs-dal-hope",
+      "question": "hope",
+      "name": "Russian proverbs (collected by Vladimir Dal)",
+      "short": "Russian proverbs",
+      "work": "Proverbs of the Russian People, section “Terpenie — Nadezhda (Patience — Hope)”",
+      "excerpt": "Счастье скоро покидает, а добрая надежда — никогда.",
+      "translation": "Good fortune soon leaves, but good hope never does.",
+      "period": "Collected and published 1862",
+      "dateShort": "1862",
+      "dateFull": "collected over decades, published in Moscow in 1862",
+      "sortYear": 1862,
+      "sourceLabel": "Russian Wikisource, Dal’s collection (Moscow, 1862)",
+      "sourceUrl": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Терпение_—_Надежда",
+      "locator": "Section “Terpenie — Nadezhda (Patience — Hope)”, the entry quoted.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Publication location of the collection",
+      "placeNote": "Dal gathered the proverbs over decades of travel and service in the Russian Empire, and the collection came out in Moscow in 1862. The proverbs themselves are not tied to a place; the pin marks the publication, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Терпение_—_Надежда",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope that outlasts fortune",
+          "why": "The saying sets hope against luck: luck leaves quickly, while a good hope stays. Hope is treated as a lasting possession that carries a person on.",
+          "limit": "A proverb handed down orally and printed in Vladimir Dal’s collection of 1862, so it has no single author and no fixed date of origin; Dal arranged and sometimes added glosses. The saying is one of many in the section, and others in it warn against trusting in chance (“avos”). The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "russian-proverbs-dal-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Russian proverbs (collected by Vladimir Dal)",
+      "short": "Russian proverbs",
+      "work": "Proverbs of the Russian People, section “Svoe — Chuzhoe (One’s Own — Another’s)”",
+      "excerpt": "Своя рубашка к телу ближе.",
+      "translation": "One’s own shirt is closer to the body.",
+      "period": "Collected and published 1862",
+      "dateShort": "1862",
+      "dateFull": "collected over decades, published in Moscow in 1862",
+      "sortYear": 1862,
+      "sourceLabel": "Russian Wikisource, Dal’s collection (Moscow, 1862)",
+      "sourceUrl": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Свое_—_Чужое",
+      "locator": "Section “Svoe — Chuzhoe (One’s Own — Another’s)”, the entry quoted.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Publication location of the collection",
+      "placeNote": "Dal gathered the proverbs over decades of travel and service in the Russian Empire, and the collection came out in Moscow in 1862. The proverbs themselves are not tied to a place; the pin marks the publication, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Свое_—_Чужое",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "self",
+          "facet": "The shirt closer to the body",
+          "why": "The saying says a person’s own concerns come nearer than anyone else’s. It puts the self first as a plain fact of how people act.",
+          "limit": "A proverb handed down orally and printed in Vladimir Dal’s collection of 1862, so it has no single author and no fixed date of origin; Dal arranged and sometimes added glosses. The saying describes a habit and may be said with a shrug or with reproach; the section also has entries on how a person values a friend. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "russian-proverbs-dal-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Russian proverbs (collected by Vladimir Dal)",
+      "short": "Russian proverbs",
+      "work": "Proverbs of the Russian People, section “Odinochestvo (Solitude)”",
+      "excerpt": "Один в поле не воин. Одной рукой и узла не завяжешь.",
+      "translation": "One man alone in the field is no warrior. With one hand you cannot even tie a knot.",
+      "period": "Collected and published 1862",
+      "dateShort": "1862",
+      "dateFull": "collected over decades, published in Moscow in 1862",
+      "sortYear": 1862,
+      "sourceLabel": "Russian Wikisource, Dal’s collection (Moscow, 1862)",
+      "sourceUrl": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Одиночество",
+      "locator": "Section “Odinochestvo (Solitude)”, the entry quoted.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Publication location of the collection",
+      "placeNote": "Dal gathered the proverbs over decades of travel and service in the Russian Empire, and the collection came out in Moscow in 1862. The proverbs themselves are not tied to a place; the pin marks the publication, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Одиночество",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "One alone is no warrior",
+          "why": "The sayings say a person alone can do little, and compare a single hand with the work of many. They treat being alone as a lack of strength.",
+          "limit": "A proverb handed down orally and printed in Vladimir Dal’s collection of 1862, so it has no single author and no fixed date of origin; Dal arranged and sometimes added glosses. The two sayings sit together in the printed list; others in the section note that a lone person can still be worth seven. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "russian-proverbs-dal-wisdom",
+      "question": "wisdom",
+      "name": "Russian proverbs (collected by Vladimir Dal)",
+      "short": "Russian proverbs",
+      "work": "Proverbs of the Russian People, section “Zabota — Opyt (Care — Experience)”",
+      "excerpt": "Не спрашивай старого, спрашивай бывалого.",
+      "translation": "Do not ask the old man, ask the one who has been about.",
+      "period": "Collected and published 1862",
+      "dateShort": "1862",
+      "dateFull": "collected over decades, published in Moscow in 1862",
+      "sortYear": 1862,
+      "sourceLabel": "Russian Wikisource, Dal’s collection (Moscow, 1862)",
+      "sourceUrl": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Забота_—_Опыт",
+      "locator": "Section “Zabota — Opyt (Care — Experience)”, the entry quoted.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Publication location of the collection",
+      "placeNote": "Dal gathered the proverbs over decades of travel and service in the Russian Empire, and the collection came out in Moscow in 1862. The proverbs themselves are not tied to a place; the pin marks the publication, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Забота_—_Опыт",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "Ask the one who has been about",
+          "why": "The saying says advice should be sought from the one with experience of the world, not from the merely old. Wisdom is placed in what has been lived.",
+          "limit": "A proverb handed down orally and printed in Vladimir Dal’s collection of 1862, so it has no single author and no fixed date of origin; Dal arranged and sometimes added glosses. The saying is brief and gives no account of how experience is gained; other entries in the collection also praise learning from books and teachers. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "russian-proverbs-dal-work",
+      "question": "work",
+      "name": "Russian proverbs (collected by Vladimir Dal)",
+      "short": "Russian proverbs",
+      "work": "Proverbs of the Russian People, section “Rabota — Prazdnost (Work — Idleness)”",
+      "excerpt": "От трудов своих сыт будешь, а богат не будешь.",
+      "translation": "By your own labours you will be fed, but you will not be rich.",
+      "period": "Collected and published 1862",
+      "dateShort": "1862",
+      "dateFull": "collected over decades, published in Moscow in 1862",
+      "sortYear": 1862,
+      "sourceLabel": "Russian Wikisource, Dal’s collection (Moscow, 1862)",
+      "sourceUrl": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+      "locator": "Section “Rabota — Prazdnost (Work — Idleness)”, the entry quoted.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Publication location of the collection",
+      "placeNote": "Dal gathered the proverbs over decades of travel and service in the Russian Empire, and the collection came out in Moscow in 1862. The proverbs themselves are not tied to a place; the pin marks the publication, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ru.wikisource.org/wiki/Пословицы_русского_народа_(Даль)/Работа_—_Праздность",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Work feeds but does not enrich",
+          "why": "The saying says honest labour gives a living and no more. Work is treated as the means to being fed, not as a way to wealth or an end in itself.",
+          "limit": "A proverb handed down orally and printed in Vladimir Dal’s collection of 1862, so it has no single author and no fixed date of origin; Dal arranged and sometimes added glosses. The same section also has sayings that treat work as pleasing to God, so the collection holds more than one view. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "zeng-guofan-enough",
       "question": "enough",
       "name": "Zeng Guofan",
@@ -103575,6 +111242,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "ufulatela-sitole-wisdom",
+      "question": "wisdom",
+      "name": "Ufulatela Sitole (recorded by Henry Callaway)",
+      "short": "Ufulatela Sitole",
+      "work": "The Religious System of the Amazulu, Part I, Unkulunkulu",
+      "excerpt": "we are unable to contradict them; but are silent, for they are older than we, and tell us all things, and we listen",
+      "period": "c. 1860s; recorded at the Springvale mission, published 1868-70",
+      "dateShort": "c. 1860s",
+      "dateFull": "circa 1860s",
+      "sortYear": 1865,
+      "sourceLabel": "Henry Callaway, The Religious System of the Amazulu (1870), Internet Archive",
+      "sourceUrl": "https://archive.org/stream/relamazulu00calluoft/relamazulu00calluoft_djvu.txt",
+      "locator": "Part I, Unkulunkulu, statement ending with the signature Ufulatela Sitole, page 12, on the Amatongo licking the sacrificed meat. The scanned text contains recognition errors.",
+      "place": "Springvale mission on the Umkomanzi, Natal (now South Africa)",
+      "lat": -30.1,
+      "lng": 30.2,
+      "anchorType": "Approximate recording location",
+      "placeNote": "Callaway wrote down these statements from Zulu speakers at his Springvale mission on the Umkomanzi in Natal. The passage itself names no place, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/relamazulu00calluoft/relamazulu00calluoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Listening to the old men",
+          "why": "The speaker says that the young cannot contradict the old men, who are older and tell all things, so they stay silent and listen. Knowledge here is received from elders and tradition.",
+          "limit": "The speaker is a Zulu informant reporting what the young do when elders say the ancestors lick the sacrificial meat. The text goes on to say that the young assent without seeing clearly whether it is true, so the passage describes deference as much as it praises it. Callaway wrote down Zulu and gave the English himself, and the scan has recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -104415,6 +112117,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "tewodros-ii-forgiveness",
+      "question": "forgiveness",
+      "name": "Tewodros II",
+      "short": "Tewodros II",
+      "work": "Conversation with Hormuzd Rassam at Magdala, 1866 to 1868 (as reported by Rassam)",
+      "excerpt": "as Christians, we ought always to be ready to forgive each other.",
+      "period": "1866 to 1868",
+      "dateShort": "c. 1866-68",
+      "dateFull": "during the captivity of the European envoys, 1866 to 1868",
+      "sortYear": 1867,
+      "sourceLabel": "Hormuzd Rassam, Narrative of the British Mission to Theodore, King of Abyssinia (1869), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/narrativebritis01rassgoog/narrativebritis01rassgoog_djvu.txt",
+      "locator": "Chapter XVII, in the King’s words to Rassam after an angry audience, ending “as Christians, we ought always to be ready to forgive each other”.",
+      "place": "Magdala (Amba Mariam), Ethiopia",
+      "lat": 11.74,
+      "lng": 39.12,
+      "anchorType": "Documented writing location",
+      "placeNote": "Rassam reports the conversations as held with the emperor in his camps and fortress, among them Magdala; the linked page does not tie this remark to one place, so the pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/narrativebritis01rassgoog/narrativebritis01rassgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Christians ought always to forgive",
+          "why": "Theodore, after treating Rassam harshly, tells him that Christians ought always to be ready to forgive one another. The duty is stated as constant and without conditions.",
+          "limit": "The words are reported by Rassam from memory in an English narrative, and are spoken by a ruler who imprisoned Europeans and executed his own subjects; his practice contradicted the principle, and Rassam doubted his sincerity. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -105390,6 +113127,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "swahili-tales-forgiveness",
+      "question": "forgiveness",
+      "name": "Swahili tales (collected by Edward Steere)",
+      "short": "Swahili tales",
+      "work": "Tale of Sultan Majnun",
+      "excerpt": "I shall go in anger for my brothers ; for a man to lose out of the world three people in one day, should not such a one feel anger",
+      "period": "Told before 1870; published 1870",
+      "dateShort": "1870",
+      "dateFull": "published 1870",
+      "sortYear": 1870,
+      "sourceLabel": "Edward Steere, Swahili Tales as Told by Natives of Zanzibar (1870), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/swahilitalesasto00stee/swahilitalesasto00stee_djvu.txt",
+      "locator": "Tale of Sultan Majnun, the seventh son's reply to his mother after his brothers are killed by the cat. The scanned text contains recognition errors.",
+      "place": "Zanzibar Town, Zanzibar, Tanzania",
+      "lat": -6.16,
+      "lng": 39.19,
+      "smallIsland": true,
+      "anchorType": "Recording location",
+      "placeNote": "Steere took down the tales from Swahili narrators in Zanzibar. The linked page does not name the narrator of this tale or the exact place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/swahilitalesasto00stee/swahilitalesasto00stee_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "Anger and vengeance for slain brothers",
+          "why": "The seventh son of the Sultan answers his mother that a man who loses three brothers in a day must feel anger, and goes to seek the cat that killed them. A killing is answered by vengeance, not by forgiveness, so the passage sits at justice first.",
+          "limit": "A character in a folk tale, speaking to his mother, who answers that one wound upon another is no remedy and objects to his going; the tale does not endorse or condemn his decision in these lines. The English is Edward Steere's missionary rendering of a Zanzibar narrator's Swahili. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "swahili-tales-free-will",
       "question": "free-will",
       "name": "Swahili tales (collected by Edward Steere)",
@@ -105461,6 +113234,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "arthur-rimbaud-inward-or-others",
+      "question": "inward-or-others",
+      "name": "Arthur Rimbaud",
+      "short": "Rimbaud",
+      "work": "Letter to Paul Demeny, 15 May 1871 (the “Lettre du voyant”)",
+      "excerpt": "La première étude de l’homme qui veut être poète est sa propre connaissance, entière. Il cherche son âme, il l’inspecte, il la tente, l’apprend.",
+      "translation": "The first study of the man who wants to be a poet is his own knowledge, entire. He seeks his soul, inspects it, tests it, learns it.",
+      "period": "1871",
+      "dateShort": "1871",
+      "dateFull": "1871",
+      "sortYear": 1871,
+      "sourceLabel": "French Wikisource",
+      "sourceUrl": "https://fr.wikisource.org/wiki/Lettre_de_Rimbaud_%C3%A0_Paul_Demeny_-_15_mai_1871",
+      "locator": "Paragraph beginning “La première étude de l’homme qui veut être poète”.",
+      "place": "Charleville, France",
+      "lat": 49.77,
+      "lng": 4.72,
+      "anchorType": "Documented writing location",
+      "placeNote": "Rimbaud was living with his mother in Charleville in the Ardennes when he sent the letter, according to standard biographies; the linked page itself gives only the text, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://fr.wikipedia.org/wiki/Lettres_du_voyant",
+      "review": "draft",
+      "readings": {
+        "inward-or-others": {
+          "score": "inward",
+          "facet": "The poet's first study is himself",
+          "why": "Rimbaud says the would-be poet must begin by knowing himself completely, searching, inspecting and testing his own soul. The path to insight runs inward.",
+          "limit": "A letter by a sixteen-year-old to a teacher, in a manifesto for a new poetry; it concerns the poet and not people in general, and it goes on to say the self is something to be shaped into something monstrous. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "arthur-rimbaud-lasting-self",
       "question": "lasting-self",
       "name": "Arthur Rimbaud",
@@ -105494,6 +113303,114 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "arthur-rimbaud-wisdom",
+      "question": "wisdom",
+      "name": "Arthur Rimbaud",
+      "short": "Rimbaud",
+      "work": "Letter to Paul Demeny, 15 May 1871 (the “Lettre du voyant”)",
+      "excerpt": "Le poète se fait voyant par un long, immense et raisonné dérèglement de tous les sens. Toutes les formes d’amour, de souffrance, de folie ; il cherche lui-même, il épuise en lui tous les poisons",
+      "translation": "The poet makes himself a seer by a long, immense and reasoned derangement of all the senses. All the forms of love, of suffering, of madness; he searches himself, he uses up in himself all the poisons.",
+      "period": "1871",
+      "dateShort": "1871",
+      "dateFull": "1871",
+      "sortYear": 1871,
+      "sourceLabel": "French Wikisource",
+      "sourceUrl": "https://fr.wikisource.org/wiki/Lettre_de_Rimbaud_%C3%A0_Paul_Demeny_-_15_mai_1871",
+      "locator": "Paragraph beginning “Je dis qu’il faut être voyant”, the second sentence.",
+      "place": "Charleville, France",
+      "lat": 49.77,
+      "lng": 4.72,
+      "anchorType": "Documented writing location",
+      "placeNote": "Rimbaud was living with his mother in Charleville in the Ardennes when he sent the letter, according to standard biographies; the linked page itself gives only the text, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://fr.wikipedia.org/wiki/Lettres_du_voyant",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "The seer made by trial",
+          "why": "Rimbaud says the poet becomes a seer through a long, deliberate ordeal of every kind of love, suffering and madness. Insight is won by living through trial, not taken from teachers or books.",
+          "limit": "A letter by a sixteen-year-old to a teacher, in a manifesto for a new poetry; the seer is the poet, and the method is deliberate self-derangement, which the letter calls an ineffable torture. The English is the atlas's own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "botev-hope",
+      "question": "hope",
+      "name": "Hristo Botev",
+      "short": "Botev",
+      "work": "Моята молитва (My Prayer)",
+      "excerpt": "не ти, който учиш робът да търпи и да се моли и храниш го дор до гробът само със надежди голи",
+      "translation": "not you, who teach the slave to endure and to pray, and feed him until the grave on nothing but bare hopes",
+      "period": "c. 1871",
+      "dateShort": "c. 1871",
+      "dateFull": "c. 1871",
+      "sortYear": 1871,
+      "sourceLabel": "Bulgarian Wikisource, original text",
+      "sourceUrl": "https://bg.wikisource.org/wiki/%D0%9C%D0%BE%D1%8F%D1%82%D0%B0_%D0%BC%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0",
+      "locator": "Fourth stanza of the poem “Моята молитва”.",
+      "place": "Bucharest, Romania",
+      "lat": 44.44,
+      "lng": 26.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Botev lived in exile among Bulgarian émigrés in Romania, mostly in Bucharest and Brăila, in these years. The linked page gives the text only, without a place of writing; the place still needs an editor’s confirmation.",
+      "placeSource": "https://bg.wikisource.org/wiki/%D0%9C%D0%BE%D1%8F%D1%82%D0%B0_%D0%BC%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-trap",
+          "facet": "Hope as a pacifier of slaves",
+          "why": "The poem rejects a God who teaches the slave to endure and pray and feeds him until the grave on bare hopes. Hope is described as what keeps the oppressed quiet, not as a help to them.",
+          "limit": "A Bulgarian revolutionary’s protest poem in the form of a prayer, aimed at the church’s teaching of patience under tyranny; the English is the atlas’s own unreviewed translation. “Hopes” here are empty promises; the poet elsewhere calls for a “living love of freedom”.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "botev-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Hristo Botev",
+      "short": "Botev",
+      "work": "Моята молитва (My Prayer)",
+      "excerpt": "Не ти, що си в небесата, а ти, що си в мене, боже - мен в сърцето и в душата...",
+      "translation": "Not you who are in the heavens, but you who are in me, God, in my heart and in my soul...",
+      "period": "c. 1871",
+      "dateShort": "c. 1871",
+      "dateFull": "c. 1871",
+      "sortYear": 1871,
+      "sourceLabel": "Bulgarian Wikisource, original text",
+      "sourceUrl": "https://bg.wikisource.org/wiki/%D0%9C%D0%BE%D1%8F%D1%82%D0%B0_%D0%BC%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0",
+      "locator": "Opening stanza of the poem “Моята молитва”.",
+      "place": "Bucharest, Romania",
+      "lat": 44.44,
+      "lng": 26.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Botev lived in exile among Bulgarian émigrés in Romania, mostly in Bucharest and Brăila, in these years. The linked page gives the text only, without a place of writing; the place still needs an editor’s confirmation.",
+      "placeSource": "https://bg.wikisource.org/wiki/%D0%9C%D0%BE%D1%8F%D1%82%D0%B0_%D0%BC%D0%BE%D0%BB%D0%B8%D1%82%D0%B2%D0%B0",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "A God within, not in the heavens",
+          "why": "The poem turns from the God of the heavens to a God who is within the speaker’s own heart and soul. It still addresses a God, so it affirms something divine, but places it inside the person.",
+          "limit": "A protest poem in prayer form from a revolutionary who attacks church religion; the English is the atlas’s own unreviewed translation. It may be read as a personal or humanist “god of reason” more than a creator, and the poem does not argue the point.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -105663,6 +113580,41 @@ window.PILOT_EVIDENCE={
           "facet": "Tribes that sacrifice for the common good",
           "why": "Darwin describes the tribe whose members aid one another and sacrifice themselves for the common good as the one that prevails. Readiness to put the community’s good ahead of one’s own is what natural selection favours.",
           "limit": "The sentence is a description of what spreads in evolution, not an instruction, and the same chapter says high morality gives little or no advantage to the individual over his tribe-mates. The text is the 1871 first edition.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "mikhail-bakunin-nature",
+      "question": "nature",
+      "name": "Mikhail Bakunin",
+      "short": "Bakunin",
+      "work": "God and the State",
+      "excerpt": "humanity--is nothing other than the last and supreme development--at least on our planet and as far as we know--the highest manifestation of animality.",
+      "period": "Written 1871; first published 1882",
+      "dateShort": "1871",
+      "dateFull": "Written February–March 1871",
+      "sortYear": 1871,
+      "sourceLabel": "Benjamin Tucker translation, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/6/5/6/36568/36568.txt",
+      "locator": "Chapter I, paragraph beginning \"Yes, facts are before ideas\" (the sentence after \"this grand truth, fundamental and decisive\").",
+      "place": "Locarno, Switzerland",
+      "lat": 46.17,
+      "lng": 8.8,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Bakunin, a Russian exile, lived at Locarno from 1869 and wrote the manuscript in early 1871. The source text does not state the place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/God_and_the_State",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "Humanity as highest animality",
+          "why": "The passage calls humanity the highest manifestation of animality, the latest development of the natural world, with no separate origin. Human beings are placed inside nature as its furthest growth.",
+          "limit": "Bakunin goes on to call humanity the gradual negation of the animal element in man, and this polemic aims at theology, not at the care of the natural world. The text is a posthumously assembled pamphlet in an early English translation.",
           "second": "agreed"
         }
       },
@@ -106348,6 +114300,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "botev-death",
+      "question": "death",
+      "name": "Hristo Botev",
+      "short": "Botev",
+      "work": "Хаджи Димитър (Hadzhi Dimitar)",
+      "excerpt": "Тоз, който падне в бой за свобода, той не умира: него жалеят земя и небо, звяр и природа и певци песни за него пеят...",
+      "translation": "He who falls in battle for freedom does not die: earth and sky, beast and nature mourn him, and singers sing songs about him.",
+      "period": "1873",
+      "dateShort": "1873",
+      "dateFull": "1873",
+      "sortYear": 1873,
+      "sourceLabel": "Bulgarian Wikisource, original text",
+      "sourceUrl": "https://bg.wikisource.org/wiki/%D0%A5%D0%B0%D0%B4%D0%B6%D0%B8_%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%8A%D1%80",
+      "locator": "Stanza beginning “Тоз, който падне в бой за свобода”.",
+      "place": "Bucharest, Romania",
+      "lat": 44.44,
+      "lng": 26.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Botev lived in exile among Bulgarian émigrés in Romania, mostly in Bucharest and Brăila, in these years. The linked page gives the text only, without a place of writing; the place still needs an editor’s confirmation.",
+      "placeSource": "https://bg.wikisource.org/wiki/%D0%A5%D0%B0%D0%B4%D0%B6%D0%B8_%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%8A%D1%80",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "unscored",
+          "facet": "Remembered after a death for freedom",
+          "why": "The poem says that a man who falls fighting for freedom does not die, because earth, sky, animals and singers mourn and remember him. Something of the person is said to go on, in a living remembrance. A second, independent reading moved this placement from “it continues” to “unscored”: The quoted words say the fallen fighter does not die because he is mourned and sung, which is remembrance and not a claim about what follows death.",
+          "limit": "A Bulgarian elegy for a rebel killed in 1868; the English is the atlas’s own unreviewed translation. The continuing is of fame and memory, not clearly of a soul, so the placement rests on the words “does not die”.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -107447,6 +115435,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "merina-hain-teny-recorded-by-james-sibree-love",
+      "question": "love",
+      "name": "Merina oratory (recorded by James Sibree)",
+      "short": "Merina oratory",
+      "work": "'A Plea for Friendship', a speech from Dahle's Specimens of Malagasy Folk-lore (the “Ornaments of Speech among the Ancients”)",
+      "excerpt": "Therefore let us love one another, for those far off cannot be called ; for the distant fire, as they say, one cannot warm at",
+      "period": "Printed 1877 (traditional oratory, earlier)",
+      "dateShort": "1877",
+      "dateFull": "printed in Dahle's collection in 1877; the speech is older traditional oratory",
+      "sortYear": 1877,
+      "sourceLabel": "James Sibree, Madagascar Before the Conquest (1896), Internet Archive full text, translating a piece from Dahle's Specimens of Malagasy Folk-lore",
+      "sourceUrl": "https://archive.org/stream/madagascarbefore00sibr/madagascarbefore00sibr_djvu.txt",
+      "locator": "Chapter on oratory, symbolic actions and conundrums, p. 203, “A Plea for Friendship”, section 2. The scanned text contains recognition errors.",
+      "place": "Antananarivo, Imerina, Madagascar",
+      "lat": -18.91,
+      "lng": 47.52,
+      "anchorType": "Approximate collecting association",
+      "placeNote": "Dahle collected these speeches among the Merina of the central highlands and printed them at Antananarivo, and Sibree translated them there; the book does not locate this speech, so the pin marks the capital, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/madagascarbefore00sibr/madagascarbefore00sibr_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "closest-first",
+          "facet": "Love among kin, not the distant",
+          "why": "The speaker, pleading on the ground of kinship, bids the hearers love one another because those far away cannot be called on and a distant fire gives no warmth. Care is owed first to the near and related, so the passage sits at closest first.",
+          "limit": "A traditional oratorical piece in Sibree's English version of a Malagasy text printed by Lars Dahle; the plea rests on shared birth from one mother, and the speech is pitched at relatives and neighbours, not at all people. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "toohoolhoolzote-nature",
+      "question": "nature",
+      "name": "Toohoolhoolzote (Nez Perce, recorded by O. O. Howard)",
+      "short": "Toohoolhoolzote",
+      "work": "Nez Perce Joseph, chapter on the second council at Fort Lapwai",
+      "excerpt": "but I belong to the land out of which I came. The Earth is my mother.",
+      "period": "Spoken 1877; printed 1881",
+      "dateShort": "1877",
+      "dateFull": "spoken at the council of 1877, printed in 1881",
+      "sortYear": 1877,
+      "sourceLabel": "O. O. Howard, Nez Perce Joseph (Boston, 1881), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/nezpercejosephan00howarich/nezpercejosephan00howarich_djvu.txt",
+      "locator": "Chapter on the first councils at Fort Lapwai, in Toohoolhoolzote's reply beginning “I have heard about a bargain”. The scanned text contains recognition errors.",
+      "place": "Fort Lapwai, Idaho, United States",
+      "lat": 46.39,
+      "lng": -116.8,
+      "anchorType": "Setting named in the text",
+      "placeNote": "Howard places the councils with the non-treaty Nez Perce at Fort Lapwai in May 1877. The exact fort site is approximate.",
+      "placeSource": "https://archive.org/stream/nezpercejosephan00howarich/nezpercejosephan00howarich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "The earth as mother",
+          "why": "The speaker, replying to a land bargain, says he belongs to the land he came out of and calls the Earth his mother. People are described as born from the earth and owned by it, not set over it.",
+          "limit": "Spoken at a council in 1877 and set down in English by General O. O. Howard, the army officer who opposed him, with an interpreter between them; Howard calls the speaker surly and the theme tiresome, and reports it in summary elsewhere. The words are a rebuttal in a land dispute, not a general essay on nature.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -109001,6 +117059,78 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "lalon-fakir-free-will",
+      "question": "free-will",
+      "work": "Lalon-Gitika, song 386",
+      "excerpt": "বাদশার আজ্ঞায় দিলে ফাঁসি ফাঁসিদার তো হয় না দোষী জীবেরো পাপ করিয়ে কি সাঁই তার নরক দেয়॥",
+      "translation": "If the king’s order puts a man to the gallows, the hangman is not guilty; will the Lord, then, send a creature to hell for the sin he has done?",
+      "locator": "Song 386, second stanza; the song opens “পাপধর্ম যদি পূর্বে লেখা যায়”.",
+      "sourceUrl": "https://bn.wikisource.org/wiki/%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8-%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%BE/%E0%A7%A9%E0%A7%AE%E0%A7%AC",
+      "placeSource": "https://bn.wikisource.org/wiki/%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8-%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%BE/%E0%A7%A9%E0%A7%AE%E0%A7%AC",
+      "name": "Lalon Fakir",
+      "short": "Lalon",
+      "period": "19th century (edition of 1958)",
+      "dateShort": "19th c.",
+      "dateFull": "19th century; Lalon died in 1890; text from the 1958 edition",
+      "sortYear": 1880,
+      "sourceLabel": "Bengali Wikisource, Lalon-Gitika, ed. Motilal Das and Piyushkanti Mahapatra (University of Calcutta, 1958)",
+      "place": "Cheuriya, near Kushtia, Bangladesh",
+      "lat": 23.9,
+      "lng": 89.12,
+      "anchorType": "Traditional association",
+      "placeNote": "Lalon lived and sang at Cheuriya near Kushtia in what is now Bangladesh, as standard accounts state. The linked edition prints the songs without dating or locating them, so the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "Fate and blame",
+          "why": "The song compares a creature that sins to a hangman who carries out a king’s order and so is not guilty, and asks whether the Lord can then send him to hell. Deeds are treated as set down beforehand, so the doer is not to blame.",
+          "limit": "The song opens with the supposition that sin and virtue are written beforehand, puts the problem as a challenge, and ends by saying the singer has no understanding of it, so it is an argument about blame more than a firm statement of his view. The English is the atlas’s own unreviewed translation of a 1958 edited text of an oral song.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "lalon-fakir-inward-or-others",
+      "question": "inward-or-others",
+      "work": "Lalon-Gitika, song 43",
+      "excerpt": "কেন খুঁজিস মনের মানুষ বনে সদায়। নিজ আত্মা যেরূপ আছে সেরূপ দীন দয়াময়॥ কারে বলি জীবের আত্মা কারে বলি স্বয়ং কর্তা",
+      "translation": "Why do you keep searching for the man of the heart in the forest? One’s own soul is as the merciful Lord is. Whom do I call the soul of beings, whom the self-existing doer?",
+      "locator": "Song 43, first stanza and the lines that follow, beginning “কেন খুঁজিস মনের মানুষ বনে সদায়”.",
+      "sourceUrl": "https://bn.wikisource.org/wiki/%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8-%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%BE/%E0%A7%AA%E0%A7%A9",
+      "placeSource": "https://bn.wikisource.org/wiki/%E0%A6%B2%E0%A6%BE%E0%A6%B2%E0%A6%A8-%E0%A6%97%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%BE/%E0%A7%AA%E0%A7%A9",
+      "name": "Lalon Fakir",
+      "short": "Lalon",
+      "period": "19th century (edition of 1958)",
+      "dateShort": "19th c.",
+      "dateFull": "19th century; Lalon died in 1890; text from the 1958 edition",
+      "sortYear": 1880,
+      "sourceLabel": "Bengali Wikisource, Lalon-Gitika, ed. Motilal Das and Piyushkanti Mahapatra (University of Calcutta, 1958)",
+      "place": "Cheuriya, near Kushtia, Bangladesh",
+      "lat": 23.9,
+      "lng": 89.12,
+      "anchorType": "Traditional association",
+      "placeNote": "Lalon lived and sang at Cheuriya near Kushtia in what is now Bangladesh, as standard accounts state. The linked edition prints the songs without dating or locating them, so the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "inward-or-others": {
+          "score": "inward",
+          "facet": "The man of the heart",
+          "why": "The song asks why the man of the heart is sought in the forest and answers that one’s own soul is as the Lord is. What is looked for is found within, not by going elsewhere.",
+          "limit": "A song of the Bauls, in which ‘the man of the heart’ names the divine within the body, and the verse goes on to puzzle over what the soul and the doer are. The English is the atlas’s own unreviewed translation of a 1958 edited text of an oral song.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "leo-tolstoy-death",
       "question": "death",
       "name": "Leo Tolstoy",
@@ -109249,6 +117379,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "new-britain-informants-brown-death",
+      "question": "death",
+      "name": "New Britain informants (recorded by George Brown)",
+      "short": "New Britain informants",
+      "work": "Melanesians and Polynesians, chapter on religion (New Britain)",
+      "excerpt": "They say that when a man dies his soul goes to the spirit-land and meets his friends there",
+      "period": "1910 (recording of the 1870s-1880s)",
+      "dateShort": "1910",
+      "dateFull": "published 1910, from conversations in the 1870s and 1880s",
+      "sortYear": 1880,
+      "sourceLabel": "Internet Archive full text of the 1910 edition (University of Toronto copy)",
+      "sourceUrl": "https://archive.org/stream/melanesianspolyn00browuoft/melanesianspolyn00browuoft_djvu.txt",
+      "locator": "Chapter on religion in New Britain, paragraph beginning “They believe that all souls survive after death”; the sentence beginning “They say that when a man dies”. The scanned text contains recognition errors.",
+      "place": "Duke of York Islands, New Britain, Papua New Guinea",
+      "lat": -4.2,
+      "lng": 152.45,
+      "anchorType": "Approximate mission association",
+      "placeNote": "Brown ran the Methodist mission on the Duke of York Islands from 1875 and gathered these beliefs in that region; the linked page does not name the village, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/melanesianspolyn00browuoft/melanesianspolyn00browuoft_djvu.txt",
+      "review": "draft",
+      "smallIsland": true,
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The soul goes to the spirit-land",
+          "why": "The sentence reports the people's own account that at death the soul leaves for a spirit-land and meets friends there. Life is taken to continue in another place after the body dies.",
+          "limit": "This is the missionary George Brown's report of what islanders told him, not their words verbatim, and the beliefs he gives vary by group and by manner of death. The text is a scanned 1910 edition with recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "new-britain-informants-brown-lasting-self",
       "question": "lasting-self",
       "name": "New Britain informants (recorded by George Brown)",
@@ -109390,6 +117556,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "eminescu-death",
+      "question": "death",
+      "name": "Mihai Eminescu",
+      "short": "Eminescu",
+      "work": "Scrisoarea I",
+      "excerpt": "Mâna care-au dorit sceptrul universului și gânduri Ce-au cuprins tot universul încap bine-n patru scânduri...",
+      "translation": "The hand that longed for the sceptre of the universe, and the thoughts that embraced the whole universe, fit well enough inside four boards.",
+      "period": "1881",
+      "dateShort": "1881",
+      "dateFull": "1881",
+      "sortYear": 1881,
+      "sourceLabel": "Romanian Wikisource, original text",
+      "sourceUrl": "https://ro.wikisource.org/wiki/Scrisoarea_I",
+      "locator": "Section on the old scholar’s fame after death, the lines beginning “Poți zidi o lume-ntreagă”.",
+      "place": "Bucharest, Romania",
+      "lat": 44.44,
+      "lng": 26.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Eminescu was working in Bucharest as editor of Timpul when Scrisoarea I appeared in Convorbiri literare in 1881. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://ro.wikisource.org/wiki/Scrisoarea_I",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "ends",
+          "facet": "What remains after death",
+          "why": "The poem says the hand that grasped at the universe and the thoughts that took in the whole of it end up within four coffin boards, with a spadeful of earth over all. Death is shown as the close of everything the person was.",
+          "limit": "A long Romanian philosophical poem, whose speaker is an old scholar imagined by the poet; the English is the atlas’s own unreviewed translation. It reflects the poem’s pessimistic mood and is not a worked-out argument.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "machado-de-assis-meaning",
       "question": "meaning",
       "name": "Machado de Assis",
@@ -109453,6 +117655,42 @@ window.PILOT_EVIDENCE={
           "facet": "Weary of solitude after a week",
           "why": "Brás Cubas retires to the mountains asking not to be visited, and at the end of a week he is sick of solitude: guns, books and scenery no longer content him and he wants the bustle again. Solitude wears out within days, which places the passage on the side of company.",
           "limit": "The speaker is a fictional, ironic narrator recounting a retreat after a lost love, and the sentence reports one week’s experience, not a general doctrine. The Portuguese is the spelling of the 1881 printing, and the English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "prus-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Bolesław Prus",
+      "short": "Prus",
+      "work": "Kronika tygodniowa, Kurier Warszawski 1881, no. 163",
+      "excerpt": "W społeczeństwie człowiek ma o tyle rację bytu, o ile jest przydatny dla innych. Tymczasem ideał wszystkich jest ten, ażeby cały świat służył nam, my nikomu. Jest to najstraszliwszy egoizm,",
+      "translation": "In society a person has a reason to exist only so far as he is useful to others. Yet everyone's ideal is that the whole world should serve us and we serve no one. This is the most terrible egoism.",
+      "period": "1881",
+      "dateShort": "1881",
+      "dateFull": "published in Kurier Warszawski, 1881",
+      "sortYear": 1881,
+      "sourceLabel": "Polish Wikisource, Pisma Bolesława Prusa",
+      "sourceUrl": "https://pl.wikisource.org/wiki/Kronika_tygodniowa%2C_Kurier_Warszawski_1881%2C_Nr_163",
+      "locator": "The paragraph beginning “W społeczeństwie człowiek ma o tyle rację bytu”.",
+      "place": "Warsaw, Poland",
+      "lat": 52.23,
+      "lng": 21.01,
+      "anchorType": "Documented writing location",
+      "placeNote": "Prus lived in Warsaw and wrote his weekly chronicles for the Warsaw daily Kurier Warszawski; the linked page does not give the place, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://pl.wikisource.org/wiki/Kronika_tygodniowa%2C_Kurier_Warszawski_1881%2C_Nr_163",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "Usefulness as a person's claim to a place",
+          "why": "The chronicler says a person's place in society rests on being useful to others and calls the wish that all should serve oneself and one serve none the worst egoism. Duty to be useful to others is put before one's own claims.",
+          "limit": "A weekly newspaper column by a satirist and novelist, written to scold job-seekers in Warsaw; the argument is about social usefulness and earning a living, not a general moral theory. The English is the atlas's own unreviewed translation.",
           "second": "agreed"
         }
       },
@@ -109741,6 +117979,78 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "eminescu-hope",
+      "question": "hope",
+      "name": "Mihai Eminescu",
+      "short": "Eminescu",
+      "work": "Glossă",
+      "excerpt": "Alte măști, aceeași piesă, Alte guri, aceeași gamă, Amăgit atât de-adese Nu spera și nu ai teamă.",
+      "translation": "Other masks, the same play; other mouths, the same scale. Deceived so very often, do not hope and do not fear.",
+      "period": "1883",
+      "dateShort": "1883",
+      "dateFull": "1883",
+      "sortYear": 1883,
+      "sourceLabel": "Romanian Wikisource, original text",
+      "sourceUrl": "https://ro.wikisource.org/wiki/Gloss%C4%83",
+      "locator": "Sixth stanza, beginning “Căci acelorași mijloace”.",
+      "place": "Bucharest, Romania",
+      "lat": 44.44,
+      "lng": 26.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Eminescu lived and worked as a journalist in Bucharest in 1883, the year Glossă appeared in Convorbiri literare. The linked page gives the text only; the exact place of writing is not stated, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ro.wikisource.org/wiki/Gloss%C4%83",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-trap",
+          "facet": "Giving up hope and fear",
+          "why": "The poem says the world repeats the same play in new masks, and that a person deceived so often should neither hope nor fear. Hope is named with fear as one of the things to be put down.",
+          "limit": "A Romanian lyric poem in the voice of a detached observer, not an argument; the English is the atlas’s own unreviewed translation. The poem recommends cold detachment from change throughout, so the line reflects its whole stance.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "eminescu-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Mihai Eminescu",
+      "short": "Eminescu",
+      "work": "Glossă",
+      "excerpt": "Și de plânge, de se ceartă, Tu în colț petreci în tine Și-nțelegi din a lor artă Ce e rău și ce e bine.",
+      "translation": "And whether they weep or quarrel, you spend your time in a corner within yourself, and from their art you understand what is bad and what is good.",
+      "period": "1883",
+      "dateShort": "1883",
+      "dateFull": "1883",
+      "sortYear": 1883,
+      "sourceLabel": "Romanian Wikisource, original text",
+      "sourceUrl": "https://ro.wikisource.org/wiki/Gloss%C4%83",
+      "locator": "Fourth stanza, beginning “Privitor ca la teatru”.",
+      "place": "Bucharest, Romania",
+      "lat": 44.44,
+      "lng": 26.1,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Eminescu lived and worked as a journalist in Bucharest in 1883, the year Glossă appeared in Convorbiri literare. The linked page gives the text only; the exact place of writing is not stated, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://ro.wikisource.org/wiki/Gloss%C4%83",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "Watching the world from a corner",
+          "why": "The poem tells the reader to stay in a corner and live in himself while others weep and quarrel, and says this withdrawn watching is how he comes to understand good and bad. Understanding is placed in solitude, not in company.",
+          "limit": "A Romanian lyric poem of detachment, addressed to “you” as a spectator of the world as theatre; the English is the atlas’s own unreviewed translation. It speaks of inner withdrawal, not necessarily of living alone.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -110143,6 +118453,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "louis-joseph-janvier-love",
+      "question": "love",
+      "name": "Louis-Joseph Janvier",
+      "short": "Janvier",
+      "work": "La république d’Haïti et ses visiteurs (1840-1882)",
+      "excerpt": "Je sais, moi, quelle solidarité étroite il devrait exister — en dehors de la fraternité universelle — entre tous les hommes de sang africain",
+      "translation": "I know what close solidarity ought to exist, beyond universal fraternity, among all men of African blood.",
+      "period": "1883",
+      "dateShort": "1883",
+      "dateFull": "1883",
+      "sortYear": 1883,
+      "sourceLabel": "1883 edition, scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/larpubliquedhat01janvgoog/larpubliquedhat01janvgoog_djvu.txt",
+      "locator": "Passage introducing a chapter quoted from Schoelcher, in the section on colour prejudice. The scanned text contains recognition errors.",
+      "place": "Paris, France",
+      "lat": 48.86,
+      "lng": 2.35,
+      "anchorType": "Publication location",
+      "placeNote": "Janvier, a Haitian diplomat and writer, lived in Paris in the early 1880s and published the book there; the linked scan does not state the place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/larpubliquedhat01janvgoog/larpubliquedhat01janvgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "widening",
+          "facet": "Solidarity among people of African descent",
+          "why": "Janvier names two circles of obligation, universal fraternity and a closer solidarity among all people of African descent in the Caribbean and the world. Care is owed to everyone but more tightly to a nearer group, which puts it at widening.",
+          "limit": "The sentence is a polemical aside in a reply to a French journalist, introducing a long quotation from Victor Schoelcher, and concerns solidarity more than affection. The English is the atlas’s own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "muhammad-ahmad-al-mahdi-desire",
       "question": "desire",
       "name": "Muhammad Ahmad al-Mahdi (recorded by F. R. Wingate)",
@@ -110245,6 +118591,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "muhammad-ahmad-al-mahdi-suffering",
+      "question": "suffering",
+      "name": "Muhammad Ahmad al-Mahdi (recorded by F. R. Wingate)",
+      "short": "The Mahdi",
+      "work": "Proclamation placed over the mosque door before Ramadan, “On Fate”",
+      "excerpt": "Troubles and afflictions come to us by the will of God to try our faith and patience. Therefore trust in God and commit yourselves to Him",
+      "period": "1881 to 1885",
+      "dateShort": "1881-85",
+      "dateFull": "between 1881 and 1885, during the Mahdist revolt",
+      "sortYear": 1883,
+      "sourceLabel": "F. R. Wingate, Mahdiism and the Egyptian Sudan (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "locator": "Book II, the proclamation headed “On Fate”, placed over the door of the mosque the day before Ramadan. The scanned text contains recognition errors.",
+      "place": "El Obeid, Sudan",
+      "lat": 13.18,
+      "lng": 30.22,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "The page does not name the mosque or town; the pin marks El Obeid, where the Mahdi's other writings in the atlas are placed, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "has-meaning",
+          "facet": "Affliction as a test",
+          "why": "The proclamation says that troubles are sent by God as a test of faith and patience, and tells the faithful to trust that whatever happens is for their good. Suffering is given a purpose set by God.",
+          "limit": "The speaker is a religious and military leader addressing followers before a fast, and the claim is made for the faithful in the cause he leads. The English is the translation printed by Wingate, whose text is a scan with recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "muhammad-ahmad-al-mahdi-wisdom",
+      "question": "wisdom",
+      "name": "Muhammad Ahmad al-Mahdi (recorded by F. R. Wingate)",
+      "short": "The Mahdi",
+      "work": "Letter to Sheikh el Islam, Mohammed el Amin",
+      "excerpt": "argument and eloquence do not always guide men to the truth, for God is the only guide.",
+      "period": "1881 to 1885",
+      "dateShort": "1881-85",
+      "dateFull": "between 1881 and 1885, during the Mahdist revolt",
+      "sortYear": 1883,
+      "sourceLabel": "F. R. Wingate, Mahdiism and the Egyptian Sudan (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "locator": "Book II, the Mahdi’s letter to the honourable Sheikh el Islam, Mohammed el Amin, beginning “In the name of God, etc — From the servant of God, His Mahdi”. The scanned text contains recognition errors.",
+      "place": "El Obeid, Sudan",
+      "lat": 13.18,
+      "lng": 30.22,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "The page gives no place for the letter; the pin marks El Obeid, where the Mahdi's other writings in the atlas are placed, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "God as the only guide",
+          "why": "The letter says that argument and eloquence cannot be relied on to lead people to the truth, and that God alone guides. Insight is placed above human teaching and debate.",
+          "limit": "The writer is replying to a scholar who doubted his claim to be the Mahdi, so the line also defends his own authority against learned objections. The English is the translation printed by Wingate, in a scan with recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -110563,6 +118979,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "sarah-winnemucca-love",
+      "question": "love",
+      "name": "Sarah Winnemucca (Thocmetony)",
+      "short": "Winnemucca",
+      "work": "Life Among the Piutes, chapter 2",
+      "excerpt": "Be kind to all, both poor and rich, and feed all that come to your wigwam, and your name can be spoken of by every one far and near.",
+      "period": "1883",
+      "dateShort": "1883",
+      "dateFull": "1883",
+      "sortYear": 1883,
+      "sourceLabel": "Life Among the Piutes (1883), English Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Life_Among_the_Piutes/Chapter_2",
+      "locator": "Chapter 2, paragraph on how the Piutes teach their children, beginning “But the whites have not waited to find out how good the Indians were”.",
+      "place": "Nevada, USA (Northern Paiute country)",
+      "lat": 40.4,
+      "lng": -118.6,
+      "anchorType": "Setting of the described beliefs",
+      "placeNote": "The belief is set in Northern Paiute country in western Nevada, where the author grew up; the book itself was prepared in 1883 with editorial help in Massachusetts. The linked page does not name an exact place; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/Life_Among_the_Piutes/Chapter_2",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Kindness to all who come",
+          "why": "Winnemucca sets down what her people teach their children: kindness to all, rich or poor, and food for every visitor. The care is owed to whoever comes, without regard to rank or kin.",
+          "limit": "Winnemucca writes in English for white readers in 1883 and presents the teaching as her people's custom, partly to answer charges that Piutes were savage; the stated motive includes a good name. The edition's text was edited by Mary Mann.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "friedrich-nietzsche-enough",
       "question": "enough",
       "name": "Friedrich Nietzsche",
@@ -110846,6 +119297,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "muhammad-ahmad-al-mahdi-love",
+      "question": "love",
+      "name": "Muhammad Ahmad al-Mahdi (recorded by F. R. Wingate)",
+      "short": "The Mahdi",
+      "work": "The Mahdi’s letter to Gordon",
+      "excerpt": "I am desirous of their good, and that they obtain the blessings of God and the inheritance of eternal life, just as I wish the same for you, and for all God's creatures.",
+      "period": "1884",
+      "dateShort": "1884",
+      "dateFull": "1884",
+      "sortYear": 1884,
+      "sourceLabel": "F. R. Wingate, Mahdiism and the Egyptian Sudan (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "locator": "Chapter 5, “The Mahdi’s Letter to Gordon”, the paragraph beginning “As regards the Moslems and Christians, whom you wish me to set free”. The scanned text contains recognition errors.",
+      "place": "El Obeid, Sudan",
+      "lat": 13.18,
+      "lng": 30.22,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "The Mahdi wrote from his camp in Kordofan while Khartum was besieged; the page gives no exact site, so the pin marks El Obeid, where the other letters in the atlas are placed, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Good wished for all creatures",
+          "why": "The letter says the writer wishes the blessings of God and eternal life for Moslems and Christians alike, for the man he is writing to, and for all God's creatures. His goodwill is stated as owed to everyone alike.",
+          "limit": "The sentence answers Gordon's request to free Christian and Moslem captives and sits inside a letter summoning Gordon to submit, so the goodwill is bound up with conversion and war. The English is Wingate's translation, in a scan with recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "turner-samoa-death",
       "question": "death",
       "name": "George Turner (recording Samoan belief)",
@@ -110879,6 +119365,78 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "turner-samoa-forgiveness",
+      "question": "forgiveness",
+      "name": "George Turner (recording Samoan belief)",
+      "short": "Turner, Samoa",
+      "work": "Samoa, a Hundred Years Ago and Long Before, ch. III, “A Future State”",
+      "excerpt": "If the injured husband sought revenge in the blood of the seducer no one thought he had done wrong.",
+      "period": "1884",
+      "dateShort": "1884",
+      "dateFull": "1884",
+      "sortYear": 1884,
+      "sourceLabel": "Project Gutenberg text of the 1884 edition (Macmillan)",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/4/2/2/14224/14224-0.txt",
+      "locator": "Chapter VII, “Adult and Advanced Years”, paragraph beginning “Adultery, too, was sadly prevalent”.",
+      "place": "Malua, Upolu, Samoa",
+      "lat": -13.83,
+      "lng": -171.77,
+      "smallIsland": true,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Turner taught at the London Missionary Society’s training institution at Malua on Upolu from 1844 to 1882 and drew the book from those years. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/4/2/2/14224/14224-0.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "Private revenge for adultery",
+          "why": "Turner reports that a Samoan husband who killed his wife's seducer was held blameless by public opinion. The wrong is answered by requital, not forgiveness, which puts the reported custom at justice first.",
+          "limit": "A missionary's 1884 report, in English, of customs before Christianity; it describes what Turner says the community accepted and gives no Samoan speaker. He calls the custom's worst feature that kin of the culprit were as liable to be killed as the culprit.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "turner-samoa-love",
+      "question": "love",
+      "name": "George Turner (recording Samoan belief)",
+      "short": "Turner, Samoa",
+      "work": "Samoa, a Hundred Years Ago and Long Before, ch. III, “A Future State”",
+      "excerpt": "a brother who will rush in among troops after his wounded brother even if he should be killed himself",
+      "period": "1884",
+      "dateShort": "1884",
+      "dateFull": "1884",
+      "sortYear": 1884,
+      "sourceLabel": "Project Gutenberg text of the 1884 edition (Macmillan)",
+      "sourceUrl": "https://gutenberg.pglaf.org/1/4/2/2/14224/14224-0.txt",
+      "locator": "Chapter XIX, “The Origin of Fire, and Other Stories”, item 9 (a list of proverbs), number 10, “Covering the dead bird”.",
+      "place": "Malua, Upolu, Samoa",
+      "lat": -13.83,
+      "lng": -171.77,
+      "smallIsland": true,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Turner taught at the London Missionary Society’s training institution at Malua on Upolu from 1844 to 1882 and drew the book from those years. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/1/4/2/2/14224/14224-0.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "closest-first",
+          "facet": "A brother's loyalty in battle",
+          "why": "Turner reports a Samoan saying that likens a brother who rushes among troops after his wounded brother, at the risk of his own life, to a pigeon covering its dead mate. The strongest devotion is shown to a brother, which places care first with one's own kin.",
+          "limit": "A missionary's 1884 collection of Samoan proverbs, given as a comparison explained in English, with no named speaker; it shows what the saying praises but not how far care extended beyond family. The saying belongs to a society where kin defended each other in war.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -110989,6 +119547,113 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "anor-firmin-humiliation",
+      "question": "humiliation",
+      "name": "Anténor Firmin",
+      "short": "Firmin",
+      "work": "De l’égalité des races humaines (Chapitre 4)",
+      "excerpt": "Et quel stimulant que la perspective constante de la honte, qui pèserait d’autant plus lourde sur leur front qu’ils seraient plus à même d’en mesurer l’étendue !",
+      "translation": "And what a stimulus is the constant prospect of shame, which would weigh the heavier on their brows the better placed they were to measure its extent!",
+      "period": "1885",
+      "dateShort": "1885",
+      "dateFull": "1885",
+      "sortYear": 1885,
+      "sourceLabel": "French text, French Wikisource",
+      "sourceUrl": "https://fr.wikisource.org/wiki/De_l’égalité_des_races_humaines/Chapitre_4",
+      "locator": "Chapter 4, paragraph beginning “L’intelligence humaine, pour s’exercer jusqu’au point d’atteindre le plus haut développement de l’esprit”.",
+      "place": "Paris, France",
+      "lat": 48.86,
+      "lng": 2.35,
+      "anchorType": "Publication location",
+      "placeNote": "Firmin, a Haitian member of the Société d’anthropologie de Paris, published the book in Paris in 1885; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://fr.wikisource.org/wiki/Anténor_Firmin",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-teacher",
+          "facet": "Shame as a spur to achievement",
+          "why": "Firmin says the constant prospect of shame is a powerful stimulus to the mind, driving the free mulattoes of Haiti to develop their faculties. Shame is treated as something that spurs effort and teaches, which puts it at a teacher.",
+          "limit": "The sentence explains the achievements of a particular group in independent Haiti and sits in a chapter answering anthropologists who rated the races unequal, so it describes a social incentive and not a general account of shame. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "anor-firmin-love",
+      "question": "love",
+      "name": "Anténor Firmin",
+      "short": "Firmin",
+      "work": "De l’égalité des races humaines (Conclusion)",
+      "excerpt": "Les races, se reconnaissant égales, pourront se respecter et s’aimer. En effet, leurs aptitudes sont généralement les mêmes",
+      "translation": "Races, recognising themselves as equal, will be able to respect and love one another. For their aptitudes are in general the same.",
+      "period": "1885",
+      "dateShort": "1885",
+      "dateFull": "1885",
+      "sortYear": 1885,
+      "sourceLabel": "French text, French Wikisource",
+      "sourceUrl": "https://fr.wikisource.org/wiki/De_l’égalité_des_races_humaines/Conclusion",
+      "locator": "Conclusion, paragraph beginning “Ce sera l’honneur du XIXe siècle”, final sentence on races recognising themselves equal.",
+      "place": "Paris, France",
+      "lat": 48.86,
+      "lng": 2.35,
+      "anchorType": "Publication location",
+      "placeNote": "Firmin, a Haitian member of the Société d’anthropologie de Paris, published the book in Paris in 1885; the linked page gives the text only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://fr.wikisource.org/wiki/Anténor_Firmin",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Mutual love between all races",
+          "why": "Firmin says respect and love can pass between all races once they recognise one another as equals, on the ground that their aptitudes are alike. Care is owed across every human division, which puts it at everyone alike.",
+          "limit": "The sentence closes a treatise against racial hierarchy and looks ahead to a recognition of equality not yet achieved, so it states an aim more than a rule of conduct. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "joseph-conrad-hope",
+      "question": "hope",
+      "name": "Joseph Conrad",
+      "short": "Conrad",
+      "work": "Letter to Spiridion Kliszczewski, 25 November 1885",
+      "excerpt": "you evidently hope yet. I do so no longer. Truthfully, I have ceased to hope a long time ago. We must drift!",
+      "period": "1885",
+      "dateShort": "1885",
+      "dateFull": "25 November 1885",
+      "sortYear": 1885,
+      "sourceLabel": "G. Jean-Aubry, Joseph Conrad: Life and Letters (1927), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/josephconradlife0001gjea/josephconradlife0001gjea_djvu.txt",
+      "locator": "Volume 1, letter to Spiridion Kliszczewski, 25 November 1885, Calcutta, near its end on socialism and Caesarism.",
+      "place": "Calcutta, India",
+      "lat": 22.57,
+      "lng": 88.36,
+      "anchorType": "Documented writing location",
+      "placeNote": "The letter is headed Calcutta, where Conrad was then in port as a ship’s officer; the linked scan gives the heading, but the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/josephconradlife0001gjea/josephconradlife0001gjea_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-trap",
+          "facet": "Hope given up",
+          "why": "Conrad tells his correspondent that he no longer hopes and that people can only drift. Hope is treated as something outgrown, not as a help, which places the passage at the trap end.",
+          "limit": "A private letter from a young merchant officer, written in a mood of ironic despair about politics, and later letters and novels show more complicated feeling. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "khalifa-abdullahi-death",
       "question": "death",
       "name": "Khalifa Abdullahi (recorded by F. R. Wingate)",
@@ -111021,6 +119686,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "khalifa-abdullahi-meaning",
+      "question": "meaning",
+      "name": "Khalifa Abdullahi (recorded by F. R. Wingate)",
+      "short": "The Khalifa",
+      "work": "Mahdiism and the Egyptian Sudan, chapter 8: proclamation to the people of Darfur",
+      "excerpt": "This world is but a place of preparation for the world to come. Eye hath not seen nor ear heard, nor hath it entered the heart of man to conceive",
+      "period": "1885",
+      "dateShort": "1885",
+      "dateFull": "1885",
+      "sortYear": 1885,
+      "sourceLabel": "F. R. Wingate, Mahdiism and the Egyptian Sudan (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "locator": "Chapter 8, “Proclamation from the Khalifa of the Mahdi to all his friends in God, the natives of Darfur”, the first paragraph. The scanned text contains recognition errors.",
+      "place": "Omdurman, Sudan",
+      "lat": 15.64,
+      "lng": 32.48,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "The Khalifa Abdullahi succeeded the Mahdi in June 1885 and ruled from Omdurman; Wingate prints the proclamation as one of his early acts and does not name where it was issued, so Omdurman is an approximation, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "meaning": {
+          "score": "meaning-given",
+          "facet": "This world as preparation",
+          "why": "The proclamation calls the present world a place of preparation for the next, whose joys exceed what anyone can imagine. Life's point is given by God and lies beyond this world.",
+          "limit": "The speaker is the Mahdi's successor addressing followers in Darfur to win loyalty, and the line echoes a saying from the Prophet and the Bible. The English is Wingate's translation, printed in a scan with recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -111445,6 +120145,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "ernst-mach-death",
+      "question": "death",
+      "name": "Ernst Mach",
+      "short": "Mach",
+      "work": "Contributions to the Analysis of the Sensations, chapter 1",
+      "excerpt": "With the exception of some insignificant and valueless personal memories, it remains preserved in others even after the death of the individual. The ego is unsavable.",
+      "period": "1886 (English translation 1897)",
+      "dateShort": "1886",
+      "dateFull": "1886",
+      "sortYear": 1886,
+      "sourceLabel": "C. M. Williams translation (Open Court, 1897), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/contributionstoa00mach/contributionstoa00mach_djvu.txt",
+      "locator": "Chapter 1, “Introductory Remarks: Antimetaphysical”, section 12, paragraph beginning “Continuity alone is important”. The scanned text contains recognition errors.",
+      "place": "Prague, Czech Republic",
+      "lat": 50.09,
+      "lng": 14.42,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Wikipedia states that Mach took the chair of experimental physics at Charles-Ferdinand University in Prague in 1867 and stayed 28 years, which covers the 1886 publication of the Analysis of Sensations. The page does not say where the book was written.",
+      "placeSource": "https://en.wikipedia.org/wiki/Ernst_Mach",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "ends",
+          "facet": "The ego is unsavable",
+          "why": "Mach says that the content of a life survives only as something preserved in other people, and that the ego itself cannot be saved. Nothing of the person goes on, so the passage sits at ends.",
+          "limit": "Mach is describing the individual ego as a passing complex of sensations; the surrounding sentences go on to say that people should renounce individual immortality and prize the content that lives on in others. The English is the 1897 translation by C. M. Williams, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "ernst-mach-lasting-self",
       "question": "lasting-self",
       "name": "Ernst Mach",
@@ -111477,6 +120212,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "ernst-mach-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Ernst Mach",
+      "short": "Mach",
+      "work": "Contributions to the Analysis of the Sensations, chapter 1",
+      "excerpt": "In this way we shall arrive at a freer and more enlightened view of life, which will preclude the disregard of other egos and the over-estimation of our own.",
+      "period": "1886 (English translation 1897)",
+      "dateShort": "1886",
+      "dateFull": "1886",
+      "sortYear": 1886,
+      "sourceLabel": "C. M. Williams translation (Open Court, 1897), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/contributionstoa00mach/contributionstoa00mach_djvu.txt",
+      "locator": "Chapter 1, “Introductory Remarks: Antimetaphysical”, section 12, paragraph beginning “Continuity alone is important”. The scanned text contains recognition errors.",
+      "place": "Prague, Czech Republic",
+      "lat": 50.09,
+      "lng": 14.42,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Wikipedia states that Mach took the chair of experimental physics at Charles-Ferdinand University in Prague in 1867 and stayed 28 years, which covers the 1886 publication of the Analysis of Sensations. The page does not say where the book was written.",
+      "placeSource": "https://en.wikipedia.org/wiki/Ernst_Mach",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "both",
+          "facet": "Neither disregarding others nor overrating self",
+          "why": "Mach says that seeing the ego as a passing complex yields a view of life that rules out both disregarding other egos and over-valuing one's own. Neither self nor others is placed first, which puts the passage at both.",
+          "limit": "The sentence is a philosophical hope drawn from Mach's analysis of the ego, not a rule of conduct, and he does not say what duties follow. The English is the 1897 translation by C. M. Williams, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -111690,6 +120460,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "leo-tolstoy-humiliation",
+      "question": "humiliation",
+      "name": "Leo Tolstoy",
+      "short": "Tolstoy",
+      "work": "What To Do? (What Then Must We Do?), Isabel Hapgood’s translation",
+      "excerpt": "I go to help the poor. But who is the poor man? There is no one poorer than myself. I am a thoroughly enervated, good-for-nothing parasite",
+      "period": "1885-1886",
+      "dateShort": "1886",
+      "dateFull": "written 1885–1886, published 1886",
+      "sortYear": 1886,
+      "sourceLabel": "Isabel F. Hapgood translation (1887), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/6/3/3630/3630.txt",
+      "locator": "Chapter describing the visits to the Rzhanov house, paragraph beginning “And these are the people to whose assistance I go”.",
+      "place": "Moscow, Russia",
+      "lat": 55.73,
+      "lng": 37.57,
+      "anchorType": "Documented writing location",
+      "placeNote": "Tolstoy wrote the tract in Moscow, where he took part in the 1882 census and kept a house in Khamovniki. The linked page gives the translation and does not itself name the place of writing; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/3/6/3/3630/3630.txt",
+      "review": "draft",
+      "readings": {
+        "humiliation": {
+          "score": "a-teacher",
+          "facet": "Shame that shows the truth about oneself",
+          "why": "Meeting the labouring poor, the writer finds himself the one in need and calls himself a parasite. Being brought low in his own eyes is treated as what shows him the truth about himself.",
+          "limit": "The words are a gentleman’s self-reproach after visiting a Moscow slum, set against the poor he came to help, and not a statement about humiliation done by others. The translation is Isabel Hapgood’s of 1887.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "leo-tolstoy-suffering",
       "question": "suffering",
       "name": "Leo Tolstoy",
@@ -111821,6 +120626,76 @@ window.PILOT_EVIDENCE={
           "facet": "Pardoning the enemies of his father",
           "why": "Ibarra chooses to carry out his dead father's work instead of revenging him, and says he pardons both the people and the priest who were his father's enemies. Both are pardoned, the people for their ignorance and the priest for the sake of religion, with no condition that wrongdoers first repent or make amends.",
           "limit": "A speech by the character Ibarra at his father's grave, not Rizal in his own voice; the novel goes on to show that this readiness to pardon is tested and fails to protect him. Charles Derbyshire’s 1912 translation, in an ASCII Project Gutenberg text.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "khalifa-abdullahi-desire",
+      "question": "desire",
+      "name": "Khalifa Abdullahi (recorded by F. R. Wingate)",
+      "short": "The Khalifa",
+      "work": "Letter from the Khalifa to Queen Victoria",
+      "excerpt": "They care not for the life of this world, the transient, the enchanted with magic, but they look instead for eternal bliss and dainty living to be allotted them in the world to come.",
+      "period": "1887",
+      "dateShort": "1887",
+      "dateFull": "1887",
+      "sortYear": 1887,
+      "sourceLabel": "F. R. Wingate, Mahdiism and the Egyptian Sudan (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "locator": "Chapter 10, “The Khalifa’s Letter to the Queen”, the paragraph beginning “Truly, if thou hast thought, in thy error”. The scanned text contains recognition errors.",
+      "place": "Omdurman, Sudan",
+      "lat": 15.64,
+      "lng": 32.48,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "The Khalifa ruled from Omdurman in these years and Wingate prints the letter among his state correspondence without naming the place of writing, so Omdurman is an approximation, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "desire": {
+          "score": "give-up",
+          "facet": "Turning from the life of this world",
+          "why": "The letter says the Mahdi's followers do not care for the transient life of this world and look only to the bliss of the next. Worldly wants are set aside rather than trained or followed.",
+          "limit": "The sentence is part of a threatening letter to a foreign monarch and describes soldiers, partly to frighten the reader, so it is a claim made for a fighting community and not a general rule of life. The English is the translation printed by Wingate, in a scan with recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "khalifa-abdullahi-forgiveness",
+      "question": "forgiveness",
+      "name": "Khalifa Abdullahi (recorded by F. R. Wingate)",
+      "short": "The Khalifa",
+      "work": "Mahdiism and the Egyptian Sudan, Book X: the Khalifa’s letter to Queen Victoria",
+      "excerpt": "a love in God will arise between us, and He will pardon thee all the sins thou hast committed in the time of thy unbelief",
+      "period": "1887",
+      "dateShort": "1887",
+      "dateFull": "1887",
+      "sortYear": 1887,
+      "sourceLabel": "F. R. Wingate, Mahdiism and the Egyptian Sudan (1891), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "locator": "Book X, “The Khalifa’s letter to the Queen” (Nile Frontier, 1887), paragraph beginning “And when the awaited Mahdi came”. The scanned text contains recognition errors.",
+      "place": "Omdurman, Sudan",
+      "lat": 15.64,
+      "lng": 32.48,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "The Khalifa ruled from Omdurman; Wingate says four envoys sent by him from Omdurman reached Haifa in April 1887 with the letter, and does not say where it was written, so Omdurman is an approximation and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/mahdiismandegyp00winggoog/mahdiismandegyp00winggoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Pardon for the sins of unbelief",
+          "why": "The Khalifa tells Queen Victoria that if she believes and submits, God will pardon every sin of her unbelief. Forgiveness is offered, but only on condition of conversion and submission, so it sits at when earned.",
+          "limit": "A letter of summons to a foreign ruler, translated by Wingate, who regarded the Mahdist movement as an imposture; the offer is followed in the same letter by threats of war if she refuses. The pardon is God's, promised by the Khalifa, and concerns sins of unbelief, not wrongs between people. The scanned text contains recognition errors.",
           "second": "agreed"
         }
       },
@@ -112216,6 +121091,150 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "name": "Eugenio María de Hostos",
+      "short": "Hostos",
+      "work": "Moral social, chapter VI (Segunda relación: relación de gratitud)",
+      "period": "1888",
+      "dateShort": "1888",
+      "dateFull": "1888",
+      "sortYear": 1888,
+      "sourceLabel": "Moral social (1888), edition with an introduction by Rufino Blanco-Fombona, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "place": "Santo Domingo, Dominican Republic",
+      "lat": 18.5,
+      "lng": -69.9,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Hostos gave the lectures behind Moral social at the Escuela Normal in Santo Domingo in the 1880s and published the book in Madrid in 1888; the linked page does not state this, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "review": "draft",
+      "id": "eugenio-maria-de-hostos-given-or-made",
+      "question": "given-or-made",
+      "excerpt": "el hombre es más hombre cuanto más hace lo que debe, porque así prueba que ha llegado á mayor conciencia de su racionalidad",
+      "translation": "a man is more of a man the more he does what he ought, because he thereby shows he has reached a greater awareness of his rationality.",
+      "locator": "Hostos’s opening discussion of the aim of moral education, in the section beginning “La inmoralidad total que resalta en la vida de relación de las naciones”, in the paragraph with “patentizar que el hombre es más hombre cuanto más hace lo que debe”.",
+      "readings": {
+        "given-or-made": {
+          "score": "made",
+          "facet": "Becoming more human by doing one’s duty",
+          "why": "Hostos says a person is more fully human in proportion to the duty he performs, which shows a deeper awareness of reason. Being human is treated as something achieved by acting and learning, which puts it at made.",
+          "limit": "The sentence states the aim of a textbook of moral education, so it stresses formation by duty and says little about inborn capacity, which Hostos elsewhere treats as the ground of conscience. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "name": "Eugenio María de Hostos",
+      "short": "Hostos",
+      "work": "Moral social, chapter VI (Segunda relación: relación de gratitud)",
+      "period": "1888",
+      "dateShort": "1888",
+      "dateFull": "1888",
+      "sortYear": 1888,
+      "sourceLabel": "Moral social (1888), edition with an introduction by Rufino Blanco-Fombona, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "place": "Santo Domingo, Dominican Republic",
+      "lat": 18.5,
+      "lng": -69.9,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Hostos gave the lectures behind Moral social at the Escuela Normal in Santo Domingo in the 1880s and published the book in Madrid in 1888; the linked page does not state this, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "review": "draft",
+      "id": "eugenio-maria-de-hostos-hope",
+      "question": "hope",
+      "excerpt": "el sueño de la felicidad, porque gozaría de la plenitud de su actividad y sus funciones el órgano supremo de la vida racional-consciente. Á eso se llegará: hay que esperarlo, porque eso es de nuestra naturaleza",
+      "translation": "the dream of happiness, because the supreme organ of rational, conscious life would enjoy the fullness of its activity and functions. That will be reached: one must hope for it, because it is in our nature.",
+      "locator": "Chapter XIX, “El deber de los deberes”, paragraph ending “pero aún no estamos más allá”.",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope that humanity will realise its nature",
+          "why": "Hostos says a humanity that fulfilled its rational and conscious nature would make happiness real, that this will be reached, and that one must hope for it because it is in human nature. Hope is treated as a duty and a ground of effort, which puts it at a strength.",
+          "limit": "The sentence is hope for the moral progress of the species in a positivist textbook, and it is followed by the remark that the present is still far from it. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "eugenio-maria-de-hostos-love",
+      "question": "love",
+      "name": "Eugenio María de Hostos",
+      "short": "Hostos",
+      "work": "Moral social, chapter XXII (Beneficencia)",
+      "excerpt": "Confunde el hermano con el desconocido, el amigo con el enemigo, el próximo con el lejano, el de la propia con el de la extraña raza",
+      "translation": "It confuses the brother with the stranger, the friend with the enemy, the near with the far, the one of its own race with the one of a foreign race",
+      "period": "1888",
+      "dateShort": "1888",
+      "dateFull": "1888",
+      "sortYear": 1888,
+      "sourceLabel": "Moral social (1888), edition with an introduction by Rufino Blanco-Fombona, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "locator": "Chapter XXII, on beneficence, paragraph beginning “Este deber se genera del de confraternidad”.",
+      "place": "Santo Domingo, Dominican Republic",
+      "lat": 18.5,
+      "lng": -69.9,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Hostos gave the lectures behind Moral social at the Escuela Normal in Santo Domingo in the 1880s and published the book in Madrid in 1888; the linked page does not state this, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Beneficence without distinction",
+          "why": "Hostos describes the duty of beneficence as one that no longer sorts people by kin, friendship, distance or race, and asks of each person only what is needed. Care is owed to all alike.",
+          "limit": "The English is the atlas’s own unreviewed translation. The subject of the verb is the duty of beneficence in a textbook of social morality, not a personal confession; the same book treats the family and nation as nearer groups with their own duties.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "eugenio-maria-de-hostos-nature",
+      "question": "nature",
+      "name": "Eugenio María de Hostos",
+      "short": "Hostos",
+      "work": "Moral social, chapter II",
+      "excerpt": "Estamos ligados por nuestro organismo corporal con la naturaleza de que es parte, y de ese vínculo natural entre todo y parte se derivan las relaciones de la moral natural.",
+      "translation": "We are bound by our bodily organism to the nature of which it is a part, and from that natural bond between whole and part the relations of natural morality are derived.",
+      "period": "1888",
+      "dateShort": "1888",
+      "dateFull": "1888",
+      "sortYear": 1888,
+      "sourceLabel": "Moral social (1888), edition with an introduction by Rufino Blanco-Fombona, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "locator": "Chapter II, paragraph beginning “Ciencia como es, la Moral no se funda más que en realidades naturales”.",
+      "place": "Santo Domingo, Dominican Republic",
+      "lat": 18.5,
+      "lng": -69.9,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Hostos gave the lectures behind Moral social at the Escuela Normal in Santo Domingo in the 1880s and published the book in Madrid in 1888; the linked page does not state this, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "The body bound to nature",
+          "why": "Hostos says the human body is a part of nature and that morality begins from the bond between part and whole. Human beings are placed inside nature, not above it.",
+          "limit": "The English is the atlas’s own unreviewed translation. The sentence concerns the bodily organism only; the next sentences distinguish a “moral” and a “social” nature, so the book does not reduce all of human life to physical nature.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "eugenio-maria-de-hostos-relationships",
       "question": "relationships",
       "name": "Eugenio María de Hostos",
@@ -112285,6 +121304,114 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "name": "Eugenio María de Hostos",
+      "short": "Hostos",
+      "work": "Moral social, chapter VI (Segunda relación: relación de gratitud)",
+      "period": "1888",
+      "dateShort": "1888",
+      "dateFull": "1888",
+      "sortYear": 1888,
+      "sourceLabel": "Moral social (1888), edition with an introduction by Rufino Blanco-Fombona, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "place": "Santo Domingo, Dominican Republic",
+      "lat": 18.5,
+      "lng": -69.9,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Hostos gave the lectures behind Moral social at the Escuela Normal in Santo Domingo in the 1880s and published the book in Madrid in 1888; the linked page does not state this, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "review": "draft",
+      "id": "eugenio-maria-de-hostos-solitude-or-company",
+      "question": "solitude-or-company",
+      "excerpt": "no pudiendo el individuo aislado satisfacer las necesidades de su vida, y siendo la sociedad el medio necesario para que el individuo realice fines de su vida",
+      "translation": "since the isolated individual cannot satisfy the needs of his life, and society is the necessary means for the individual to realise the ends of his life.",
+      "locator": "Hostos’s opening discussion in the section beginning “La inmoralidad total que resalta en la vida de relación de las naciones”, paragraph beginning “Claro está que no pudiendo el individuo aislado”.",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "Society as the means to a person’s ends",
+          "why": "Hostos argues that an isolated individual cannot meet the needs of his life and that society is the necessary means to a person’s ends. A person is better off, and fully able to live, among others, which puts it at company.",
+          "limit": "The sentence is a step in an argument that society belongs to the natural order, and speaks of material, moral and intellectual needs, not of loneliness or temperament. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "name": "Eugenio María de Hostos",
+      "short": "Hostos",
+      "work": "Moral social, chapter VI (Segunda relación: relación de gratitud)",
+      "period": "1888",
+      "dateShort": "1888",
+      "dateFull": "1888",
+      "sortYear": 1888,
+      "sourceLabel": "Moral social (1888), edition with an introduction by Rufino Blanco-Fombona, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "place": "Santo Domingo, Dominican Republic",
+      "lat": 18.5,
+      "lng": -69.9,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Hostos gave the lectures behind Moral social at the Escuela Normal in Santo Domingo in the 1880s and published the book in Madrid in 1888; the linked page does not state this, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "review": "draft",
+      "id": "eugenio-maria-de-hostos-truth",
+      "question": "truth",
+      "excerpt": "el órgano de la verdad es limitado, y que, en consecuencia, la verdad que puede conocer se limita á las realidades cognoscibles",
+      "translation": "the organ of truth is limited, and that, consequently, the truth it can know is limited to knowable realities.",
+      "locator": "Chapter XXXI, “La moral y la ciencia”, paragraph beginning “Aún han transcurrido menos horas históricas”, second sentence.",
+      "readings": {
+        "truth": {
+          "score": "partly-knowable",
+          "facet": "The limits of the organ of truth",
+          "why": "Hostos accepts Comte’s view that the human organ of truth is limited, so that only the knowable realities can be known. Some truth is within reach and some is not, which puts it at partly knowable.",
+          "limit": "The sentence reports a positivist doctrine, one Hostos accepts, in a lecture-textbook on social morality and not in an epistemology. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "eugenio-maria-de-hostos-work",
+      "question": "work",
+      "name": "Eugenio María de Hostos",
+      "short": "Hostos",
+      "work": "Moral social, chapter XII",
+      "excerpt": "el trabajo es el primero de nuestros deberes sociales, porque es el modo único, á la vez que universal, de satisfacer todas y cualesquiera necesidades, ya físicas, ya morales, ya intelectuales.",
+      "translation": "work is the first of our social duties, because it is the one and also universal way of meeting any and all needs, whether physical, moral or intellectual.",
+      "period": "1888",
+      "dateShort": "1888",
+      "dateFull": "1888",
+      "sortYear": 1888,
+      "sourceLabel": "Moral social (1888), edition with an introduction by Rufino Blanco-Fombona, Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "locator": "Chapter XII, “Deberes derivados de nuestras relaciones con la sociedad”, paragraph beginning “Como la primera de nuestras relaciones con la sociedad es la necesidad”.",
+      "place": "Santo Domingo, Dominican Republic",
+      "lat": 18.5,
+      "lng": -69.9,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "Hostos gave the lectures behind Moral social at the Escuela Normal in Santo Domingo in the 1880s and published the book in Madrid in 1888; the linked page does not state this, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/3/0/6/73064/73064-0.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Work as the first social duty",
+          "why": "Hostos grounds the duty to work in need: work is the only general way of meeting physical, moral and intellectual needs. It is a means to satisfy needs, and a duty because of that.",
+          "limit": "The English is the atlas’s own unreviewed translation. The book is a textbook of social morality; elsewhere it speaks of making work a “devotion” in the family, so the view is not a pure treatment of work as a tool.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -113412,6 +122539,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "jj-thomas-hope",
+      "question": "hope",
+      "name": "J. J. Thomas",
+      "short": "Thomas",
+      "work": "Froudacity: West Indian Fables Explained, “Résumé”",
+      "excerpt": "Within the short time that we had to compass all that we have achieved, there could not have arisen opportunities for doing more than we have effected. Meanwhile our present device is : \" Work, Hope, and Wait ! \"",
+      "period": "1889",
+      "dateShort": "1889",
+      "dateFull": "1889",
+      "sortYear": 1889,
+      "sourceLabel": "1889 edition, scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/froudacity00thom/froudacity00thom_djvu.txt",
+      "locator": "Résumé, the paragraph ending “Work, Hope, and Wait!”. The scanned text contains recognition errors.",
+      "place": "Port of Spain, Trinidad",
+      "lat": 10.66,
+      "lng": -61.5,
+      "anchorType": "Documented residence",
+      "placeNote": "Thomas, a Trinidadian schoolteacher and philologist, wrote the book in Port of Spain before it was published in London; the linked scan does not state the place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/froudacity00thom/froudacity00thom_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope as a working motto",
+          "why": "The passage closes the book with a motto for the freed people of the West Indies, joining hope to work and patient waiting. Hope is named as part of the equipment for the task ahead, which puts it on the side of strength.",
+          "limit": "The motto is a closing rallying cry in a polemic, spoken for a group, and does not argue about hope in general. Hope is bound to work and waiting here, so a reader could also take it as a hope held with patience. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "jj-thomas-work",
+      "question": "work",
+      "name": "J. J. Thomas",
+      "short": "Thomas",
+      "work": "Froudacity: West Indian Fables Explained, “The Negro as a Worker”",
+      "excerpt": "nor can money be possessed except through labour, and the fact that so many tens of thousand Blacks are now the happy owners of the soil",
+      "period": "1889",
+      "dateShort": "1889",
+      "dateFull": "1889",
+      "sortYear": 1889,
+      "sourceLabel": "1889 edition, scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/froudacity00thom/froudacity00thom_djvu.txt",
+      "locator": "Chapter “The Negro as a Worker”, the paragraph beginning “and Trinidad by sable proprietors”. The scanned text contains recognition errors.",
+      "place": "Port of Spain, Trinidad",
+      "lat": 10.66,
+      "lng": -61.5,
+      "anchorType": "Documented residence",
+      "placeNote": "Thomas, a Trinidadian schoolteacher and philologist, wrote the book in Port of Spain before it was published in London; the linked scan does not state the place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/froudacity00thom/froudacity00thom_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Labour as the road to land",
+          "why": "The passage says money comes only through labour and points to tens of thousands of Black landowners as proof of that labour. Work is treated as the way to money and ownership, neither a curse nor a calling in itself.",
+          "limit": "Thomas argues against James Anthony Froude’s charge of idleness, so the line is a rebuttal made for that argument and not a general account of what work is for. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -114876,6 +124073,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "melanesian-informants-death",
+      "question": "death",
+      "name": "Melanesian informants (recorded by R. H. Codrington)",
+      "short": "Melanesians (Codrington)",
+      "work": "The Melanesians (1891), chapter on Death, Burial, After Death",
+      "excerpt": "a considerable agreement both in customs and beliefs, and a universal consent about some particulars, such as in belief in the continued existence of the separated soul",
+      "period": "1891",
+      "dateShort": "1891",
+      "dateFull": "published 1891",
+      "sortYear": 1891,
+      "sourceLabel": "The Melanesians: studies in their anthropology and folk-lore, scanned 1891 edition, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/melanesians01unkngoog/melanesians01unkngoog_djvu.txt",
+      "locator": "Chapter on Death, Burial, After Death, the paragraph beginning “concerning the state after death together as they are found”. The scanned text contains recognition errors.",
+      "place": "Norfolk Island (Melanesian Mission base)",
+      "lat": -29.04,
+      "lng": 167.95,
+      "smallIsland": true,
+      "anchorType": "Approximate compilation association",
+      "placeNote": "Codrington worked from the Melanesian Mission base on Norfolk Island and compiled his account from many islands; the passage is a summary across the islands and the linked text does not say where it was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/melanesians01unkngoog/melanesians01unkngoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "The separated soul persists",
+          "why": "The passage says that the islands agree in believing that the soul continues to exist after it separates from the body. Death is treated as a change of state rather than an end.",
+          "limit": "This is Codrington’s summary of beliefs across many islands, written by a missionary, and speaks for the islanders only in general terms. It does not say what that continued existence is like, which the chapter reports as varying from island to island. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "melanesian-informants-lasting-self",
       "question": "lasting-self",
       "name": "Melanesian informants (recorded by R. H. Codrington)",
@@ -115515,6 +124748,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-20"
+      }
+    },
+    {
+      "id": "lesia-ukrainka-hope",
+      "question": "hope",
+      "name": "Lesia Ukrainka",
+      "short": "Ukrainka",
+      "work": "“Contra spem spero!” (“I hope against hope”), in the collection Na krylakh pisen (1892)",
+      "excerpt": "Ні, я хочу крізь сльози сміятись, Серед лиха співати пісні́, Без надії таки сподіватись, Жити хочу!",
+      "translation": "No, I want to laugh through tears, to sing songs amid misfortune, to hope all the same without hope, I want to live!",
+      "period": "Written about 1890, published 1892",
+      "dateShort": "1892",
+      "dateFull": "published 1892, written about 1890",
+      "sortYear": 1892,
+      "sourceLabel": "Ukrainian Wikisource, first edition (Lviv, Shevchenko Society, 1892)",
+      "sourceUrl": "https://uk.wikisource.org/wiki/На_крилах_пісень/Contra_spem_spero!",
+      "locator": "Second line group of the first stanza, beginning “Ні, я хочу крізь сльози сміятись”.",
+      "place": "Zviahel (Novohrad-Volynskyi), Ukraine",
+      "lat": 50.6,
+      "lng": 27.62,
+      "anchorType": "Approximate writing association",
+      "placeNote": "The poem is commonly said to have been written in Volhynia, where Ukrainka spent her youth, near Zviahel. The linked page gives the 1892 publication, not the place of writing; the place still needs an editor’s confirmation.",
+      "placeSource": "https://uk.wikisource.org/wiki/На_крилах_пісень/Contra_spem_spero!",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hoping without grounds for hope",
+          "why": "The speaker insists on hoping where there is no ground for hope and on singing amid trouble. Hope is treated as a force that carries her on, not as a comfort that depends on circumstances.",
+          "limit": "A lyric poem in a speaker’s voice, written by a young woman already ill, so it states a resolve more than an argued view; later stanzas picture the effort as heavy labour. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -117515,6 +126784,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "robert-louis-stevenson-nature",
+      "question": "nature",
+      "name": "Robert Louis Stevenson",
+      "short": "Stevenson",
+      "work": "Prayers Written at Vailima, “Another in Time of Rain”",
+      "excerpt": "Let us see ourselves for what we are, one out of the countless number of the clans of thy handiwork. When we would despair, let us remember that these also please and serve Thee.",
+      "period": "written 1890-1894, published 1904",
+      "dateShort": "1890s",
+      "dateFull": "written 1890 to 1894, published 1904",
+      "sortYear": 1893,
+      "sourceLabel": "Scribner edition of 1904, scanned text, Internet Archive",
+      "sourceUrl": "https://archive.org/stream/prayerswrittenat00stevrich/prayerswrittenat00stevrich_djvu.txt",
+      "locator": "The prayer headed “Another in Time of Rain”. The scanned text contains recognition errors.",
+      "place": "Vailima, near Apia, Upolu, Samoa",
+      "lat": -13.86,
+      "lng": -171.77,
+      "smallIsland": true,
+      "anchorType": "Documented writing location",
+      "placeNote": "Stevenson lived and died at his estate of Vailima above Apia from 1890 to 1894, and the prayers were written there for the household. The linked page does not name the estate for this prayer; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/prayerswrittenat00stevrich/prayerswrittenat00stevrich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "One clan among many creatures",
+          "why": "Watching rain on the forest and sea, the prayer asks that people see themselves as one clan among the countless clans of creation, with the trees and fishes also serving God. Human beings are placed within the living world as one part of it, not over it.",
+          "limit": "A short family prayer, written as devotional language and addressed to God, not an argument about nature; the same prayers also ask for help and guidance as if people had a special place before God. Stevenson wrote them for the evening gatherings at his Samoan home, and they were first printed in 1904, ten years after his death.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "shaku-soyen-free-will",
       "question": "free-will",
       "name": "Shaku Soyen",
@@ -118741,6 +128046,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "abai-qunanbaiuly-enough",
+      "question": "enough",
+      "name": "Abai Qunanbaiuly",
+      "short": "Abai",
+      "work": "The Book of Words, the Word of numbered maxims beginning “Judge a man’s qualities by the intentions of his action”",
+      "excerpt": "A good man may ask much, but will be content with little; a despicable one will ask much, but will be dissatisfied even if he gets more than he asked for.",
+      "period": "1890–98",
+      "dateShort": "c. 1895",
+      "dateFull": "circa 1895",
+      "sortYear": 1895,
+      "sourceLabel": "English translation in “Abai: Book of Words” (El Bureau, 1995), hosted by the Abai Institute",
+      "sourceUrl": "https://old.abai.institute/assets/pdf/1f1246e8b0a7a6a6f8f5a47144996d77.pdf",
+      "locator": "Printed pages 173–175, the numbered maxims; maxim 6.",
+      "place": "Near Semey, Kazakhstan",
+      "lat": 50.2,
+      "lng": 80,
+      "anchorType": "Traditional association",
+      "placeNote": "Wikipedia gives Abai’s home town as Karauyl in the Semipalatinsk (Semey) district and his burial place as Zhidebai, so the Semey steppe is the region of his life and writing. The individual Word is not dated or placed; the pin is a regional association.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Asking much, content with little",
+          "why": "The maxim treats being content with little as the mark of a good person and endless dissatisfaction as the mark of a mean one. Enough is a small amount in the mind of the one who has it.",
+          "limit": "A set of numbered aphorisms in a modern English translation from the Kazakh, not Abai’s own wording; later maxims in the same list mix religious and social advice. It speaks of what a person asks and accepts and gives no sum or rule for wealth.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "abai-qunanbaiuly-free-will",
       "question": "free-will",
       "name": "Abai Qunanbaiuly",
@@ -118773,6 +128113,146 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "abai-qunanbaiuly-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Abai Qunanbaiuly",
+      "short": "Abai",
+      "work": "The Book of Words, the Word of numbered maxims beginning “Judge a man’s qualities by the intentions of his action”",
+      "excerpt": "Man is a child of his time. If he is bad, his contemporaries are to blame. 10. Had I the power, I would cut out the tongue of anyone who asserts that man is incorrigible.",
+      "period": "1890–98",
+      "dateShort": "c. 1895",
+      "dateFull": "circa 1895",
+      "sortYear": 1895,
+      "sourceLabel": "English translation in “Abai: Book of Words” (El Bureau, 1995), hosted by the Abai Institute",
+      "sourceUrl": "https://old.abai.institute/assets/pdf/1f1246e8b0a7a6a6f8f5a47144996d77.pdf",
+      "locator": "Printed pages 173–175, the numbered maxims; maxim 9 and 10.",
+      "place": "Near Semey, Kazakhstan",
+      "lat": 50.2,
+      "lng": 80,
+      "anchorType": "Traditional association",
+      "placeNote": "Wikipedia gives Abai’s home town as Karauyl in the Semipalatinsk (Semey) district and his burial place as Zhidebai, so the Semey steppe is the region of his life and writing. The individual Word is not dated or placed; the pin is a regional association.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "depends",
+          "facet": "Whether people can be reformed",
+          "why": "Abai puts the fault of a bad person on the surrounding society and angrily rejects the claim that people cannot be reformed. People take their character from their time, so they are neither fixed bad nor good by nature.",
+          "limit": "A set of numbered aphorisms in a modern English translation from the Kazakh, not Abai’s own wording; later maxims in the same list mix religious and social advice. The line is a polemic against despair about the Kazakhs of his day and is not a theory of human nature. The “10.” inside the quotation is the maxim number printed in the text.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "abai-qunanbaiuly-hope",
+      "question": "hope",
+      "name": "Abai Qunanbaiuly",
+      "short": "Abai",
+      "work": "The Book of Words, the Word of numbered maxims beginning “Judge a man’s qualities by the intentions of his action”",
+      "excerpt": "Only the weak lose hope. Nothing in this world is immutable, and misfortune cannot last for ever. Does not the bountiful and blossoming spring follow the harsh winter?",
+      "period": "1890–98",
+      "dateShort": "c. 1895",
+      "dateFull": "circa 1895",
+      "sortYear": 1895,
+      "sourceLabel": "English translation in “Abai: Book of Words” (El Bureau, 1995), hosted by the Abai Institute",
+      "sourceUrl": "https://old.abai.institute/assets/pdf/1f1246e8b0a7a6a6f8f5a47144996d77.pdf",
+      "locator": "Printed pages 173–175, the numbered maxims; maxim 12.",
+      "place": "Near Semey, Kazakhstan",
+      "lat": 50.2,
+      "lng": 80,
+      "anchorType": "Traditional association",
+      "placeNote": "Wikipedia gives Abai’s home town as Karauyl in the Semipalatinsk (Semey) district and his burial place as Zhidebai, so the Semey steppe is the region of his life and writing. The individual Word is not dated or placed; the pin is a regional association.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope through hard times",
+          "why": "Losing hope is called a weakness, and the reason given is that nothing lasts, as spring follows winter. Hope is a strength that gets a person through trouble.",
+          "limit": "A set of numbered aphorisms in a modern English translation from the Kazakh, not Abai’s own wording; later maxims in the same list mix religious and social advice. Abai’s poems often speak of hopes that are past, so this maxim is one mood of a wider body of work.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "abai-qunanbaiuly-love",
+      "question": "love",
+      "name": "Abai Qunanbaiuly",
+      "short": "Abai",
+      "work": "The Book of Words, the Word of numbered maxims beginning “Judge a man’s qualities by the intentions of his action”",
+      "excerpt": "A father's son is an enemy to other people. But a son of mankind is your dear brother.",
+      "period": "1890–98",
+      "dateShort": "c. 1895",
+      "dateFull": "circa 1895",
+      "sortYear": 1895,
+      "sourceLabel": "English translation in “Abai: Book of Words” (El Bureau, 1995), hosted by the Abai Institute",
+      "sourceUrl": "https://old.abai.institute/assets/pdf/1f1246e8b0a7a6a6f8f5a47144996d77.pdf",
+      "locator": "Printed pages 173–175, the numbered maxims; maxim 5.",
+      "place": "Near Semey, Kazakhstan",
+      "lat": 50.2,
+      "lng": 80,
+      "anchorType": "Traditional association",
+      "placeNote": "Wikipedia gives Abai’s home town as Karauyl in the Semipalatinsk (Semey) district and his burial place as Zhidebai, so the Semey steppe is the region of his life and writing. The individual Word is not dated or placed; the pin is a regional association.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Mankind as one family",
+          "why": "Abai sets the man who belongs only to his own father’s line against the person who belongs to all mankind, and calls the second the true brother. Care is owed to every human being, not first to kin.",
+          "limit": "A set of numbered aphorisms in a modern English translation from the Kazakh, not Abai’s own wording; later maxims in the same list mix religious and social advice. The saying contrasts clan loyalty with human fellowship and does not say how much is owed to whom.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "abai-qunanbaiuly-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Abai Qunanbaiuly",
+      "short": "Abai",
+      "work": "The Book of Words, the Word of numbered maxims beginning “Judge a man’s qualities by the intentions of his action”",
+      "excerpt": "To be left alone is like dying. The lonely person suffers misfortunes of every kind.",
+      "period": "1890–98",
+      "dateShort": "c. 1895",
+      "dateFull": "circa 1895",
+      "sortYear": 1895,
+      "sourceLabel": "English translation in “Abai: Book of Words” (El Bureau, 1995), hosted by the Abai Institute",
+      "sourceUrl": "https://old.abai.institute/assets/pdf/1f1246e8b0a7a6a6f8f5a47144996d77.pdf",
+      "locator": "Printed pages 173–175, the numbered maxims; maxim 11.",
+      "place": "Near Semey, Kazakhstan",
+      "lat": 50.2,
+      "lng": 80,
+      "anchorType": "Traditional association",
+      "placeNote": "Wikipedia gives Abai’s home town as Karauyl in the Semipalatinsk (Semey) district and his burial place as Zhidebai, so the Semey steppe is the region of his life and writing. The individual Word is not dated or placed; the pin is a regional association.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "The danger of being left alone",
+          "why": "Being left alone is compared to dying, and the lonely are said to suffer every kind of misfortune. Solitude is treated as a danger and company as what a person needs.",
+          "limit": "A set of numbered aphorisms in a modern English translation from the Kazakh, not Abai’s own wording. The maxim speaks of being abandoned by others, not of chosen retreat, and Abai’s poems also dwell on his own isolation among his people.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -118815,6 +128295,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "abai-qunanbaiuly-wisdom",
+      "question": "wisdom",
+      "name": "Abai Qunanbaiuly",
+      "short": "Abai",
+      "work": "The Book of Words, the Word on how a child learns",
+      "excerpt": "It is not enough to be endowed with a brain-only by hearing and memorising the teachings of the learnt and by avoiding vices one can grow up a complete person.",
+      "period": "1890–98",
+      "dateShort": "c. 1895",
+      "dateFull": "circa 1895",
+      "sortYear": 1895,
+      "sourceLabel": "English translation in “Abai: Book of Words” (El Bureau, 1995), hosted by the Abai Institute",
+      "sourceUrl": "https://old.abai.institute/assets/pdf/1f1246e8b0a7a6a6f8f5a47144996d77.pdf",
+      "locator": "The Word on a child’s growing curiosity and the need to hear wise men; search for “listening to wise men”.",
+      "place": "Near Semey, Kazakhstan",
+      "lat": 50.2,
+      "lng": 80,
+      "anchorType": "Traditional association",
+      "placeNote": "Wikipedia gives Abai’s home town as Karauyl in the Semipalatinsk (Semey) district and his burial place as Zhidebai, so the Semey steppe is the region of his life and writing. The individual Word is not dated or placed; the pin is a regional association.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Learning from the learned",
+          "why": "A good brain is not enough, and a person becomes complete only by listening to wise men, memorising what the learned teach and avoiding vices. Wisdom is taken in from teachers and their teaching.",
+          "limit": "A moral essay in a modern English translation from the Kazakh, not Abai’s own wording; the same Word adds that such counsel can be taken in wrongly, with too much or too little enthusiasm, and elsewhere he stresses the soul’s own wish to learn.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "abai-qunanbaiuly-work",
+      "question": "work",
+      "name": "Abai Qunanbaiuly",
+      "short": "Abai",
+      "work": "The Book of Words, the Word of numbered maxims beginning “Judge a man’s qualities by the intentions of his action”",
+      "excerpt": "He who works for his own benefit alone is like an animal that grazes to fill its own stomach; but he who works to fulfil his human duty, the Most High will distinguish by His love.",
+      "period": "1890–98",
+      "dateShort": "c. 1895",
+      "dateFull": "circa 1895",
+      "sortYear": 1895,
+      "sourceLabel": "English translation in “Abai: Book of Words” (El Bureau, 1995), hosted by the Abai Institute",
+      "sourceUrl": "https://old.abai.institute/assets/pdf/1f1246e8b0a7a6a6f8f5a47144996d77.pdf",
+      "locator": "Printed pages 173–175, the numbered maxims; maxim 7.",
+      "place": "Near Semey, Kazakhstan",
+      "lat": 50.2,
+      "lng": 80,
+      "anchorType": "Traditional association",
+      "placeNote": "Wikipedia gives Abai’s home town as Karauyl in the Semipalatinsk (Semey) district and his burial place as Zhidebai, so the Semey steppe is the region of his life and writing. The individual Word is not dated or placed; the pin is a regional association.",
+      "placeSource": "https://en.wikipedia.org/wiki/Abai_Qunanbaiuly",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Work done as a human duty",
+          "why": "Work for one’s own benefit alone is likened to an animal grazing, while work done to fulfil a human duty earns God’s love. Labour has its worth as a duty owed, not only as a way to eat.",
+          "limit": "A set of numbered aphorisms in a modern English translation from the Kazakh, not Abai’s own wording; later maxims in the same list mix religious and social advice. It does not say which tasks count as a human duty, and the reward named is religious.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -120153,6 +129703,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "yone-noguchi-hope",
+      "question": "hope",
+      "name": "Yone Noguchi",
+      "short": "Noguchi",
+      "work": "Seen and Unseen, or, Monologues of a Homeless Snail, “Alas, Nothing!”",
+      "excerpt": "While hunting the doorless entrance of Hope, my fingers were all bloodied by rose-thorns !",
+      "period": "1896-1897",
+      "dateShort": "1896",
+      "dateFull": "written 1896, published 1896 to 1897",
+      "sortYear": 1896,
+      "sourceLabel": "Seen and Unseen (San Francisco: Gelett Burgess and Porter Garnett, 1897), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/seenunseenormono00nogu/seenunseenormono00nogu_djvu.txt",
+      "locator": "Poem X, “Alas, Nothing!”, fourth stanza. The scanned text contains recognition errors.",
+      "place": "Oakland hills, California, USA",
+      "lat": 37.8,
+      "lng": -122.17,
+      "anchorType": "Approximate residence association",
+      "placeNote": "The book was printed in San Francisco, and its poems speak of a cabin in a canyon; Noguchi is known to have lived in a cabin on Joaquin Miller’s land in the Oakland hills in these years. The linked page names San Francisco and California only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/seenunseenormono00nogu/seenunseenormono00nogu_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-trap",
+          "facet": "Hunting the doorless entrance of Hope",
+          "why": "The poet pictures hope as a door that cannot be found, whose search leaves his fingers bloodied by thorns. Hope wounds and misleads here, and the poem calls for its storms to fall silent.",
+          "limit": "The speaker is a lyric persona in a poem of loneliness and doubt, written when Noguchi was a young Japanese poet in California; the verse is symbolic and the scan has odd spacing. The line does not say hope should never be held, only that this speaker has been hurt by it.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "yone-noguchi-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Yone Noguchi",
+      "short": "Noguchi",
+      "work": "Seen and Unseen, or, Monologues of a Homeless Snail, “Alone in the Canyon”",
+      "excerpt": "The stars above put their love-beamed fires out, one by one — Oh, I am alone ! Who knows my to-night's feeling !",
+      "period": "1896-1897",
+      "dateShort": "1896",
+      "dateFull": "written 1896, published 1896 to 1897",
+      "sortYear": 1896,
+      "sourceLabel": "Seen and Unseen (San Francisco: Gelett Burgess and Porter Garnett, 1897), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/seenunseenormono00nogu/seenunseenormono00nogu_djvu.txt",
+      "locator": "Poem XXV, “Alone in the Canyon”, closing lines. The scanned text contains recognition errors.",
+      "place": "Oakland hills, California, USA",
+      "lat": 37.8,
+      "lng": -122.17,
+      "anchorType": "Approximate residence association",
+      "placeNote": "The book was printed in San Francisco, and its poems speak of a cabin in a canyon; Noguchi is known to have lived in a cabin on Joaquin Miller’s land in the Oakland hills in these years. The linked page names San Francisco and California only, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/seenunseenormono00nogu/seenunseenormono00nogu_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "Alone in the canyon cabin",
+          "why": "The speaker laments being alone, with no one to know his feeling, as the stars go out. Solitude is felt as a deprivation and a pain, not as a gain.",
+          "limit": "The speaker is a lyric persona and the mood belongs to one winter night; other poems in the same book praise the midnight garden and welcome the soul in its solitude, so the book as a whole does not condemn solitude. The scan has odd spacing and recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "joseph-conrad-meaning",
       "question": "meaning",
       "name": "Joseph Conrad",
@@ -120504,6 +130124,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "samuel-johnson-yoruba-forgiveness",
+      "question": "forgiveness",
+      "name": "Samuel Johnson (Yoruba historian)",
+      "short": "Johnson (Yoruba)",
+      "work": "The History of the Yorubas, chapter on the Oyo Yorubas’ character",
+      "excerpt": "if one has not grasped the handle of his sword he should not attempt to avenge the death of his father.",
+      "period": "Written c. 1897, published 1921",
+      "dateShort": "c. 1897",
+      "dateFull": "Written c. 1897, published 1921",
+      "sortYear": 1897,
+      "sourceLabel": "The History of the Yorubas (1921), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt",
+      "locator": "Section on national character, the paragraph after “Now, as formerly they are remarkably patient of injuries”. The scanned text contains recognition errors.",
+      "place": "Oyo, Nigeria",
+      "lat": 7.85,
+      "lng": 3.93,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Johnson, a Yoruba clergyman, completed the manuscript at Oyo in 1897; it was published posthumously by his brother in 1921. The linked page does not give the place of writing, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "Avenging a father’s death",
+          "why": "The proverb accepts that a father’s death is to be avenged and warns only against trying it without the strength to succeed. Wrongs are to be answered, and prudence governs when, which puts it at justice first.",
+          "limit": "Johnson offers the proverb as an illustration of Yoruba caution, with his own English rendering after the Yoruba, not as a moral rule about revenge. He also calls the Yorubas patient of injuries, so the proverb gives one side of a mixed picture.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "samuel-johnson-yoruba-free-will",
       "question": "free-will",
       "name": "Samuel Johnson (Yoruba historian)",
@@ -120749,6 +130404,181 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "tamil-proverbs-jensen-enough",
+      "question": "enough",
+      "work": "Proverb 1208, “Content, discontent”",
+      "excerpt": "Man needs a measure of rice for food, and four feet of cloth for dress, but the mind thinks of eight hundred millions of things.",
+      "locator": "Proverb 1208, section “Content, Discontent”, about page 131. The scanned text contains recognition errors.",
+      "name": "Tamil proverbs (collected by Herman Jensen)",
+      "short": "Tamil proverbs",
+      "period": "1897",
+      "dateShort": "1897",
+      "dateFull": "published 1897 (collected in the 19th century)",
+      "sortYear": 1897,
+      "sourceLabel": "Herman Jensen, A Classified Collection of Tamil Proverbs (Madras, 1897), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "placeSource": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "place": "Chennai (Madras), Tamil Nadu, India",
+      "lat": 13.06,
+      "lng": 80.2,
+      "anchorType": "Place of publication",
+      "placeNote": "The collection was published at Madras in 1897 from proverbs current among Tamil speakers; the proverbs themselves are anonymous and from the whole Tamil country, so Madras is only the place of the printed collection, and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "What a person needs",
+          "why": "The proverb puts a person’s real need at a measure of rice and four feet of cloth, and sets that against the mind’s eight hundred millions of wants. Little is needed, and the wanting beyond it is the trouble.",
+          "limit": "Anonymous proverbs from Tamil speech, gathered and put into English by the missionary editor Herman Jensen, who also added notes; the English wording is his. It is a saying about restless wanting, not a rule about any amount. The scan contains recognition errors, and the Tamil lines beside the English are garbled.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "tamil-proverbs-jensen-free-will",
+      "question": "free-will",
+      "work": "Section “Fate”",
+      "excerpt": "Even if a man make penance standing on the point of a needle, he will not get more than was destined for him.",
+      "locator": "Section “Fate”, near the head of the proverbs on destiny, about page 6. The scanned text contains recognition errors.",
+      "name": "Tamil proverbs (collected by Herman Jensen)",
+      "short": "Tamil proverbs",
+      "period": "1897",
+      "dateShort": "1897",
+      "dateFull": "published 1897 (collected in the 19th century)",
+      "sortYear": 1897,
+      "sourceLabel": "Herman Jensen, A Classified Collection of Tamil Proverbs (Madras, 1897), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "placeSource": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "place": "Chennai (Madras), Tamil Nadu, India",
+      "lat": 13.06,
+      "lng": 80.2,
+      "anchorType": "Place of publication",
+      "placeNote": "The collection was published at Madras in 1897 from proverbs current among Tamil speakers; the proverbs themselves are anonymous and from the whole Tamil country, so Madras is only the place of the printed collection, and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "Destiny and effort",
+          "why": "The proverb says that even a man who does penance standing on the point of a needle will get no more than was destined for him. Effort is set against a fixed share that it cannot change.",
+          "limit": "Anonymous Tamil proverbs gathered and put into English by the missionary editor Herman Jensen; the section on fate holds many sayings of this kind, and other proverbs in the book praise effort. The scan contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "tamil-proverbs-jensen-given-or-made",
+      "question": "given-or-made",
+      "work": "Proverb 842, “Transmigration or inherited deeds”",
+      "excerpt": "What is born with you will not leave you even if beaten with slippers.",
+      "locator": "Proverb 842, section “Transmigration or inherited deeds”, about page 90. The scanned text contains recognition errors.",
+      "name": "Tamil proverbs (collected by Herman Jensen)",
+      "short": "Tamil proverbs",
+      "period": "1897",
+      "dateShort": "1897",
+      "dateFull": "published 1897 (collected in the 19th century)",
+      "sortYear": 1897,
+      "sourceLabel": "Herman Jensen, A Classified Collection of Tamil Proverbs (Madras, 1897), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "placeSource": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "place": "Chennai (Madras), Tamil Nadu, India",
+      "lat": 13.06,
+      "lng": 80.2,
+      "anchorType": "Place of publication",
+      "placeNote": "The collection was published at Madras in 1897 from proverbs current among Tamil speakers; the proverbs themselves are anonymous and from the whole Tamil country, so Madras is only the place of the printed collection, and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "given-or-made": {
+          "score": "given",
+          "facet": "What is born with a person",
+          "why": "The proverb says that what is born with a person will not leave him even if he is beaten with slippers. A person’s nature is treated as an endowment that training and punishment cannot remove.",
+          "limit": "Anonymous proverbs from Tamil speech, gathered and put into English by the missionary editor Herman Jensen, who also added notes; the English wording is his. It stands in a section on inherited deeds and rebirth, so the innate trait is read as carried over from earlier lives. Other proverbs in the book praise habit and teaching. The scan contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "tamil-proverbs-jensen-love",
+      "question": "love",
+      "work": "Section “Love”",
+      "excerpt": "Hate no one, wish evil to no one ; love all, however wicked they may be.",
+      "locator": "Section “Love”, near its head, about page 348. The scanned text contains recognition errors.",
+      "name": "Tamil proverbs (collected by Herman Jensen)",
+      "short": "Tamil proverbs",
+      "period": "1897",
+      "dateShort": "1897",
+      "dateFull": "published 1897 (collected in the 19th century)",
+      "sortYear": 1897,
+      "sourceLabel": "Herman Jensen, A Classified Collection of Tamil Proverbs (Madras, 1897), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "placeSource": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "place": "Chennai (Madras), Tamil Nadu, India",
+      "lat": 13.06,
+      "lng": 80.2,
+      "anchorType": "Place of publication",
+      "placeNote": "The collection was published at Madras in 1897 from proverbs current among Tamil speakers; the proverbs themselves are anonymous and from the whole Tamil country, so Madras is only the place of the printed collection, and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Love without exception",
+          "why": "The proverb says to hate no one and wish no one evil, and to love all, however wicked they may be. Love is owed to everyone alike, the wicked included.",
+          "limit": "Anonymous proverbs from Tamil speech, gathered and put into English by the missionary editor Herman Jensen, who also added notes; the English wording is his. The section on love also holds sayings about passionate desire and family affection, so this is one proverb of several and the most universal. The scan contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "tamil-proverbs-jensen-wisdom",
+      "question": "wisdom",
+      "work": "Proverb 1444, “Learning by experience”",
+      "excerpt": "Is it by beholding pain or by suffering pain yourself that you learn to understand it ?",
+      "locator": "Proverb 1444, section “Learning by experience”, about page 158. The scanned text contains recognition errors.",
+      "name": "Tamil proverbs (collected by Herman Jensen)",
+      "short": "Tamil proverbs",
+      "period": "1897",
+      "dateShort": "1897",
+      "dateFull": "published 1897 (collected in the 19th century)",
+      "sortYear": 1897,
+      "sourceLabel": "Herman Jensen, A Classified Collection of Tamil Proverbs (Madras, 1897), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "placeSource": "https://archive.org/stream/classifiedcollec00jensiala/classifiedcollec00jensiala_djvu.txt",
+      "place": "Chennai (Madras), Tamil Nadu, India",
+      "lat": 13.06,
+      "lng": 80.2,
+      "anchorType": "Place of publication",
+      "placeNote": "The collection was published at Madras in 1897 from proverbs current among Tamil speakers; the proverbs themselves are anonymous and from the whole Tamil country, so Madras is only the place of the printed collection, and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "Learning through suffering",
+          "why": "The proverb asks whether pain is understood by watching it or by suffering it, and the question expects the second answer. Understanding comes from undergoing a thing oneself.",
+          "limit": "Anonymous proverbs from Tamil speech, gathered and put into English by the missionary editor Herman Jensen, who also added notes; the English wording is his. The saying is put as a question and the scan contains recognition errors. Nearby proverbs in the same section say the same about suffering teaching the sufferer.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "tan-sitong-solitude-or-company",
       "question": "solitude-or-company",
       "name": "Tan Sitong",
@@ -120817,6 +130647,146 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "vladimir-solovyov-forgiveness",
+      "question": "forgiveness",
+      "name": "Vladimir Solovyov",
+      "short": "Solovyov",
+      "work": "The Justification of the Good, Part III, chapter on the moral limits of punishment",
+      "excerpt": "I ought with all my heart to forgive the wrong-doer for the wrong which he does me, and not to offer any resistance to him so far as I alone am concerned.",
+      "period": "1897 (first edition; second edition 1898)",
+      "dateShort": "1897",
+      "dateFull": "published 1897, second edition 1898",
+      "sortYear": 1897,
+      "sourceLabel": "Nathalie A. Duddington translation (1918), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/9/7/1/79715/79715-0.txt",
+      "locator": "Part III, chapter on the Gospel precept of non-resistance, paragraph beginning “According to both the spirit and the letter of the Gospel”.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Documented publication location",
+      "placeNote": "The second-edition preface in the linked text is signed Moscow, December 1898, and Solovyov lived and wrote there in these years. The linked page gives the translation, not a note on where each chapter was drafted; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/9/7/1/79715/79715-0.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Forgiving wrongs done to oneself",
+          "why": "The speaker says a wrong done to oneself is to be forgiven wholeheartedly and not resisted, with no condition of repentance or payment attached. The forgiveness is owed whatever the wrong-doer does.",
+          "limit": "The forgiveness is limited to wrongs done to oneself alone; the next sentences ask what duty follows when others are injured, and the treatise defends legal justice and force to protect them. A reader of the excerpt alone could miss that limit.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "vladimir-solovyov-love",
+      "question": "love",
+      "name": "Vladimir Solovyov",
+      "short": "Solovyov",
+      "work": "The Justification of the Good, Part III, chapter on economic life",
+      "excerpt": "Originally my neighbours were only those to whom I was related by the blood tie or by personal feeling; finally it is all mankind.",
+      "period": "1897 (first edition; second edition 1898)",
+      "dateShort": "1897",
+      "dateFull": "published 1897, second edition 1898",
+      "sortYear": 1897,
+      "sourceLabel": "Nathalie A. Duddington translation (1918), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/9/7/1/79715/79715-0.txt",
+      "locator": "Part III, chapter on the economic question, paragraph beginning “The realm of economic relations”, at the discussion of labour as a commandment.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Documented publication location",
+      "placeNote": "The second-edition preface in the linked text is signed Moscow, December 1898, and Solovyov lived and wrote there in these years. The linked page gives the translation, not a note on where each chapter was drafted; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/9/7/1/79715/79715-0.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "widening",
+          "facet": "The widening circle of the neighbour",
+          "why": "The passage says the circle of those owed care starts with kin and personal feeling and grows until it takes in all mankind. Care begins near and is meant to widen, not to be spread flat from the start.",
+          "limit": "The sentence is part of an argument about economic duties in a systematic treatise on ethics, and it describes a growth in moral understanding more than it gives a rule for choosing between near and far. The translation is a century old.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "vladimir-solovyov-nature",
+      "question": "nature",
+      "name": "Vladimir Solovyov",
+      "short": "Solovyov",
+      "work": "The Justification of the Good, Part I, chapter on shame",
+      "excerpt": "In being ashamed of his own natural inclinations and organic functions, man proves that he is not merely a material being, but is something other and higher.",
+      "period": "1897 (first edition; second edition 1898)",
+      "dateShort": "1897",
+      "dateFull": "published 1897, second edition 1898",
+      "sortYear": 1897,
+      "sourceLabel": "Nathalie A. Duddington translation (1918), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/9/7/1/79715/79715-0.txt",
+      "locator": "Part I, chapter I, section II on the meaning of shame, paragraph beginning “The feeling of shame”.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Documented publication location",
+      "placeNote": "The second-edition preface in the linked text is signed Moscow, December 1898, and Solovyov lived and wrote there in these years. The linked page gives the translation, not a note on where each chapter was drafted; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/9/7/1/79715/79715-0.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "set-above",
+          "facet": "Shame as the mark of a being above nature",
+          "why": "The passage argues that feeling ashamed of bodily nature shows the human being to be something other than that nature, and higher. People are placed above the natural world, not merely within it.",
+          "limit": "The argument rests on shame as evidence, and elsewhere the treatise calls on people to cultivate nature lovingly and not exploit it, so the claim is about rank and not a licence to dominate. The translation is a century old.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "vladimir-solovyov-work",
+      "question": "work",
+      "name": "Vladimir Solovyov",
+      "short": "Solovyov",
+      "work": "The Justification of the Good, Part III, chapter on the economic question",
+      "excerpt": "But for a man who recognises above himself the absolutely perfect principle of reality, or the will of God, all necessity is an expression of that will. From this point of view labour is a commandment of God.",
+      "period": "1897 (first edition; second edition 1898)",
+      "dateShort": "1897",
+      "dateFull": "published 1897, second edition 1898",
+      "sortYear": 1897,
+      "sourceLabel": "Nathalie A. Duddington translation (1918), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/7/9/7/1/79715/79715-0.txt",
+      "locator": "Part III, chapter on the economic question, paragraph beginning “The realm of economic relations is exhaustively described”.",
+      "place": "Moscow, Russia",
+      "lat": 55.75,
+      "lng": 37.62,
+      "anchorType": "Documented publication location",
+      "placeNote": "The second-edition preface in the linked text is signed Moscow, December 1898, and Solovyov lived and wrote there in these years. The linked page gives the translation, not a note on where each chapter was drafted; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/7/9/7/1/79715/79715-0.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Labour as a commandment",
+          "why": "The passage reads the necessity of labour as the will of God, so that work becomes a commandment and not only a need. That puts work as a calling.",
+          "limit": "Solovyov begins from material necessity and says it gives the first impulse to labour; the commandment reading belongs to the religious view he adopts, and the same chapter goes on to define labour as a moral relation between people. The translation is a century old.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -121073,6 +131043,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "joseph-conrad-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Joseph Conrad",
+      "short": "Conrad",
+      "work": "Letter to R. B. Cunninghame Graham, February 1898",
+      "excerpt": "Not that I think mankind intrinsically bad. It is only silly and cowardly. Now you know that in cowardice is every evil",
+      "period": "1898",
+      "dateShort": "1898",
+      "dateFull": "February 1898",
+      "sortYear": 1898,
+      "sourceLabel": "G. Jean-Aubry, Joseph Conrad: Life and Letters (1927), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/josephconradlife0001gjea/josephconradlife0001gjea_djvu.txt",
+      "locator": "Volume 1, letter to R. B. Cunninghame Graham, February 1898, in the paragraph on reforming human nature.",
+      "place": "Stanford-le-Hope, Essex, England",
+      "lat": 51.52,
+      "lng": 0.42,
+      "anchorType": "Documented writing location",
+      "placeNote": "Conrad then lived at Stanford-le-Hope, but the letter’s own heading in the scan gives only “Sunday Feb. 1898”, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/josephconradlife0001gjea/josephconradlife0001gjea_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "depends",
+          "facet": "Silly and cowardly, not bad",
+          "why": "Conrad says he does not think people intrinsically bad but silly and cowardly, and traces every evil to cowardice. Human nature is neither good nor bad in itself, and it turns to evil through weakness.",
+          "limit": "A private letter to a political idealist, written in a mood of ironic scepticism, in which Conrad also says he belongs to “the wretched gang” and that human nature cannot be reformed. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "liliuokalani-enough",
       "question": "enough",
       "name": "Liliʻuokalani",
@@ -121249,6 +131254,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "arunta-informants-forgiveness",
+      "question": "forgiveness",
+      "name": "Arunta informants (recorded by Spencer and Gillen)",
+      "short": "Arunta",
+      "work": "The Native Tribes of Central Australia, Introduction",
+      "excerpt": "a man who dies has of necessity been killed by some other man, or perhaps even by a woman, and sooner or later that man or woman will be attacked.",
+      "period": "1899",
+      "dateShort": "1899",
+      "dateFull": "1899",
+      "sortYear": 1899,
+      "sourceLabel": "The Native Tribes of Central Australia (1899), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/nativetribescen00gillgoog/nativetribescen00gillgoog_djvu.txt",
+      "locator": "Introduction, the paragraph on the normal condition of the tribe, ending “every death meant the killing of another individual”. The scanned text contains recognition errors.",
+      "place": "Alice Springs (Mparntwe), Northern Territory, Australia",
+      "lat": -23.7,
+      "lng": 133.88,
+      "anchorType": "Fieldwork location",
+      "placeNote": "The authors worked chiefly at Alice Springs and Charlotte Waters in Central Australia and their account refers to Alice Springs as the locality of the woman described; the exact place of this report is not stated.",
+      "placeSource": "https://archive.org/stream/nativetribescen00gillgoog/nativetribescen00gillgoog_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "Every death avenged",
+          "why": "The passage reports that a death is always held to be someone’s doing and that the person held responsible will sooner or later be attacked. A wrong is answered by retaliation, with no room for pardon.",
+          "limit": "This is the ethnographers’ summary of Arunta belief and practice in 1899, written in their own words, and describes custom rather than any individual’s reasoning. They set it beside generous customs and call it a crude and barbarous one, a judgment that is theirs. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "arunta-informants-given-or-made",
       "question": "given-or-made",
       "name": "Arunta informants (recorded by Spencer and Gillen)",
@@ -121316,6 +131356,146 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "ernst-haeckel-free-will",
+      "question": "free-will",
+      "name": "Ernst Haeckel",
+      "short": "Haeckel",
+      "work": "The Riddle of the Universe, chapter VI, “The Nature of the Soul”",
+      "excerpt": "The dogma of \"free will,\" another essential element of the dualistic psychology, is similarly irreconcilable with the universal law of substance.",
+      "period": "Published in German 1899",
+      "dateShort": "1899",
+      "dateFull": "1899",
+      "sortYear": 1899,
+      "sourceLabel": "Joseph McCabe translation (1900), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/4/2/9/6/42968/42968-0.txt",
+      "locator": "Chapter VI, paragraph ending with the dogma of “free will”.",
+      "place": "Jena, Germany",
+      "lat": 50.93,
+      "lng": 11.59,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Wikipedia states that Haeckel was professor of zoology at the University of Jena from 1862 to 1909, so Jena was his base when the book appeared in 1899. The page does not say where the book was written.",
+      "placeSource": "https://en.wikipedia.org/wiki/Ernst_Haeckel",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "Free will against the law of substance",
+          "why": "Haeckel calls free will a dogma that cannot be reconciled with the universal law of substance. On his view the mind belongs to the same causal order as all other material events.",
+          "limit": "The sentence is a short statement within a polemic against dualist psychology, and the argument rests on nineteenth-century monism and the law of the conservation of matter and energy. The English is a 1900 translation from German.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ernst-haeckel-hope",
+      "question": "hope",
+      "name": "Ernst Haeckel",
+      "short": "Haeckel",
+      "work": "The Riddle of the Universe, chapter XI, “The Immortality of the Soul”",
+      "excerpt": "the hope that immortality will reunite us to the beloved friends who have been prematurely taken from us by some grim mischance. But even this supposed good fortune proves to be an illusion on closer inquiry",
+      "period": "Published in German 1899",
+      "dateShort": "1899",
+      "dateFull": "1899",
+      "sortYear": 1899,
+      "sourceLabel": "Joseph McCabe translation (1900), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/4/2/9/6/42968/42968-0.txt",
+      "locator": "Chapter XI, paragraph beginning “The best and most plausible ground for athanatism”.",
+      "place": "Jena, Germany",
+      "lat": 50.93,
+      "lng": 11.59,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Wikipedia states that Haeckel was professor of zoology at the University of Jena from 1862 to 1909, so Jena was his base when the book appeared in 1899. The page does not say where the book was written.",
+      "placeSource": "https://en.wikipedia.org/wiki/Ernst_Haeckel",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-trap",
+          "facet": "Hope of meeting the dead again",
+          "why": "Haeckel names the hope of meeting dead friends again as the best ground for belief in immortality, then calls the promised good fortune an illusion. Hope here is treated as a deception to be given up.",
+          "limit": "The passage concerns one hope only, that of an afterlife, and is a freethinker's argument against it; it does not address hope for this life. The English is a 1900 translation from German.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ernst-haeckel-nature",
+      "question": "nature",
+      "name": "Ernst Haeckel",
+      "short": "Haeckel",
+      "work": "The Riddle of the Universe, chapter I, “The Nature of the Problem”",
+      "excerpt": "as our mother-earth is a mere speck in the sunbeam in the illimitable universe, so man himself is but a tiny grain of protoplasm in the perishable framework of organic nature",
+      "period": "Published in German 1899",
+      "dateShort": "1899",
+      "dateFull": "1899",
+      "sortYear": 1899,
+      "sourceLabel": "Joseph McCabe translation (1900), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/4/2/9/6/42968/42968-0.txt",
+      "locator": "Chapter I, paragraph beginning “Consequently, the so-called history of the world”.",
+      "place": "Jena, Germany",
+      "lat": 50.93,
+      "lng": 11.59,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Wikipedia states that Haeckel was professor of zoology at the University of Jena from 1862 to 1909, so Jena was his base when the book appeared in 1899. The page does not say where the book was written.",
+      "placeSource": "https://en.wikipedia.org/wiki/Ernst_Haeckel",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "Man as a grain in organic nature",
+          "why": "Haeckel describes man as a tiny grain of protoplasm inside the framework of organic nature, as the earth is a speck in the universe. Human beings are placed within nature, not above it.",
+          "limit": "The sentence is a rhetorical conclusion from nineteenth-century cosmology and evolution, aimed against the idea that man is the centre of creation; it says nothing about any duty toward the rest of nature. The English is a 1900 translation from German.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ernst-haeckel-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Ernst Haeckel",
+      "short": "Haeckel",
+      "work": "The Riddle of the Universe, chapter XIX, “Our Monistic Ethics”",
+      "excerpt": "The equal appreciation of these two natural impulses, or the moral equivalence of self-love and love of others, is the chief and the fundamental principle of our morality.",
+      "period": "Published in German 1899",
+      "dateShort": "1899",
+      "dateFull": "1899",
+      "sortYear": 1899,
+      "sourceLabel": "Joseph McCabe translation (1900), Project Gutenberg mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/4/2/9/6/42968/42968-0.txt",
+      "locator": "Chapter XIX, paragraph beginning “The equal appreciation of these two natural impulses”.",
+      "place": "Jena, Germany",
+      "lat": 50.93,
+      "lng": 11.59,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Wikipedia states that Haeckel was professor of zoology at the University of Jena from 1862 to 1909, so Jena was his base when the book appeared in 1899. The page does not say where the book was written.",
+      "placeSource": "https://en.wikipedia.org/wiki/Ernst_Haeckel",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "both",
+          "facet": "Equal weight of self-love and love of others",
+          "why": "Haeckel holds that self-love and love of others are two natural impulses of equal standing, and makes their balance the first principle of morality. Neither one's own good nor the good of others is given priority.",
+          "limit": "The sentence belongs to a freethinking argument that duty rests on social instinct shared with other social animals, not on a categorical imperative, and it is tied to the Golden Rule only as a derived precept. The English is a 1900 translation from German.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -121881,6 +132061,78 @@ window.PILOT_EVIDENCE={
           "facet": "Brother to the trees",
           "why": "The speaker resolves to keep his spirit clear and valiant, calling himself brother to the elms and maples. He ranks himself as kin to the trees, not above them, which puts the passage at part of nature.",
           "limit": "The lines are a poem's resolve in a mood of loss, and the kinship is figurative: the same poem ends with the earth covering “you and me, and all of us”. The text is a scan of the 1900 collected poems and may contain recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "auta-de-sousa-death",
+      "question": "death",
+      "name": "Auta de Sousa",
+      "short": "Auta de Sousa",
+      "work": "Horto, poem Ao pé do tumulo",
+      "excerpt": "Longe da mágoa, enfim, no céu repousa Quem sofreu muito e quem amou demais",
+      "translation": "Far from grief, at last, in heaven rests the one who suffered much and loved too much.",
+      "period": "Published 1900; second edition 1910",
+      "dateShort": "1900",
+      "dateFull": "1900 (collected in Horto)",
+      "sortYear": 1900,
+      "sourceLabel": "Horto, 2nd ed. (Paris, 1910), Portuguese Wikisource transcription",
+      "sourceUrl": "https://pt.wikisource.org/wiki/Horto_(1910)/Ao_pé_do_tumulo",
+      "locator": "Final tercet of the sonnet “Ao pé do tumulo”, page 229 of the 1910 edition.",
+      "place": "Macaíba, Rio Grande do Norte, Brazil",
+      "lat": -5.86,
+      "lng": -35.35,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Auta de Sousa was born in Macaíba and lived there and in Recife and Natal; the page does not say where this poem was written, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://pt.wikisource.org/wiki/Horto_(1910)/Ao_pé_do_tumulo",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Rest in heaven after suffering",
+          "why": "The imagined epitaph says the dead person now rests in heaven, away from grief. Something of the person is said to go on in another place, which places it at continues.",
+          "limit": "A devotional sonnet by a young, ill poet imagining her own gravestone; the heaven is the Catholic one of her faith and the poem argues nothing about it. The English in the translation field is the atlas’s own unreviewed translation; the spelling follows the 1910 edition.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "auta-de-sousa-happiness",
+      "question": "happiness",
+      "name": "Auta de Sousa",
+      "short": "Auta de Sousa",
+      "work": "Horto, poem Consolo supremo",
+      "excerpt": "Não digas, pobre querida! Mesmo se a dor te magoa; É sempre feliz na vida A alma que é purae boa.",
+      "translation": "Do not say it, poor dear! Even if pain wounds you, the soul that is pure and good is always happy in life.",
+      "period": "Published 1900; second edition 1910",
+      "dateShort": "1900",
+      "dateFull": "1900 (collected in Horto)",
+      "sortYear": 1900,
+      "sourceLabel": "Horto, 2nd ed. (Paris, 1910), Portuguese Wikisource transcription",
+      "sourceUrl": "https://pt.wikisource.org/wiki/Horto_(1910)/Consolo_supremo",
+      "locator": "Penultimate stanza of the poem “Consolo supremo”, pages 167 to 169 of the 1910 edition.",
+      "place": "Macaíba, Rio Grande do Norte, Brazil",
+      "lat": -5.86,
+      "lng": -35.35,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Auta de Sousa was born in Macaíba and lived there and in Recife and Natal; the page does not say where this poem was written, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://pt.wikisource.org/wiki/Horto_(1910)/Consolo_supremo",
+      "review": "draft",
+      "readings": {
+        "happiness": {
+          "score": "on-oneself",
+          "facet": "The pure and good soul is happy",
+          "why": "The poem tells a grieving reader that even while pain hurts, a soul that is pure and good is always happy. Happiness is made to rest on the soul's own goodness and not on what befalls it, which places it at on-oneself.",
+          "limit": "A consoling poem addressed to a sufferer, by a poet who was herself ill; the happiness is tied to Christian devotion earlier in the poem, and other poems of the collection, such as “Feliz”, doubt that anyone on earth can be happy. The printed text reads “purae boa” for “pura e boa”. The English in the translation field is the atlas’s own unreviewed translation.",
           "second": "agreed"
         }
       },
@@ -122866,6 +133118,111 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "swimmer-cherokee-forgiveness",
+      "question": "forgiveness",
+      "name": "Swimmer (Ayûnînî), Cherokee storyteller, recorded by James Mooney",
+      "short": "Swimmer",
+      "work": "Myths of the Cherokee, “Origin of Disease and Medicine”",
+      "excerpt": "decided to send rheumatism to every hunter who should kill one of them unless he took care to ask their pardon for the offense.",
+      "period": "Collected 1887 to 1890; published 1900",
+      "dateShort": "1900",
+      "dateFull": "1900",
+      "sortYear": 1900,
+      "sourceLabel": "Project Gutenberg text of Mooney’s Myths of the Cherokee (1900)",
+      "sourceUrl": "https://gutenberg.pglaf.org/4/5/6/3/45634/45634-0.txt",
+      "locator": "Myths, section 4 “Origin of Disease and Medicine”, paragraph beginning “The Deer next held a council”.",
+      "place": "Qualla Boundary, North Carolina, USA",
+      "lat": 35.48,
+      "lng": -83.31,
+      "anchorType": "Region of collection",
+      "placeNote": "Mooney worked among the Eastern Band of Cherokee in western North Carolina, where Swimmer lived; the linked page gives the region but no exact village; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/4/5/6/3/45634/45634-0.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Pardon asked of the Deer",
+          "why": "The Deer council decides to punish with rheumatism every hunter who kills a deer, unless he asks their pardon. Forgiveness is granted only on condition that the wrong is acknowledged and pardon is sought.",
+          "limit": "The speakers are animals in a myth, and the wrong in question is hunting, which the story accepts as necessary; the words describe a rule of ritual respect, not a general doctrine of forgiveness. The myth was obtained chiefly from Swimmer, and the English is Mooney's 1900 text.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "swimmer-cherokee-nature",
+      "question": "nature",
+      "name": "Swimmer (Ayûnînî), Cherokee storyteller, recorded by James Mooney",
+      "short": "Swimmer",
+      "work": "Myths of the Cherokee, “Origin of Disease and Medicine”",
+      "excerpt": "In the old days the beasts, birds, fishes, insects, and plants could all talk, and they and the people lived together in peace and friendship.",
+      "period": "Collected 1887 to 1890; published 1900",
+      "dateShort": "1900",
+      "dateFull": "1900",
+      "sortYear": 1900,
+      "sourceLabel": "Project Gutenberg text of Mooney’s Myths of the Cherokee (1900)",
+      "sourceUrl": "https://gutenberg.pglaf.org/4/5/6/3/45634/45634-0.txt",
+      "locator": "Myths, section 4 “Origin of Disease and Medicine”, opening sentence.",
+      "place": "Qualla Boundary, North Carolina, USA",
+      "lat": 35.48,
+      "lng": -83.31,
+      "anchorType": "Region of collection",
+      "placeNote": "Mooney worked among the Eastern Band of Cherokee in western North Carolina, where Swimmer lived; the linked page gives the region but no exact village; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/4/5/6/3/45634/45634-0.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "People and animals once lived as friends",
+          "why": "The story opens by saying that animals, plants and people once spoke to one another and lived together in friendship. Human beings are shown as one kind of creature among others, kin to the rest, who lose that peace by their carelessness.",
+          "limit": "This is the opening of a Cherokee myth, set in an earlier age and used to explain disease and medicine; the animals later judge Man guilty of cruelty, so the sentence states a lost kinship, not a present rule. Mooney recorded the myth chiefly from Swimmer and printed it in English in 1900.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "swimmer-cherokee-work",
+      "question": "work",
+      "name": "Swimmer (Ayûnînî), Cherokee storyteller, recorded by James Mooney",
+      "short": "Swimmer",
+      "work": "Myths of the Cherokee, “Origin of the Bear: The Bear Songs”",
+      "excerpt": "Here we must work hard and have not always enough. There he says there is always plenty without work. We will go with him.",
+      "period": "Collected 1887 to 1890; published 1900",
+      "dateShort": "1900",
+      "dateFull": "1900",
+      "sortYear": 1900,
+      "sourceLabel": "Project Gutenberg text of Mooney’s Myths of the Cherokee (1900)",
+      "sourceUrl": "https://gutenberg.pglaf.org/4/5/6/3/45634/45634-0.txt",
+      "locator": "Myths, section 75 “Origin of the Bear: The Bear Songs”, second paragraph.",
+      "place": "Qualla Boundary, North Carolina, USA",
+      "lat": 35.48,
+      "lng": -83.31,
+      "anchorType": "Region of collection",
+      "placeNote": "Mooney worked among the Eastern Band of Cherokee in western North Carolina, where Swimmer lived; the linked page gives the region but no exact village; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/4/5/6/3/45634/45634-0.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-burden",
+          "facet": "Leaving hard work for the woods",
+          "why": "The clan's headmen decide to follow the boy into the woods because life in the settlement means hard work without enough, while the woods promise plenty without work. Work is treated as a hardship worth leaving.",
+          "limit": "The speakers are the headmen of a mythical clan who go on to become bears, so the choice is a story about origins, not advice; the change is shown as costly for their former neighbours. The tale was told by Swimmer and printed in English by Mooney in 1900.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "thomas-hardy-hope",
       "question": "hope",
       "name": "Thomas Hardy",
@@ -123711,6 +134068,76 @@ window.PILOT_EVIDENCE={
           "why": "Sybylla describes the hard graft of a farming household as something that wears down both body and mind, so that the wish to cultivate the mind fades. Work appears as a grinding burden, not a calling.",
           "limit": "The narrator is describing her ruined gentry parents who had dropped to peasant labour, in a novel where the speaker is a bitter teenager; the book also shows work as a way to independence.",
           "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "olive-schreiner-enough",
+      "question": "enough",
+      "name": "Olive Schreiner",
+      "short": "Schreiner",
+      "work": "Thoughts on South Africa, chapter “The Psychology of the Boer”",
+      "excerpt": "There is no message of wisdom which has ever been uttered which you may not as well absorb, seated on the kopje behind your square mud-house, as in the velvet armchair of a duke's palace",
+      "period": "c. 1896 to 1901; published 1923",
+      "dateShort": "1901",
+      "dateFull": "written by 1901, published 1923",
+      "sortYear": 1901,
+      "sourceLabel": "Project Gutenberg text of Thoughts on South Africa (T. Fisher Unwin, 1923)",
+      "sourceUrl": "https://gutenberg.pglaf.org/6/4/5/2/64520/64520-0.txt",
+      "locator": "Chapter VII, “The Psychology of the Boer”, the sentence that comes just before “Two narrow shelves of dingily-bound books”.",
+      "place": "Hanover, Cape Colony, South Africa",
+      "lat": -31.07,
+      "lng": 24.45,
+      "anchorType": "Documented writing location",
+      "placeNote": "The foreword is dated Hanover, Cape Colony, 11 October 1901, where Schreiner lived while preparing the essays; the essay itself was written over several years, so the pin marks where the book was finished.",
+      "placeSource": "https://gutenberg.pglaf.org/6/4/5/2/64520/64520-0.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "unscored",
+          "facet": "Wisdom without luxury",
+          "why": "Schreiner says that nothing of the world's wisdom needs wealth to reach it: a person in a mud house on the veld can take it in as well as a duke can. Riches are treated as unnecessary to what matters, which places her at the view that little is needed. A second, independent reading moved this placement from “very little” to “unscored”: The quoted words say wisdom can be taken in as well beside a mud house as in a palace; they do not say how much wealth is enough.",
+          "limit": "The sentence is part of an argument that Boer farmers in poverty could still be readers and thinkers, in an essay on one people written as an appeal to them; it is about wealth and intellectual life, not a full account of how much a household should own.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "olive-schreiner-wisdom",
+      "question": "wisdom",
+      "name": "Olive Schreiner",
+      "short": "Schreiner",
+      "work": "Thoughts on South Africa, chapter “The Psychology of the Boer”",
+      "excerpt": "that which prophet, seer, and poet have in all ages turned to for wisdom has been laid open as a book before him, whether he willed it or not",
+      "period": "c. 1896 to 1901; published 1923",
+      "dateShort": "1901",
+      "dateFull": "written by 1901, published 1923",
+      "sortYear": 1901,
+      "sourceLabel": "Project Gutenberg text of Thoughts on South Africa (T. Fisher Unwin, 1923)",
+      "sourceUrl": "https://gutenberg.pglaf.org/6/4/5/2/64520/64520-0.txt",
+      "locator": "Chapter VII, “The Psychology of the Boer”, paragraph beginning “From this form of ignorance and superstition our primitive Boer is saved”.",
+      "place": "Hanover, Cape Colony, South Africa",
+      "lat": -31.07,
+      "lng": 24.45,
+      "anchorType": "Documented writing location",
+      "placeNote": "The foreword is dated Hanover, Cape Colony, 11 October 1901, where Schreiner lived while preparing the essays; the essay itself was written over several years, so the pin marks where the book was finished.",
+      "placeSource": "https://gutenberg.pglaf.org/6/4/5/2/64520/64520-0.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "experience",
+          "facet": "The veld as a book",
+          "why": "Schreiner says the Boer learned from the open wilderness around him, the same source that prophets and poets have always turned to, simply by living in it for generations. Wisdom here comes from daily life and trial and not from teachers or study.",
+          "limit": "She is describing one people, the Boer farmers, in an essay that is partly an appeal on their behalf, and she adds that this teaching works on slow minds only dimly. She also says it is not wisdom the Boer chose to seek.",
+          "second": "settled"
         }
       },
       "check": {
@@ -124995,6 +135422,111 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "ham-mukasa-love",
+      "question": "love",
+      "name": "Ham Mukasa",
+      "short": "Mukasa",
+      "work": "Uganda's Katikiro in England",
+      "excerpt": "A king who rules over a land should show his kindness to all men, as God does to every man",
+      "period": "1902 to 1904",
+      "dateShort": "c. 1903",
+      "dateFull": "written after the 1902 journey, published in English in 1904",
+      "sortYear": 1903,
+      "sourceLabel": "Ernest Millar's English translation of Ham Mukasa, Uganda's Katikiro in England (1904), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/ugandaskatikiroi00mukaiala/ugandaskatikiroi00mukaiala_djvu.txt",
+      "locator": "Section “Reflections on European Rule”, in the paragraph beginning “Other Europeans, seeing a man who should be rebuked only”.",
+      "place": "Mengo, Kampala, Uganda",
+      "lat": 0.31,
+      "lng": 32.56,
+      "anchorType": "Approximate writing location",
+      "placeNote": "The preface says Mukasa wrote the book in Luganda after returning to Africa, at the Kabaka's capital area; it names no exact site, so the pin marks Mengo hill in Kampala, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/ugandaskatikiroi00mukaiala/ugandaskatikiroi00mukaiala_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Kindness to all men",
+          "why": "The passage says a ruler should be kind to everyone without distinction, because God treats every person so. The circle of care is as wide as humanity.",
+          "limit": "The sentence belongs to a reflection on European rule in Africa and concerns what a ruler owes his subjects, not private love. The English is Millar's translation of a Luganda text.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ham-mukasa-wisdom",
+      "question": "wisdom",
+      "name": "Ham Mukasa",
+      "short": "Mukasa",
+      "work": "Uganda's Katikiro in England",
+      "excerpt": "God, not despising any man and being kind to all nations, enables them to obtain wisdom of all kinds",
+      "period": "1902 to 1904",
+      "dateShort": "c. 1903",
+      "dateFull": "written after the 1902 journey, published in English in 1904",
+      "sortYear": 1903,
+      "sourceLabel": "Ernest Millar's English translation of Ham Mukasa, Uganda's Katikiro in England (1904), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/ugandaskatikiroi00mukaiala/ugandaskatikiroi00mukaiala_djvu.txt",
+      "locator": "Section “Reflections on European Rule”, in the paragraph beginning “Look at God, the King of kings”.",
+      "place": "Mengo, Kampala, Uganda",
+      "lat": 0.31,
+      "lng": 32.56,
+      "anchorType": "Approximate writing location",
+      "placeNote": "The preface says Mukasa wrote the book in Luganda after returning to Africa, at the Kabaka's capital area; it names no exact site, so the pin marks Mengo hill in Kampala, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/ugandaskatikiroi00mukaiala/ugandaskatikiroi00mukaiala_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Wisdom given by God",
+          "why": "The passage holds that wisdom is a gift God gives to every nation, so that wise people appear among all peoples. Its source is placed above human teachers, not in one race's books.",
+          "limit": "The same section also praises English teaching and warns against trusting one's own wisdom, so the writer allows human teachers a role beside the divine gift. The English is Millar's translation of a Luganda text.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ham-mukasa-work",
+      "question": "work",
+      "name": "Ham Mukasa",
+      "short": "Mukasa",
+      "work": "Uganda's Katikiro in England",
+      "excerpt": "perseverance increases one's wealth ; but laziness does not do so in any kind of work, whether it be done by the hands or not.",
+      "period": "1902 to 1904",
+      "dateShort": "c. 1903",
+      "dateFull": "written after the 1902 journey, published in English in 1904",
+      "sortYear": 1903,
+      "sourceLabel": "Ernest Millar's English translation of Ham Mukasa, Uganda's Katikiro in England (1904), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/ugandaskatikiroi00mukaiala/ugandaskatikiroi00mukaiala_djvu.txt",
+      "locator": "Paragraph beginning “There were many other processes which it is difficult to describe”, in the account of the sugar refinery at Greenock.",
+      "place": "Mengo, Kampala, Uganda",
+      "lat": 0.31,
+      "lng": 32.56,
+      "anchorType": "Approximate writing location",
+      "placeNote": "The preface says Mukasa wrote the book in Luganda after returning to Africa, at the Kabaka's capital area; it names no exact site, so the pin marks Mengo hill in Kampala, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/ugandaskatikiroi00mukaiala/ugandaskatikiroi00mukaiala_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Perseverance and wealth",
+          "why": "The writer treats work as the way to gain wealth and condemns laziness as failing to do so. Labour is valued for what it brings, not as a burden or a calling in itself.",
+          "limit": "The remark is made after a tour of a sugar refinery and is an admiring comparison of English industry with the writer's own country. It is a translation into English of a Luganda text, and the book was written for readers in Uganda.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "helen-keller-happiness",
       "question": "happiness",
       "name": "Helen Keller",
@@ -125742,6 +136274,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "gabon-informants-recorded-by-nassau-forgiveness",
+      "question": "forgiveness",
+      "name": "Gabon and Corisco informants (recorded by Robert H. Nassau)",
+      "short": "Gabon informants",
+      "work": "Fetichism in West Africa, section IX “Judicial System”",
+      "excerpt": "The avenger of blood may not demit his duty until some member of the other tribe has been killed.",
+      "period": "1904 (observations of about 1861 to 1900)",
+      "dateShort": "1904",
+      "dateFull": "published 1904, from observations of about 1861 to 1900",
+      "sortYear": 1904,
+      "sourceLabel": "Fetichism in West Africa (New York: Scribner, 1904), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/fetichisminwesta00nassrich/fetichisminwesta00nassrich_djvu.txt",
+      "locator": "Chapter on social customs, section IX “Judicial System”, item 3 “Blood Atonement and Fines”.",
+      "place": "Kangwe (Lambarene), Ogooue River, Gabon",
+      "lat": -0.7,
+      "lng": 10.22,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Nassau, a Presbyterian missionary, worked in Gabon and on Corisco Island from 1861 and later on the Ogooue River. The linked text does not tie this passage to one station, so the pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/fetichisminwesta00nassrich/fetichisminwesta00nassrich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "Blood revenge as a duty",
+          "why": "Nassau records that among the Gabon and Corisco peoples the avenger of blood has a duty to answer a killing with a killing and may not lay it down until it is done. Requital is treated as owed, not forgiveness.",
+          "limit": "This is a missionary’s description of custom in the nineteenth century, in his own words, and not a statement by an informant. The text records the older practice of blood revenge and notes that fines in goods could settle other offences; it also shows only one side of the people’s own moral views. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "kurnai-informants-death",
       "question": "death",
       "name": "Kurnai informants (recorded by A. W. Howitt)",
@@ -125838,6 +136405,42 @@ window.PILOT_EVIDENCE={
           "facet": "Doing as the old men did",
           "why": "The Kurnai men who ran the initiation say they did it exactly as the old men had done when they were initiated themselves. What they know and practise is received from the elders and kept as handed down.",
           "limit": "Howitt reports the men's statement in his own English and sums it up, so the words are not a verbatim quotation of one speaker. They concern the conduct of a ceremony and its legends, not a general theory of wisdom. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "luis-munoz-rivera-forgiveness",
+      "question": "forgiveness",
+      "name": "Luis Muñoz Rivera",
+      "short": "Muñoz Rivera",
+      "work": "Campañas políticas, address “A los puertorriqueños” (La Democracia, 26 January 1904)",
+      "excerpt": "necesita concordia y paz entre los puertorriqueños y yo borro las calientes cicatrices, olvido las acerbas injurias, perdono las tenebrosas asechanzas",
+      "translation": "needs concord and peace among Puerto Ricans, and I wipe out the burning scars, forget the bitter insults and forgive the dark plots.",
+      "period": "1904",
+      "dateShort": "1904",
+      "dateFull": "26 January 1904",
+      "sortYear": 1904,
+      "sourceLabel": "Obras completas (Campañas políticas, 1925), scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/obrascompletas02muoz/obrascompletas02muoz_djvu.txt",
+      "locator": "Address headed “A los puertorriqueños”, paragraph beginning “Hondas pasiones nos perturbaron”. The scanned text contains recognition errors.",
+      "place": "Ponce, Puerto Rico",
+      "lat": 18.02,
+      "lng": -66.61,
+      "anchorType": "Approximate publication location",
+      "placeNote": "Muñoz Rivera’s newspaper La Democracia was based in Ponce in the early 1900s, but the linked scan does not state where the address was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/obrascompletas02muoz/obrascompletas02muoz_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Forgiving injuries for the sake of concord",
+          "why": "Muñoz Rivera says he erases the scars of his own persecution, forgets the insults and forgives the plots against him, naming no condition of apology or punishment. Forgiveness is offered outright for the sake of peace, which puts it at always.",
+          "limit": "The words are a political appeal by a party leader returning from exile, aimed at ending factional strife, so the forgiveness serves a public purpose and covers wrongs done to himself. The English is the atlas’s own unreviewed translation, and the scanned text contains recognition errors.",
           "second": "agreed"
         }
       },
@@ -126449,6 +137052,111 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "hausa-proverbs-merrick-forgiveness",
+      "question": "forgiveness",
+      "name": "Hausa proverbs (collected by G. Merrick)",
+      "short": "Hausa proverbs",
+      "work": "Hausa Proverbs, proverb 48 with explanation",
+      "excerpt": "Though spittle in the mouth looks red, still, when it comes out, it is white, so, though you are hot with anger, let it come out cool. I know you are angry, still forgive him.",
+      "period": "Collected c. 1900-1905; published 1905",
+      "dateShort": "1905",
+      "dateFull": "published 1905",
+      "sortYear": 1905,
+      "sourceLabel": "G. Merrick, Hausa Proverbs (1905), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/hausaproverbs00merrrich/hausaproverbs00merrrich_djvu.txt",
+      "locator": "Proverb 48, English rendering and the two notes beneath it. The scanned text contains recognition errors.",
+      "place": "Kano, northern Nigeria",
+      "lat": 12,
+      "lng": 8.52,
+      "anchorType": "Traditional association",
+      "placeNote": "Merrick, a British colonial officer, gathered the proverbs among Hausa speakers of Northern Nigeria, and his preface mentions Fika; the proverb is not placed, so the pin marks Kano, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/hausaproverbs00merrrich/hausaproverbs00merrrich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "always",
+          "facet": "Forgive even in anger",
+          "why": "The proverb says anger should come out cool, as spittle comes out white, and the compiler adds the plea to forgive despite anger. Forgiveness is asked of an angry person without the wrongdoer first earning it.",
+          "limit": "An anonymous Hausa proverb with the compiler’s English explanation, which supplies the second sentence and the call to forgive; the Hausa saying itself is about cooling anger. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "hausa-proverbs-merrick-love",
+      "question": "love",
+      "name": "Hausa proverbs (collected by G. Merrick)",
+      "short": "Hausa proverbs",
+      "work": "Hausa Proverbs, proverb 151",
+      "excerpt": "Eelations are like a part of your body, if anything touches it, however small, you feel it.",
+      "period": "Collected c. 1900-1905; published 1905",
+      "dateShort": "1905",
+      "dateFull": "published 1905",
+      "sortYear": 1905,
+      "sourceLabel": "G. Merrick, Hausa Proverbs (1905), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/hausaproverbs00merrrich/hausaproverbs00merrrich_djvu.txt",
+      "locator": "Proverb 151, English rendering beneath the Hausa line. The scanned text contains recognition errors.",
+      "place": "Kano, northern Nigeria",
+      "lat": 12,
+      "lng": 8.52,
+      "anchorType": "Traditional association",
+      "placeNote": "Merrick, a British colonial officer, gathered the proverbs among Hausa speakers of Northern Nigeria, and his preface mentions Fika; the proverb is not placed, so the pin marks Kano, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/hausaproverbs00merrrich/hausaproverbs00merrrich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "closest-first",
+          "facet": "Kin as part of one’s own body",
+          "why": "The saying compares relations to a part of one’s own body, so that any small hurt to them is felt by oneself. Care is tied first to kin, who are felt as part of oneself.",
+          "limit": "An anonymous Hausa proverb with the compiler’s English rendering; the first word is misprinted “Eelations” in the scanned text and is copied as printed. The proverb says kin are felt as part of oneself and says nothing of strangers, so it does not state how far care should extend.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "hausa-proverbs-merrick-work",
+      "question": "work",
+      "name": "Hausa proverbs (collected by G. Merrick)",
+      "short": "Hausa proverbs",
+      "work": "Hausa Proverbs, proverb 133",
+      "excerpt": "\" Do nothing \" does not bring a hare to market. Nothing can be done without work.",
+      "period": "Collected c. 1900-1905; published 1905",
+      "dateShort": "1905",
+      "dateFull": "published 1905",
+      "sortYear": 1905,
+      "sourceLabel": "G. Merrick, Hausa Proverbs (1905), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/hausaproverbs00merrrich/hausaproverbs00merrrich_djvu.txt",
+      "locator": "Proverb 133, English rendering and note beneath the Hausa line. The scanned text contains recognition errors.",
+      "place": "Kano, northern Nigeria",
+      "lat": 12,
+      "lng": 8.52,
+      "anchorType": "Traditional association",
+      "placeNote": "Merrick, a British colonial officer, gathered the proverbs among Hausa speakers of Northern Nigeria, and his preface mentions Fika; the proverb is not placed, so the pin marks Kano, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/hausaproverbs00merrrich/hausaproverbs00merrrich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Nothing done without work",
+          "why": "The saying says that doing nothing brings no hare to market, and the note says nothing can be done without work. Work is the means by which anything is got.",
+          "limit": "An anonymous Hausa proverb with its English note, collected by a colonial officer; it treats work as necessary and says nothing of whether work has worth in itself. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -127102,6 +137810,111 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "shestov-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Lev Shestov",
+      "short": "Shestov",
+      "work": "All Things Are Possible (The Apotheosis of Groundlessness)",
+      "excerpt": "Psychology at last leads us to conclude that the most generous human impulses spring from a root of egoism. Tolstoy's \"love to one's neighbour,\" for example, proves to be a branch of the old self-love.",
+      "period": "Published in Russian in 1905",
+      "dateShort": "1905",
+      "dateFull": "1905",
+      "sortYear": 1905,
+      "sourceLabel": "S. S. Koteliansky translation (1920), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/5/7/3/6/57369/57369-0.txt",
+      "locator": "Second part, aphorism 2.",
+      "place": "Kyiv, Ukraine",
+      "lat": 50.45,
+      "lng": 30.52,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Shestov was born in Kyiv and was based there at intervals in the years around 1905; the book was published in Saint Petersburg. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/5/7/3/6/57369/57369-0.txt",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "not-good",
+          "facet": "Generosity rooted in egoism",
+          "why": "Shestov says even the most generous impulses grow from egoism, and that love of neighbour is a branch of self-love. The root of human motive is selfish, which places the passage at not good.",
+          "limit": "A deliberately provocative aphorism in a book against moral and philosophical systems, directed at Tolstoy and Kant; it speaks of motives, not of what a person may do with them. The translation is S. S. Koteliansky’s of 1920.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "shestov-hope",
+      "question": "hope",
+      "name": "Lev Shestov",
+      "short": "Shestov",
+      "work": "All Things Are Possible (The Apotheosis of Groundlessness)",
+      "excerpt": "Hopelessness is the most solemn and supreme moment in life. Till that point we have been assisted--now we are left to ourselves.",
+      "period": "Published in Russian in 1905",
+      "dateShort": "1905",
+      "dateFull": "1905",
+      "sortYear": 1905,
+      "sourceLabel": "S. S. Koteliansky translation (1920), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/5/7/3/6/57369/57369-0.txt",
+      "locator": "First part, aphorism 71.",
+      "place": "Kyiv, Ukraine",
+      "lat": 50.45,
+      "lng": 30.52,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Shestov was born in Kyiv and was based there at intervals in the years around 1905; the book was published in Saint Petersburg. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/5/7/3/6/57369/57369-0.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-trap",
+          "facet": "Hopelessness as the supreme moment",
+          "why": "Shestov calls the loss of all hope the supreme moment of life, when outside help ends and a person faces eternity alone. Hope is treated as a prop to be lost, not kept, which places the passage at a trap.",
+          "limit": "A provocative aphorism in a book that attacks consoling systems, and Shestov’s later writing turns to faith as a way beyond despair; this passage does not say hopelessness is to be sought, only that it is the decisive moment. The translation is S. S. Koteliansky’s of 1920.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "shestov-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Lev Shestov",
+      "short": "Shestov",
+      "work": "All Things Are Possible (Apotheosis of Groundlessness), aphorism 53",
+      "excerpt": "An irremediably unhappy person is outside the laws of the earth. Any connection between him and society is severed finally. And since, sooner or later, every individual is doomed to irremediable unhappiness, the last word, of philosophy is loneliness.",
+      "period": "1905",
+      "dateShort": "1905",
+      "dateFull": "published 1905 (Russian)",
+      "sortYear": 1905,
+      "sourceLabel": "S. S. Koteliansky translation (1920), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/5/7/3/6/57369/57369-0.txt",
+      "locator": "Aphorism numbered 53, beginning “To be irremediably unhappy--this is shameful”.",
+      "place": "Kyiv, Ukraine",
+      "lat": 50.45,
+      "lng": 30.52,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Shestov was born in Kyiv and was based there at intervals in the years around 1905; the book was published in Saint Petersburg. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/5/7/3/6/57369/57369-0.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "solitude",
+          "facet": "Loneliness as the end of philosophy",
+          "why": "The aphorism says that unhappiness cuts a person off from society for good, and that every person is headed for it, so that loneliness is where thought ends. The passage puts solitude as the final condition, not a choice.",
+          "limit": "The book is a set of deliberately provocative aphorisms against systematic philosophy, and this one states a bleak diagnosis, not advice to seek solitude. The translation is S. S. Koteliansky’s of 1920.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "shestov-truth",
       "question": "truth",
       "name": "Lev Shestov",
@@ -127134,6 +137947,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-23"
+      }
+    },
+    {
+      "id": "shestov-work",
+      "question": "work",
+      "name": "Lev Shestov",
+      "short": "Shestov",
+      "work": "All Things Are Possible (The Apotheosis of Groundlessness)",
+      "excerpt": "Since in regular, smooth, constant, rhythmical labour, whether it is efficient or whether it merely appears efficient, like Tolstoy's farming, there is peace of mind.",
+      "period": "Published in Russian in 1905",
+      "dateShort": "1905",
+      "dateFull": "1905",
+      "sortYear": 1905,
+      "sourceLabel": "S. S. Koteliansky translation (1920), Project Gutenberg",
+      "sourceUrl": "https://gutenberg.pglaf.org/5/7/3/6/57369/57369-0.txt",
+      "locator": "First part, aphorism 7.",
+      "place": "Kyiv, Ukraine",
+      "lat": 50.45,
+      "lng": 30.52,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Shestov was born in Kyiv and was based there at intervals in the years around 1905; the book was published in Saint Petersburg. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/5/7/3/6/57369/57369-0.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Labour as peace of mind",
+          "why": "Shestov finds peace of mind in steady, rhythmical labour even when it achieves little. Work is valued for what it does to the worker, not for its product, and idleness is said to spoil people, which places the passage at a calling.",
+          "limit": "The remark is ironical in tone, part of a set of provocative aphorisms on Tolstoy, and it praises routine labour as a refuge from the dangers of idle freedom, not as a moral duty. The translation is S. S. Koteliansky’s of 1920.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -127694,6 +138542,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "blanche-baughan-free-will",
+      "question": "free-will",
+      "name": "Blanche Baughan",
+      "short": "Baughan",
+      "work": "“In Exile”, in New Zealand Verse, section I",
+      "excerpt": "The mountains cannot move, The sea must stay. Ruled is the world. We, too, We must obey.",
+      "sourceUrl": "https://en.wikisource.org/wiki/New_Zealand_Verse/In_Exile",
+      "locator": "Section I, last four lines.",
+      "placeSource": "https://en.wikisource.org/wiki/New_Zealand_Verse/In_Exile",
+      "sortYear": 1906,
+      "period": "by 1906 (anthology)",
+      "dateShort": "by 1906",
+      "dateFull": "published in the anthology of 1906",
+      "sourceLabel": "A New Zealand Verse (1906), ed. W. F. Alexander and A. E. Currie, Wikisource",
+      "place": "Christchurch, New Zealand",
+      "lat": -43.53,
+      "lng": 172.62,
+      "anchorType": "Place of publication",
+      "placeNote": "The poem appeared in the 1906 anthology published in Christchurch by Whitcombe and Tombs, a fact from general knowledge rather than from the linked page; the page does not say where the poet wrote it, so the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "A ruled world",
+          "why": "The speaker says that mountains and sea are held in place, that the world is ruled, and that “we, too” must obey. Two separated lovers are placed under an order they cannot choose to leave.",
+          "limit": "A short lyric about parted lovers, printed in a 1906 anthology; the voice is a poetic persona accepting separation, not a philosophical claim about all choice. The second section of the poem looks for a “perfect reason” behind the order.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -128572,6 +139455,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "sarojini-naidu-love",
+      "question": "love",
+      "work": "Lecture “The Personal Element in Spiritual Life”",
+      "excerpt": "the higher patriotism that says the world is my country, and all men are my brothers.",
+      "locator": "Lecture “The Personal Element in Spiritual Life”, near the close, about page 10. The scanned text contains recognition errors.",
+      "name": "Sarojini Naidu",
+      "short": "Naidu",
+      "period": "December 1906",
+      "dateShort": "1906",
+      "dateFull": "delivered December 1906; printed in a collection of 1918",
+      "sortYear": 1906,
+      "sourceLabel": "Speeches and Writings of Sarojini Naidu (Madras: G. A. Natesan), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/speecheswritings00naiduoft/speecheswritings00naiduoft_djvu.txt",
+      "placeSource": "https://archive.org/stream/speecheswritings00naiduoft/speecheswritings00naiduoft_djvu.txt",
+      "place": "Kolkata (Calcutta), West Bengal, India",
+      "lat": 22.57,
+      "lng": 88.36,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The collection prefaces the lecture with the statement that it was delivered at the Theistic Conference held at Calcutta in December 1906. The place is stated in the linked scan.",
+      "review": "draft",
+      "readings": {
+        "love": {
+          "score": "everyone-alike",
+          "facet": "Brotherhood beyond country",
+          "why": "The speaker calls for a patriotism wider than love of country, one that says the world is her country and all men are her brothers. Care is owed to all people alike, not first to one’s own.",
+          "limit": "A public lecture in the rhetoric of exhortation, which also urges service of India, so the wider claim sits beside a national one. The scan contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "sarojini-naidu-meaning",
+      "question": "meaning",
+      "work": "Lecture “The Personal Element in Spiritual Life”",
+      "excerpt": "There is no one among you so weak or so small that he is not necessary to the divine scheme of eternal life.",
+      "locator": "Lecture “The Personal Element in Spiritual Life”, about page 9. The scanned text contains recognition errors.",
+      "name": "Sarojini Naidu",
+      "short": "Naidu",
+      "period": "December 1906",
+      "dateShort": "1906",
+      "dateFull": "delivered December 1906; printed in a collection of 1918",
+      "sortYear": 1906,
+      "sourceLabel": "Speeches and Writings of Sarojini Naidu (Madras: G. A. Natesan), Internet Archive scan",
+      "sourceUrl": "https://archive.org/stream/speecheswritings00naiduoft/speecheswritings00naiduoft_djvu.txt",
+      "placeSource": "https://archive.org/stream/speecheswritings00naiduoft/speecheswritings00naiduoft_djvu.txt",
+      "place": "Kolkata (Calcutta), West Bengal, India",
+      "lat": 22.57,
+      "lng": 88.36,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The collection prefaces the lecture with the statement that it was delivered at the Theistic Conference held at Calcutta in December 1906. The place is stated in the linked scan.",
+      "review": "draft",
+      "readings": {
+        "meaning": {
+          "score": "meaning-given",
+          "facet": "Each life in a divine scheme",
+          "why": "The speaker says no person is too weak or small to be needed in the divine scheme of eternal life. A purpose is given each life by that scheme, and a person fits into it.",
+          "limit": "A public lecture to a religious conference, in the rhetoric of exhortation, and the scheme it names is left general. The scan contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "seaforth-mackenzie-meaning",
       "question": "meaning",
       "name": "Seaforth Mackenzie",
@@ -128639,6 +139592,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "bedagi-nature",
+      "question": "nature",
+      "name": "Bedagi (Wabanaki, recorded by Natalie Curtis)",
+      "short": "Bedagi",
+      "work": "The Indians' Book, “Hunting the Moose”",
+      "excerpt": "The Great Spirit is our father, but the earth is our mother. She nourishes us; that which we put into the ground she returns to us, and healing plants she gives us likewise.",
+      "period": "Recorded c. 1903-1906; published 1907",
+      "dateShort": "1907",
+      "dateFull": "recorded about 1903-1906, published in 1907",
+      "sortYear": 1907,
+      "sourceLabel": "Natalie Curtis, The Indians' Book (New York, 1907), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/cu31924028767238/cu31924028767238_djvu.txt",
+      "locator": "Wabanaki section, the story “Hunting the Moose” told by Bedagi (Big Thunder), opening paragraphs. The scanned text contains recognition errors.",
+      "place": "Maine, United States (Wabanaki homeland)",
+      "lat": 45,
+      "lng": -68.5,
+      "anchorType": "Approximate association",
+      "placeNote": "The Indians' Book places Bedagi among the Wabanaki (Passamaquoddy) of Maine; the linked text gives no exact village for the telling, so the pin is a general Maine location and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/cu31924028767238/cu31924028767238_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "The earth as mother",
+          "why": "The speaker calls the earth the mother who feeds and heals people, and says wounded people and animals alike lay their wounds against her. People belong to the earth alongside the animals they hunt.",
+          "limit": "Told by Bedagi (Big Thunder), a Wabanaki hunter, to the composer Natalie Curtis and printed in 1907 in English; Curtis's selection, wording and her account of him colour the text. The opening lines also say the Indians are the Great Spirit's youngest and so “not as wise” as white men, a Christian-era remark that sits beside the passage.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -128779,6 +139767,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "maza-blaska-wisdom",
+      "question": "wisdom",
+      "name": "Maza Blaska (Oglala, recorded by Natalie Curtis)",
+      "short": "Maza Blaska",
+      "work": "The Indians' Book, Dakota section, “The Holy Man”",
+      "excerpt": "how to hunt and surround the buffalo, how to know wisdom. For all comes from Wakan-Tanka",
+      "period": "Recorded c. 1903-1906; published 1907",
+      "dateShort": "1907",
+      "dateFull": "recorded about 1903-1906, published in 1907",
+      "sortYear": 1907,
+      "sourceLabel": "Natalie Curtis, The Indians' Book (New York, 1907), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/cu31924028767238/cu31924028767238_djvu.txt",
+      "locator": "Dakota section, the account told by Chief Maza Blaska on the Holy Man, second paragraph. The scanned text contains recognition errors.",
+      "place": "Pine Ridge Reservation, South Dakota, United States",
+      "lat": 43.1,
+      "lng": -102.55,
+      "anchorType": "Approximate association",
+      "placeNote": "The Indians' Book describes Maza Blaska as an elder of the Oglala band of the Dakota, whose reservation was Pine Ridge. The linked page gives no exact place of telling, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/cu31924028767238/cu31924028767238_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Wisdom as a gift of the Great Mystery",
+          "why": "The speaker lists the knowledge given to people, hunting and wisdom among it, and says all of it comes from Wakan-Tanka, the Great Mystery. Wisdom is a gift from above, not something taught by people or won from experience.",
+          "limit": "Told by Maza Blaska (Flat-Iron), an elderly Oglala chief, and set down in English by the composer Natalie Curtis, who wrote it up in the third person; her wording and framing shape it. The passage describes how the holy man gets his gifts and is not a general account of how every person becomes wise.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -129349,6 +140372,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "aurobindo-death",
+      "question": "death",
+      "name": "Sri Aurobindo",
+      "short": "Aurobindo",
+      "work": "Uttarpara Speech",
+      "excerpt": "It is the one religion which does not separate life in any smallest detail from religion, which knows what immortality is and has utterly removed from us the reality of death.",
+      "period": "Speech of 30 May 1909",
+      "dateShort": "1909",
+      "dateFull": "30 May 1909",
+      "sortYear": 1909,
+      "sourceLabel": "Uttarpara Speech (1909), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Uttarpara_Speech",
+      "locator": "Closing paragraphs, in the description of the Sanatan Dharma, shortly before “This is the word that has been put into my mouth”.",
+      "place": "Uttarpara, West Bengal, India",
+      "lat": 22.67,
+      "lng": 88.35,
+      "anchorType": "Place of delivery",
+      "placeNote": "The speech is known by the name of the town; the text addresses the annual meeting of the local Sabha, where Aurobindo spoke after his release from Alipore jail in 1909. The page does not give a street address for the hall.",
+      "placeSource": "https://en.wikisource.org/wiki/Uttarpara_Speech",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Death removed as reality",
+          "why": "The speaker says the Sanatan Dharma knows immortality and has removed the reality of death. Death is denied as an end, and life is said to go on.",
+          "limit": "The line is a claim made about a religion in a public speech to a religious society, not an argument, and it is bound up with a nationalist call. The Wikisource text is a printed version of the speech.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "aurobindo-free-will",
+      "question": "free-will",
+      "name": "Sri Aurobindo",
+      "short": "Aurobindo",
+      "work": "Uttarpara Speech",
+      "excerpt": "I am in all men and I overrule their actions and their words. My protection is still with you and you shall not fear.",
+      "period": "Speech of 30 May 1909",
+      "dateShort": "1909",
+      "dateFull": "30 May 1909",
+      "sortYear": 1909,
+      "sourceLabel": "Uttarpara Speech (1909), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Uttarpara_Speech",
+      "locator": "Paragraph on the trial, beginning “I looked at the Prosecuting Counsel”.",
+      "place": "Uttarpara, West Bengal, India",
+      "lat": 22.67,
+      "lng": 88.35,
+      "anchorType": "Place of delivery",
+      "placeNote": "The speech is known by the name of the town; the text addresses the annual meeting of the local Sabha, where Aurobindo spoke after his release from Alipore jail in 1909. The page does not give a street address for the hall.",
+      "placeSource": "https://en.wikisource.org/wiki/Uttarpara_Speech",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "God overruling actions and words",
+          "why": "The divine voice in the speech says it is in all men and overrules their actions and words. What people do is placed under a will that is not theirs.",
+          "limit": "The words are those the speaker says he heard from Krishna in prison, offered to calm fear about a trial, not a philosophical treatment of choice. Elsewhere the speech urges action, which sits oddly beside the claim.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "aurobindo-meaning",
       "question": "meaning",
       "name": "Sri Aurobindo",
@@ -129381,6 +140474,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-26"
+      }
+    },
+    {
+      "id": "aurobindo-suffering",
+      "question": "suffering",
+      "name": "Sri Aurobindo",
+      "short": "Aurobindo",
+      "work": "Uttarpara Speech",
+      "excerpt": "I knew I would come out. The year of detention was meant only for a year of seclusion and of training.",
+      "period": "Speech of 30 May 1909",
+      "dateShort": "1909",
+      "dateFull": "30 May 1909",
+      "sortYear": 1909,
+      "sourceLabel": "Uttarpara Speech (1909), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Uttarpara_Speech",
+      "locator": "Paragraph near the end of the account of his imprisonment, beginning “I knew I would come out”.",
+      "place": "Uttarpara, West Bengal, India",
+      "lat": 22.67,
+      "lng": 88.35,
+      "anchorType": "Place of delivery",
+      "placeNote": "The speech is known by the name of the town; the text addresses the annual meeting of the local Sabha, where Aurobindo spoke after his release from Alipore jail in 1909. The page does not give a street address for the hall.",
+      "placeSource": "https://en.wikisource.org/wiki/Uttarpara_Speech",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "has-meaning",
+          "facet": "Imprisonment as training",
+          "why": "The speaker says his year in jail was meant for seclusion and training, and was not mere loss. Suffering is treated as sent for a purpose within a larger design.",
+          "limit": "Spoken in 1909 shortly after his acquittal, by a man who was himself the prisoner and who credits a divine will; the claim is about his own year, not suffering in general. The Wikisource text is a printed version of a public speech.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "aurobindo-wisdom",
+      "question": "wisdom",
+      "name": "Sri Aurobindo",
+      "short": "Aurobindo",
+      "work": "Uttarpara Speech",
+      "excerpt": "I have had another thing for you to do and it is for that I have brought you here, to teach you what you could not learn for yourself and to train you for my work.",
+      "period": "Speech of 30 May 1909",
+      "dateShort": "1909",
+      "dateFull": "30 May 1909",
+      "sortYear": 1909,
+      "sourceLabel": "Uttarpara Speech (1909), Wikisource",
+      "sourceUrl": "https://en.wikisource.org/wiki/Uttarpara_Speech",
+      "locator": "Paragraph beginning “It seemed to me that He spoke to me again”, in the account of his time in Alipore jail.",
+      "place": "Uttarpara, West Bengal, India",
+      "lat": 22.67,
+      "lng": 88.35,
+      "anchorType": "Place of delivery",
+      "placeNote": "The speech is known by the name of the town; the text addresses the annual meeting of the local Sabha, where Aurobindo spoke after his release from Alipore jail in 1909. The page does not give a street address for the hall.",
+      "placeSource": "https://en.wikisource.org/wiki/Uttarpara_Speech",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Teaching given from God",
+          "why": "The voice the speaker heard in prison says it brought him there to teach him what he could not learn for himself. Insight is given from above and not gathered by his own effort.",
+          "limit": "The speaker reports a voice he took to be God's, so the claim rests on a personal religious experience he describes in 1909 after release. The Wikisource text is a printed version of the speech.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -130058,6 +141221,41 @@ window.PILOT_EVIDENCE={
           "why": "The speaker addresses God directly and says that opening his eyes is enough to find him, and that all creation calls him to worship, in rose and thorn alike. A God present in the world is affirmed.",
           "limit": "A devotional poem in the first person, and the same poem goes on to say that suffering and death may hold a secret still hidden, so the faith is held with some humility. The English is the atlas’s own unreviewed translation.",
           "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "bernard-odowd-good-at-heart",
+      "question": "good-at-heart",
+      "name": "Bernard O’Dowd",
+      "short": "O’Dowd",
+      "work": "The Poet (poem)",
+      "excerpt": "For the poet for ages illumined the animal dreams of our sires, And his Thought-Become-Flesh is the matrix of all our unselfish desires!",
+      "period": "1910",
+      "dateShort": "1910",
+      "dateFull": "1910",
+      "sortYear": 1910,
+      "sourceLabel": "Wikisource (public-domain text)",
+      "sourceUrl": "https://en.wikisource.org/wiki/The_Poet_(O'Dowd)",
+      "locator": "Fourth stanza of the poem.",
+      "place": "Melbourne, Victoria, Australia",
+      "lat": -37.81,
+      "lng": 144.96,
+      "anchorType": "Residence of author",
+      "placeNote": "O’Dowd lived and worked in Melbourne (he was a librarian in the Victorian Supreme Court library). The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikisource.org/wiki/The_Poet_(O'Dowd)",
+      "review": "draft",
+      "readings": {
+        "good-at-heart": {
+          "score": "unscored",
+          "facet": "Unselfish desires from inherited song",
+          "why": "O’Dowd says that the animal dreams of earlier generations were lit up by the poet, and that the poet’s vision became the matrix of unselfish desire. Goodness is shown as grown out of an animal inheritance by culture, not simply given at birth. A second, independent reading moved this placement from “it depends how they are raised” to “unscored”: The quoted words credit the poet with shaping unselfish desires and do not say what people are by nature.",
+          "limit": "The speaker is a poet praising poets, in a rhetorical poem of 1910 with an evolutionary and revolutionary tone; it is not a plain statement about human nature. The scale placement rests on one stanza.",
+          "second": "settled"
         }
       },
       "check": {
@@ -131914,6 +143112,76 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "john-muir-enough",
+      "question": "enough",
+      "name": "John Muir",
+      "short": "Muir",
+      "work": "My First Summer in the Sierra",
+      "excerpt": "Just bread and water and delightful toil is all I need,—not unreasonably much, yet one ought to be trained and tempered to enjoy life in these brave wilds in full independence of any particular kind of nourishment.",
+      "period": "journal of July 1869, published 1911",
+      "dateShort": "1869/1911",
+      "dateFull": "written in the summer of 1869, published in 1911",
+      "sortYear": 1911,
+      "sourceLabel": "Project Gutenberg, My First Summer in the Sierra (1911), pglaf mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/2/5/4/32540/32540-0.txt",
+      "locator": "Entry for July 7 on diet in camp, paragraph beginning “Just bread and water and delightful toil”.",
+      "place": "Sierra Nevada, California, USA",
+      "lat": 37.8,
+      "lng": -119.5,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The entry belongs to the 1869 summer sheep-camp in the high Sierra Nevada, near Yosemite. The coordinates are an approximation and the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/3/2/5/4/32540/32540-0.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Bread, water and toil as enough",
+          "why": "Muir says bread, water and congenial work are all he needs, and that a person should be trained to do without any particular food. Little is enough, and wanting more is a weakness to be trained out.",
+          "limit": "The need described is food on a summer's trek, written by a young man in the mountains, and it concerns bodily provisions, not wealth in money. Muir's wider praise of the wilderness as riches is a different sense of the word.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "john-muir-nature",
+      "question": "nature",
+      "name": "John Muir",
+      "short": "Muir",
+      "work": "My First Summer in the Sierra",
+      "excerpt": "Our flesh-and-bone tabernacle seems transparent as glass to the beauty about us, as if truly an inseparable part of it, thrilling with the air and trees, streams and rocks, in the waves of the sun,—a part of all nature",
+      "period": "journal of July 1869, published 1911",
+      "dateShort": "1869/1911",
+      "dateFull": "written in the summer of 1869, published in 1911",
+      "sortYear": 1911,
+      "sourceLabel": "Project Gutenberg, My First Summer in the Sierra (1911), pglaf mirror",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/2/5/4/32540/32540-0.txt",
+      "locator": "Entry for June 6 (first entry on reaching the foothills), paragraph beginning “We are now in the mountains and they are in us”.",
+      "place": "Sierra Nevada foothills, California, USA",
+      "lat": 37.6,
+      "lng": -119.9,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The entry describes the journey from the Central Valley into the Sierra foothills at about twenty-five hundred feet in June 1869. The coordinates are an approximation and the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/3/2/5/4/32540/32540-0.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "The body as part of the mountains",
+          "why": "Muir says the human body is an inseparable part of the surrounding beauty and of all nature, thrilling with air, trees, streams and rocks alike. That places people as one part of nature, kin to the rest.",
+          "limit": "A journal entry of delight on first entering the foothills, written in an exalted mood and revised for the 1911 book. It states a feeling of belonging, not a considered account of human duties toward nature.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "john-muir-ultimate-reality",
       "question": "ultimate-reality",
       "name": "John Muir",
@@ -132725,6 +143993,146 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "ekoi-informants-talbot-lasting-self",
+      "question": "lasting-self",
+      "name": "Ekoi informants (recorded by P. Amaury Talbot)",
+      "short": "Ekoi",
+      "work": "In the Shadow of the Bush, chapter on Ekoi beliefs",
+      "excerpt": "The soul is the real man, and can never be destroyed, while the body is something inferior and temporary, and rots away when no longer needed.",
+      "period": "Collected 1907-1912; published 1912",
+      "dateShort": "1912",
+      "dateFull": "published 1912",
+      "sortYear": 1912,
+      "sourceLabel": "P. Amaury Talbot, In the Shadow of the Bush (1912), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/inshadowofbush00perc/inshadowofbush00perc_djvu.txt",
+      "locator": "Chapter on Ekoi spirit beliefs, the paragraph beginning “The soul is the real man”. The scanned text contains recognition errors.",
+      "place": "Ekoi country, Oban, southern Nigeria",
+      "lat": 5.35,
+      "lng": 8.55,
+      "anchorType": "Approximate collection location",
+      "placeNote": "Talbot, a British district officer, lived and gathered these beliefs at Oban among the Ekoi of Southern Nigeria from 1907; the book states Oban as his base, and the place still needs an editor’s confirmation for this passage.",
+      "placeSource": "https://archive.org/stream/inshadowofbush00perc/inshadowofbush00perc_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "lasting-self": {
+          "score": "lasting",
+          "facet": "The soul as the real man",
+          "why": "The passage states that the soul is the real person and cannot be destroyed, while the body is temporary. The self is placed in an enduring soul.",
+          "limit": "These are Talbot’s own words summarising what Ekoi people told him, not a direct quotation of any Ekoi speaker, so his reading and wording shape the claim. The same chapter also describes bush souls and several souls in other beings, which this sentence does not cover.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ekoi-informants-talbot-nature",
+      "question": "nature",
+      "name": "Ekoi informants (recorded by P. Amaury Talbot)",
+      "short": "Ekoi",
+      "work": "In the Shadow of the Bush, chapter on Ekoi beliefs",
+      "excerpt": "For the Ekoi, not only great trees, but the smallest plants possess a soul, and can feel pain when plucked.",
+      "period": "Collected 1907-1912; published 1912",
+      "dateShort": "1912",
+      "dateFull": "published 1912",
+      "sortYear": 1912,
+      "sourceLabel": "P. Amaury Talbot, In the Shadow of the Bush (1912), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/inshadowofbush00perc/inshadowofbush00perc_djvu.txt",
+      "locator": "Chapter on Ekoi plant life and flowers, the paragraph beginning “On first coming among them”. The scanned text contains recognition errors.",
+      "place": "Ekoi country, Oban, southern Nigeria",
+      "lat": 5.35,
+      "lng": 8.55,
+      "anchorType": "Approximate collection location",
+      "placeNote": "Talbot, a British district officer, lived and gathered these beliefs at Oban among the Ekoi of Southern Nigeria from 1907; the book states Oban as his base, and the place still needs an editor’s confirmation for this passage.",
+      "placeSource": "https://archive.org/stream/inshadowofbush00perc/inshadowofbush00perc_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "part-of-it",
+          "facet": "Souls in plants and stones",
+          "why": "The passage says that trees and even the smallest plants have souls and feel pain when plucked. People are placed among living things that share souls and feeling, so human beings are part of nature and not set above it.",
+          "limit": "The sentence is Talbot’s account of Ekoi belief and is offered to explain why flowers are rarely worn, so it shows how he read Ekoi practice. It does not say what the Ekoi hold about hunting or farming, which use plants and animals freely.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ekoi-proverbs-talbot-suffering",
+      "question": "suffering",
+      "name": "Ekoi proverbs (collected by P. Amaury Talbot)",
+      "short": "Ekoi proverbs",
+      "work": "In the Shadow of the Bush, chapter on Proverbs and Omens",
+      "excerpt": "If your father or mother should die, you weep and weep, yet grief cannot quite overwhelm you. Your eyes will brighten again some day.",
+      "period": "Collected 1907-1912; published 1912",
+      "dateShort": "1912",
+      "dateFull": "published 1912",
+      "sortYear": 1912,
+      "sourceLabel": "P. Amaury Talbot, In the Shadow of the Bush (1912), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/inshadowofbush00perc/inshadowofbush00perc_djvu.txt",
+      "locator": "Chapter on Language, the section Proverbs and Omens, second proverb with its English explanation. The scanned text contains recognition errors.",
+      "place": "Ekoi country, Oban, southern Nigeria",
+      "lat": 5.35,
+      "lng": 8.55,
+      "anchorType": "Approximate collection location",
+      "placeNote": "Talbot served as a district officer among the Ekoi of the Oban district of Southern Nigeria from 1907; the book does not place this one proverb, so the pin marks the Ekoi country, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/inshadowofbush00perc/inshadowofbush00perc_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "no-purpose",
+          "facet": "Grief that does not overwhelm",
+          "why": "The saying says grief for a dead parent is borne by weeping and passes, and that the eyes brighten again. Suffering is treated as something to be endured until it lifts, with no purpose or lesson attached.",
+          "limit": "An Ekoi proverb that the colonial district officer Talbot noted down in Ekoi with a word-for-word English line and his own English explanation, which is what the excerpt gives. The Ekoi original says the eyes “cannot break”, and Talbot’s smoothing may have changed its sense.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "hausa-sayings-fletcher-work",
+      "question": "work",
+      "name": "Hausa proverbs (collected by R. S. Fletcher)",
+      "short": "Hausa sayings",
+      "work": "Hausa Sayings and Folk-Lore, saying 64",
+      "excerpt": "It is the hand that has to labour ; it gives what it gets to the mouth.",
+      "period": "Collected c. 1910s; published 1912",
+      "dateShort": "1912",
+      "dateFull": "published 1912",
+      "sortYear": 1912,
+      "sourceLabel": "R. S. Fletcher, Hausa Sayings and Folk-Lore (1912), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/hausasayingsfolk00flet/hausasayingsfolk00flet_djvu.txt",
+      "locator": "Saying 64, with the compiler's English rendering beneath the Hausa line. The scanned text contains recognition errors.",
+      "place": "Kano, northern Nigeria",
+      "lat": 12,
+      "lng": 8.52,
+      "anchorType": "Traditional association",
+      "placeNote": "The sayings were gathered in Hausa-speaking Northern Nigeria; the text gives no place for any single saying, so the pin marks Kano, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/hausasayingsfolk00flet/hausasayingsfolk00flet_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-means",
+          "facet": "Labour as the way to eat",
+          "why": "The saying pictures the hand labouring only to pass its gains to the mouth. Work is treated as the means by which a person is fed, not as a burden in itself or a vocation.",
+          "limit": "An anonymous Hausa saying, collected and translated by a colonial-era European in 1912; the compiler adds the gloss 'One must work to eat'. Another saying in the same collection mocks manual labour as worse than slavery, so the collection holds more than one attitude to work.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "miguel-de-unamuno-desire",
       "question": "desire",
       "name": "Miguel de Unamuno",
@@ -132841,6 +144249,111 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-24"
+      }
+    },
+    {
+      "id": "sarojini-naidu-hope",
+      "question": "hope",
+      "work": "The Bird of Time, sonnet “At Twilight”",
+      "excerpt": "Laughter of children and the lyric dawn. And love's delight, profound and passionate. Winged dreams that blow their golden clarion. And hope that conquers immemorial hate.",
+      "locator": "Closing lines of the sonnet headed “On the way to Golconda”. The scanned text contains recognition errors.",
+      "name": "Sarojini Naidu",
+      "short": "Naidu",
+      "period": "1912",
+      "dateShort": "1912",
+      "dateFull": "published 1912 (The Bird of Time)",
+      "sortYear": 1912,
+      "sourceLabel": "Internet Archive scan of The Bird of Time (London: Heinemann, 1912)",
+      "sourceUrl": "https://archive.org/stream/birdoftimesongso00naidiala/birdoftimesongso00naidiala_djvu.txt",
+      "placeSource": "https://archive.org/stream/birdoftimesongso00naidiala/birdoftimesongso00naidiala_djvu.txt",
+      "place": "Hyderabad, Telangana, India",
+      "lat": 17.39,
+      "lng": 78.47,
+      "anchorType": "Documented residence",
+      "placeNote": "Naidu lived in Hyderabad when the volume was prepared, and the sonnet is headed as written on the way to Golconda. The linked scan gives the poem and its heading, not the place of composition, so the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope after despair",
+          "why": "The speaker, who had asked for death in despair, turns back to the laughter of children, to love and to winged dreams, and names the last of these ‘hope that conquers immemorial hate’. Hope is set down as a power that overcomes hatred.",
+          "limit": "A lyric poem in the speaker’s voice, tied to one mood and one scene near Golconda, not an argued view. The scan is OCR text and the sonnet’s printed title is damaged in the scan.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "sarojini-naidu-suffering",
+      "question": "suffering",
+      "work": "The Bird of Time, “The Soul’s Prayer”",
+      "excerpt": "Thou shalt drink deep of joy and fame. And love shall burn thee like a fire. And pain shall cleanse thee like a flame. To purge the dross from thy desire.",
+      "locator": "Fifth stanza of “The Soul’s Prayer”. The scanned text contains recognition errors.",
+      "name": "Sarojini Naidu",
+      "short": "Naidu",
+      "period": "1912",
+      "dateShort": "1912",
+      "dateFull": "published 1912 (The Bird of Time)",
+      "sortYear": 1912,
+      "sourceLabel": "Internet Archive scan of The Bird of Time (London: Heinemann, 1912)",
+      "sourceUrl": "https://archive.org/stream/birdoftimesongso00naidiala/birdoftimesongso00naidiala_djvu.txt",
+      "placeSource": "https://archive.org/stream/birdoftimesongso00naidiala/birdoftimesongso00naidiala_djvu.txt",
+      "place": "Hyderabad, Telangana, India",
+      "lat": 17.39,
+      "lng": 78.47,
+      "anchorType": "Documented residence",
+      "placeNote": "Naidu lived in Hyderabad when the volume was prepared, and the sonnet is headed as written on the way to Golconda. The linked scan gives the poem and its heading, not the place of composition, so the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "suffering": {
+          "score": "has-meaning",
+          "facet": "Pain as purification",
+          "why": "God’s answer in the poem promises joy and fame, the burn of love, and pain that will ‘cleanse thee like a flame’. Suffering is sent to purge the soul’s desire, so it carries a purpose.",
+          "limit": "The words are God’s reply inside a devotional poem, spoken to the poet as a child, not Naidu’s own argument. The poem is a lyric from one volume, and the scan contains recognition errors.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "sayyid-mohammed-abdullah-hassan-free-will",
+      "question": "free-will",
+      "name": "Sayyid Mohammed Abdullah Hassan (recorded by Douglas Jardine)",
+      "short": "The Sayyid",
+      "work": "Letter to the British community in Berbera",
+      "excerpt": "Praise be to God who created, who leads and misleads who gives and withholds, who raises up and casts down, who gives life and death.",
+      "period": "c. 1912",
+      "dateShort": "c. 1912",
+      "dateFull": "circa 1912, as the surrounding narrative places it",
+      "sortYear": 1912,
+      "sourceLabel": "Douglas Jardine, The Mad Mullah of Somaliland (1923), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/TheMadMullahOfSomaliland/214616_The_Madmullah_Of_Somaliland_1916_1921_djvu.txt",
+      "locator": "Chapter on the Mullah's check in the Ain Valley, the letter introduced as a “characteristically humorous letter to the British community in Berbera”.",
+      "place": "Ain Valley, northern Somalia",
+      "lat": 8.9,
+      "lng": 47,
+      "anchorType": "Approximate issuing location",
+      "placeNote": "Jardine places the Mullah in the Ain Valley when he sent the letter, but gives no exact site, so the pin is a rough point in that interior region, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/TheMadMullahOfSomaliland/214616_The_Madmullah_Of_Somaliland_1916_1921_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "free-will": {
+          "score": "determined",
+          "facet": "God leads and misleads",
+          "why": "The letter opens by praising God as the one who leads and misleads, gives and withholds, raises up and casts down. Outcomes in human lives are assigned to God's will, which puts the claim on the determined side.",
+          "limit": "This is the formal praise that opens a letter, written by a Somali religious and military leader to a colonial community, and it is a convention of Islamic letter-writing, not an argued position. The English is a translation printed by Jardine, a colonial administrator, and the letter was composed partly to gain time.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -133089,6 +144602,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "sourceLabel": "Among Congo Cannibals (London: Seeley, 1913), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/amongcongocannib00week_0/amongcongocannib00week_0_djvu.txt",
+      "placeSource": "https://archive.org/stream/amongcongocannib00week_0/amongcongocannib00week_0_djvu.txt",
+      "period": "1913 (recording from about 1882 to 1910)",
+      "dateShort": "1913",
+      "dateFull": "published 1913, from observations of about 1882 to 1910",
+      "sortYear": 1913,
+      "id": "boloki-informants-recorded-by-weeks-forgiveness",
+      "question": "forgiveness",
+      "name": "Boloki informants (recorded by John H. Weeks)",
+      "short": "Boloki",
+      "work": "Among Congo Cannibals, ch. VI, customs some curious and some cruel",
+      "excerpt": "in affairs of this kind they have a credit and debit side, i.e. the chief of Bonjoko was a great man, so it needed two deaths to expiate his.",
+      "locator": "Chapter VI, “Customs: Some Curious and Some Cruel”, account of the eight brothers of Bonjoko, paragraph beginning “If only one brother had been killed”. The scanned text contains recognition errors.",
+      "place": "Boloki country on the Upper Congo, Democratic Republic of the Congo",
+      "lat": 0.55,
+      "lng": 18.6,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Weeks lived among the Boloki on the Upper Congo from about 1890 to 1910, but the linked text does not name the town where this reply was given. The pin marks the Boloki country on the Upper Congo and the place still needs an editor’s confirmation.",
+      "review": "draft",
+      "readings": {
+        "forgiveness": {
+          "score": "justice-first",
+          "facet": "A ledger of deaths in a feud",
+          "why": "Weeks reports that in a Boloki feud deaths are reckoned as credit and debit, and a great chief's death needed two lives to expiate. A wrong is answered by measured requital, with reconciliation only after the debt is paid, which puts it at justice first.",
+          "limit": "Weeks gives one remembered feud at Bonjoko in 1890, as a missionary observer, and the rule is stated in his words, not in any named Boloki speaker's. It describes custom, not what every person or family thought right. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "delmira-agustini-desire",
       "question": "desire",
       "name": "Delmira Agustini",
@@ -133193,6 +144741,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "george-bernard-shaw-work",
+      "question": "work",
+      "name": "George Bernard Shaw",
+      "short": "Shaw",
+      "work": "Pygmalion, Act I",
+      "excerpt": "That’s my profession; also my hobby. Happy is the man who can make a living by his hobby!",
+      "period": "1913",
+      "dateShort": "1913",
+      "dateFull": "1913",
+      "sortYear": 1913,
+      "sourceLabel": "Project Gutenberg edition",
+      "sourceUrl": "https://gutenberg.pglaf.org/3/8/2/3825/3825-0.txt",
+      "locator": "Act I, the Note Taker’s answer to the Gentleman outside St. Paul’s church, Covent Garden.",
+      "place": "London, England",
+      "lat": 51.52,
+      "lng": -0.15,
+      "anchorType": "Setting named in the text",
+      "placeNote": "The play is set in London and was written there in 1912–13; the linked page gives the text, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/3/8/2/3825/3825-0.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Living by a hobby",
+          "why": "Professor Higgins says his profession is also his hobby and calls the man happy who earns his living from it. Work is valued as the thing a person would choose to do for its own sake.",
+          "limit": "The speaker is a character in a comedy, a self-satisfied phonetician who is shown elsewhere in the play as careless of other people, and the remark is a boast to a stranger. The same play has a dustman who wants money for drink and a flower girl who sells flowers to eat.",
+          "second": "settled"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -133476,6 +145059,148 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "igbo-proverbs-thomas-solitude-or-company",
+      "question": "solitude-or-company",
+      "name": "Igbo proverbs (collected by N. W. Thomas)",
+      "short": "Igbo proverbs",
+      "work": "Anthropological Report on the Ibo-speaking Peoples of Nigeria, Part III, Proverbs",
+      "excerpt": "If one man walks alone, a fly bites and kills him. A lonely man suffers.",
+      "period": "Collected 1910-1912; published 1913",
+      "dateShort": "1913",
+      "dateFull": "published 1913",
+      "sortYear": 1913,
+      "sourceLabel": "N. W. Thomas, Anthropological Report on the Ibo-speaking Peoples of Nigeria, Part III (1913), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/anthropologicalr03thomuoft/anthropologicalr03thomuoft_djvu.txt",
+      "locator": "Proverbs, no. 61, English literal rendering and gloss under the Igbo line. The scanned text contains recognition errors.",
+      "place": "Awka, Igbo country, southern Nigeria",
+      "lat": 6.21,
+      "lng": 7.07,
+      "anchorType": "Approximate collection location",
+      "placeNote": "Thomas, the colonial government anthropologist, collected the proverbs at Awka and Onitsha in 1910 to 1912, as the book’s letters A and O mark; this saying is not placed more closely, so the pin marks Awka, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/anthropologicalr03thomuoft/anthropologicalr03thomuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "solitude-or-company": {
+          "score": "company",
+          "facet": "The lonely traveller",
+          "why": "The saying says a man who walks alone is bitten and killed by a fly, and glosses it as: a lonely man suffers. Being alone is treated as a danger and a lack, which puts it on the side of company.",
+          "limit": "An anonymous Igbo proverb collected at Awka and Onitsha and put into English by a colonial government anthropologist, who also supplies the second sentence as his gloss. A variant on the next lines says one thing or one man does not walk alone.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "igbo-proverbs-thomas-wisdom",
+      "question": "wisdom",
+      "name": "Igbo proverbs (collected by N. W. Thomas)",
+      "short": "Igbo proverbs",
+      "work": "Anthropological Report on the Ibo-speaking Peoples of Nigeria, Part III, Proverbs",
+      "excerpt": "They advise a wise man and he knows, but a fool waves his hand towards the bush.",
+      "period": "Collected 1910-1912; published 1913",
+      "dateShort": "1913",
+      "dateFull": "published 1913",
+      "sortYear": 1913,
+      "sourceLabel": "N. W. Thomas, Anthropological Report on the Ibo-speaking Peoples of Nigeria, Part III (1913), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/anthropologicalr03thomuoft/anthropologicalr03thomuoft_djvu.txt",
+      "locator": "Proverbs, no. 2, English literal rendering under the Igbo line. The scanned text contains recognition errors.",
+      "place": "Awka, Igbo country, southern Nigeria",
+      "lat": 6.21,
+      "lng": 7.07,
+      "anchorType": "Approximate collection location",
+      "placeNote": "Thomas, the colonial government anthropologist, collected the proverbs at Awka and Onitsha in 1910 to 1912, as the book’s letters A and O mark; this saying is not placed more closely, so the pin marks Awka, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/anthropologicalr03thomuoft/anthropologicalr03thomuoft_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "teachers-and-books",
+          "facet": "Advice heard or refused",
+          "why": "The saying separates the wise man, who understands when advised, from the fool, who waves advice away. Wisdom is shown in taking in what others tell one.",
+          "limit": "An anonymous Igbo proverb given in English by a colonial government anthropologist, who prints a variant from Onitsha beside it. It treats advice as the test of wisdom and does not say whether wisdom itself comes from teaching or from experience.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "jose-ingenieros-enough",
+      "question": "enough",
+      "name": "José Ingenieros",
+      "short": "Ingenieros",
+      "work": "El hombre mediocre, Los caracteres mediocres",
+      "excerpt": "Los bienes que tenemos son la base de nuestra independencia; los que deseamos son la cadena remachada sobre nuestra esclavitud.",
+      "translation": "The goods we have are the basis of our independence; those we desire are the chain riveted on our slavery.",
+      "period": "1913",
+      "dateShort": "1913",
+      "dateFull": "1913",
+      "sortYear": 1913,
+      "sourceLabel": "El hombre mediocre (1913 edition), Spanish Wikisource",
+      "sourceUrl": "https://es.wikisource.org/wiki/El_hombre_mediocre_(1913)/Los_caracteres_mediocres",
+      "locator": "Chapter “Los caracteres mediocres”, section IV, “La dignidad”, the paragraph beginning “Enseñaban los estoicos el secreto de la dignidad”. The scanned text contains recognition errors.",
+      "place": "Buenos Aires, Argentina",
+      "lat": -34.6,
+      "lng": -58.45,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Ingenieros lived and taught in Buenos Aires, and the book appeared in 1913 (published in Argentina and Spain per the linked page); the place of writing is not stated there, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/El_hombre_mediocre_(1913)/Los_caracteres_mediocres",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "very-little",
+          "facet": "Goods held and goods desired",
+          "why": "The essay says the goods a person has give independence, while the goods still desired bind him like a chain. Wanting more is treated as bondage, and the Stoic lesson in the same lines is to be content with what one has, which places the passage at very little.",
+          "limit": "A moralizing essay that adds that wealth only adds grace to cultivated minds and makes the vulgar insolent, so it is a claim about dignity, not a figure for how much is enough. The text is a scan with recognition errors, and the English in the translation field is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "jose-ingenieros-forgiveness",
+      "question": "forgiveness",
+      "name": "José Ingenieros",
+      "short": "Ingenieros",
+      "period": "1913",
+      "dateShort": "1913",
+      "dateFull": "published 1913",
+      "sortYear": 1913,
+      "sourceLabel": "Project Gutenberg text of El hombre mediocre (Spanish, 1913 edition)",
+      "sourceUrl": "https://gutenberg.pglaf.org/6/4/9/7/64974/64974-0.txt",
+      "place": "Buenos Aires, Argentina",
+      "lat": -34.62,
+      "lng": -58.5,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Ingenieros lived and taught in Buenos Aires when the book appeared in 1913; the linked text does not say where it was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/6/4/9/7/64974/64974-0.txt",
+      "review": "draft",
+      "work": "El hombre mediocre, section “Los senderos de la virtud: el corazón y el cerebro”",
+      "excerpt": "Está bien perdonar una vez y sería inicuo no perdonar ninguna; pero el que perdona dos veces se hace cómplice de los malvados.",
+      "translation": "It is good to forgive once and it would be wicked to forgive none; but whoever forgives twice becomes an accomplice of the wicked.",
+      "locator": "Paragraph beginning “«Buenismo» es la moral de los pequeños virtuosos”, in the section on the paths of virtue.",
+      "readings": {
+        "forgiveness": {
+          "score": "when-earned",
+          "facet": "Pardon within a measure",
+          "why": "The author allows forgiveness once and condemns both refusing it altogether and granting it twice. Pardon is right only within a measure, which is the conditional position on the scale.",
+          "limit": "The author is arguing against what he calls the morality of systematic pardon, in a book that praises the self-reliant idealist, and the one-and-two count is a rhetorical rule of thumb, not a worked-out doctrine. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "jose-ingenieros-given-or-made",
       "question": "given-or-made",
       "name": "José Ingenieros",
@@ -133509,6 +145234,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "jose-ingenieros-work",
+      "question": "work",
+      "name": "José Ingenieros",
+      "short": "Ingenieros",
+      "work": "El hombre mediocre, Los caracteres mediocres",
+      "excerpt": "El trabajo, creando el hábito del esfuerzo, sería la mejor escuela del carácter; pero la sociedad enseña á odiarlo, imponiéndolo precozmente",
+      "translation": "Work, by creating the habit of effort, would be the best school of character; but society teaches people to hate it, imposing it too early.",
+      "period": "1913",
+      "dateShort": "1913",
+      "dateFull": "1913",
+      "sortYear": 1913,
+      "sourceLabel": "El hombre mediocre (1913 edition), Spanish Wikisource",
+      "sourceUrl": "https://es.wikisource.org/wiki/El_hombre_mediocre_(1913)/Los_caracteres_mediocres",
+      "locator": "Chapter “Los caracteres mediocres”, section II, “La domesticación de los mediocres”, the paragraph beginning “El trabajo, creando el hábito del esfuerzo”. The scanned text contains recognition errors.",
+      "place": "Buenos Aires, Argentina",
+      "lat": -34.6,
+      "lng": -58.45,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Ingenieros lived and taught in Buenos Aires, and the book appeared in 1913 (published in Argentina and Spain per the linked page); the place of writing is not stated there, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/El_hombre_mediocre_(1913)/Los_caracteres_mediocres",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Work as the school of character",
+          "why": "The essay says work would be the best school of character, forming the habit of effort, and blames society for making it hateful. Work is judged good in itself for what it makes of a person, which places the passage at a calling.",
+          "limit": "The sentence is a complaint about how work is imposed on the young by hunger or avarice, and the essay adds that it can be loved only when it suits a person's tastes and aptitudes. The text is a scan with recognition errors, and the English in the translation field is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -136787,6 +148548,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "great-law-of-the-iroquois-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "The Great Law of the Iroquois (Gayanashagowa)",
+      "short": "Great Law",
+      "work": "The Constitution of the Five Nations, Dekanawida's charge to the new chiefs",
+      "excerpt": "Never consider your own interests but work to benefit the people and for the generations not yet born.",
+      "period": "Traditional; written version published 1916",
+      "dateShort": "1916",
+      "dateFull": "oral tradition of uncertain age, written version published in 1916",
+      "sortYear": 1916,
+      "sourceLabel": "Arthur C. Parker, The Constitution of the Five Nations (New York State Museum Bulletin 184, 1916), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/constitutionoffi00park/constitutionoffi00park_djvu.txt",
+      "locator": "Narrative of the establishment of the Great Peace, Dekanawida's address after the chiefs are given their new names, ending “All your authority shall come from it”. The scanned text contains recognition errors.",
+      "place": "Onondaga Nation, near Syracuse, New York, United States",
+      "lat": 42.95,
+      "lng": -76.15,
+      "anchorType": "Traditional association",
+      "placeNote": "By tradition the Great Peace was established at the council fire at Onondaga, the central place of the League. The coordinates are approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/constitutionoffi00park/constitutionoffi00park_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "others",
+          "facet": "Leaders and the unborn generations",
+          "why": "The chiefs are told never to consider their own interests and to work for the people and for generations not yet born. The good of others, including those yet unborn, comes ahead of one's own.",
+          "limit": "A charge to hereditary chiefs of the Haudenosaunee League, not a rule for everyone, and the text is a written version recorded from oral tradition in the late 19th century and printed by Arthur C. Parker in 1916; the dating of the League itself is uncertain. The passage presents the charge as spoken by the founder Dekanawida.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "henry-lawson-love",
       "question": "love",
       "name": "Henry Lawson",
@@ -136854,6 +148650,78 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-27"
+      }
+    },
+    {
+      "id": "jose-de-diego-death",
+      "question": "death",
+      "name": "José de Diego",
+      "short": "De Diego",
+      "work": "Cantos de rebeldía",
+      "excerpt": "El combate no es muerte, cuando advierte una vida inmortal, y no es suicida quién la inmortalidad busca en la muerte",
+      "translation": "Battle is not death when it sees an immortal life, and he is no suicide who seeks immortality in death.",
+      "period": "1916",
+      "dateShort": "1916",
+      "dateFull": "1916",
+      "sortYear": 1916,
+      "sourceLabel": "1916 edition (Maucci), scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/cantosderebeld00dieg/cantosderebeld00dieg_djvu.txt",
+      "locator": "Stanza of the patriotic poem near the end of the volume, ending “si hay que morir, muramos por la vida”. The scanned text contains recognition errors.",
+      "place": "San Juan, Puerto Rico",
+      "lat": 18.4,
+      "lng": -66.07,
+      "anchorType": "Approximate residence",
+      "placeNote": "José de Diego, a Puerto Rican lawyer and poet, lived mostly in San Juan, and the volume was printed in Barcelona; the linked scan does not state where the poem was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/cantosderebeld00dieg/cantosderebeld00dieg_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "continues",
+          "facet": "Dying for an immortal life",
+          "why": "The poet says that a fighter who looks to an immortal life does not die in the battle, and that seeking immortality through death is no self-destruction. Death is presented as a passage to continued life, which puts it at continues.",
+          "limit": "The lines are from a patriotic poem urging struggle for the Antillean homeland, so the immortality may be partly that of memory and the nation as well as of the soul. The English is the atlas’s own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "jose-de-diego-hope",
+      "question": "hope",
+      "name": "José de Diego",
+      "short": "De Diego",
+      "work": "Cantos de rebeldía",
+      "excerpt": "la verde luz de la esperanza brilla, a través de los tiempos infinitos en el curso triunfante de la vida",
+      "translation": "the green light of hope shines, through infinite times, in the triumphant course of life.",
+      "period": "1916",
+      "dateShort": "1916",
+      "dateFull": "1916",
+      "sortYear": 1916,
+      "sourceLabel": "1916 edition (Maucci), scanned text at the Internet Archive",
+      "sourceUrl": "https://archive.org/stream/cantosderebeld00dieg/cantosderebeld00dieg_djvu.txt",
+      "locator": "Stanza beginning “Allá, en el horizonte de los mares”, in the poem on the Antilles about two-thirds through the first part of the volume. The scanned text contains recognition errors.",
+      "place": "San Juan, Puerto Rico",
+      "lat": 18.4,
+      "lng": -66.07,
+      "anchorType": "Approximate residence",
+      "placeNote": "José de Diego, a Puerto Rican lawyer and poet, lived mostly in San Juan, and the volume was printed in Barcelona; the linked scan does not state where the poem was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/cantosderebeld00dieg/cantosderebeld00dieg_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope as a guiding light",
+          "why": "The poet pictures hope as a light that shines on the horizon through all time and goes with the triumphant course of life. Hope is treated as a source of confidence and onward movement, which puts it at a strength.",
+          "limit": "The lines are a rhetorical image in a patriotic poem about the Antilles, so hope here is collective and political, and the poem does not weigh its dangers. The English is the atlas’s own unreviewed translation, and the scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -137200,6 +149068,41 @@ window.PILOT_EVIDENCE={
           "facet": "Learning to use a thing through misuse",
           "why": "The speaker says proper use is learned only by first misusing a thing, and credits his own freedom, with its small mischiefs, for what he learnt. Learning through trial and error places the passage with wisdom from experience.",
           "limit": "A memoir of boyhood, about learning to use freedom rather than wisdom in general, and written against rigid schooling. The English is a 1917 translation of the Bengali memoir by Surendranath Tagore.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "ae-george-russell-wisdom",
+      "question": "wisdom",
+      "name": "AE (George William Russell)",
+      "short": "AE",
+      "work": "The Candle of Vision, chapter “Retrospect”",
+      "excerpt": "We may indeed have a personal wisdom, but spiritual vision is not to speak of as ours any more than we can say at the rising of the sun: “ This glory is mine.”",
+      "period": "1918",
+      "dateShort": "1918",
+      "dateFull": "1918",
+      "sortYear": 1918,
+      "sourceLabel": "The Candle of Vision (Macmillan, 1918), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/candleofvision0000ae/candleofvision0000ae_djvu.txt",
+      "locator": "Chapter “Retrospect”, in the paragraph beginning “Yet such is human nature that I still felt vanity”. The scanned text contains recognition errors.",
+      "place": "Dublin, Ireland",
+      "lat": 53.34,
+      "lng": -6.26,
+      "anchorType": "Approximate writing association",
+      "placeNote": "AE lived and worked in Dublin, where he edited the Irish Homestead and later the Irish Statesman, and the book was published in 1918; the linked text does not state where it was written, so the place still needs an editor’s confirmation.",
+      "placeSource": "https://en.wikipedia.org/wiki/George_William_Russell",
+      "review": "draft",
+      "readings": {
+        "wisdom": {
+          "score": "within-or-above",
+          "facet": "Spiritual vision not owned",
+          "why": "The writer separates a personal wisdom from spiritual vision, which he says is no more his than the sunrise. Wisdom of the deepest kind is received from a source beyond the self, not learned from teachers or from experience.",
+          "limit": "A mystical memoir by the Irish poet and painter AE, who describes his own visions in a Theosophical idiom. The sentence reports his view of his own experience and is not offered as an argument; the OCR text prints a space after the opening quotation mark.",
           "second": "agreed"
         }
       },
@@ -137565,6 +149468,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "franz-kafka-hope",
+      "question": "hope",
+      "name": "Franz Kafka",
+      "short": "Kafka",
+      "work": "Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg (Zürau aphorisms)",
+      "excerpt": "da du aber einen steilen Abhang hinaufkletterst, so steil etwa, wie du selbst von unten gesehn bist, können die Rückschritte auch nur durch die Bodenbeschaffenheit verursacht sein, und du mußt nicht verzweifeln.",
+      "translation": "but since you are climbing a steep slope, as steep as you yourself look from below, the setbacks may be caused only by the nature of the ground, and you must not despair.",
+      "period": "1917-1918 (published 1931)",
+      "dateShort": "1917-18",
+      "dateFull": "written 1917 to 1918, published after his death in 1931",
+      "sortYear": 1918,
+      "sourceLabel": "German original, Wikisource (de)",
+      "sourceUrl": "https://de.wikisource.org/wiki/Betrachtungen_%C3%BCber_S%C3%BCnde,_Leid,_Hoffnung_und_den_wahren_Weg",
+      "locator": "Aphorism 14, beginning “Gingest du über eine Ebene”.",
+      "place": "Zürau (Siřem), Bohemia, now Czechia",
+      "lat": 50.33,
+      "lng": 13.75,
+      "anchorType": "Documented writing location",
+      "placeNote": "Kafka wrote the notes from which the Zürau aphorisms were extracted while staying in the Bohemian village of Zürau (Siřem) after his tuberculosis diagnosis of August 1917, according to the biography article.",
+      "placeSource": "https://de.wikisource.org/wiki/Betrachtungen_%C3%BCber_S%C3%BCnde,_Leid,_Hoffnung_und_den_wahren_Weg",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Not despairing at setbacks",
+          "why": "The aphorism tells the climber, whose slope is steep, that setbacks may come from the ground itself and that he must not despair. Hope is treated as something to be kept up against discouragement.",
+          "limit": "A private notebook aphorism, addressed to “you”, published after the author’s death; the English is the atlas’s own unreviewed translation. The sentence is the second half of a comparison with walking on a plain, and the aphorisms elsewhere deny hope for “us”.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -138541,6 +150480,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "crashing-thunder-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "Crashing Thunder (Sam Blowsnake, recorded by Paul Radin)",
+      "short": "Crashing Thunder",
+      "work": "The Autobiography of a Winnebago Indian, section 32",
+      "excerpt": "The one called Earthmaker (God) is a spirit and that is what I felt and saw. All of us sitting there, we had all together one spirit or soul",
+      "period": "Written c. 1912; published 1920",
+      "dateShort": "1920",
+      "dateFull": "written down about 1912, published in 1920",
+      "sortYear": 1920,
+      "sourceLabel": "Paul Radin, The Autobiography of a Winnebago Indian (University of California Publications, 1920), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/autobiographyofw00blowrich/autobiographyofw00blowrich_djvu.txt",
+      "locator": "Section 32, “I see Earthmaker (God) and have other visions”, paragraph beginning “Then again I prayed to Earthmaker”. The scanned text contains recognition errors.",
+      "place": "Winnebago (Ho-Chunk) country, Wisconsin, United States",
+      "lat": 44.3,
+      "lng": -90.85,
+      "anchorType": "Approximate association",
+      "placeNote": "Radin collected the text among the Winnebago of Wisconsin and Nebraska before 1913; the exact spot is not given in the linked text, so the pin is a general Wisconsin Ho-Chunk location and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/autobiographyofw00blowrich/autobiographyofw00blowrich_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "Earthmaker as a shared spirit",
+          "why": "The speaker says that what he met in the peyote meeting was Earthmaker, a spirit, and that all those present shared one spirit or soul. A real divine spirit is affirmed, known by direct experience.",
+          "limit": "An autobiography written down in Winnebago by the speaker for the anthropologist Paul Radin around 1912 and printed in English translation in 1920; Radin's translation and editing shape the wording. The vision belongs to the peyote religion that the speaker had newly joined, and Radin's notes say the identification of Earthmaker with God was itself a recent development.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "george-santayana-solitude-or-company",
       "question": "solitude-or-company",
       "name": "George Santayana",
@@ -138861,6 +150835,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "ila-informants-self-or-others-first",
+      "question": "self-or-others-first",
+      "name": "Ila informants (recorded by Edwin W. Smith and Andrew Murray Dale)",
+      "short": "Ila informants",
+      "work": "The Ila-speaking Peoples of Northern Rhodesia, Vol. II, chapter XXVII (Proverbs, Riddles, and Conundrums)",
+      "excerpt": "The work of a chief doesn't prevent one from hunting out one's own fleas",
+      "period": "Collected c. 1902–1919; published 1920",
+      "dateShort": "1920",
+      "dateFull": "1920",
+      "sortYear": 1920,
+      "sourceLabel": "E. W. Smith and A. M. Dale, The Ila-speaking Peoples of Northern Rhodesia (1920), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/ilaspeakingpeopl02edwi/ilaspeakingpeopl02edwi_djvu.txt",
+      "locator": "Vol. II, chapter XXVII, section I “Proverbs”, paragraph beginning “Another series of proverbs urges the necessity of a man looking out for himself”.",
+      "place": "Ila country near Namwala, Zambia",
+      "lat": -15.75,
+      "lng": 26.45,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "The authors were missionaries among the Ba-ila of the Kafue flats in what was then Northern Rhodesia; the book gives the words of men of the region. The linked text names no single village for this remark, so the pin marks Namwala, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/ilaspeakingpeopl02edwi/ilaspeakingpeopl02edwi_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "self-or-others-first": {
+          "score": "self",
+          "facet": "Minding one's own fleas",
+          "why": "The proverb says that service to a chief leaves a person free, and entitled, to see to his own affairs. It puts one's own interests first, even while serving others.",
+          "limit": "The authors file this with proverbs urging a man to look out for himself and get all he can, and they describe the Ba-ila as hard on each other in such matters. The English is the authors' rendering of an Ila saying, so the sense of “fleas” as petty personal business comes from their gloss.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "ila-informants-suffering",
       "question": "suffering",
       "name": "Ila informants (recorded by Edwin W. Smith and Andrew Murray Dale)",
@@ -139035,6 +151044,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "karel-capek-work",
+      "question": "work",
+      "name": "Karel Čapek",
+      "short": "Čapek",
+      "work": "R.U.R. (Rossum’s Universal Robots), Act I, Paul Selver translation",
+      "excerpt": "There will be no poverty. All work will be done by living machines. Everybody will be free from worry and liberated from the degradation of labor.",
+      "period": "1920 (play), English translation 1923",
+      "dateShort": "1920",
+      "dateFull": "1920",
+      "sortYear": 1920,
+      "sourceLabel": "Paul Selver translation, Project Gutenberg (mirror)",
+      "sourceUrl": "https://gutenberg.pglaf.org/5/9/1/1/59112/59112-0.txt",
+      "locator": "Act I, Domin’s reply to Helena and Alquist about what the Robots will bring.",
+      "place": "Prague, Czech Republic",
+      "lat": 50.08,
+      "lng": 14.43,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Čapek lived and worked in Prague, where the play was first staged at the National Theatre in January 1921. The linked page is the play text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://gutenberg.pglaf.org/5/9/1/1/59112/59112-0.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-burden",
+          "facet": "Freedom from labour",
+          "why": "Domin describes a world in which machines do all work so that people are freed from labour, which he calls degrading. Work is treated as a burden to be escaped.",
+          "limit": "The speaker is a character in a stage play whose plan ends in catastrophe, and the play as a whole questions his view; Alquist, who works with his hands, answers him. These are not Čapek’s own words.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -139754,6 +151798,41 @@ window.PILOT_EVIDENCE={
           "facet": "Life bound up with the earth",
           "why": "Aua says that among his people everything is bound up with the earth they live on, and he sets this against a single spirit in the sky above nature. Human life is tied into the world around it, not set over it.",
           "limit": "The words are Rasmussen's translation of Aua's answer, and the point is made to explain the soul, not to argue about human place in nature. Aua also says hunters must fight the weather to wrest food from land and sea.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "aua-iglulik-inuit-truth",
+      "question": "truth",
+      "name": "Aua (Iglulik Inuit, recorded by Knud Rasmussen)",
+      "short": "Aua",
+      "work": "Intellectual Culture of the Iglulik Eskimos, chapter on religious ideas",
+      "excerpt": "We do not know how, we cannot say why, but we keep those rules in order that we may live untroubled. And so ignorant are we in spite of all our shamans, that we fear everything unfamiliar.",
+      "period": "Spoken 1921-22; published 1929",
+      "dateShort": "1921-22",
+      "dateFull": "Spoken in 1921-22 and published in 1929",
+      "sortYear": 1922,
+      "sourceLabel": "Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos (Report of the Fifth Thule Expedition, vol. 7), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/intellectualcult00rasm_1/intellectualcult00rasm_1_djvu.txt",
+      "locator": "Chapter on religious ideas, “We do not believe, we fear”, in Aua's speech after the words “We fear the souls of dead human beings”. The scanned text contains recognition errors.",
+      "place": "Danish Island area, Melville Peninsula, Nunavut, Canada",
+      "lat": 66.5,
+      "lng": -84,
+      "anchorType": "Documented winter camp",
+      "placeNote": "Rasmussen spent the winter of 1921-22 with Aua's household in the Lyon Inlet and Danish Island region of the Melville Peninsula. The coordinates are approximate for the camp area; the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/intellectualcult00rasm_1/intellectualcult00rasm_1_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "truth": {
+          "score": "not-knowable",
+          "facet": "Rules kept without knowing why",
+          "why": "Aua says the people cannot say how or why their rules hold and are ignorant even with their shamans, so they keep the rules and fear what is unfamiliar. Reasons for how things are lie out of reach.",
+          "limit": "Aua speaks through Rasmussen's English rendering of a conversation. His reply was to Rasmussen's question about belief and comes with the remark that the people “do not believe, we fear”; it describes his community's practice, not a settled theory of knowledge. The scanned text contains recognition errors.",
           "second": "agreed"
         }
       },
@@ -140639,6 +152718,76 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "katanga-bantu-informants-recorded-by-campbell-enough",
+      "question": "enough",
+      "name": "Katanga Bantu informants (recorded by Dugald Campbell)",
+      "short": "Katanga Bantu",
+      "work": "In the Heart of Bantuland, ch. on theology and religion",
+      "excerpt": "He sings the song of plenty, With his bins and baskets full, With his beer pot never empty, And a quiet life on a stool.",
+      "locator": "Chapter on secret societies and guilds, the song headed “Song of the Blacksmith”. The scanned text contains recognition errors.",
+      "sourceLabel": "In the Heart of Bantuland (London: Seeley, Service, 1922), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/inheartofbantul00camp/inheartofbantul00camp_djvu.txt",
+      "period": "1922 (recording from about 1890 to 1920)",
+      "dateShort": "1922",
+      "dateFull": "published 1922, from observations of about 1890 to 1920",
+      "sortYear": 1922,
+      "place": "Bunkeya, Katanga, Democratic Republic of the Congo",
+      "lat": -10.4,
+      "lng": 26.97,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Campbell, a Plymouth Brethren missionary, worked in Katanga (Garenganze) from the 1890s, and the book names Bunkeya as the capital of the region. The linked text does not place each saying at one village, so the pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/inheartofbantul00camp/inheartofbantul00camp_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "enough": {
+          "score": "the-more-the-better",
+          "facet": "The blacksmith's song of plenty",
+          "why": "The smiths' song praises the smith for his full bins and baskets and his beer pot that is never empty. Abundance is sung as the good thing, which places the passage at the more the better.",
+          "limit": "A guild song of blacksmiths as written down and translated by a missionary, with no named singer and no date; it celebrates a craft's plenty, not a doctrine of wealth. The same song says a lazy man never gets any. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "katanga-bantu-informants-recorded-by-campbell-work",
+      "question": "work",
+      "name": "Katanga Bantu informants (recorded by Dugald Campbell)",
+      "short": "Katanga Bantu",
+      "work": "In the Heart of Bantuland, ch. on theology and religion",
+      "excerpt": "Work and toil, my brother, Oh yes, for work is good. If it’s your own little job, my brother, Work, for work is good.",
+      "locator": "Chapter on secret societies and guilds, the song headed “Coppersmith’s Song”. The scanned text contains recognition errors.",
+      "sourceLabel": "In the Heart of Bantuland (London: Seeley, Service, 1922), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/inheartofbantul00camp/inheartofbantul00camp_djvu.txt",
+      "period": "1922 (recording from about 1890 to 1920)",
+      "dateShort": "1922",
+      "dateFull": "published 1922, from observations of about 1890 to 1920",
+      "sortYear": 1922,
+      "place": "Bunkeya, Katanga, Democratic Republic of the Congo",
+      "lat": -10.4,
+      "lng": 26.97,
+      "anchorType": "Approximate fieldwork association",
+      "placeNote": "Campbell, a Plymouth Brethren missionary, worked in Katanga (Garenganze) from the 1890s, and the book names Bunkeya as the capital of the region. The linked text does not place each saying at one village, so the pin is approximate and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/inheartofbantul00camp/inheartofbantul00camp_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "A coppersmith's work song",
+          "why": "The coppersmiths' guild song urges a brother to work and says twice that work is good, without naming any wage or reward. Work is praised as good in itself, which places the passage at a calling.",
+          "limit": "A guild song as written down and translated by a missionary, with no named singer and no date; the line about “your own little job” suggests pride in a craft, and the singers' wider view of toil is not given. The scanned text contains recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -142466,6 +154615,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "james-aggrey-recorded-by-edwin-smith-ultimate-reality",
+      "question": "ultimate-reality",
+      "name": "James Aggrey (recorded by Edwin W. Smith)",
+      "short": "Aggrey",
+      "work": "Aggrey of Africa, chapter on Black and White",
+      "excerpt": "Every African knows a God immortal, majestic, Who is above other and less powerful gods, an unfailing Friend, a Father-Mother God.",
+      "period": "Before 1927; quoted 1929",
+      "dateShort": "by 1927",
+      "dateFull": "spoken before his death in 1927, printed in 1929",
+      "sortYear": 1925,
+      "sourceLabel": "Edwin W. Smith, Aggrey of Africa (1929), Internet Archive full text",
+      "sourceUrl": "https://archive.org/stream/aggreyofafricast0000edwi/aggreyofafricast0000edwi_djvu.txt",
+      "locator": "Block quotation introduced by “Aggrey used to say”, in the chapter on Black and White. The scanned text contains recognition errors.",
+      "place": "Accra, Gold Coast (now Ghana)",
+      "lat": 5.62,
+      "lng": -0.2,
+      "anchorType": "Approximate teaching association",
+      "placeNote": "The source gives no place for this saying. Aggrey, born at Anomabu, helped found Achimota College near Accra in 1924 to 1927, so the pin marks Accra, and the place still needs an editor’s confirmation.",
+      "placeSource": "https://archive.org/stream/aggreyofafricast0000edwi/aggreyofafricast0000edwi_djvu.txt",
+      "review": "draft",
+      "readings": {
+        "ultimate-reality": {
+          "score": "ultimate-real",
+          "facet": "One God known across Africa",
+          "why": "The speaker says that every African knows one God above all lesser gods, and calls that God a friend and a parent. This affirms an ultimate reality and says it is already known in African religion.",
+          "limit": "The words are Aggrey’s as quoted in a 1929 biography by Edwin Smith, who adds that they may be coloured by Christian belief; the original occasion and date are not given. Aggrey was a Gold Coast educator and Methodist minister, so the claim is made by a Christian speaking about African religion in general.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "john-dewey",
       "question": "relationships",
       "name": "John Dewey",
@@ -143410,6 +155594,42 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "jose-carlos-mariategui-hope",
+      "question": "hope",
+      "name": "José Carlos Mariátegui",
+      "short": "Mariátegui",
+      "work": "Siete ensayos de interpretación de la realidad peruana, II (El problema del indio)",
+      "excerpt": "No es la civilización, no es el alfabeto del blanco, lo que levanta el alma del indio. Es el mito, es la idea de la revolución socialista. La esperanza indígena es absolutamente revolucionaria.",
+      "translation": "It is not civilisation, not the white man’s alphabet, that lifts the soul of the Indian. It is the myth, the idea of socialist revolution. Indigenous hope is absolutely revolutionary.",
+      "period": "1928",
+      "dateShort": "1928",
+      "dateFull": "published 1928",
+      "sortYear": 1928,
+      "sourceLabel": "Spanish Wikisource, Siete ensayos de interpretación de la realidad peruana",
+      "sourceUrl": "https://es.wikisource.org/wiki/7_ensayos_de_interpretación_de_la_realidad_peruana/El_problema_del_indio",
+      "locator": "Section on the indigenous movement, the paragraph after the one that quotes “La fe en el resurgimiento indígena no proviene de un proceso de ‘occidentalización’”.",
+      "place": "Lima, Peru",
+      "lat": -12.05,
+      "lng": -77.04,
+      "anchorType": "Approximate writing association",
+      "placeNote": "Mariátegui lived and published his journal Amauta in Lima in the late 1920s, and the essays first appeared in articles there. The linked page gives the text only; the place still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/7_ensayos_de_interpretación_de_la_realidad_peruana/El_problema_del_indio",
+      "review": "draft",
+      "readings": {
+        "hope": {
+          "score": "a-strength",
+          "facet": "Hope as a revolutionary myth",
+          "why": "The essayist holds that what raises the spirit of the Andean peasant is a myth of revolution, and calls the peasants’ hope a revolutionary force. Hope is treated as the power that moves people to act, so the passage sits at hope as a strength.",
+          "limit": "A political essay by a Marxist critic writing about a population he did not belong to, and the claim is partly a strategy for organising, since he calls the idea a myth. The same chapter recalls an earlier generation’s hope in moral appeals to the landowners as having failed. The English is the atlas’s own unreviewed translation.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "jose-carlos-mariategui-meaning",
       "question": "meaning",
       "name": "José Carlos Mariátegui",
@@ -143443,6 +155663,42 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-28"
+      }
+    },
+    {
+      "id": "jose-carlos-mariategui-work",
+      "question": "work",
+      "name": "José Carlos Mariátegui",
+      "short": "Mariátegui",
+      "work": "Siete ensayos de interpretación de la realidad peruana, IV (El proceso de la instrucción pública)",
+      "excerpt": "La sociedad lucha por organizarse como una sociedad de trabajadores, de productores. No puede, por tanto, considerar el trabajo como una servidumbre. Tiene que exaltarlo y ennoblecerlo.",
+      "translation": "Society is struggling to organise itself as a society of workers and producers. It cannot, therefore, regard work as servitude. It has to exalt and ennoble it.",
+      "period": "1928",
+      "dateShort": "1928",
+      "dateFull": "1928",
+      "sortYear": 1928,
+      "sourceLabel": "Spanish Wikisource, text of the first edition (Editorial Minerva, Lima, 1928)",
+      "sourceUrl": "https://es.wikisource.org/wiki/7_ensayos_de_interpretación_de_la_realidad_peruana/El_proceso_de_la_instrucción_pública",
+      "locator": "Fourth essay, El proceso de la instrucción pública, in the passage answering Deustua's view of work, the paragraph beginning “Este concepto del trabajo”, after the quotation ending “la libertad que constituye el fin y el contenido de la educación”.",
+      "place": "Lima, Peru",
+      "lat": -12.05,
+      "lng": -77.03,
+      "anchorType": "Documented writing location",
+      "placeNote": "Mariátegui lived in Lima while writing the essays in 1927–28 for his journal Amauta; the Siete ensayos were published there in 1928. The linked page gives the text only; the exact pin still needs an editor’s confirmation.",
+      "placeSource": "https://es.wikisource.org/wiki/7_ensayos_de_interpretación_de_la_realidad_peruana/El_proceso_de_la_instrucción_pública",
+      "review": "draft",
+      "readings": {
+        "work": {
+          "score": "a-calling",
+          "facet": "Work as ennobling, not servitude",
+          "why": "The author says a society of workers must not treat work as servitude and must exalt and ennoble it. Work is held up as good in itself and not as a burden to escape.",
+          "limit": "The English is the atlas's own unreviewed translation. The passage argues against a Peruvian educator, Deustua, who held that work enslaves the soul, and it sits in a Marxist essay on public education, so it speaks for a society of workers, not for every job.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -144152,6 +156408,76 @@ window.PILOT_EVIDENCE={
           "facet": "Work as a cure for boredom",
           "why": "Russell says work is desirable first of all as a preventive of boredom, since even dull necessary work is less wearying than having nothing to do. Work is valued for the benefit it brings to the worker, which makes it a means.",
           "limit": "The chapter adds that work also gives chances of success and, when interesting, a higher satisfaction, so the passage names only the first of several goods. It is a twentieth-century essay on personal happiness, written for readers with paid employment in mind; the scanned text has recognition errors.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "bhagat-singh-death",
+      "question": "death",
+      "name": "Bhagat Singh",
+      "short": "Bhagat Singh",
+      "work": "Why I Am an Atheist",
+      "excerpt": "I, or to be more precise, my soul, as interpreted in the metaphysical terminology shall all be finished there. Nothing further.",
+      "period": "Written in Lahore Central Jail, October 1930; first published 1931",
+      "dateShort": "1930",
+      "dateFull": "October 1930",
+      "sortYear": 1930,
+      "sourceLabel": "Marxists Internet Archive",
+      "sourceUrl": "https://www.marxists.org/archive/bhagat-singh/1930/10/05.htm",
+      "locator": "Paragraph beginning “But, what am I to expect?”, in the sentences after “that will be the last moment”.",
+      "place": "Lahore Central Jail, Lahore (present-day Pakistan)",
+      "lat": 31.55,
+      "lng": 74.33,
+      "anchorType": "Documented writing location",
+      "placeNote": "The essay was written while Bhagat Singh was held in Lahore Central Jail awaiting execution. The jail no longer stands; the pin marks central Lahore.",
+      "placeSource": "https://www.marxists.org/archive/bhagat-singh/1930/10/05.htm",
+      "review": "draft",
+      "readings": {
+        "death": {
+          "score": "ends",
+          "facet": "The last moment at the gallows",
+          "why": "Written by a man expecting execution, the lines say that at the gallows the self, soul included, is finished, with nothing after. Death is the end.",
+          "limit": "The words are Bhagat Singh's own, set in a political essay on atheism written under sentence of death; the confidence belongs to a man defending a materialist position, and the sentence is about his own end, not a general argument.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
+      "id": "bhagat-singh-nature",
+      "question": "nature",
+      "name": "Bhagat Singh",
+      "short": "Bhagat Singh",
+      "work": "Why I Am an Atheist",
+      "excerpt": "We believe in nature and the whole progressive movement aims at the domination of man over nature for his service.",
+      "period": "Written in Lahore Central Jail, October 1930; first published 1931",
+      "dateShort": "1930",
+      "dateFull": "October 1930",
+      "sortYear": 1930,
+      "sourceLabel": "Marxists Internet Archive",
+      "sourceUrl": "https://www.marxists.org/archive/bhagat-singh/1930/10/05.htm",
+      "locator": "Paragraph beginning “I think I am convinced to the extent of questioning the soundness of the old faith”.",
+      "place": "Lahore Central Jail, Lahore (present-day Pakistan)",
+      "lat": 31.55,
+      "lng": 74.33,
+      "anchorType": "Documented writing location",
+      "placeNote": "The essay was written while Bhagat Singh was held in Lahore Central Jail awaiting execution. The jail no longer stands; the pin marks central Lahore.",
+      "placeSource": "https://www.marxists.org/archive/bhagat-singh/1930/10/05.htm",
+      "review": "draft",
+      "readings": {
+        "nature": {
+          "score": "set-above",
+          "facet": "Man's domination over nature",
+          "why": "The sentence names the aim of progress as the domination of man over nature, for man's service. Human beings are placed above nature as its master and user.",
+          "limit": "The line is a short statement of a materialist creed in an essay about atheism, where nature stands against a supposed divine will, not an essay about how the natural world should be treated. The same passage also says men came from natural processes.",
           "second": "agreed"
         }
       },
@@ -147210,6 +159536,41 @@ window.PILOT_EVIDENCE={
       }
     },
     {
+      "id": "jean-paul-sartre-lasting-self",
+      "question": "lasting-self",
+      "name": "Jean-Paul Sartre",
+      "short": "Sartre",
+      "work": "Being and Nothingness",
+      "excerpt": "human existence is constituted as a being which is what it is not and which is not what it is",
+      "period": "1943",
+      "dateShort": "1943",
+      "dateFull": "1943",
+      "sortYear": 1943,
+      "sourceLabel": "As quoted in Existentialism, Stanford Encyclopedia of Philosophy",
+      "sourceUrl": "https://plato.stanford.edu/entries/existentialism/",
+      "locator": "Section 4.1, “The Anxiety of Choice”, in the account of being-possible; cited as 1943 [1956: 107].",
+      "place": "Café de Flore, Saint-Germain-des-Prés, Paris, France",
+      "lat": 48.854,
+      "lng": 2.333,
+      "anchorType": "Documented writing location",
+      "placeNote": "French Wikipedia states that Being and Nothingness was written during the German occupation, largely in an upstairs room of the Café de Flore in Saint-Germain-des-Prés, Paris; the pin is set at that café.",
+      "placeSource": "https://fr.wikipedia.org/wiki/L%27%C3%8Atre_et_le_N%C3%A9ant",
+      "review": "draft",
+      "readings": {
+        "lasting-self": {
+          "score": "changing",
+          "facet": "A being that is what it is not",
+          "why": "Sartre says that human existence is never simply what it is, because it is always more than any fixed description. The self is real but always in the making, so the passage is placed at changing.",
+          "limit": "The line is quoted second-hand in an encyclopedia entry and was not read in the original text. The entry cites the Hazel Barnes translation of 1956. The formula is a compressed technical statement, and the entry offers it as an account of anxiety and freedom, not of the self over time.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
+      }
+    },
+    {
       "id": "nishida-kitaro-ultimate-reality",
       "question": "ultimate-reality",
       "name": "Nishida Kitarō",
@@ -147784,14 +160145,14 @@ window.PILOT_EVIDENCE={
       "name": "Jean-Paul Sartre",
       "short": "Sartre",
       "work": "Existentialism Is a Humanism",
-      "excerpt": "man is condemned to be free. Condemned, because he did not create himself, yet is nevertheless at liberty, and from the moment that he is thrown into this world he is responsible for everything he does.",
+      "excerpt": "there are no excuses behind us nor justifications before us",
       "period": "Lecture given 29 October 1945; published 1946",
       "dateShort": "1945",
       "dateFull": "1945",
       "sortYear": 1945,
-      "sourceLabel": "Philip Mairet translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-      "locator": "Paragraph beginning “And when we speak of”, on abandonment.",
+      "sourceLabel": "As quoted in Existentialism, Stanford Encyclopedia of Philosophy",
+      "sourceUrl": "https://plato.stanford.edu/entries/existentialism/",
+      "locator": "Section 4, “Freedom”, in the paragraph explaining why humans are “condemned to be free”; cited as 1946 [2001: 296].",
       "place": "Salle des Centraux, rue Montgolfier, Paris, France",
       "lat": 48.866,
       "lng": 2.356,
@@ -147802,15 +160163,15 @@ window.PILOT_EVIDENCE={
       "readings": {
         "free-will": {
           "score": "free",
-          "facet": "Condemned to be free",
-          "why": "Sartre says a person did not choose to exist but, once existing, is free and answerable for every act, with no excuse in nature, passion or God. Choices are wholly the person's own.",
-          "limit": "This is a popular lecture that Sartre later thought too simple; his fuller account ties freedom to a situation not chosen. The English is Philip Mairet's translation from French.",
+          "facet": "No excuses behind or before",
+          "why": "Sartre says that neither a prior cause nor a later justification relieves a person of responsibility for what is chosen. Choices are the chooser’s own, so the passage is placed at free.",
+          "limit": "The line is quoted second-hand in an encyclopedia entry and was not read in the original text. The entry cites the Bernard Frechtman translation, reprinted in a 2001 anthology. It describes the burden of choice and does not argue that nothing in a situation limits what a person can do.",
           "second": "agreed"
         }
       },
       "check": {
         "status": "matched",
-        "date": "2026-11-25"
+        "date": "2026-11-30"
       }
     },
     {
@@ -147819,14 +160180,14 @@ window.PILOT_EVIDENCE={
       "name": "Jean-Paul Sartre",
       "short": "Sartre",
       "work": "Existentialism Is a Humanism (lecture)",
-      "excerpt": "Man is nothing else but that which he makes of himself.",
+      "excerpt": "man exists, turns up, appears on the scene, and, only afterwards, defines himself",
       "period": "Lecture given October 1945; published 1946",
       "dateShort": "1945",
       "dateFull": "1945",
       "sortYear": 1945,
-      "sourceLabel": "Philip Mairet translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-      "locator": "Paragraph beginning “Atheistic existentialism, of which I am a representative”.",
+      "sourceLabel": "As quoted in Existentialism, Stanford Encyclopedia of Philosophy",
+      "sourceUrl": "https://plato.stanford.edu/entries/existentialism/",
+      "locator": "Section 3, “Existence Precedes Essence”, where the entry glosses the first principle of existentialism; cited as 1946 [2001: 292–3].",
       "place": "Salle des Centraux, rue Montgolfier, Paris, France",
       "lat": 48.866,
       "lng": 2.356,
@@ -147838,43 +160199,8 @@ window.PILOT_EVIDENCE={
         "given-or-made": {
           "score": "made",
           "facet": "Existence before essence",
-          "why": "Sartre denies that there is a human nature given in advance. A person first exists and then becomes whatever their own choices make of them.",
-          "limit": "The lecture was a popular defence that Sartre later regretted publishing, and it says little about how circumstances limit what a person can make of themselves. The English is Philip Mairet’s 1948 translation.",
-          "second": "agreed"
-        }
-      },
-      "check": {
-        "status": "matched",
-        "date": "2026-11-25"
-      }
-    },
-    {
-      "id": "jean-paul-sartre-hope",
-      "question": "hope",
-      "name": "Jean-Paul Sartre",
-      "short": "Sartre",
-      "work": "Existentialism Is a Humanism",
-      "excerpt": "dreams, expectations and hopes serve to define a man only as deceptive dreams, abortive hopes, expectations unfulfilled",
-      "period": "Lecture given 29 October 1945; published 1946",
-      "dateShort": "1945",
-      "dateFull": "1945",
-      "sortYear": 1945,
-      "sourceLabel": "Philip Mairet translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-      "locator": "Section on “the existentialist” after the discussion of a man’s life being the sum of his acts.",
-      "place": "Salle des Centraux, rue Montgolfier, Paris, France",
-      "lat": 48.866,
-      "lng": 2.356,
-      "anchorType": "Place of delivery",
-      "placeNote": "French Wikipedia describes the work as the record of a lecture given in October 1945 in Paris for the Club Maintenant, held on 29 October at the Salle des Centraux, rue Montgolfier.",
-      "placeSource": "https://fr.wikipedia.org/wiki/L%27existentialisme_est_un_humanisme",
-      "review": "draft",
-      "readings": {
-        "hope": {
-          "score": "a-trap",
-          "facet": "Hopes as deceptive dreams",
-          "why": "Sartre says that hopes and expectations tell nothing of what a person is, only that they were deceptive or unfulfilled, so that only action counts. Hope is a false guide, to be put aside for the deed.",
-          "limit": "From a public lecture of 1945, given in defence of existentialism, with a translation hosted on marxists.org. Elsewhere in the lecture Sartre says one need not hope in order to undertake one’s work, and says the doctrine is optimistic.",
+          "why": "Sartre says that a person first exists and only afterwards defines himself, so no fixed nature is handed over at the start. What a person is comes from what is made of that existence, so the passage is placed at made.",
+          "limit": "The line is quoted second-hand in an encyclopedia entry and was not read in the original text. The entry cites the Bernard Frechtman translation, reprinted in a 2001 anthology. The sentence is the lecture’s gloss on “existence precedes essence” and does not say how far upbringing or circumstance narrows what can be made.",
           "second": "agreed"
         }
       },
@@ -147919,118 +160245,6 @@ window.PILOT_EVIDENCE={
       }
     },
     {
-      "id": "jean-paul-sartre-truth",
-      "question": "truth",
-      "name": "Jean-Paul Sartre",
-      "short": "Sartre",
-      "work": "Existentialism Is a Humanism",
-      "excerpt": "Before there can be any truth whatever, then, there must be an absolute truth, and there is such a truth which is simple, easily attained and within the reach of everybody; it consists in one’s immediate sense of one’s self.",
-      "period": "Lecture given 29 October 1945; published 1946",
-      "dateShort": "1945",
-      "dateFull": "1945",
-      "sortYear": 1945,
-      "sourceLabel": "Philip Mairet translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-      "locator": "Section on subjectivity and intersubjectivity, paragraph beginning “Before there can be any truth whatever, then, there must be an absolute truth”.",
-      "place": "Salle des Centraux, rue Montgolfier, Paris, France",
-      "lat": 48.866,
-      "lng": 2.356,
-      "anchorType": "Place of delivery",
-      "placeNote": "French Wikipedia describes the work as the record of a lecture given in October 1945 in Paris for the Club Maintenant, held on 29 October at the Salle des Centraux, rue Montgolfier.",
-      "placeSource": "https://fr.wikipedia.org/wiki/L%27existentialisme_est_un_humanisme",
-      "review": "draft",
-      "readings": {
-        "truth": {
-          "score": "knowable",
-          "facet": "The truth of one’s own consciousness",
-          "why": "Sartre says that any truth requires an absolute truth, and that this truth is simple, within everyone’s reach, and found in one’s immediate sense of oneself. A basic truth is placed within direct experience and is said to be known.",
-          "limit": "The claim is the cogito, offered in a public lecture as the starting point of a philosophy of subjectivity, and it concerns the certainty of self-awareness and not truth about the world or ultimate matters. The English is Philip Mairet’s translation as hosted at marxists.org.",
-          "second": "agreed"
-        }
-      },
-      "check": {
-        "status": "matched",
-        "date": "2026-11-30"
-      }
-    },
-    {
-      "id": "jean-paul-sartre-ultimate-reality",
-      "question": "ultimate-reality",
-      "name": "Jean-Paul Sartre",
-      "short": "Sartre",
-      "work": "Existentialism Is a Humanism",
-      "excerpt": "we only mean to say that God does not exist, and that it is necessary to draw the consequences of his absence right to the end.",
-      "period": "Lecture given 29 October 1945; published 1946",
-      "dateShort": "1945",
-      "dateFull": "1945",
-      "sortYear": 1945,
-      "sourceLabel": "Philip Mairet translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-      "locator": "Section on forlornness (abandonment), paragraph beginning “And when we speak of “abandonment””.",
-      "place": "Salle des Centraux, rue Montgolfier, Paris, France",
-      "lat": 48.866,
-      "lng": 2.356,
-      "anchorType": "Place of delivery",
-      "placeNote": "French Wikipedia describes the work as the record of a lecture given in October 1945 in Paris for the Club Maintenant, held on 29 October at the Salle des Centraux, rue Montgolfier.",
-      "placeSource": "https://fr.wikipedia.org/wiki/L%27existentialisme_est_un_humanisme",
-      "review": "draft",
-      "readings": {
-        "ultimate-reality": {
-          "score": "no-ultimate",
-          "facet": "Abandonment and the absence of God",
-          "why": "Sartre says that the term abandonment means that God does not exist and that the consequences of this absence must be drawn to the end. The passage denies a God and any order behind the world that could supply values.",
-          "limit": "The lecture was given to answer critics of existentialism, and Sartre is speaking for atheistic existentialism, which he separates from the Christian existentialists he names. He later said he regretted publishing the lecture in this popular form.",
-          "second": "agreed"
-        }
-      },
-      "check": {
-        "status": "matched",
-        "date": "2026-11-30"
-      }
-    },
-    {
-      "id": "jean-paul-sartre",
-      "name": "Jean-Paul Sartre",
-      "short": "Sartre",
-      "work": "Existentialism Is a Humanism",
-      "excerpt": "The other is indispensable to my existence, and equally so to any knowledge I can have of myself.",
-      "period": "Lecture given October 1945; published 1946",
-      "dateShort": "1945",
-      "dateFull": "1945",
-      "sortYear": 1945,
-      "sourceLabel": "Philip Mairet translation, hosted by the Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-      "locator": "Paragraph on the cogito and other people, beginning “the man who discovers himself directly in the cogito”.",
-      "place": "Paris, France",
-      "lat": 48.872,
-      "lng": 2.31,
-      "anchorType": "Documented lecture location",
-      "placeNote": "Delivered as a public lecture in Paris at the end of 1945. The pin marks the city, not the hall.",
-      "placeSource": "https://plato.stanford.edu/entries/sartre/",
-      "review": "draft",
-      "question": "relationships",
-      "readings": {
-        "relationships": {
-          "score": "constitutive",
-          "facet": "Knowing what one is",
-          "why": "Sartre says a person cannot be anything, or know any truth about themselves, except through another person’s recognition.",
-          "limit": "This is a popular lecture that Sartre later had reservations about, and it sits uneasily with his stress on individual freedom elsewhere.",
-          "second": "agreed"
-        },
-        "inward-or-others": {
-          "score": "others",
-          "facet": "Knowing what one is",
-          "why": "Any knowledge a person can have of themselves comes through another person.",
-          "limit": "This passage was chosen for a different question. It is placed here only for what its own words say on this one, and may not represent the thinker’s considered view.",
-          "second": "agreed"
-        }
-      },
-      "check": {
-        "status": "matched",
-        "date": "2026-11-20"
-      }
-    },
-    {
       "id": "maurice-merleau-ponty-relationships",
       "question": "relationships",
       "name": "Maurice Merleau-Ponty",
@@ -148067,179 +160281,32 @@ window.PILOT_EVIDENCE={
       }
     },
     {
-      "id": "sartre-meaning",
-      "question": "meaning",
-      "name": "Jean-Paul Sartre",
-      "short": "Sartre",
-      "work": "Existentialism Is a Humanism",
-      "excerpt": "Man is nothing else but that which he makes of himself. That is the first principle of existentialism.",
-      "period": "Lecture given on 29 October 1945, published in 1946",
-      "dateShort": "1945",
-      "dateFull": "29 October 1945",
-      "sortYear": 1945,
-      "sourceLabel": "Philip Mairet translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-      "locator": "Paragraph beginning “Atheistic existentialism, of which I am a representative”.",
-      "place": "Paris, France",
-      "lat": 48.87,
-      "lng": 2.31,
-      "anchorType": "Documented lecture location",
-      "placeNote": "The lecture was given at the Club Maintenant in Paris; the linked page dates it to 1946, the year of publication. The linked page gives the text only; the place still needs an editor’s confirmation.",
-      "placeSource": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
-      "review": "draft",
-      "readings": {
-        "meaning": {
-          "score": "meaning-made",
-          "facet": "Self-making",
-          "why": "Sartre says that there is no human nature fixed in advance and that a person is only what that person makes. What a life amounts to is therefore made by the one who lives it.",
-          "limit": "This is a popular lecture that Sartre later regarded as too simple a statement of his position. It is read here in Philip Mairet’s 1948 English translation.",
-          "second": "agreed"
-        },
-        "free-will": {
-          "score": "free",
-          "facet": "Self-making",
-          "why": "Man is said to be nothing else but what he makes of himself, which leaves nothing fixed in advance of his own making.",
-          "limit": "This passage was chosen for a different question. It is placed here only for what its own words say on this one, and may not represent the thinker’s considered view.",
-          "second": "agreed"
-        }
-      },
-      "check": {
-        "status": "matched",
-        "date": "2026-11-23"
-      }
-    },
-    {
-      "id": "beauvoir-desire",
-      "question": "desire",
-      "name": "Simone de Beauvoir",
-      "short": "Beauvoir",
-      "work": "The Ethics of Ambiguity, Part I",
-      "excerpt": "It is desire which creates the desirable, and the project which sets up the end. It is human existence which makes values spring up in the world",
-      "period": "Published in 1947",
-      "dateShort": "1947",
-      "dateFull": "1947",
-      "sortYear": 1947,
-      "sourceLabel": "Bernard Frechtman translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm",
-      "locator": "Part I, “Ambiguity and Freedom”, paragraph beginning “The first implication of such an attitude”.",
-      "place": "Paris, France",
-      "lat": 48.85,
-      "lng": 2.33,
-      "anchorType": "Approximate writing location",
-      "placeNote": "Beauvoir lived and wrote in Paris in 1946 and 1947, when the essay appeared in Les Temps modernes and then as a book. The linked page gives the text only; the place still needs an editor’s confirmation.",
-      "placeSource": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm",
-      "review": "draft",
-      "readings": {
-        "desire": {
-          "score": "follow",
-          "facet": "Desire as the source of value",
-          "why": "Beauvoir says that desire is what makes things desirable and that human existence is what brings values into the world. Desire is treated as the creator of value, not something to renounce, which places the passage at follow.",
-          "limit": "“Desire” here is the philosophical term for a freedom’s project, not appetite in the everyday sense, and the same chapter demands that freedom will itself and others’ freedom, so it does not license any desire whatever. The English is Bernard Frechtman’s 1948 translation.",
-          "second": "agreed"
-        }
-      },
-      "check": {
-        "status": "matched",
-        "date": "2026-11-30"
-      }
-    },
-    {
-      "id": "beauvoir-free-will",
-      "question": "free-will",
-      "name": "Simone de Beauvoir",
-      "short": "Beauvoir",
-      "work": "The Ethics of Ambiguity, Part I",
-      "excerpt": "man can not positively decide between the negation and the assumption of his freedom, for as soon as he decides, he assumes it.",
-      "period": "Published in 1947",
-      "dateShort": "1947",
-      "dateFull": "1947",
-      "sortYear": 1947,
-      "sourceLabel": "Bernard Frechtman translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm",
-      "locator": "Part I, “Ambiguity and Freedom”, paragraph beginning “But a new question is immediately raised”.",
-      "place": "Paris, France",
-      "lat": 48.85,
-      "lng": 2.33,
-      "anchorType": "Approximate writing location",
-      "placeNote": "Beauvoir lived and wrote in Paris in 1946 and 1947, when the essay appeared in Les Temps modernes and then as a book. The linked page gives the text only; the place still needs an editor’s confirmation.",
-      "placeSource": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm",
-      "review": "draft",
-      "readings": {
-        "free-will": {
-          "score": "free",
-          "facet": "Freedom that cannot be refused",
-          "why": "Beauvoir argues that any choice, even a choice to deny freedom, is itself an exercise of it, so a person cannot escape being free. The words place freedom at the centre of the human condition.",
-          "limit": "The sentence comes from a philosophical essay that elsewhere stresses that situation and obstacles limit what freedom can achieve, and that freedom must be willed as well as given. The English is Bernard Frechtman’s 1948 translation.",
-          "second": "agreed"
-        }
-      },
-      "check": {
-        "status": "matched",
-        "date": "2026-11-30"
-      }
-    },
-    {
       "id": "beauvoir-meaning",
       "question": "meaning",
       "name": "Simone de Beauvoir",
       "short": "Beauvoir",
       "work": "The Ethics of Ambiguity, Part I",
-      "excerpt": "It is up to man to make it important to be a man, and he alone can feel his success or failure.",
+      "excerpt": "has no reason to will itself. But this does not mean that it cannot justify itself, that it cannot give itself reasons for being that it does not have",
       "period": "Published in 1947",
       "dateShort": "1947",
       "dateFull": "1947",
       "sortYear": 1947,
-      "sourceLabel": "Bernard Frechtman translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm",
-      "locator": "Part I, “Ambiguity and Freedom”, paragraph beginning “But if man is free to define for himself”.",
+      "sourceLabel": "As quoted in Existentialism, Stanford Encyclopedia of Philosophy",
+      "sourceUrl": "https://plato.stanford.edu/entries/existentialism/",
+      "locator": "Section 6, “Ethics”, in the opening paragraphs on existentialist ethics; cited as 1947 [1948: 12, 15].",
       "place": "Paris, France",
       "lat": 48.85,
       "lng": 2.33,
       "anchorType": "Approximate writing location",
-      "placeNote": "Beauvoir lived and wrote in Paris in 1946 and 1947, when the essay appeared in Les Temps modernes and then as a book. The linked page gives the text only; the place still needs an editor’s confirmation.",
-      "placeSource": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm",
+      "placeNote": "Beauvoir lived and wrote in Paris in 1946 and 1947, when the essay appeared in Les Temps modernes and then as a book. The linked entry gives the date and not the place of writing; the place still needs an editor’s confirmation.",
+      "placeSource": "https://plato.stanford.edu/entries/existentialism/",
       "review": "draft",
       "readings": {
         "meaning": {
           "score": "meaning-made",
-          "facet": "Giving life importance",
-          "why": "Beauvoir argues that earthly existence has no importance until people give it some. Importance is conferred by human beings themselves, which places the passage at made.",
-          "limit": "The sentence belongs to an argument against appeals to an outside, inhuman standpoint, and Beauvoir goes on to say that this freedom carries obligations. The English is Bernard Frechtman’s translation of 1948.",
-          "second": "agreed"
-        }
-      },
-      "check": {
-        "status": "matched",
-        "date": "2026-11-23"
-      }
-    },
-    {
-      "id": "beauvoir-truth",
-      "question": "truth",
-      "name": "Simone de Beauvoir",
-      "short": "Beauvoir",
-      "work": "The Ethics of Ambiguity, Part I",
-      "excerpt": "In spite of so many stubborn lies, at every moment, at every opportunity, the truth comes to light, the truth of life and death, of my solitude and my bond with the world",
-      "period": "Published in 1947",
-      "dateShort": "1947",
-      "dateFull": "1947",
-      "sortYear": 1947,
-      "sourceLabel": "Bernard Frechtman translation, Marxists Internet Archive",
-      "sourceUrl": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm",
-      "locator": "Part I, “Ambiguity and Freedom”, paragraph beginning “At the present time there still exist many doctrines”.",
-      "place": "Paris, France",
-      "lat": 48.85,
-      "lng": 2.33,
-      "anchorType": "Approximate writing location",
-      "placeNote": "Beauvoir lived and wrote in Paris in 1946 and 1947, when the essay appeared in Les Temps modernes and then as a book. The linked page gives the text only; the place still needs an editor’s confirmation.",
-      "placeSource": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/ambiguity/ch01.htm",
-      "review": "draft",
-      "readings": {
-        "truth": {
-          "score": "knowable",
-          "facet": "Truth that comes to light",
-          "why": "Beauvoir says that despite consoling lies the truth of the human condition keeps surfacing and can be faced, so it is open to knowing. The truth named is the human condition, which places the passage at knowable.",
-          "limit": "The truth meant is the ambiguity of the human condition, not a metaphysical system, and the passage goes on to urge that this be assumed rather than escaped. The English is Bernard Frechtman’s 1948 translation.",
+          "facet": "Giving oneself reasons for being",
+          "why": "Beauvoir says that human existence has no given reason for being, yet it can supply reasons for itself. Meaning is something a person makes, so the passage is placed at meaning-made.",
+          "limit": "The line is quoted second-hand in an encyclopedia entry and was not read in the original text. The entry cites the Bernard Frechtman translation of 1948. The passage concerns self-justification within an ethical argument and does not describe a purposeful order in the world.",
           "second": "agreed"
         }
       },
@@ -148324,14 +160391,14 @@ window.PILOT_EVIDENCE={
       "name": "Simone de Beauvoir",
       "short": "Beauvoir",
       "work": "The Second Sex, Introduction",
-      "excerpt": "She is defined and differentiated with reference to man and not he with reference to her",
+      "excerpt": "She determines and differentiates herself in relation to man, and he does not in relation to her",
       "period": "Published 1949",
       "dateShort": "1949",
       "dateFull": "1949",
       "sortYear": 1949,
-      "sourceLabel": "English translation hosted by the Marxists Internet Archive (translator not named on the page)",
-      "sourceUrl": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/introduction.htm",
-      "locator": "Introduction, paragraph ending “He is the Subject, he is the Absolute – she is the Other.”",
+      "sourceLabel": "As quoted in Existentialism, Internet Encyclopedia of Philosophy",
+      "sourceUrl": "https://iep.utm.edu/existent/",
+      "locator": "In the entry’s discussion of The Second Sex and de Beauvoir, the passage on woman as the Other; cited as Beauvoir 2009: 6.",
       "place": "Paris, France",
       "lat": 48.843,
       "lng": 2.36,
@@ -148343,22 +160410,15 @@ window.PILOT_EVIDENCE={
       "readings": {
         "relationships": {
           "score": "constitutive",
-          "facet": "Woman as ‘the Other’",
-          "why": "Beauvoir argues that what ‘woman’ is taken to be has been fixed through her relation to man.",
-          "limit": "She is describing and criticising how a social identity is imposed, not endorsing it or claiming every self is formed this way.",
-          "second": "settled"
-        },
-        "given-or-made": {
-          "score": "made",
-          "facet": "Woman as ‘the Other’",
-          "why": "What ‘woman’ is taken to be is fixed by how she is defined in relation to man, not by nature.",
-          "limit": "This passage was chosen for a different question. It is placed here only for what its own words say on this one, and may not represent the thinker’s considered view.",
+          "facet": "Woman defined in relation to man",
+          "why": "Beauvoir says that a woman’s identity is fixed by her relation to man while his is not fixed by his relation to her. For woman the relation is necessary to the self described, so the passage is placed at constitutive.",
+          "limit": "The line is quoted second-hand in an encyclopedia entry and was not read in the original text. The entry cites a 2009 English edition of The Second Sex and does not name the translator. The passage describes an asymmetry imposed by a social order, not what any person must be.",
           "second": "agreed"
         }
       },
       "check": {
         "status": "matched",
-        "date": "2026-11-20"
+        "date": "2026-11-30"
       }
     },
     {
@@ -149993,6 +162053,41 @@ window.PILOT_EVIDENCE={
       "check": {
         "status": "matched",
         "date": "2026-11-25"
+      }
+    },
+    {
+      "id": "jean-paul-sartre",
+      "name": "Jean-Paul Sartre",
+      "short": "Sartre",
+      "work": "The Itinerary of Thought (interview)",
+      "excerpt": "a totally conditioned social being who does not render back completely what his conditioning has given him",
+      "period": "Interview published in 1969; reprinted 1972",
+      "dateShort": "1969",
+      "dateFull": "1969",
+      "sortYear": 1969,
+      "sourceLabel": "As quoted in Existentialism, Stanford Encyclopedia of Philosophy",
+      "sourceUrl": "https://plato.stanford.edu/entries/existentialism/",
+      "locator": "Section 4.2, “Mediated Freedom”, in the discussion of Sartre’s later freedom-in-situation; cited as 1972 [2008: 35].",
+      "place": "Paris, France",
+      "lat": 48.872,
+      "lng": 2.31,
+      "anchorType": "Approximate writing location",
+      "placeNote": "Sartre lived and worked in Paris. The linked entry gives the date of the interview text and not where it was held; the pin marks the city and the place still needs an editor’s confirmation.",
+      "placeSource": "https://plato.stanford.edu/entries/existentialism/",
+      "review": "draft",
+      "question": "relationships",
+      "readings": {
+        "relationships": {
+          "score": "contributory",
+          "facet": "Social conditioning of the individual",
+          "why": "Sartre describes a person as wholly conditioned by social circumstances yet as not simply returning what that conditioning supplied. Relationships and society shape the person without settling everything, so the passage is placed at contributory.",
+          "limit": "The line is quoted second-hand in an encyclopedia entry and was not read in the original text. The entry cites a later translation by J. Matthews, and the words come from a late interview that revises the earlier view of unconditioned freedom. They speak of social conditioning in general, not of particular personal relationships.",
+          "second": "agreed"
+        }
+      },
+      "check": {
+        "status": "matched",
+        "date": "2026-11-30"
       }
     },
     {
@@ -159788,6 +171883,331 @@ window.PILOT_EVIDENCE={
     "Yone Noguchi": {
       "about": "Japanese poet who lived in California, and published Seen and Unseen, or Monologues of a Homeless Snail, in 1896.",
       "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Emir Abdelkader": {
+      "about": "Algerian emir and scholar who led resistance to the French conquest, then wrote the Rappel à l'intelligent in exile in the 1850s, here read in Dugat's 1858 French translation.",
+      "tradition": "Islam and Sufism",
+      "sure": true
+    },
+    "AE (George William Russell)": {
+      "about": "Irish poet, painter and mystic who lived and worked in Dublin, and wrote The Candle of Vision, published in 1918.",
+      "tradition": "Other",
+      "sure": true
+    },
+    "Ali-Shir Nava'i": {
+      "about": "Chagatai Turkic poet and statesman at the Timurid court of Herat in the late 15th century, whose preface to Mahbub ul-qulub (c. 1500) is read here in Vámbéry’s 1867 German version.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Armenian proverbs (translated by F. B. Collins)": {
+      "about": "Anonymous Armenian folk sayings, undated and unlocated, printed in F. B. Collins’s English translation in the 1901 anthology Armenian Literature.",
+      "tradition": "Other",
+      "sure": false
+    },
+    "Avvaiyar": {
+      "about": "Tamil poet traditionally called Avvaiyar, dated by the source to the 12th century though the moral works Nalvazhi and Moodurai attributed to her are probably later, from the Tamil country of south India.",
+      "tradition": "Literature and poetry",
+      "sure": false
+    },
+    "Bambara women’s song (recorded by Mungo Park)": {
+      "about": "A sung chorus made up by village women near Ségou, in what is now Mali, in July 1796 and written down in English by the Scottish explorer Mungo Park in his Travels.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Bardo Thodol (The Tibetan Book of the Dead)": {
+      "about": "Tibetan funerary text of guidance for the dying and dead, a 14th-century revealed text traditionally ascribed to Padmasambhava, here in the 1927 Kazi Dawa-Samdup and Evans-Wentz translation.",
+      "tradition": "Buddhism",
+      "sure": true
+    },
+    "Bedagi (Wabanaki, recorded by Natalie Curtis)": {
+      "about": "Wabanaki hunter of Maine, called Big Thunder, whose account of hunting the moose was written down by Natalie Curtis and printed in The Indians' Book (1907).",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Hristo Botev": {
+      "about": "Bulgarian revolutionary poet and journalist, who wrote in exile in Romania in the early 1870s the poems My Prayer and Hadzhi Dimitar and died fighting in 1876.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Crashing Thunder (Sam Blowsnake, recorded by Paul Radin)": {
+      "about": "Winnebago (Ho-Chunk) man of Wisconsin who wrote his life story in Winnebago for the anthropologist Paul Radin around 1912, printed in English in 1920 as The Autobiography of a Winnebago Indian.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Kristijonas Donelaitis": {
+      "about": "Lutheran pastor at Tolminkiemis in Lithuania Minor who wrote the Lithuanian verse epic Metai (The Seasons) about 1765-1775.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Ekoi informants (recorded by P. Amaury Talbot)": {
+      "about": "Ekoi beliefs of the Oban district of southern Nigeria, as summarised in English by the district officer P. Amaury Talbot in In the Shadow of the Bush, published in 1912.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Ekoi proverbs (collected by P. Amaury Talbot)": {
+      "about": "Ekoi proverbs of the Oban district of southern Nigeria, noted down with English glosses by the district officer P. Amaury Talbot in In the Shadow of the Bush, published in 1912.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Mihai Eminescu": {
+      "about": "Romanian national poet, who wrote in Bucharest and Iași in the 1870s and 1880s the poems Glossă and Scrisoarea I, from which the words come.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Fijian proverbs (collected by Thomas Williams)": {
+      "about": "Fijian sayings gathered by the Methodist missionary Thomas Williams in Fiji between 1840 and 1853 and printed in his 1858 book Fiji and the Fijians.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Finau ʻUlukālala (recorded by William Mariner and John Martin)": {
+      "about": "Tongan ruling chief of Vavaʻu and Haʻapai who died in 1810, whose conversations with the English sailor William Mariner were written down by John Martin in An Account of the Natives of the Tonga Islands (1817).",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Francis Hutcheson": {
+      "about": "Ulster-born philosopher who taught at a dissenting academy in Dublin and published his Inquiry into the Original of our Ideas of Beauty and Virtue in 1725.",
+      "tradition": "Modern philosophy",
+      "sure": true
+    },
+    "Gendun Drub, the First Dalai Lama": {
+      "about": "Tibetan monk-scholar (1391–1474) who founded Tashilhunpo monastery in Tsang, and to whom the Song of the Eastern Snow-Mountain is ascribed in its colophon.",
+      "tradition": "Buddhism",
+      "sure": false
+    },
+    "Giraldus Cambrensis": {
+      "about": "Welsh-Norman churchman and archdeacon of Brecon who wrote the Description of Wales in about 1194, here in Sir Richard Colt Hoare's 1806 translation.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "The Great Law of the Iroquois (Gayanashagowa)": {
+      "about": "Founding constitution of the Haudenosaunee (Five Nations) League, said to be established by Dekanawida at Onondaga, New York, in a written version printed by Arthur C. Parker in 1916.",
+      "tradition": "Politics and reform",
+      "sure": false
+    },
+    "Ham Mukasa": {
+      "about": "Ganda secretary to the Katikiro of Buganda, who wrote in Luganda in Uganda after the 1902 visit to England the account later translated as Uganda's Katikiro in England (1904).",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Hausa proverbs (collected by G. Merrick)": {
+      "about": "Anonymous Hausa proverbs of northern Nigeria, collected and explained in English by the British colonial officer G. Merrick in Hausa Proverbs, published in 1905.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Hausa proverbs (collected by R. S. Fletcher)": {
+      "about": "Anonymous Hausa sayings of northern Nigeria, collected and translated by R. S. Fletcher in Hausa Sayings and Folk-Lore, published in 1912.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Henry Vaughan": {
+      "about": "Welsh metaphysical poet and physician who lived near Llansantffraed in Brecknockshire and published the poem The Retreat in Silex Scintillans in 1650.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Jan Hus": {
+      "about": "Bohemian priest and reformer of Prague, who wrote the letters to his friends in 1414 and 1415 as he travelled to and was held at the Council of Constance, where he was burned in 1415.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Ibn Battuta": {
+      "about": "Moroccan traveller from Tangier who visited the empire of Mali in 1352-53 and whose Rihla, here in Defrémery and Sanguinetti's French translation, records the visit.",
+      "tradition": "Islam and Sufism",
+      "sure": true
+    },
+    "Igbo proverbs (collected by N. W. Thomas)": {
+      "about": "Igbo proverbs gathered at Awka and Onitsha in southern Nigeria by the government anthropologist Northcote Thomas and published with English renderings in 1913.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "James Aggrey (recorded by Edwin W. Smith)": {
+      "about": "Gold Coast educator and Methodist minister (1875-1927), co-founder of Achimota College, whose spoken words are quoted in Edwin Smith's 1929 biography Aggrey of Africa.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "James Clarence Mangan": {
+      "about": "Dublin poet of the 19th century who died in 1849, and wrote The Nameless One in his last years.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Jonathan Swift": {
+      "about": "Anglo-Irish satirist and Dean of St Patrick's Cathedral, Dublin, who lived from 1667 to 1745; the words come from his sermons and his collected maxims.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "José de Diego": {
+      "about": "Puerto Rican lawyer, poet and independence advocate, who lived in San Juan and died in 1918; the words come from his poems in Cantos de rebeldía (1916).",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Kanuri proverbs (collected by S. W. Koelle)": {
+      "about": "Kanuri sayings of Borno, taken down by the missionary linguist Sigismund Koelle from Kanuri speakers in Freetown, Sierra Leone, and printed in African Native Literature in 1854.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Jan Kochanowski": {
+      "about": "Polish Renaissance poet who wrote at Czarnolas and Kraków in the 16th century, author of the Laments for his daughter Urszula and of the Songs.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Ignacy Krasicki": {
+      "about": "Polish Enlightenment bishop and writer at Lidzbark Warmiński, who published his Fables and Parables in 1779.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Kwena rain-doctor (recorded by David Livingstone)": {
+      "about": "Unnamed Kwena (Bakwain) rain-doctor in what is now Botswana, whose side of a written dialogue on rain-making appears in David Livingstone's Missionary Travels (1857).",
+      "tradition": "Indigenous and oral traditions",
+      "sure": false
+    },
+    "Lalon Fakir": {
+      "about": "Bengali Baul singer and mystic (died 1890), who lived and sang at Cheuriya near Kushtia in present-day Bangladesh and whose songs were gathered in Lalon-Gitika.",
+      "tradition": "Other",
+      "sure": true
+    },
+    "Logan (Mingo, as reported by Thomas Jefferson)": {
+      "about": "Mingo leader in the Ohio country whose 1774 message to Lord Dunmore after the murder of his family was made famous by Thomas Jefferson and printed in Drake's Book of the Indians; the exact wording is disputed.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": false
+    },
+    "Louis-Joseph Janvier": {
+      "about": "Haitian physician, diplomat and political writer, who published in Paris in the 1880s; the words come from La république d’Haïti et ses visiteurs (1883).",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Luis Muñoz Rivera": {
+      "about": "Puerto Rican poet, journalist and political leader, who edited La Democracia and died in 1916; the words come from his 1904 address to Puerto Ricans in Campañas políticas.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Karel Hynek Mácha": {
+      "about": "Czech Romantic poet, who wrote the long poem Máj in Bohemia in 1835 and 1836 and died at twenty-five in Litoměřice.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Mandinka informants (recorded by Mungo Park)": {
+      "about": "Mandinka people of the upper Gambia and Niger who answered Mungo Park's questions about a future state in 1795-97, as reported in his Travels.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Marpa the Translator": {
+      "about": "Tibetan Buddhist teacher and translator of Lhodrak, southern Tibet, in the 11th century, whose farewell song to his disciple Milarepa is preserved in the Life of Milarepa.",
+      "tradition": "Buddhism",
+      "sure": true
+    },
+    "Maza Blaska (Oglala, recorded by Natalie Curtis)": {
+      "about": "Elderly Oglala Dakota chief called Flat-Iron, whose account of the holy man's gifts was recorded at Pine Ridge by Natalie Curtis for The Indians' Book (1907).",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Adam Mickiewicz": {
+      "about": "Polish-Lithuanian Romantic poet who taught at Kowno (Kaunas) in the early 1820s, when he wrote the Ode to Youth and the ballad Romanticism.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Petar II Petrović-Njegoš": {
+      "about": "Prince-bishop of Montenegro and poet at Cetinje, who wrote the verse drama The Mountain Wreath (Gorski vijenac) in 1846.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Sándor Petőfi": {
+      "about": "Hungarian lyric poet of Pest, who wrote his short lyrics in the mid-1840s and fell in the 1849 revolution, here read in William N. Loew’s 1909 English translation.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Pompée-Valentin Vastey": {
+      "about": "Haitian baron and political writer at the court of King Henry Christophe in northern Haiti, who wrote Le système colonial dévoilé in 1814.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Bolesław Prus": {
+      "about": "Warsaw novelist and journalist who wrote weekly chronicles for the Kurier Warszawski, here the chronicle of 1881.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Robert Louis Stevenson": {
+      "about": "Scottish novelist and essayist who lived at Vailima near Apia, Samoa, from 1890 until his death in 1894, and wrote the Prayers Written at Vailima for his household there.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Russian proverbs (collected by Vladimir Dal)": {
+      "about": "Russian proverbs gathered by the lexicographer Vladimir Dal, a native of Luhansk who worked across the empire, and published in Moscow in 1862 as Proverbs of the Russian People.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Saint Patrick": {
+      "about": "Romano-British bishop who was enslaved in Ireland and later led the church there in the 5th century, whose words come from his Latin Confession and Epistle to Coroticus.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Sakya Pandita": {
+      "about": "Tibetan scholar of Sakya Monastery in Tsang, 13th century, whose Treasury of Elegant Sayings is known here through Csoma de Kőrös’s English notice.",
+      "tradition": "Buddhism",
+      "sure": true
+    },
+    "Sarojini Naidu": {
+      "about": "Indian poet and political leader (1879–1949), who wrote The Bird of Time in Hyderabad and gave the lectures in her Speeches and Writings at Madras and Calcutta in the early 1900s.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "Sayyid Mohammed Abdullah Hassan (recorded by Douglas Jardine)": {
+      "about": "Somali religious and military leader (the 'Mad Mullah') who led the Dervish resistance in Somaliland from 1899 to 1920, whose letters are translated in Jardine's 1923 book.",
+      "tradition": "Islam and Sufism",
+      "sure": true
+    },
+    "Sechele (recorded by David Livingstone)": {
+      "about": "Sechele, chief of the Kwena at Chonuane and Kolobeng in present-day Botswana in the 1840s, whose questions to the missionary David Livingstone are reported in Missionary Travels (1857).",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Mikołaj Sęp Szarzyński": {
+      "about": "Polish Baroque poet of the later 16th century in Lesser Poland, whose devotional sonnets were printed after his death in 1601.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Piotr Skarga": {
+      "about": "Polish Jesuit preacher and court preacher to Sigismund III, whose 1597 Sejm Sermons urged love of the Commonwealth.",
+      "tradition": "Christianity",
+      "sure": true
+    },
+    "Tamil proverbs (collected by Herman Jensen)": {
+      "about": "Anonymous Tamil proverbs from southern India, collected and put into English by the missionary Herman Jensen in A Classified Collection of Tamil Proverbs, published at Madras in 1897.",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Taras Shevchenko": {
+      "about": "Ukrainian poet and painter, born a serf, who wrote Caucasus and the epistle To the Dead and the Living in Ukraine in 1845; the words come from Hunter’s English verse translation of 1922.",
+      "tradition": "Literature and poetry",
+      "sure": true
+    },
+    "The Mabinogion": {
+      "about": "Medieval Welsh prose tales, compiled from older stories between the 12th and 14th centuries; the words come from the Dream of Maxen Wledig in Lady Charlotte Guest's 1849 translation.",
+      "tradition": "Literature and poetry",
+      "sure": false
+    },
+    "Thomas Davis": {
+      "about": "Dublin-based Irish nationalist poet and journalist who co-founded The Nation in 1842, and wrote the ballad Our Own Again in the 1840s.",
+      "tradition": "Politics and reform",
+      "sure": true
+    },
+    "Toohoolhoolzote (Nez Perce, recorded by O. O. Howard)": {
+      "about": "Nez Perce dreamer-prophet and spokesman of the non-treaty bands, whose words at the 1877 councils at Fort Lapwai, Idaho, were recorded by General O. O. Howard in Nez Perce Joseph (1881).",
+      "tradition": "Indigenous and oral traditions",
+      "sure": true
+    },
+    "Tswana chief (recorded by David Livingstone)": {
+      "about": "Unnamed Tswana chief near Kuruman in the Northern Cape, whose 1840s-50s remark on mission converts was printed in David Livingstone's Missionary Travels (1857).",
+      "tradition": "Indigenous and oral traditions",
+      "sure": false
+    },
+    "Vladimir Solovyov": {
+      "about": "Russian philosopher in Moscow in the 1890s, who published The Justification of the Good (1897) on the moral basis of ethics, law and economic life.",
+      "tradition": "Modern philosophy",
+      "sure": true
+    },
+    "William Apess": {
+      "about": "Pequot Methodist minister and writer who lived in Massachusetts and New York and wrote A Son of the Forest (1829, second edition 1831) and delivered the Eulogy on King Philip in Boston in 1836.",
+      "tradition": "Christianity",
       "sure": true
     }
   }
