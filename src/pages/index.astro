@@ -50,7 +50,7 @@ const when = c => c.dateShort.replace(/\s*\(compiled\)/, '');
 // A passage in another language is shown in its own words, with the English under it.
 const hero = HERO.map(id => byId[id]).filter(Boolean).map(c => ({ t: c.excerpt, tr: c.translation ? c.translation.replace(/[;,]$/, '.') : '', lg: c.translation ? c.lang || '' : '', n: c.name, w: `${c.work} · ${when(c)}`, u: c.readUrl, h: `/thinkers/${slugify(c.name)}#${c.id}`, c: `“${c.excerpt}” — ${c.name}, ${c.work} (${c.dateShort}). ${c.readUrl}`, la: c.lat, lo: c.lng, pl: `${PLACE[c.id] || countryOf(c.place)} · ${when(c)}`, k: scale(c.excerpt) }));
 // A question to answer on the spot. For each answer: how many passages say the same, and three of them from different parts of the world.
-const ASK = ['happiness', 'meaning', 'free-will', 'given-or-made', 'solitude-or-company', 'relationships', 'inward-or-others', 'self-or-others-first', 'desire', 'truth', 'lasting-self', 'ultimate-reality'];
+const ASK = ['happiness', 'love', 'hope', 'wisdom', 'good-at-heart', 'enough', 'work', 'nature', 'forgiveness', 'meaning', 'free-will', 'given-or-made', 'solitude-or-company', 'relationships', 'inward-or-others', 'self-or-others-first', 'desire', 'truth', 'lasting-self', 'ultimate-reality'];
 const known = new Set(Object.values(LEADS)), weight = Object.fromEntries(thinkers.map(t => [t.name, t.own.length]));
 const fits = c => { const x = (c.translation || c.excerpt).trim(); return c.second === 'agreed' && /^[A-Z“‘"']/.test(x) && x.length >= 40 && x.length <= 170; };
 // Lines that read easily today: no thee and thou, no broken dashes, and ending where a sentence ends.

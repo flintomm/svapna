@@ -86,10 +86,18 @@
   // that opens gently and reaches the heavier questions later. The atlas's own wording is unchanged.
   const WARM = {
     happiness: ['Where does happiness come from?', ['The life around me', 'A bit of both', 'Within me']],
+    love: ['Who should we love?', ['Those closest to us first', 'In widening circles', 'Everyone alike']],
+    hope: ['Is hope a help or a trap?', ['A trap', 'A help, held lightly', 'A strength']],
+    wisdom: ['Where does wisdom come from?', ['Teachers and books', 'Experience', 'Within, or from above']],
     'solitude-or-company': ['Are we better alone or together?', ['Alone', 'Both have a place', 'Together']],
     relationships: ['How much do the people around us make us who we are?', ['Not much', 'They help', 'Completely']],
     'inward-or-others': ['Do we find ourselves by looking inward, or through others?', ['Inward', 'Both', 'Through others']],
     'given-or-made': ['Are we born who we are, or do we become it?', ['Born', 'Both', 'We become it']],
+    'good-at-heart': ['Are people good at heart?', ['No', 'It depends how they are raised', 'Yes']],
+    enough: ['How much is enough?', ['Very little', 'A fair share', 'The more the better']],
+    work: ['What is work for?', ['A burden to bear', 'A means to live', 'A calling']],
+    nature: ['Are we part of nature, or apart from it?', ['Set above it', 'Its keepers', 'Part of it']],
+    forgiveness: ['Should wrongs be forgiven?', ['No, justice first', 'When it is earned', 'Always']],
     meaning: ['Is the meaning of a life found or made?', ['There is none', 'We make it', 'It is given']],
     'self-or-others-first': ['Whose good comes first: mine or other people’s?', ['Mine', 'They are bound together', 'Other people’s']],
     desire: ['What should we do with what we want?', ['Let it go', 'Train it', 'Follow it']],

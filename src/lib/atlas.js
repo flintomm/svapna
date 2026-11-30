@@ -8,10 +8,18 @@ export const slugify = s => s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerC
 // The plain wording the experience uses for each question and its three answers, in its gentle-first order.
 export const WARM = {
   happiness: ['Where does happiness come from?', ['The life around me', 'A bit of both', 'Within me']],
+  love: ['Who should we love?', ['Those closest to us first', 'In widening circles', 'Everyone alike']],
+  hope: ['Is hope a help or a trap?', ['A trap', 'A help, held lightly', 'A strength']],
+  wisdom: ['Where does wisdom come from?', ['Teachers and books', 'Experience', 'Within, or from above']],
   'solitude-or-company': ['Are we better alone or together?', ['Alone', 'Both have a place', 'Together']],
   relationships: ['How much do the people around us make us who we are?', ['Not much', 'They help', 'Completely']],
   'inward-or-others': ['Do we find ourselves by looking inward, or through others?', ['Inward', 'Both', 'Through others']],
   'given-or-made': ['Are we born who we are, or do we become it?', ['Born', 'Both', 'We become it']],
+  'good-at-heart': ['Are people good at heart?', ['No', 'It depends how they are raised', 'Yes']],
+  enough: ['How much is enough?', ['Very little', 'A fair share', 'The more the better']],
+  work: ['What is work for?', ['A burden to bear', 'A means to live', 'A calling']],
+  nature: ['Are we part of nature, or apart from it?', ['Set above it', 'Its keepers', 'Part of it']],
+  forgiveness: ['Should wrongs be forgiven?', ['No, justice first', 'When it is earned', 'Always']],
   meaning: ['Is the meaning of a life found or made?', ['There is none', 'We make it', 'It is given']],
   'self-or-others-first': ['Whose good comes first: mine or other people’s?', ['Mine', 'They are bound together', 'Other people’s']],
   desire: ['What should we do with what we want?', ['Let it go', 'Train it', 'Follow it']],
@@ -143,7 +151,7 @@ export const SECOND = {
 export const TRADITIONS = [...new Set(cards.map(c => c.tradition))].sort((a, b) => (a === 'Other') - (b === 'Other') || a.localeCompare(b));
 
 // How people search for each question's subject, used in titles and descriptions.
-export const TOPIC = { death: 'death', 'free-will': 'free will', happiness: 'happiness', suffering: 'suffering', humiliation: 'humiliation', desire: 'desire', 'solitude-or-company': 'solitude', relationships: 'other people', 'inward-or-others': 'knowing oneself', 'given-or-made': 'human nature', 'self-or-others-first': 'duty to others', meaning: 'the meaning of life', truth: 'truth', 'lasting-self': 'the self', 'ultimate-reality': 'God' };
+export const TOPIC = { love: 'love', hope: 'hope', wisdom: 'wisdom', 'good-at-heart': 'human goodness', enough: 'wealth and contentment', work: 'work', nature: 'nature', forgiveness: 'forgiveness', death: 'death', 'free-will': 'free will', happiness: 'happiness', suffering: 'suffering', humiliation: 'humiliation', desire: 'desire', 'solitude-or-company': 'solitude', relationships: 'other people', 'inward-or-others': 'knowing oneself', 'given-or-made': 'human nature', 'self-or-others-first': 'duty to others', meaning: 'the meaning of life', truth: 'truth', 'lasting-self': 'the self', 'ultimate-reality': 'God' };
 // Traditions as a reader would search for them, and whether to say "says" or "say".
 export const TRAD = { 'Buddhism': ['Buddhism', 1], 'Christianity': ['Christianity', 1], 'Judaism': ['Judaism', 1], 'Islam and Sufism': ['Islam and Sufism', 0], 'Hinduism': ['Hinduism', 1], 'Daoism': ['Daoism', 1], 'Confucianism': ['Confucianism', 1], 'Jainism and Sikhism': ['Jainism and Sikhism', 0], 'Zoroastrianism': ['Zoroastrianism', 1], 'Greek and Roman philosophy': ['Greek and Roman philosophers', 0], 'Ancient Egypt and Mesopotamia': ['Ancient Egypt and Mesopotamia', 0], 'Indigenous and oral traditions': ['Indigenous and oral traditions', 0], 'Modern philosophy': ['Modern philosophers', 0], 'Science': ['Scientists', 0], 'Literature and poetry': ['Poets and writers', 0], 'Politics and reform': ['Reformers and activists', 0] };
 export const tradSlug = t => slugify(t);
