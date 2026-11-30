@@ -31,7 +31,9 @@ const topics = [...new Set(own.map(c => TOPIC[homeOf(c).question.id]).filter(Boo
 const jumps = topics.map(tp => ({ tp, id: own.find(c => TOPIC[homeOf(c).question.id] === tp).id }));
 const topicText = topics.length > 2 ? topics.slice(0, 3).join(', ') + (topics.length > 3 ? ' and more' : '') : topics.join(' and ');
 // As many subjects as fit in the space a search result shows.
-const titleWith = k => `${t.name} quotes on ${topics.slice(0, k).join(', ').replace(/, ([^,]*)$/, ' and $1')}, with sources — Svapna`;
+// A recorder describing a people is not quoted for sayings, so the title does not call the passages quotes.
+const describing = /, describing /.test(t.name);
+const titleWith = k => `${t.name}${describing ? ': on' : ' quotes on'} ${topics.slice(0, k).join(', ').replace(/, ([^,]*)$/, ' and $1')}, with sources — Svapna`;
 const seoTitle = [3, 2, 1].map(titleWith).find(x => x.length <= 66) || titleWith(1);
 const seoDesc = `${t.about ? t.about + ' ' : ''}${n === 1 ? 'One passage' : n + ' passages'} on ${topicText}, each quoted from a named source: “${lead.excerpt.slice(0, 90)}${lead.excerpt.length > 90 ? '…' : ''}”`;
 const jsonLd0 = { '@context': 'https://schema.org', '@type': 'ProfilePage', url: `https://svapnaproject.org/thinkers/${t.slug}`, mainEntity: { '@type': 'Person', name: t.name, description: `Passages by ${t.name} on ${qs.length} of life’s big questions.` } };

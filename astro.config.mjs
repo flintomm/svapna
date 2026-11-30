@@ -1,6 +1,10 @@
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
 import sitemap from '@astrojs/sitemap';
+import fs from 'node:fs';
+
+// Voices that were renamed keep their old address: it forwards to the new page.
+const moved = JSON.parse(fs.readFileSync(new URL('./src/data/moved.json', import.meta.url), 'utf8'));
 
 // Site is a static, prerendered build deployed to GitHub Pages on the
 // svapnaproject.org apex (CNAME in public/). Tailwind is wired in via the
@@ -11,6 +15,7 @@ import sitemap from '@astrojs/sitemap';
 // Console / Bing Webmaster Tools.
 export default defineConfig({
   site: 'https://svapnaproject.org',
+  redirects: Object.fromEntries(Object.entries(moved).map(([from, to]) => [`/thinkers/${from}`, `/thinkers/${to}/`])),
   // Preserve Astro 6's inline whitespace behavior after the Astro 7 migration.
   compressHTML: true,
   integrations: [
