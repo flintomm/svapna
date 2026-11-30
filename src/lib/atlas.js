@@ -96,7 +96,7 @@ export const thinkers = [...bySlug.values()].map(t => {
 }).sort((a, b) => a.sort.localeCompare(b.sort));
 export const thinkerOf = name => bySlug.get(slugify(name));
 // How many questions there are, in words, so that the pages never go stale when one is added.
-const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+const WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty', 'twenty-one', 'twenty-two', 'twenty-three', 'twenty-four', 'twenty-five', 'twenty-six', 'twenty-seven', 'twenty-eight', 'twenty-nine', 'thirty'];
 export const numberWord = n => WORDS[n] || String(n);
 export const HOW_MANY = numberWord(questions.length);
 export const HOW_MANY_CAP = HOW_MANY[0].toUpperCase() + HOW_MANY.slice(1);

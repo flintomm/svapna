@@ -30,7 +30,7 @@ for (const file of ['app.js', 'evidence.js', 'land.js', 'd3.min.js', 'third-part
 
 // 1b. A question joins the site once it has enough passages to read as a set. Until then it, and the passages
 //     gathered for it, are held back from everything the site shows and counts.
-const LIVE_AT = 100;
+const LIVE_AT = Number(process.env.LIVE_AT) || 100;
 {
   const file = path.join(out, 'evidence.js'), raw = fs.readFileSync(file, 'utf8'), from = raw.indexOf('{'), to = raw.lastIndexOf('}') + 1;
   const data = JSON.parse(raw.slice(from, to)), count = {};
