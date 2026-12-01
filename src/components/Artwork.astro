@@ -2,13 +2,13 @@
 // One artwork with its credit: what it is, who made it, who holds it, and the terms it is shared under.
 // The catalogue is src/data/art.json; the files are in public/art.
 import art from '../data/art.json';
-interface Props { id: string; sizes?: string; lazy?: boolean }
-const { id, sizes = '(max-width: 900px) 92vw, 380px', lazy = false } = Astro.props;
+interface Props { id: string; sizes?: string; lazy?: boolean; inline?: boolean }
+const { id, sizes = '(max-width: 900px) 92vw, 380px', lazy = false, inline = false } = Astro.props;
 const a = art[id];
 const src = w => `/art/${a.file}-${w}.webp`;
 ---
-{a && <figure class="art">
+{a && <figure class={inline ? "art art-inline" : "art"}>
   <img src={src(a.widths[Math.min(1, a.widths.length - 1)])} srcset={a.widths.map(w => `${src(w)} ${w}w`).join(', ')} sizes={sizes} width={a.w} height={a.h} alt={a.alt}
     loading={lazy ? 'lazy' : 'eager'} decoding="async" style={`background:${a.bg}`} />
-  <figcaption><cite>{a.title}</cite>{a.detail && ' (detail)'}{a.maker && `. ${a.maker}`}{a.date && `, ${a.date}`}. {a.holder}. <a href={a.url} target="_blank" rel="noopener">{a.license}{a.via && `, via ${a.via}`}<span aria-hidden="true"> ↗</span></a></figcaption>
+  <figcaption><cite>{a.title}</cite>{a.detail && ' (detail)'}{a.maker && `. ${a.maker}`}{a.date && `, ${a.date}`}.{a.holder && ` ${a.holder}.`} <a href={a.url} target="_blank" rel="noopener">{a.license}{a.via && `, via ${a.via}`}<span aria-hidden="true"> ↗</span></a></figcaption>
 </figure>}

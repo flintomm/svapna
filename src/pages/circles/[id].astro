@@ -1,4 +1,6 @@
 ---
+import Artwork from '../../components/Artwork.astro';
+import art from '../../data/art.json';
 import Read from '../../layouts/Read.astro';
 import Coffee from '../../components/Coffee.astro';
 import { circles, questions, countryOf } from '../../lib/atlas.js';
@@ -15,9 +17,14 @@ const voices = qs.map(q => {
 const names = c.members.slice(0, 6).map(m => m.t.name).join(', ');
 ---
 <Read title={`${c.name}: ${c.members.length} thinkers — Svapna`} description={`${c.name}. ${c.line} ${c.members.length} thinkers whose own words lean this way, among them ${names}.`} path={`/circles/${c.id}`} crumbs={[{ name: 'Circles', path: '/circles' }, { name: c.name, path: `/circles/${c.id}` }]}>
+  <div class={art[`c/${c.id}`] ? 'head head-side' : 'head'}>
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/circles">Circles</a> · {c.axis.name}</p>
   <h1 data-circle={c.id}>{c.name}</h1>
   <p class="lede">{c.line}</p>
+    </div>
+    <Artwork id={`c/${c.id}`} />
+  </div>
   <p class="small" id="mine" hidden style="margin-top:22px">On your answers so far, you lean toward this circle.</p>
   <p style="display:flex;flex-wrap:wrap;gap:6px 30px">
     <a class="go" href="/you">Find your own circles →</a>

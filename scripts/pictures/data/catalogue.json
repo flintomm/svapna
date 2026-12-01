@@ -616,5 +616,235 @@
   "license": "Public domain",
   "via": "Wikimedia Commons",
   "alt": "Wood engraving of a traveller kneeling where the earth meets the sky, putting his head through the dome of stars to look at the wheels beyond it."
+ },
+ "o/a-funeral": {
+  "title": "Twilight in the Wilderness",
+  "maker": "Frederic Edwin Church",
+  "date": "1860",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "alt": "The last red light of sunset fills the clouds above a still river running between dark wooded hills."
+ },
+ "o/someone-grieving": {
+  "title": "Interior with Young Woman from Behind",
+  "maker": "Vilhelm Hammershøi",
+  "date": "1904",
+  "holder": "Randers Kunstmuseum",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A woman in a black dress stands with her back turned in a quiet grey room, beside a table with a white bowl."
+ },
+ "o/a-hard-time": {
+  "title": "Snow Storm: Steam-Boat off a Harbour’s Mouth",
+  "maker": "J. M. W. Turner",
+  "date": "c. 1842",
+  "holder": "Tate Britain, London",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A small steam-boat at the centre of a whirl of snow, spray and dark cloud, with a patch of light breaking through above it."
+ },
+ "o/a-graduation": {
+  "title": "Woman before the Rising Sun",
+  "maker": "Caspar David Friedrich",
+  "date": "c. 1818",
+  "holder": "Museum Folkwang, Essen",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A woman seen from behind stands on a path with her arms slightly open, facing a golden sky over distant hills."
+ },
+ "o/a-friend": {
+  "title": "The Tea",
+  "maker": "Mary Cassatt",
+  "date": "c. 1880",
+  "holder": "Museum of Fine Arts, Boston",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Two women sit close together on a sofa over tea; one rests her chin on her hand while the other drinks from her cup."
+ },
+ "o/time-alone": {
+  "title": "Young Woman with a Water Pitcher",
+  "maker": "Johannes Vermeer",
+  "date": "c. 1662",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "A woman alone in a quiet room opens a window with one hand and holds a silver pitcher with the other, in soft morning light."
+ },
+ "o/being-put-down": {
+  "title": "Bamboo in Wind and Rain",
+  "maker": "Shitao",
+  "date": "c. 1694",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Chinese ink painting of tall bamboo stems bending under wind and rain, their leaves swept to one side, still standing."
+ },
+ "c/earthbound": {
+  "title": "The Harvesters",
+  "maker": "Pieter Bruegel the Elder",
+  "date": "1565",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Farm workers cut and bind golden wheat while others eat and rest under a tree, with fields and a village stretching behind them."
+ },
+ "c/open-handed": {
+  "title": "Nocturne: Blue and Gold, Southampton Water",
+  "maker": "James McNeill Whistler",
+  "date": "1872",
+  "holder": "Art Institute of Chicago",
+  "license": "CC0",
+  "alt": "A harbour at dusk painted in soft blue-grey: faint ships, a low orange moon and its reflection, with no hard edges anywhere."
+ },
+ "c/far-sighted": {
+  "title": "The Starry Night",
+  "maker": "Vincent van Gogh",
+  "date": "1889",
+  "holder": "The Museum of Modern Art, New York",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A night sky of swirling stars and a bright crescent moon over a sleeping village, with a dark cypress rising in front."
+ },
+ "c/carried": {
+  "title": "Fur Traders Descending the Missouri",
+  "maker": "George Caleb Bingham",
+  "date": "1845",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Two men and a small black animal drift downstream in a low canoe on a calm, misty river at dawn."
+ },
+ "c/steerers": {
+  "title": "The Champion Single Sculls (Max Schmitt in a Single Scull)",
+  "maker": "Thomas Eakins",
+  "date": "1871",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "A rower in a slim racing boat rests on his oars on a wide river and looks back over his shoulder, with other boats behind him."
+ },
+ "c/makers": {
+  "title": "Carpenter Making a Chair, Tomb of Rekhmire",
+  "maker": "Copy by Nina de Garis Davies of an Egyptian tomb painting of c. 1479–1425 BCE",
+  "date": "",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Egyptian wall painting of a carpenter sitting on a stool, drilling a hole in the seat of a chair with a bow drill."
+ },
+ "c/solitary": {
+  "title": "Recluse Fisherman, Autumn Trees",
+  "maker": "Sheng Mao",
+  "date": "1349",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Chinese fan painting of a single fisherman in a small boat beneath tall autumn trees, with distant hills across the water."
+ },
+ "c/go-betweens": {
+  "title": "Twilight Moon at Ryōgoku Bridge",
+  "maker": "Utagawa Hiroshige",
+  "date": "c. 1831",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Japanese woodblock print looking through the timbers of a great wooden bridge to boats on the river and houses on the far bank at dusk."
+ },
+ "c/kindred": {
+  "title": "A Sunday on La Grande Jatte",
+  "maker": "Georges Seurat",
+  "date": "1884–86",
+  "holder": "Art Institute of Chicago",
+  "license": "CC0",
+  "alt": "A riverside park crowded with people on a sunny afternoon: couples walking, families sitting on the grass, children, dogs and boats."
+ },
+ "ah/babylon": {
+  "title": "The Venus Tablet of Ammisaduqa",
+  "maker": "Babylonian scribe; copy of the 7th century BCE",
+  "date": "",
+  "holder": "British Museum, London. Photograph",
+  "license": "CC BY-SA 3.0",
+  "via": "Wikimedia Commons",
+  "alt": "A clay tablet closely covered with rows of wedge-shaped cuneiform writing, recording the risings and settings of Venus."
+ },
+ "ah/egypt": {
+  "title": "The Dendera Zodiac",
+  "maker": "Egyptian sculptors, c. 50 BCE",
+  "date": "",
+  "holder": "Musée du Louvre, Paris. Photograph by Vania Teofilo",
+  "license": "CC BY-SA 3.0",
+  "via": "Wikimedia Commons",
+  "alt": "A sandstone ceiling carved with a circular map of the sky: the signs of the zodiac and Egyptian star figures held up by standing goddesses."
+ },
+ "ah/islam": {
+  "title": "Astrolabe of ‘Umar ibn Yusuf",
+  "maker": "‘Umar ibn Yusuf, Yemen",
+  "date": "1291",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "A round brass astrolabe with an openwork plate of curling pointers for the stars, engraved with Arabic lettering."
+ },
+ "ah/europe": {
+  "title": "Horoscope Cast for Wallenstein",
+  "maker": "Johannes Kepler",
+  "date": "1608",
+  "holder": "",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A printed square horoscope chart divided into twelve triangular houses, each holding planet symbols and degrees, with the birth date in the centre."
+ },
+ "ah/india": {
+  "title": "Nine Celestial Bodies (Navagraha)",
+  "maker": "Unknown sculptor, central India",
+  "date": "700s",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "alt": "A long sandstone panel carved with a row of standing figures, the nine planets of Indian astrology, ending with the great head of Rahu."
+ },
+ "ah/china": {
+  "title": "The Suzhou Star Chart",
+  "maker": "Carved in stone by Wang Zhiyuan after Huang Shang; rubbing",
+  "date": "1247",
+  "holder": "",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "White on dark blue rubbing of a circular Chinese map of the whole sky, with hundreds of stars joined into constellations and columns of text beside it."
+ },
+ "ah/meso": {
+  "title": "The Venus Table of the Dresden Codex",
+  "maker": "Maya scribes, 11th–12th century; drawing by Lacambalam",
+  "date": "",
+  "holder": "Original in the Saxon State Library, Dresden",
+  "license": "CC BY-SA 4.0",
+  "via": "Wikimedia Commons",
+  "alt": "Six pages of a Maya book side by side, each with columns of red and black glyphs and numbers and three painted figures of gods."
+ },
+ "at/west": {
+  "title": "The Ptolemaic System, from Harmonia Macrocosmica",
+  "maker": "Andreas Cellarius; engraved by Johannes van Loon",
+  "date": "1660",
+  "holder": "",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A hand-coloured engraving of the earth at the centre of the universe, circled by a band carrying the twelve signs of the zodiac."
+ },
+ "at/islam": {
+  "title": "Scorpio, from the Kitab al-Bulhan",
+  "maker": "Unknown painter, Baghdad",
+  "date": "late 14th century",
+  "holder": "Bodleian Library, Oxford",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A page of an Arabic manuscript with a large red scorpion marked with dots for its stars."
+ },
+ "at/meso": {
+  "title": "Codex Borgia, page 37",
+  "maker": "Unknown painters, central Mexico",
+  "date": "before 1521",
+  "holder": "Vatican Library",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A page of a Mexican painted book, with gods in bright red, green and yellow among day signs and symbols."
+ },
+ "at/pacific": {
+  "title": "Marshall Islands Stick Chart",
+  "maker": "Unknown navigator, Marshall Islands",
+  "date": "1920s",
+  "holder": "Library of Congress, Washington",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A lattice of thin wooden sticks tied together, with small shells fixed at some crossings: a chart of ocean swells and islands."
  }
 }
