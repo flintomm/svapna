@@ -1634,5 +1634,41 @@
   "via": "Wikimedia Commons",
   "url": "https://commons.wikimedia.org/wiki/File:Marshall_Islands_stick_chart,_Rebbelib_type._LOC_2010586182.jpg",
   "alt": "A lattice of thin wooden sticks tied together, with small shells fixed at some crossings: a chart of ocean swells and islands."
+ },
+ "g/bardo": {
+  "file": "g-bardo",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 1651,
+  "h": 2292,
+  "bg": "#483838",
+  "title": "Peaceful and Wrathful Deities of the Bardo",
+  "maker": "Unknown painter, Tibet, Nyingma school",
+  "date": "18th century",
+  "holder": "",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Peaceful_%26_Wrathful_Deities_-_of_the_Bardo.jpg",
+  "alt": "Tibetan scroll painting with two great circles of small deities, the wrathful ones above and the peaceful ones below, as they are said to appear between death and rebirth."
+ },
+ "g/neidan": {
+  "file": "g-neidan",
+  "widths": [
+   480,
+   940
+  ],
+  "w": 940,
+  "h": 1840,
+  "bg": "#e8e8e8",
+  "title": "Chart for the Cultivation of Perfection (Xiuzhen tu)",
+  "maker": "Unknown maker, China",
+  "date": "1890",
+  "holder": "",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Xiuzhen_tu_%E4%BF%AE%E7%9C%9F%E5%9C%96_Chart_for_the_Cultivation_of_Perfection.jpg",
+  "alt": "A Chinese rubbing showing the outline of a seated body filled and surrounded with small text and symbols, a map of the inner landscape used in Daoist practice."
  }
 }

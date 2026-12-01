@@ -1,4 +1,5 @@
 ---
+import Artwork from '../../components/Artwork.astro';
 import Coffee from '../../components/Coffee.astro';
 import Read from '../../layouts/Read.astro';
 import InlineMarkdown from '../../components/InlineMarkdown.astro';
@@ -17,13 +18,20 @@ const lessons = (entry.lessonRef || '').split(';').map(s => s.trim()).filter(Boo
 const siblings = glossaryTerms.filter(t => t.language === entry.language && t.slug !== entry.slug);
 const plain = entry.definition.replace(/[*_]/g, '');
 const jsonLd = definedTermSchema({ url: `https://svapnaproject.org/glossary/${entry.slug}`, name: entry.term, description: plain, termCode: entry.slug, language: entry.language, inDefinedTermSet: 'https://svapnaproject.org/glossary' });
+const TERM_ART = { bardo: 'g/bardo', neidan: 'g/neidan', qi: 'g/neidan', jing: 'g/neidan', shen: 'g/neidan', milam: 'h/tibetan-dream-yoga', 'six-yogas-of-naropa': 'h/tibetan-dream-yoga', 'wu-hua': 'h/other-asian-traditions' };
+const termArt = TERM_ART[entry.slug];
 ---
 <Read title={`${entry.term}: meaning in dream practice — Svapna`} description={(plain.length < 90 ? `${entry.term}: ${plain} ${entry.language ? 'A ' + entry.language + ' term' : 'A term'} from the traditions of dream practice, with where it appears in the sources.` : plain).slice(0, 180)} path={`/glossary/${entry.slug}`}
   crumbs={[{ name: 'Glossary', path: '/glossary' }, { name: entry.term, path: `/glossary/${entry.slug}` }]} jsonLd={jsonLd}>
+  <div class={termArt ? 'head head-side' : 'head'}>
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/dream">Dreaming</a> · <a href="/glossary">Glossary</a>{entry.language && <> · {entry.language}</>}</p>
   <h1><em>{entry.term}</em></h1>
   {(entry.aliases.length > 0 || entry.languageTag) && <p class="small" style="margin-top:18px">{[entry.languageTag, ...entry.aliases].filter(Boolean).join(' · ')}</p>}
   <p class="lede def-big"><InlineMarkdown text={entry.definition} /></p>
+    </div>
+    {termArt && <Artwork id={termArt} />}
+  </div>
   {lessons.length > 0 && (
     <section>
       <h2>Where it is explained</h2>

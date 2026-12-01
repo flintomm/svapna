@@ -13,6 +13,7 @@ const more = [['d/lessons', '/dream/lessons', 'The dreaming lessons'], ['d/gloss
   ['at/west', '/stars/traditions', 'Astrology: around the world'], ['at/islam', '/stars/traditions', 'Astrology: around the world'], ['at/meso', '/stars/traditions', 'Astrology: around the world'], ['at/pacific', '/stars/traditions', 'Astrology: around the world'],
   ...['a-funeral', 'someone-grieving', 'a-hard-time', 'a-graduation', 'a-friend', 'time-alone', 'being-put-down'].map(o => [`o/${o}`, `/quotes/for/${o}`, 'Words for an occasion']),
   ...['earthbound', 'open-handed', 'far-sighted', 'carried', 'steerers', 'makers', 'solitary', 'go-betweens', 'kindred'].map(c => [`c/${c}`, `/circles/${c}`, 'The circles']),
+  ['g/bardo', '/glossary/bardo', 'Glossary: bardo'], ['g/neidan', '/glossary/neidan', 'Glossary: neidan, qi, jing and shen'],
   ['s/index', '/stars', 'Astrology'], ['s/history', '/stars/history', 'Astrology: the history'], ['s/horoscopes', '/stars/horoscopes', 'Astrology: how horoscopes are made'], ['s/traditions', '/stars/traditions', 'Astrology: around the world'], ['s/your-signs', '/stars/your-signs', 'Astrology: your signs']];
 const mRows = more.filter(m => art[m[0]]).map(m => ({ a: art[m[0]], href: m[1], where: m[2] }));
 const works = qRows.length + tRows.length + mRows.length;
