@@ -1,0 +1,31 @@
+---
+// Two drawn figures for the astrology pages.
+// kind="zodiacs": the Western and Indian zodiacs as two rings, the inner one slipped back by about 24 degrees.
+// kind="chart": the parts of a birth chart: signs, houses, the rising sign, planets and one aspect.
+interface Props { kind: 'zodiacs' | 'chart' }
+const { kind } = Astro.props;
+const R = Math.PI / 180, P = (lon, r) => { const a = (180 + lon) * R; return [(r * Math.cos(a)).toFixed(1), (-r * Math.sin(a)).toFixed(1)]; };
+const GL = '♈♉♊♋♌♍♎♏♐♑♒♓', SK = ['Mesha', 'Vrishabha', 'Mithuna', 'Karka', 'Simha', 'Kanya', 'Tula', 'Vrishchika', 'Dhanu', 'Makara', 'Kumbha', 'Meena'];
+const AY = 24;
+const planets = [['☉', 112, 'Sun'], ['☽', 232, 'Moon'], ['☿', 98, 'Mercury'], ['♀', 140, 'Venus'], ['♂', 301, 'Mars'], ['♃', 352, 'Jupiter'], ['♄', 200, 'Saturn']];
+---
+{kind === 'zodiacs' ? <figure class="sky-fig">
+  <svg viewBox="-190 -190 380 380" role="img" aria-label="Two rings of twelve signs. The inner ring, the Indian zodiac, is turned about 24 degrees behind the outer ring, the Western zodiac, so that most of each Western sign lies over the Indian sign before it.">
+    <circle r="170" /><circle r="136" /><circle class="in" r="102" />
+    {[...Array(12)].map((_, i) => <><path d={`M${P(i * 30, 136)}L${P(i * 30, 170)}`} /><path class="in" d={`M${P(i * 30 + AY, 102)}L${P(i * 30 + AY, 136)}`} />
+      <text class="gl" x={P(i * 30 + 15, 153)[0]} y={P(i * 30 + 15, 153)[1]}>{GL[i]}&#xFE0E;</text><text class="sk" x={P(i * 30 + 15 + AY, 119)[0]} y={P(i * 30 + 15 + AY, 119)[1]}>{SK[i]}</text></>)}
+    <path class="arc" d={`M${P(0, 178)}A178 178 0 0 0 ${P(AY, 178)}`} />
+    <text class="mid" y="-8">Western: from the</text><text class="mid" y="6">spring equinox</text><text class="mid in" y="26">Indian: from the stars</text>
+  </svg>
+  <figcaption>The same sky, divided twice. The Western zodiac (outer ring) starts where the sun stands at the spring equinox. The Indian zodiac (inner ring) starts from a point among the stars. The two matched about seventeen hundred years ago and have slipped apart by about 24 degrees since: the short arc at the left.</figcaption>
+</figure> : <figure class="sky-fig">
+  <svg viewBox="-190 -190 380 380" role="img" aria-label="A birth chart drawn as a wheel: twelve signs around the edge, twelve numbered houses inside, the rising sign marked at the left, seven planets placed in their signs, and a line joining two of them.">
+    <circle r="170" /><circle r="140" /><circle r="58" />
+    {[...Array(12)].map((_, i) => <><path d={`M${P(i * 30, 140)}L${P(i * 30, 170)}`} /><text class="gl" x={P(i * 30 + 15, 155)[0]} y={P(i * 30 + 15, 155)[1]}>{GL[i]}&#xFE0E;</text>
+      <path class="hs" d={`M${P(i * 30 + 8, 58)}L${P(i * 30 + 8, 140)}`} /><text class="num" x={P(i * 30 + 23, 70)[0]} y={P(i * 30 + 23, 70)[1]}>{i + 1}</text></>)}
+    <path class="asp" d={`M${P(112, 108)}L${P(232, 108)}`} />
+    {planets.map(([g, lon]) => <text class="pl" x={P(lon, 118)[0]} y={P(lon, 118)[1]}>{g}&#xFE0E;</text>)}
+    <path class="asc" d={`M${P(8, 58)}L${P(8, 182)}`} />
+  </svg>
+  <figcaption>The parts of a chart. The outer ring holds the twelve <b>signs</b>. The numbered wedges are the twelve <b>houses</b>, counted from the <b>rising sign</b>, the point of the zodiac on the eastern horizon at birth, marked by the heavier line at the left. The symbols are the sun, moon and planets, each in the sign where it stood. The dashed line is an <b>aspect</b>: here the sun and moon a third of the circle apart, which the rules call a trine.</figcaption>
+</figure>}

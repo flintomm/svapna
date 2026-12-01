@@ -1,5 +1,6 @@
 ---
 import Artwork from '../../components/Artwork.astro';
+import SkyFigure from '../../components/SkyFigure.astro';
 import Read from '../../layouts/Read.astro';
 import StarsNav from '../../components/StarsNav.astro';
 const faq = [
@@ -26,6 +27,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntit
     <p>So the statement “Mars enters Leo on Thursday” in a horoscope is a fact about the sky, in the zodiac the astrologer uses. An astronomer would give the same position in different words.</p>
 
     <h2>Step two: the rules</h2>
+    <SkyFigure kind="chart" />
     <p>Each part of the sky has a traditional meaning. In outline:</p>
     <ul>
       <li><strong>Planets</strong> stand for kinds of activity. Mercury is speech and trade, Venus is love and pleasure, Mars is conflict and drive, Jupiter is growth and luck, Saturn is limits and delay.</li>

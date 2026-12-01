@@ -267,6 +267,18 @@ html[data-big] body{zoom:1.25;width:80%}.who{font-size:15px}.row .tr,.row .why{f
 .where-small{margin:22px 0 0;max-width:230px}.where-small circle{fill:var(--low);opacity:1}
 @media(max-width:900px){.where{margin-top:40px}.where-small{display:none}}
 @media print{.where{display:none}}
+.sky-fig{float:right;clear:right;width:min(380px,42%);margin:6px 0 26px clamp(22px,3.5vw,48px)}
+.sky-fig svg{display:block;width:100%;height:auto;overflow:visible}
+.sky-fig circle,.sky-fig path{fill:none;stroke:var(--ink);stroke-width:1;vector-effect:non-scaling-stroke}
+.sky-fig .in{stroke:var(--mid)}.sky-fig text.in{stroke:none;fill:var(--mid)}
+.sky-fig text{fill:var(--ink);text-anchor:middle;dominant-baseline:central;font:400 17px/1 'Segoe UI Symbol','Apple Symbols','Noto Sans Symbols2','Instrument Serif',serif}
+.sky-fig .sk{font:500 7px/1 'Inter Tight',sans-serif;fill:var(--mid)}
+.sky-fig .mid,.sky-fig .note{font:500 8.5px/1 'Inter Tight',sans-serif;fill:var(--soft)}.sky-fig .note{text-anchor:inherit}
+.sky-fig .num{font:500 8px/1 'Inter Tight',sans-serif;fill:var(--soft)}
+.sky-fig .pl{font-size:16px;fill:var(--low)}
+.sky-fig .hs{opacity:.35}.sky-fig .asp{stroke:var(--high);stroke-dasharray:3 4}.sky-fig .asc{stroke:var(--low);stroke-width:1.6}.sky-fig .arc{stroke:var(--mid);stroke-width:1.6}
+.sky-fig figcaption{margin-top:12px;font:500 13px/1.5 'Inter Tight',sans-serif;color:var(--soft)}.sky-fig figcaption b{color:var(--ink);font-weight:600}
+@media(max-width:760px){.sky-fig{float:none;width:auto;max-width:340px;margin:22px 0 8px}}
 .picgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px;margin-top:48px}
 .picgrid a{display:block;text-decoration:none}
 .picgrid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;box-shadow:0 0 0 1px var(--line);transition:opacity .2s}
