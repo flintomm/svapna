@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /*?about=
 
 Sitemap: https://svapnaproject.org/sitemap-index.xml

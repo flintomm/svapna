@@ -79,6 +79,8 @@ const canonical = siteUrl.replace(/\/$/, '') + path;
       document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-say]'); if (!b) return; speechSynthesis.cancel(); if (saying === b) { saying = null; b.textContent = 'Listen'; return; } if (saying) saying.textContent = 'Listen';
         var u = new SpeechSynthesisUtterance(b.dataset.say); u.lang = 'en'; u.rate = .92; u.onend = function () { if (saying === b) { saying = null; b.textContent = 'Listen'; } }; saying = b; b.textContent = 'Stop'; speechSynthesis.speak(u); }); }
     // Copy a passage with its citation. Rows can be added later (search), so the click is caught on the page.
+    // "Correct or disagree?" is a button, not a link, so that the site does not publish one contact address per passage for crawlers to follow.
+    document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-about]'); if (!b) return; location.href = '/about/contact/?about=' + encodeURIComponent(b.dataset.about); });
     document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-copy]'); if (!b) return; var was = b.textContent, done = function (m) { b.textContent = m; setTimeout(function () { b.textContent = was; }, 2200); };
       if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(function () { done('Copied'); }, function () { done('Could not copy'); }); else done('Could not copy'); });
     // After a copy, offer the same citation in the two formats most often asked for.

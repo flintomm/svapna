@@ -45,7 +45,7 @@ const limit = mode === 'question' ? c.limit : mode === 'thinker' ? (places.find(
           <button class="src say" type="button" data-say={`${c.translation || c.excerpt} ${c.name}.`} hidden>Listen</button>
           <button class="src keep" type="button" data-keep={c.id} data-name={c.name} data-text={c.excerpt} data-href={href} data-cite={`${c.work} (${c.dateShort}). ${c.readUrl}`}>Keep this passage</button>
           {aboutQ && <a class="src" href={`/world#${aboutQ}`}>See it on the world →</a>}
-          {aboutQ && <a class="src" href={`/about/contact?about=${aboutQ}:${c.id}`} rel="nofollow">Correct or disagree?</a>}
+          {aboutQ && <button class="src" type="button" data-about={`${aboutQ}:${c.id}`}>Correct or disagree?</button>}
         </p>
       </div>
     </details>

@@ -22,7 +22,7 @@ const total = groups.reduce((n, g) => n + g.rows.length, 0);
         {g.rows.map(c => { const step = g.q.steps.find(s => s.id === c.score); return (
           <article class="row term">
             <div><p class="pos" style={`--c:var(--${step.tone})`}><span class="dot"></span>Placed at: {step.plain}</p><a class="name-plain" href={`/thinkers/${slugify(c.name)}#${c.id}`}>{c.name}</a><p class="small">{c.dateShort}</p></div>
-            <div><p class="term-def">“{c.excerpt}”</p><p class="small" style="margin-top:8px">{c.why}</p><p class="small" style="margin-top:8px"><a href={c.readUrl} target="_blank" rel="noopener">Read it at the source ↗</a> · <a href={`/about/contact?about=${g.q.id}:${c.id}`} rel="nofollow">Say where it belongs →</a></p></div>
+            <div><p class="term-def">“{c.excerpt}”</p><p class="small" style="margin-top:8px">{c.why}</p><p class="small" style="margin-top:8px"><a href={c.readUrl} target="_blank" rel="noopener">Read it at the source ↗</a> · <button type="button" style="text-decoration:underline;text-underline-offset:4px" data-about={`${g.q.id}:${c.id}`}>Say where it belongs →</button></p></div>
           </article>); })}
       </div>
     </section>
