@@ -257,6 +257,16 @@ html[data-big] body{zoom:1.25;width:80%}.who{font-size:15px}.row .tr,.row .why{f
 .figrow .art figcaption a{white-space:normal}
 .art-after{display:none}
 @media(max-width:900px){.head-occasion>.art{display:none}.art-after{display:block;margin:38px 0 0}}
+.where{margin:54px 0 0;max-width:900px}
+.where svg{display:block;width:100%;height:auto}
+.where-time{margin-top:10px}
+.where-time path{stroke-width:.7;fill:none}.where-time .axis{stroke:var(--ink);stroke-width:.5;opacity:.6}
+.where-time text{font:500 5.6px/1 'Inter Tight',sans-serif;fill:var(--soft)}
+.where figcaption{margin-top:12px;font:500 13px/1.5 'Inter Tight',sans-serif;color:var(--soft);max-width:44em}
+.where-map circle{opacity:.82}
+.where-small{margin:22px 0 0;max-width:230px}.where-small circle{fill:var(--low);opacity:1}
+@media(max-width:900px){.where{margin-top:40px}.where-small{display:none}}
+@media print{.where{display:none}}
 .picgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px;margin-top:48px}
 .picgrid a{display:block;text-decoration:none}
 .picgrid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;box-shadow:0 0 0 1px var(--line);transition:opacity .2s}

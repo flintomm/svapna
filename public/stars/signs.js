@@ -10,6 +10,22 @@
   var BUR = [['Sunday', 'the garuda, a mythical bird', 'the Sun', 'north-east', 'red'], ['Monday', 'the tiger', 'the Moon', 'east', 'yellow'], ['Tuesday', 'the lion', 'Mars', 'south-east', 'pink'], ['Wednesday', 'the elephant', 'Mercury', 'south', 'green'], ['Thursday', 'the rat', 'Jupiter', 'west', 'orange'], ['Friday', 'the guinea pig', 'Venus', 'north', 'light blue'], ['Saturday', 'the naga, a serpent-dragon', 'Saturn', 'south-west', 'purple']];
   var off = $('s-off'), here = Math.round(-new Date().getTimezoneOffset() / 30) / 2;
   for (var h = -12; h <= 14; h += .5) { var o = document.createElement('option'), a = Math.abs(h); o.value = h; o.textContent = h === 0 ? 'The same as Greenwich (UTC)' : (Math.floor(a) + (a % 1 ? ':30' : ':00') + (h > 0 ? ' ahead' : ' behind')); if (h === here) o.selected = true; off.appendChild(o); }
+  // The sky for one moment, drawn: the Western zodiac as the outer ring, the Indian zodiac inside it and slipped back by the ayanamsa,
+  // with the sun and moon where they stood. Aries begins at the left and the signs run anticlockwise, as on a chart.
+  function wheel(J, when) {
+    var R = Math.PI / 180, P = function (lon, r) { var a = (180 + lon) * R; return (r * Math.cos(a)).toFixed(1) + ',' + (-r * Math.sin(a)).toFixed(1); };
+    var sun = S.sunLon(J), moon = S.moonLon(J), ay = S.ayanamsa(J), g = '', i;
+    g += '<circle r="170"/><circle r="138"/><circle r="108"/>';
+    for (i = 0; i < 12; i++) {
+      g += '<path d="M' + P(i * 30, 138) + 'L' + P(i * 30, 170) + '"/><path class="in" d="M' + P(i * 30 + ay, 108) + 'L' + P(i * 30 + ay, 138) + '"/>';
+      var a = P(i * 30 + 15, 154).split(','), b = P(i * 30 + 15 + ay, 123).split(',');
+      g += '<text class="gl" x="' + a[0] + '" y="' + a[1] + '">' + GL.charAt(i) + '︎</text><text class="sk" x="' + b[0] + '" y="' + b[1] + '">' + W[i][5] + '</text>';
+    }
+    var body = function (lon, r, ch, cls) { var c = P(lon, r).split(','); return '<path class="ray ' + cls + '" d="M0,0L' + P(lon, 108) + '"/><circle class="dot ' + cls + '" cx="' + c[0] + '" cy="' + c[1] + '" r="13"/><text class="bd" x="' + c[0] + '" y="' + c[1] + '">' + ch + '︎</text>'; };
+    g += body(moon, 62, '☽', 'mo') + body(sun, 88, '☉', 'su');
+    return '<figure class="sky-wheel"><svg viewBox="-180 -180 360 360" role="img" aria-label="A wheel of the twelve signs with the sun in ' + W[Math.floor(sun / 30)][0] + ' and the moon in ' + W[Math.floor(moon / 30)][0] + '. The inner ring, the Indian zodiac, sits about ' + Math.round(ay) + ' degrees behind the outer one.">' + g + '</svg>' +
+      '<figcaption>The sky ' + when + '. The outer ring is the Western zodiac. The inner ring is the Indian one, measured from the stars, which now sits about ' + Math.round(ay) + ' degrees behind it. <b>☉︎</b> is the sun and <b>☽︎</b> the moon, as seen from the earth at the centre.</figcaption></figure>';
+  }
   function pic(kind, i, alt) { return '<img class="sign-pic" src="/art/signs/' + kind + '-' + i + '.webp" alt="' + alt + '" loading="lazy" decoding="async">'; }
   function row(head, sub, body) { return '<div><b>' + head + '<small>' + sub + '</small></b><div>' + body + '</div></div>'; }
   function an(w) { return /^[AEIOU]/.test(w) ? 'an ' + w : 'a ' + w; }
@@ -69,7 +85,7 @@
     var short = function (x) { x = x.replace(/^the /, '').split(',')[0].split(':')[0]; return x.charAt(0).toUpperCase() + x.slice(1); };
     var T5 = [['Western', GL.charAt(r.sun[0]) + '\uFE0E', r.sun[0] === r.sun[1] ? w[0] : w[0] + ' or ' + W[r.sun[1]][0], 'low'], ['Indian', GL.charAt(r.ssun[0]) + '\uFE0E', v[5] + ' (' + v[0] + ')', 'mid'], ['Chinese', c.han.charAt(1), c.name, 'high'], ['Maya', String(r.tz[0]), r.tz[0] + ' ' + my[0], 'low'], ['Burmese', bu[0].slice(0, 3), short(bu[1]), 'mid']];
     var tiles = '<div class="tiles">' + T5.map(function (t) { return '<div class="tile"><span class="sym" style="color:var(--' + t[3] + ')" aria-hidden="true">' + t[1] + '</span><b>' + t[2] + '</b><small>' + t[0] + '</small></div>'; }).join('') + '</div>';
-    out.innerHTML = '<h2>' + (example ? '<span class="small eg">An example</span>' : '') + d + ' ' + MON[m - 1] + ' ' + y + '</h2>' + tiles + '<div class="steps">' + h + '</div><p class="def">Five systems, five different answers for one day, each following its own rules exactly. On whether a sign says anything about a person, see <a href="/stars/horoscopes#tests">what tests have found</a>.</p><p class="small">The pictures are star cards of 1824, jade figures in the Metropolitan Museum of Art, and drawings of Maya glyphs. <a href="/pictures#signs">Their credits</a>.</p>';
+    out.innerHTML = '<h2>' + (example ? '<span class="small eg">An example</span>' : '') + d + ' ' + MON[m - 1] + ' ' + y + '</h2>' + tiles + wheel(S.jd(y, m, d, (timed ? time : 12) - tz), timed ? 'at the time given' : 'at midday on this date') + '<div class="steps">' + h + '</div><p class="def">Five systems, five different answers for one day, each following its own rules exactly. On whether a sign says anything about a person, see <a href="/stars/horoscopes#tests">what tests have found</a>.</p><p class="small">The pictures are star cards of 1824, jade figures in the Metropolitan Museum of Art, and drawings of Maya glyphs. <a href="/pictures#signs">Their credits</a>.</p>';
     [].forEach.call(out.querySelectorAll('.signs-add'), function (a) { a.addEventListener('click', function (e) { e.preventDefault(); form.querySelector('details').open = true; $('s-time').focus(); }); });
   }
 

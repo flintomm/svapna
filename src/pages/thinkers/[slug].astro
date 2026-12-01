@@ -4,6 +4,7 @@ import Read from '../../layouts/Read.astro';
 import Passage from '../../components/Passage.astro';
 import LEADS from '../../data/leads.json';
 import portraits from '../../data/portraits.json';
+import Where from '../../components/Where.astro';
 import { thinkers, thinkerOf, questions, slugify, regionName, countryOf, TOPIC, isText } from '../../lib/atlas.js';
 export function getStaticPaths() { return thinkers.map(t => ({ params: { slug: t.slug }, props: { t } })); }
 const { t } = Astro.props;
@@ -53,6 +54,7 @@ const pic = portraits[t.slug];
   <p class="small pq-meta">{n === 1 ? 'One passage' : `${n} passages`} · {countryOf(t.where)} · {t.when}{t.about && t.tradition !== 'Other' ? ` · ${t.tradition}` : ''}</p>
   {jumps.length > 1 && <p class="pq-jump">On {jumps.map((j, i) => <>{i > 0 && (i === jumps.length - 1 ? ' and ' : ', ')}<a href={`#${j.id}`}>{j.tp}</a></>)}.</p>}
 
+  <Where small points={t.own.map(c => ({ lat: c.lat, lng: c.lng, year: c.sortYear }))} />
     </div>
     {pic && <figure class="art portrait">
       <img src={`/art/v/${t.slug}-${pic.widths[pic.widths.length - 1]}.webp`} srcset={pic.widths.map(w => `/art/v/${t.slug}-${w}.webp ${w}w`).join(', ')} sizes="(max-width: 900px) 200px, 260px" width={pic.w} height={pic.h} alt={`${pic.old ? 'A likeness of' : 'Portrait of'} ${t.name.replace(/\s*\(.*$/, '')}`} loading="eager" decoding="async" />

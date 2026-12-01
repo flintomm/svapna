@@ -1,0 +1,24 @@
+---
+// Where and when a set of passages comes from: dots on a flat map of the world and ticks along a line of years.
+// The land is one shared image; only the dots and ticks are drawn into the page.
+interface Props { points: { lat: number; lng: number; year: number; tone?: string }[]; caption?: string; small?: boolean }
+const { points, caption = '', small = false } = Astro.props;
+const ok = points.filter(p => Number.isFinite(p.lat) && Number.isFinite(p.lng) && p.lat > -58 && p.lat < 80);
+const lo = Math.min(...points.map(p => p.year)), hi = Math.max(...points.map(p => p.year));
+const from = Math.min(Math.floor(lo / 500) * 500, 0), to = 2050, x = y => ((y - from) / (to - from) * 360);
+const marks = []; for (let y = from; y <= 2000; y += (to - from > 3000 ? 1000 : 500)) marks.push(y);
+const label = y => y === 0 ? '1 CE' : y < 0 ? `${-y} BCE` : String(y);
+const col = t => `var(--${t && t !== 'none' ? t : 'none'})`;
+---
+<figure class={small ? 'where where-small' : 'where'}>
+  <svg class="where-map" viewBox="0 0 360 138" role="img" aria-label={`A map of the world with ${ok.length} ${ok.length === 1 ? 'dot' : 'dots'}, one for each place a passage comes from.`}>
+    <image href="/art/world.svg" width="360" height="138" />
+    {ok.map(p => <circle cx={(p.lng + 180).toFixed(1)} cy={(80 - p.lat).toFixed(1)} r={small ? 3.2 : 1.7} fill={col(p.tone)} />)}
+  </svg>
+  {!small && <svg class="where-time" viewBox="0 -2 360 24" role="img" aria-label={`A line of years from ${label(from)} to today, with a tick for each passage.`}>
+    <path d="M0 10H360" class="axis" />
+    {points.map(p => <path d={`M${x(p.year).toFixed(1)} 3V10`} stroke={col(p.tone)} />)}
+    {marks.map(y => <><path d={`M${x(y).toFixed(1)} 10V13`} class="axis" /><text x={x(y).toFixed(1)} y="20" text-anchor={y === from ? 'start' : 'middle'}>{label(y)}</text></>)}
+  </svg>}
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

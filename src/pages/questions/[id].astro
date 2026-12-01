@@ -2,6 +2,7 @@
 import Coffee from '../../components/Coffee.astro';
 import Read from '../../layouts/Read.astro';
 import Artwork from '../../components/Artwork.astro';
+import Where from '../../components/Where.astro';
 import art from '../../data/art.json';
 import Passage from '../../components/Passage.astro';
 import { questions, slugify, SECOND, REGIONS, TRADITIONS, TOPIC, TRAD, tradSets } from '../../lib/atlas.js';
@@ -44,6 +45,7 @@ const pic = art[`q/${q.id}`];
     </div>
     {pic && <Artwork id={`q/${q.id}`} sizes={pic.w / pic.h >= 1.9 ? '(max-width: 900px) 92vw, 1100px' : undefined} />}
   </div>
+  <Where points={q.placed.map(c => ({ lat: c.lat, lng: c.lng, year: c.sortYear, tone: (q.steps.find(s => s.id === c.score) || {}).tone }))} caption={`Where and when the ${total} answers come from. Each dot is the place a passage was said or written, each tick its year, in the colour of its answer.`} />
   {childSet.length > 0 && (
     <details class="child-set">
       <summary>For reading with a child</summary>
