@@ -99,9 +99,9 @@
   "date": "c. 1597–1600",
   "holder": "Art Institute of Chicago",
   "license": "CC0",
+  "focus": "50% 10%",
   "url": "https://www.artic.edu/artworks/67362",
-  "alt": "A young man in armour on a white horse cuts his green cloak in two to share it with a man standing unclothed beside him.",
-  "focus": "50% 10%"
+  "alt": "A young man in armour on a white horse cuts his green cloak in two to share it with a man standing unclothed beside him."
  },
  "q/death": {
   "file": "q-death",
@@ -275,9 +275,9 @@
   "date": "1893",
   "holder": "Art Institute of Chicago",
   "license": "CC0",
+  "focus": "50% 22%",
   "url": "https://www.artic.edu/artworks/111442",
-  "alt": "A woman in a striped dress holds a small child on her lap and washes the child’s feet in a basin.",
-  "focus": "50% 22%"
+  "alt": "A woman in a striped dress holds a small child on her lap and washes the child’s feet in a basin."
  },
  "q/forgiveness": {
   "file": "q-forgiveness",
@@ -329,9 +329,9 @@
   "holder": "Tate Britain, London",
   "license": "Public domain",
   "via": "Wikimedia Commons",
+  "focus": "50% 32%",
   "url": "https://commons.wikimedia.org/wiki/File:Assistants_and_George_Frederic_Watts_-_Hope_-_Google_Art_Project.jpg",
-  "alt": "A blindfolded woman sits on a globe, bent over a lyre that has only one string left, listening to it.",
-  "focus": "50% 32%"
+  "alt": "A blindfolded woman sits on a globe, bent over a lyre that has only one string left, listening to it."
  },
  "q/enough": {
   "file": "q-enough",
@@ -383,9 +383,9 @@
   "date": "early 13th century",
   "holder": "The Metropolitan Museum of Art, New York",
   "license": "CC0",
+  "focus": "40% 85%",
   "url": "https://www.metmuseum.org/art/collection/search/40086",
-  "alt": "Chinese album leaf of a scholar leaning on a railing under a pine tree, watching a waterfall, with a boy attendant behind him.",
-  "focus": "40% 85%"
+  "alt": "Chinese album leaf of a scholar leaning on a railing under a pine tree, watching a waterfall, with a boy attendant behind him."
  },
  "q/nature": {
   "file": "q-nature",
@@ -452,9 +452,9 @@
   "date": "late 1800s–early 1900s",
   "holder": "The Cleveland Museum of Art",
   "license": "CC0",
+  "focus": "50% 28%",
   "url": "https://clevelandart.org/art/1997.149",
-  "alt": "Carved wooden figure of a woman seated cross-legged, holding a baby across her lap.",
-  "focus": "50% 28%"
+  "alt": "Carved wooden figure of a woman seated cross-legged, holding a baby across her lap."
  },
  "t/courage": {
   "file": "t-courage",
@@ -609,9 +609,9 @@
   "date": "c. 450–440 BCE",
   "holder": "The Metropolitan Museum of Art, New York",
   "license": "CC0",
+  "focus": "50% 18%",
   "url": "https://www.metmuseum.org/art/collection/search/252890",
-  "alt": "Marble relief of a small girl in a long dress, her head bowed, holding two doves close to her face.",
-  "focus": "50% 18%"
+  "alt": "Marble relief of a small girl in a long dress, her head bowed, holding two doves close to her face."
  },
  "t/happiness": {
   "file": "t-happiness",
@@ -697,9 +697,9 @@
   "date": "1200s",
   "holder": "The Cleveland Museum of Art",
   "license": "CC0",
+  "focus": "50% 22%",
   "url": "https://clevelandart.org/art/1983.75",
-  "alt": "Japanese scroll painting in gold on dark silk of the monk Jizō standing on a cloud, a staff in one hand and a jewel in the other.",
-  "focus": "50% 22%"
+  "alt": "Japanese scroll painting in gold on dark silk of the monk Jizō standing on a cloud, a staff in one hand and a jewel in the other."
  },
  "t/knowledge": {
   "file": "t-knowledge",
@@ -734,9 +734,9 @@
   "holder": "Belvedere, Vienna",
   "license": "Public domain",
   "via": "Wikimedia Commons",
+  "focus": "50% 18%",
   "url": "https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg",
-  "alt": "A couple wrapped in gold patterned robes embrace at the edge of a flowered meadow; he bends to kiss her cheek.",
-  "focus": "50% 18%"
+  "alt": "A couple wrapped in gold patterned robes embrace at the edge of a flowered meadow; he bends to kiss her cheek."
  },
  "t/mind": {
   "file": "t-mind",
@@ -752,9 +752,9 @@
   "date": "17th century",
   "holder": "The Metropolitan Museum of Art, New York",
   "license": "CC0",
+  "focus": "50% 30%",
   "url": "https://www.metmuseum.org/art/collection/search/54593",
-  "alt": "Ink painting of the monk Bodhidharma seated in meditation, his robe drawn in a few thick strokes, his eyes fixed ahead.",
-  "focus": "50% 30%"
+  "alt": "Ink painting of the monk Bodhidharma seated in meditation, his robe drawn in a few thick strokes, his eyes fixed ahead."
  },
  "t/nature": {
   "file": "t-nature",
@@ -788,9 +788,9 @@
   "holder": "Hamburger Kunsthalle",
   "license": "Public domain",
   "via": "Wikimedia Commons",
+  "focus": "50% 38%",
   "url": "https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg",
-  "alt": "A man in a dark coat stands with his back to us on a rocky peak, looking out over mountains rising through fog.",
-  "focus": "50% 38%"
+  "alt": "A man in a dark coat stands with his back to us on a rocky peak, looking out over mountains rising through fog."
  },
  "t/soul": {
   "file": "t-soul",
@@ -932,5 +932,235 @@
   "license": "CC0",
   "url": "https://www.metmuseum.org/art/collection/search/548354",
   "alt": "Egyptian tomb painting in rows: a man and his wife plough with oxen, sow seed and harvest tall grain, beside canals and fruit trees."
+ },
+ "s/index": {
+  "file": "s-index",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 1920,
+  "h": 1927,
+  "bg": "#c89878",
+  "title": "The Dunhuang Star Chart",
+  "maker": "Unknown astronomer, China",
+  "date": "c. 700",
+  "holder": "British Library, London",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "detail": true,
+  "url": "https://commons.wikimedia.org/wiki/File:Dunhuang_star_map.jpg",
+  "alt": "Part of an old Chinese paper scroll: stars drawn as small circles joined by lines into constellations, with their names written beside them."
+ },
+ "s/history": {
+  "file": "s-history",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 2726,
+  "h": 3825,
+  "bg": "#c8b898",
+  "title": "Book of the Images of the Fixed Stars",
+  "maker": "After ‘Abd al-Rahman al-Sufi",
+  "date": "late 15th century",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/446297",
+  "alt": "Page of an Arabic manuscript with two drawings of a bear, its body marked with red dots for the stars of the constellation."
+ },
+ "s/horoscopes": {
+  "file": "s-horoscopes",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 1879,
+  "h": 1458,
+  "bg": "#e8d8a8",
+  "title": "Horoscope of Prince Iskandar",
+  "maker": "Unknown painters, Shiraz",
+  "date": "1411",
+  "holder": "Wellcome Collection, London",
+  "license": "CC BY 4.0",
+  "via": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Horoscope_from_the_book_of_the_birth_of_Iskandar_Wellcome_L0015229.jpg",
+  "alt": "A richly painted Persian birth chart: a circle divided into twelve houses in blue and gold, with the planets shown as small figures among the signs of the zodiac."
+ },
+ "s/traditions": {
+  "file": "s-traditions",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 3811,
+  "h": 3049,
+  "bg": "#686868",
+  "title": "Twelve Animals of the Chinese Zodiac",
+  "maker": "Unknown carvers, China",
+  "date": "18th–19th century",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/42102",
+  "alt": "Twelve small pale green jade figures in three rows, each a seated person in robes with the head of one of the animals of the Chinese zodiac."
+ },
+ "s/your-signs": {
+  "file": "s-your-signs",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 3831,
+  "h": 2675,
+  "bg": "#d8b898",
+  "title": "Horoscope with Floral Drawings",
+  "maker": "Unknown painter, Madhya Pradesh, India",
+  "date": "1850",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/37922",
+  "alt": "Hand-drawn Indian horoscope on paper: small scenes of gods and people set in the squares of a chart, joined by flowering stems."
+ },
+ "d/lessons": {
+  "file": "d-lessons",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 1920,
+  "h": 1227,
+  "bg": "#387898",
+  "title": "The Sleeping Gypsy",
+  "maker": "Henri Rousseau",
+  "date": "1897",
+  "holder": "The Museum of Modern Art, New York",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg",
+  "alt": "A traveller in a striped robe sleeps on desert sand beside a mandolin and a jug while a lion stands over her under a full moon."
+ },
+ "d/glossary": {
+  "file": "d-glossary",
+  "widths": [
+   480,
+   841
+  ],
+  "w": 841,
+  "h": 1020,
+  "bg": "#98a8b8",
+  "title": "Closed Eyes",
+  "maker": "Odilon Redon",
+  "date": "1890",
+  "holder": "Musée d’Orsay, Paris",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Redon.yeux-clos.jpg",
+  "alt": "A head and bare shoulders rise from still water, the face calm and the eyes closed."
+ },
+ "h/ancient-origins": {
+  "file": "h-ancient-origins",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 3400,
+  "h": 2274,
+  "bg": "#d8b898",
+  "title": "Vishnu Reclining on the Serpent Ananta",
+  "maker": "Shri Gobinda Chandra Roy, Kolkata",
+  "date": "c. 1890",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "url": "https://clevelandart.org/art/2003.140",
+  "alt": "Woodcut of the god Vishnu asleep on the coils of a many-headed serpent, with Brahma seated on a lotus that rises above him."
+ },
+ "h/tibetan-dream-yoga": {
+  "file": "h-tibetan-dream-yoga",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 1900,
+  "h": 1926,
+  "bg": "#787878",
+  "title": "Portrait of the Great Teacher Marpa",
+  "maker": "Unknown sculptor, Tibet",
+  "date": "17th century",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "url": "https://www.metmuseum.org/art/collection/search/37630",
+  "alt": "Bronze statue of the Tibetan teacher Marpa seated cross-legged in a heavy robe, his hands on his knees."
+ },
+ "h/other-asian-traditions": {
+  "file": "h-other-asian-traditions",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 1920,
+  "h": 1948,
+  "bg": "#e8c888",
+  "title": "Zhuangzi Dreaming of a Butterfly",
+  "maker": "Lu Zhi",
+  "date": "mid-16th century",
+  "holder": "Palace Museum, Beijing",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Dschuang-Dsi-Schmetterlingstraum-Zhuangzi-Butterfly-Dream.jpg",
+  "alt": "Chinese ink painting of the philosopher Zhuangzi asleep on a rock under trailing willow branches, with two butterflies in the air above him."
+ },
+ "h/western-rediscovery": {
+  "file": "h-western-rediscovery",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 1920,
+  "h": 1556,
+  "bg": "#080808",
+  "title": "The Nightmare",
+  "maker": "Henry Fuseli",
+  "date": "1781",
+  "holder": "Detroit Institute of Arts",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:John_Henry_Fuseli_-_The_Nightmare.JPG",
+  "alt": "A woman in white lies asleep across a bed with her head hanging back; a small demon crouches on her and a horse’s head looks through the curtain."
+ },
+ "h/modern-scientific-era": {
+  "file": "h-modern-scientific-era",
+  "widths": [
+   480,
+   605
+  ],
+  "w": 605,
+  "h": 715,
+  "bg": "#e8c898",
+  "title": "Purkinje Cell of the Cerebellum",
+  "maker": "Drawing by Santiago Ramón y Cajal",
+  "date": "1899",
+  "holder": "Instituto Cajal, Madrid",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:PurkinjeCell.jpg",
+  "alt": "Ink drawing of a single nerve cell, its branches spreading upward like a densely branched tree."
+ },
+ "h/convergence": {
+  "file": "h-convergence",
+  "widths": [
+   480,
+   960
+  ],
+  "w": 1902,
+  "h": 1596,
+  "bg": "#e8e8e8",
+  "title": "The Flammarion Engraving",
+  "maker": "Unknown engraver",
+  "date": "1888",
+  "holder": "First printed in Camille Flammarion’s L’Atmosphère, Paris",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "url": "https://commons.wikimedia.org/wiki/File:Flammarion.jpg",
+  "alt": "Wood engraving of a traveller kneeling where the earth meets the sky, putting his head through the dome of stars to look at the wheels beyond it."
  }
 }

@@ -1,4 +1,5 @@
 ---
+import Artwork from '../../components/Artwork.astro';
 import Read from '../../layouts/Read.astro';
 import StarsNav from '../../components/StarsNav.astro';
 const T = [
@@ -34,9 +35,14 @@ const T = [
 ];
 ---
 <Read title="The history of astrology, from Babylon to horoscope apps — Svapna" description="A timeline of astrology over 4,000 years, with separate sequences for India, China and Mesoamerica: Babylonian omens, the first horoscope in 410 BCE, the Greek system, India, Baghdad, the universities of Europe, the newspaper column of 1930, and the apps." path="/stars/history" image="/og/stars.jpg" crumbs={[{ name: 'Astrology', path: '/stars' }, { name: 'The history', path: '/stars/history' }]}>
+  <div class="head head-side">
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/stars">Astrology</a> · The history</p>
   <h1>Four thousand years, <em>in order.</em></h1>
   <p class="lede">Astrology began as a service to kings, became a science taught in universities, lost that standing in the seventeenth century, and returned in the twentieth as something to read over breakfast. The main sequence follows the tradition that runs from Babylon through Greece to the Islamic world and Europe. Shorter sequences for <a href="#india">India</a>, <a href="#china">China</a> and <a href="#mesoamerica">Mesoamerica</a> follow it.</p>
+    </div>
+    <Artwork id={'s/history'} />
+  </div>
   <StarsNav path="/stars/history" />
 
   <div class="steps">

@@ -1,4 +1,5 @@
 ---
+import Artwork from '../../components/Artwork.astro';
 import Read from '../../layouts/Read.astro';
 import InlineMarkdown from '../../components/InlineMarkdown.astro';
 import { glossaryTerms } from '../../lib/lessons.js';
@@ -7,9 +8,14 @@ const groups = [...new Set(glossaryTerms.map(t => t.language || 'Other'))].map(g
 const jsonLd = definedTermSetSchema({ url: 'https://svapnaproject.org/glossary', name: 'Svapna glossary of dream and sleep practice', description: 'Sanskrit, Tibetan, Chinese, Greek, Arabic and scientific terms used in the study of dreaming.' });
 ---
 <Read title={`Glossary of dream practice: ${glossaryTerms.length} terms — Svapna`} description={`${glossaryTerms.length} terms from the traditions of dream and sleep practice, in Sanskrit, Pāli, Tibetan, Chinese, Greek, Arabic, French and the language of the sleep laboratory, each defined plainly.`} path="/glossary" crumbs={[{ name: 'Glossary', path: '/glossary' }]} jsonLd={jsonLd}>
+  <div class="head head-side">
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/dream">Dreaming</a> · Glossary</p>
   <h1>The <em>words.</em></h1>
   <p class="lede">{glossaryTerms.length} terms that the traditions of dreaming and the sleep laboratory use for the states of a night, and for what is done in them.</p>
+    </div>
+    <Artwork id={'d/glossary'} />
+  </div>
   {groups.map(g => (
     <section>
       <h2>{g.name}</h2>

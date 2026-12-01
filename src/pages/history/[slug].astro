@@ -1,4 +1,5 @@
 ---
+import Artwork from '../../components/Artwork.astro';
 import Read from '../../layouts/Read.astro';
 import Coffee from '../../components/Coffee.astro';
 import { historyUnits, articles } from '../../lib/content.js';
@@ -18,10 +19,15 @@ const idx = historyUnits.indexOf(unit), prev = idx > 0 ? historyUnits[idx - 1] :
 const path = `/history/${unit.slug}`;
 ---
 <Read title={`${unit.title} (${unit.date}): the history of dream practice — Svapna`} description={unit.blurb.slice(0, 180)} path={path} crumbs={[{ name: 'Dreaming', path: '/dream' }, { name: unit.title, path }]} jsonLd={articleSchema({ url: 'https://svapnaproject.org' + path, headline: unit.title, description: unit.blurb, section: 'History' })}>
+  <div class="head head-side">
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/dream">Dreaming</a> · <a href="/dream#by-date">By date</a> · Era {n} of {historyUnits.length}</p>
   <h1 class="h-read">{unit.title}</h1>
   <p class="small" style="margin-top:16px">{unit.date} · {unit.figures.join(' · ')}</p>
   <p class="lede">{unit.blurb}</p>
+    </div>
+    <Artwork id={`h/${unit.slug}`} />
+  </div>
   {article && <a class="go" href={`/library/articles/${article.id}`}>Read the full essay ({Math.round(article.word_count / 230)} min) →</a>}
 
   {voices.length > 0 && (

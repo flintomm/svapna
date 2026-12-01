@@ -1,12 +1,18 @@
 ---
+import Artwork from '../../components/Artwork.astro';
 import Read from '../../layouts/Read.astro';
 import StarsNav from '../../components/StarsNav.astro';
 import { STARS } from '../../lib/stars.js';
 ---
 <Read title="Astrology: its history, its traditions, and how horoscopes are made — Svapna" description="Where astrology came from, how it differs between Europe, India, China and the Americas, how it changed over 4,000 years, and how today’s horoscope columns and apps produce their predictions." path="/stars" image="/og/stars.jpg" crumbs={[{ name: 'Astrology', path: '/stars' }]}>
+  <div class="head head-side">
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · Astrology</p>
   <h1>What people have <em>read in the stars.</em></h1>
   <p class="lede">People have looked to the sky for news about themselves for about four thousand years. Start with your own birthday, then read how it began and how today’s horoscopes are written.</p>
+    </div>
+    <Artwork id={'s/index'} />
+  </div>
 
   <form class="form stars-go" action="/stars/your-signs/" method="get">
     <div class="row2"><label for="hub-date">Your date of birth<input id="hub-date" name="d" type="date" min="1900-01-01" max="2100-12-31" required /></label><button class="go big" type="submit">Show my signs →</button></div>
