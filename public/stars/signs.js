@@ -26,6 +26,11 @@
     return '<figure class="sky-wheel"><svg viewBox="-180 -180 360 360" role="img" aria-label="A wheel of the twelve signs with the sun in ' + W[Math.floor(sun / 30)][0] + ' and the moon in ' + W[Math.floor(moon / 30)][0] + '. The inner ring, the Indian zodiac, sits about ' + Math.round(ay) + ' degrees behind the outer one.">' + g + '</svg>' +
       '<figcaption>The sky ' + when + '. The outer ring is the Western zodiac. The inner ring is the Indian one, measured from the stars, which now sits about ' + Math.round(ay) + ' degrees behind it. <b>☉︎</b> is the sun and <b>☽︎</b> the moon, as seen from the earth at the centre.</figcaption></figure>';
   }
+  // The sixty-year cycle as a ring of sixty marks with this year's filled, and the 260-day count as a grid of 13 numbers by 20 signs with this day's filled.
+  function ring60(k) { var g = '', i, R = Math.PI / 180; for (i = 0; i < 60; i++) { var a = (i * 6 - 90) * R, on = i === k; g += '<circle cx="' + (50 * Math.cos(a)).toFixed(1) + '" cy="' + (50 * Math.sin(a)).toFixed(1) + '" r="' + (on ? 4.2 : 1.5) + '"' + (on ? ' class="on"' : '') + '/>'; }
+    return '<figure class="cyc"><svg viewBox="-58 -58 116 116" role="img" aria-label="A ring of sixty marks, one for each year of the cycle, with year ' + (k + 1) + ' filled in.">' + g + '<text y="1">' + (k + 1) + ' of 60</text></svg></figure>'; }
+  function grid260(num, sign) { var g = '', r, c; for (r = 0; r < 13; r++) for (c = 0; c < 20; c++) { var on = r === num - 1 && c === sign; g += '<circle cx="' + (c * 7 + 4) + '" cy="' + (r * 7 + 4) + '" r="' + (on ? 3.2 : 1.2) + '"' + (on ? ' class="on"' : '') + '/>'; }
+    return '<figure class="cyc cyc-wide"><svg viewBox="0 0 142 93" role="img" aria-label="A grid of 260 dots, thirteen numbers down and twenty day signs across, with this day filled in.">' + g + '</svg><figcaption>Thirteen numbers down, twenty signs across: 260 days.</figcaption></figure>'; }
   function pic(kind, i, alt) { return '<img class="sign-pic" src="/art/signs/' + kind + '-' + i + '.webp" alt="' + alt + '" loading="lazy" decoding="async">'; }
   function row(head, sub, body) { return '<div><b>' + head + '<small>' + sub + '</small></b><div>' + body + '</div></div>'; }
   function an(w) { return /^[AEIOU]/.test(w) ? 'an ' + w : 'a ' + w; }
@@ -74,10 +79,11 @@
     if (r.ly !== r.cy) b += '<p>The Four Pillars method starts the year at <em>lichun</em>, the start of spring, which fell on ' + r.lichun.d + ' ' + MON[r.lichun.m - 1] + '. By that reckoning this date belongs to the year of the ' + c2.name + ' <span lang="zh">' + c2.han + '</span>. A fortune-teller would use that one.</p>';
     else b += '<p>A full reading would also take the month, day and hour of birth: the eight characters of the Four Pillars.</p>';
     b = pic('c', ((r.cy - 4) % 12 + 12) % 12, 'Jade figure with the head of ' + an(c.a[0].toLowerCase())) + b;
+    b += ring60(((r.cy - 4) % 60 + 60) % 60);
     h += row('Chinese', 'The cycle of sixty years', b);
     // Maya
     var my = MAYA[r.tz[1]];
-    h += row('Maya', 'The count of 260 days', pic('m', r.tz[1], 'The Maya glyph for the day ' + my[0]) + '<p class="sign">' + r.tz[0] + ' ' + my[0] + '</p><p>The day sign ' + my[0] + ' stands for ' + my[1] + ', and the number ' + r.tz[0] + ' is its place in the run of thirteen. The same pairing returns every 260 days. A daykeeper reads a person’s nature from the sign and number of the birth day.</p>');
+    h += row('Maya', 'The count of 260 days', pic('m', r.tz[1], 'The Maya glyph for the day ' + my[0]) + '<p class="sign">' + r.tz[0] + ' ' + my[0] + '</p><p>The day sign ' + my[0] + ' stands for ' + my[1] + ', and the number ' + r.tz[0] + ' is its place in the run of thirteen. The same pairing returns every 260 days. A daykeeper reads a person’s nature from the sign and number of the birth day.</p>' + grid260(r.tz[0], r.tz[1]));
     // Burmese
     var bu = BUR[r.dow], animal = bu[1];
     if (r.dow === 3) animal = r.pm == null ? 'the elephant: with tusks for a birth before noon, without tusks for a birth after noon, when the day belongs to the shadow planet Rahu' : r.pm ? 'the elephant without tusks, since from noon the day belongs to the shadow planet Rahu' : 'the elephant with tusks';

@@ -58,6 +58,9 @@ import StarsNav from '../../components/StarsNav.astro';
     .sky-wheel .bd{font-size:17px}
     .sky-wheel figcaption{font:500 14px/1.55 'Inter Tight',sans-serif;color:var(--soft);max-width:26em}.sky-wheel figcaption b{color:var(--ink);font-weight:500}
     @media(max-width:700px){.sky-wheel{grid-template-columns:1fr;gap:16px}.sky-wheel svg{max-width:300px}}
+    .cyc{margin:14px 0 0;width:120px}.cyc svg{display:block;width:100%;height:auto}.cyc circle{fill:var(--ink);opacity:.35}.cyc circle.on{fill:var(--high);opacity:1}
+    .cyc text{font:600 9px/1 'Inter Tight',sans-serif;fill:var(--soft);text-anchor:middle;dominant-baseline:central}
+    .cyc-wide{width:min(100%,300px)}.cyc-wide circle.on{fill:var(--low)}.cyc figcaption{margin-top:6px;font:500 12.5px/1.4 'Inter Tight',sans-serif;color:var(--soft)}
     .tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:22px;max-width:60rem}
     .tile{border:1px solid var(--line);border-radius:14px;padding:16px 14px 14px;display:flex;flex-direction:column;gap:5px;min-width:0}
     .tile .sym{font:400 40px/1.1 'Instrument Serif','Segoe UI Symbol','Apple Symbols','Noto Sans Symbols2',serif;height:46px}

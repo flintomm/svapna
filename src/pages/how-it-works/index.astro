@@ -14,6 +14,18 @@ const sample = questions[0];
   <h1>What is checked, <em>and what is a judgement.</em></h1>
   <p class="lede">The atlas holds {cards.length} short passages from {thinkers.length} thinkers and texts, placed {all.length} times across {questions.length} questions. The quotes are verified. The placements are readings, and this page says exactly how far to trust them.</p>
 
+  <figure class="flow">
+    <ol>
+      <li><b>A source page</b><span>A book, scripture or speech that can be opened and read.</span></li>
+      <li><b>A quote is copied</b><span>A short passage, in the author’s own words.</span></li>
+      <li class="hard"><b>A machine checks it</b><span>Word for word against the page. A quote that does not match is left out.</span></li>
+      <li><b>A first reading places it</b><span>On the question’s scale, by what the words themselves say.</span></li>
+      <li><b>A second reading, blind</b><span>Sees only the question and the words, and places it again.</span></li>
+      <li><b>If they differ, a third</b><span>Sees both readings and settles it, or marks the passage unscored.</span></li>
+    </ol>
+    <figcaption>How a passage reaches the atlas. Step three is a check with a right answer. Steps four to six are judgements.</figcaption>
+  </figure>
+
   <div class="prose">
     <h2>1. The words are checked by machine</h2>
     <p>Every passage is a short run of words copied exactly from a text that can be read online: a public-domain edition, the author’s or publisher’s own page, an institution, or a line quoted in a scholarly encyclopedia and labelled as such. Each passage links to that page.</p>
@@ -32,6 +44,7 @@ const sample = questions[0];
 
     <h2>4. Every placement was read twice</h2>
     <p>A second reader, also an AI agent, was given only the question, the scale and the quoted words, without the first placement, and placed every passage again. Where the two disagreed, a third reading saw both and decided by the rule above. The outcome is printed under each passage:</p>
+    <figure class="bar-fig"><div class="bar" role="img" aria-label={`Of ${all.length} placements, ${n('agreed')} were agreed by both readers and ${n('settled')} were settled by a third reading.`}><i style={`flex:${n('agreed')};background:var(--high)`}></i><i style={`flex:${n('settled')};background:var(--mid)`}></i>{n('differed') > 0 && <i style={`flex:${n('differed')};background:var(--none)`}></i>}</div><figcaption><span class="dot" style="--c:var(--high)"></span>Both readers agreed: {Math.round(n('agreed') / all.length * 100)}% <span class="dot" style="--c:var(--mid);margin-left:1em"></span>Settled by a third reading: {Math.round(n('settled') / all.length * 100)}%</figcaption></figure>
     <ul>
       <li><strong>{n('agreed')}</strong> placements: both readers placed it in the same position.</li>
       <li><strong>{n('settled')}</strong>: the readers differed and the third reading settled it.</li>
@@ -50,6 +63,7 @@ const sample = questions[0];
     <p>The one-line description under each thinker’s name, and the tradition each is filed under, were written by machine for orientation. They are not sources; the passages are. A voice is filed under one tradition for browsing, which is cruder than the truth for many of them.</p>
 
     <h2 id="coverage">7. Where the atlas is thin</h2>
+    <figure class="bar-fig cover-fig">{cover.slice().sort((a, b) => b[1] - a[1]).map(([label, k]) => <div class="cover-row"><span>{label}</span><div class="bar"><i style={`flex:${k};background:var(--low)`}></i><i style={`flex:${Math.max(...cover.map(c => c[1])) - k};background:none`}></i></div><b>{k}</b></div>)}<figcaption>Passages by the region where each is pinned.</figcaption></figure>
     <p>The atlas is not evenly spread, and it should not be read as if it were. By where each passage is pinned: {cover.map(([label, n], i) => <>{i > 0 && ', '}{label} {n}</>)}. Europe is over-represented because far more of its texts are freely readable online in a form a machine can check. Sub-Saharan Africa, Latin America and Oceania are thin, and many voices there reach the atlas only through a collector’s or missionary’s report, which each passage says. Filling these is ongoing work, and suggestions of checkable sources are welcome.</p>
 
     <h2>8. Disagree with a placement</h2>

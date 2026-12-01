@@ -2,14 +2,28 @@
 // Two drawn figures for the astrology pages.
 // kind="zodiacs": the Western and Indian zodiacs as two rings, the inner one slipped back by about 24 degrees.
 // kind="chart": the parts of a birth chart: signs, houses, the rising sign, planets and one aspect.
-interface Props { kind: 'zodiacs' | 'chart' }
+interface Props { kind: 'zodiacs' | 'chart' | 'tests' | 'systems' }
 const { kind } = Astro.props;
 const R = Math.PI / 180, P = (lon, r) => { const a = (180 + lon) * R; return [(r * Math.cos(a)).toFixed(1), (-r * Math.sin(a)).toFixed(1)]; };
 const GL = '♈♉♊♋♌♍♎♏♐♑♒♓', SK = ['Mesha', 'Vrishabha', 'Mithuna', 'Karka', 'Simha', 'Kanya', 'Tula', 'Vrishchika', 'Dhanu', 'Makara', 'Kumbha', 'Meena'];
 const AY = 24;
 const planets = [['☉', 112, 'Sun'], ['☽', 232, 'Moon'], ['☿', 98, 'Mercury'], ['♀', 140, 'Venus'], ['♂', 301, 'Mars'], ['♃', 352, 'Jupiter'], ['♄', 200, 'Saturn']];
 ---
-{kind === 'zodiacs' ? <figure class="sky-fig">
+{kind === 'tests' ? <figure class="sky-fig sky-bars">
+  <svg viewBox="0 0 360 132" role="img" aria-label="Three bars. The astrologers predicted they would match at least half the charts. Guessing gives one in three. They matched about one in three.">
+    {[['What the astrologers predicted', 50, 'at least half', 'pred'], ['What guessing gives', 33.3, 'one in three', 'chance'], ['What they scored', 34, 'about one in three', 'got']].map(([n, v, t, c], i) => <><text class="bl" x="0" y={12 + i * 44}>{n}</text><rect class={c} x="0" y={19 + i * 44} width={v * 3.6} height="13" /><text class="bv" x={v * 3.6 + 6} y={25.5 + i * 44}>{t}</text></>)}
+    <path class="hs" d="M120 14V132" />
+  </svg>
+  <figcaption>The Carlson test, 1985. Twenty-eight astrologers each tried to pick a volunteer’s personality profile out of three, using the birth chart.</figcaption>
+</figure> : kind === 'systems' ? <figure class="sky-fig sky-four">
+  <svg viewBox="0 0 400 118" role="img" aria-label="Four small drawings: a wheel of twelve signs for the Western zodiac, the same wheel turned for the Indian zodiac, four columns of two characters for the Chinese Four Pillars, and two toothed wheels of thirteen and twenty for the Maya count of days.">
+    <g transform="translate(50 50)"><circle r="40" /><circle r="28" />{[...Array(12)].map((_, i) => <path d={`M${P(i * 30, 28)}L${P(i * 30, 40)}`} />)}<path class="asc" d={`M${P(0, 20)}L${P(0, 46)}`} /></g>
+    <g transform="translate(150 50)"><circle class="in" r="40" /><circle class="in" r="28" />{[...Array(12)].map((_, i) => <path class="in" d={`M${P(i * 30 + AY, 28)}L${P(i * 30 + AY, 40)}`} />)}<path class="asc" d={`M${P(0, 20)}L${P(0, 46)}`} /></g>
+    <g transform="translate(250 50)">{[0, 1, 2, 3].map(i => <><rect class="box" x={-38 + i * 20} y="-30" width="16" height="28" /><rect class="box" x={-38 + i * 20} y="2" width="16" height="28" /></>)}</g>
+    <g transform="translate(350 50)"><circle r="17" cx="-22" />{[...Array(13)].map((_, i) => <circle class="tooth" r="1.6" cx={-22 + 17 * Math.cos(i * 2 * Math.PI / 13)} cy={17 * Math.sin(i * 2 * Math.PI / 13)} />)}<circle r="26" cx="21" />{[...Array(20)].map((_, i) => <circle class="tooth" r="1.6" cx={21 + 26 * Math.cos(i * 2 * Math.PI / 20)} cy={26 * Math.sin(i * 2 * Math.PI / 20)} />)}</g>
+    {[['Western', 'from the equinox'], ['Indian', 'from the stars'], ['Chinese', 'year, month, day, hour'], ['Maya', '13 numbers × 20 signs']].map(([a, b], i) => <><text class="cap" x={50 + i * 100} y="102">{a}</text><text class="sub" x={50 + i * 100} y="113">{b}</text></>)}
+  </svg>
+</figure> : kind === 'zodiacs' ? <figure class="sky-fig">
   <svg viewBox="-190 -190 380 380" role="img" aria-label="Two rings of twelve signs. The inner ring, the Indian zodiac, is turned about 24 degrees behind the outer ring, the Western zodiac, so that most of each Western sign lies over the Indian sign before it.">
     <circle r="170" /><circle r="136" /><circle class="in" r="102" />
     {[...Array(12)].map((_, i) => <><path d={`M${P(i * 30, 136)}L${P(i * 30, 170)}`} /><path class="in" d={`M${P(i * 30 + AY, 102)}L${P(i * 30 + AY, 136)}`} />

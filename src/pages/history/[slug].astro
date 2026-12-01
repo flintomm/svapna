@@ -28,6 +28,11 @@ const path = `/history/${unit.slug}`;
     </div>
     <Artwork id={`h/${unit.slug}`} />
   </div>
+  {unit.slug === 'tibetan-dream-yoga' && <figure class="lineage">
+    <ol class="line">{[['Tilopa', '988–1069', 'India'], ['Naropa', '1016–1100', 'India'], ['Marpa', '1012–1097', 'Tibet'], ['Milarepa', '1052–1135', 'Tibet'], ['Gampopa', '1079–1153', 'Tibet']].map(([n, d, w]) => <li><b>{n}</b><span>{d}</span><span>{w}</span></li>)}</ol>
+    <ol class="six">{[['Inner heat', 'tummo'], ['Illusory body', 'gyulü'], ['Dream', 'milam'], ['Clear light', 'ösel'], ['The in-between', 'bardo'], ['Transference', 'phowa']].map(([n, t], i) => <li class={i === 2 ? 'on' : ''}><b>{n}</b><span>{t}</span></li>)}</ol>
+    <figcaption>Above, the line of teachers through which the practice reached Tibet, with their traditional dates. Below, the Six Yogas of Naropa as usually listed. Dream yoga is one of the six, taught alongside the others.</figcaption>
+  </figure>}
   {article && <a class="go" href={`/library/articles/${article.id}`}>Read the full essay ({Math.round(article.word_count / 230)} min) →</a>}
 
   {voices.length > 0 && (
