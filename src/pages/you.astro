@@ -4,6 +4,7 @@
 import Coffee from '../components/Coffee.astro';
 import Read from '../layouts/Read.astro';
 import { questions, thinkers, AXES, HOW_MANY } from '../lib/atlas.js';
+import portraits from '../data/portraits.json';
 const AX = AXES.map(a => ({ id: a.id, name: a.name, qs: a.qs, tone: a.tone, circles: a.circles }));
 
 const value = (q, id) => { const s = q.steps.filter(x => x.tone !== 'none'); const i = s.findIndex(x => x.id === id); return i < 0 ? null : (s.length > 1 ? i / (s.length - 1) : .5); };
@@ -18,13 +19,14 @@ const T = thinkers.map(t => {
     const p = mine.find(x => x.home) || mine[0];
     say[q.id] = [p.card.excerpt, p.step.plain, p.card.id];
   }
-  return { s: t.slug, n: t.name, w: t.when, p: pos, q: say };
+  return { s: t.slug, n: t.name, w: t.when, p: pos, q: say, ...(portraits[t.slug] ? { f: 1 } : {}) };
 }).filter(t => Object.keys(t.p).length >= 2);
 ---
 <Read title="You: which thinkers think like you? — Svapna" description={`Answer ${HOW_MANY} of life’s big questions and see which of ${T.length} thinkers from four thousand years agree with you most, and which oppose you most, each in their own words.`} path="/you" crumbs={[{ name: 'You', path: '/you' }]}>
   <p class="small crumb"><a href="/">Svapna</a> · You</p>
   <h1>Who thinks <em>like you?</em></h1>
-  <p class="lede">Answer as many of the {HOW_MANY} questions as you like. The more you answer, the truer the match. <span id="where">Your answers stay on this device.</span></p>
+  <p class="lede">Answer a few questions and meet the thinkers who answered the same way, and the ones who answered the opposite. <span id="where">Your answers stay on this device.</span></p>
+  <div class="you-progress"><div class="you-track" aria-hidden="true"><i id="you-fill"></i></div><p><b id="you-n">0</b> of {Q.length} answered<a class="go" id="you-next" href="#qs">Answer the next one ↓</a></p></div>
   <div id="acct" class="acct" hidden>
     <p id="acct-out" hidden><a class="go" href="/join">Sign in to keep them across devices →</a></p>
     <div id="acct-in" hidden>
@@ -47,12 +49,6 @@ const T = thinkers.map(t => {
   <p class="lede" id="need">Answer three questions to see your matches.</p>
 
   <section>
-    <h2>Your stickers</h2>
-    <p class="def">Leanings come from your answers and change as you answer more. The rest mark what you have explored.</p>
-    <div class="stickers" id="stickers"></div>
-  </section>
-
-  <section>
     <h2 id="count">Your answers</h2>
     <div class="rows" id="qs">
       {Q.map(q => (
@@ -63,6 +59,12 @@ const T = thinkers.map(t => {
       ))}
     </div>
     <p style="margin-top:26px"><button type="button" class="go" id="clear">Clear my answers</button></p>
+  </section>
+
+  <section>
+    <h2>Your stickers</h2>
+    <p class="def">Leanings come from your answers and change as you answer more. The rest mark what you have explored.</p>
+    <div class="stickers" id="stickers"></div>
   </section>
 
   <section id="kept" hidden>
@@ -99,15 +101,21 @@ const T = thinkers.map(t => {
         });
         return out;
       }
+      function face(t) { if (t.f) { var i = new Image(); i.src = '/art/v/' + t.s + '-240.webp'; i.alt = ''; i.className = 'you-face'; i.loading = 'lazy'; i.decoding = 'async'; return i; }
+        var d = el('span', 'you-face you-noface', t.n.replace(/\(.*$/, '').trim().split(/\s+/).slice(0, 2).map(function (w) { return w.charAt(0); }).join('')); d.setAttribute('aria-hidden', 'true'); return d; }
+      function chip(label, q, id, text) { var s = q.steps.find(function (x) { return x.id === id; }), c = el('span', 'you-chip'); if (s) c.style.setProperty('--c', 'var(--' + s.tone + ')'); c.append(el('i', 'dot'), el('b', '', label), ' ' + (text || (s ? s.plain : ''))); return c; }
       function card(r, kind) {
-        var box = el('details', 'you-match'), sum = el('summary');
-        var name = el('span', 'you-name', r.t.n), meta = el('span', 'small', (kind === 'near' ? 'agrees with you on ' + r.agree : 'differs from you on ' + (r.shared.length - r.agree)) + ' of ' + r.shared.length + ' shared questions · ' + r.t.w);
-        sum.append(name, meta); box.append(sum);
+        var box = el('details', 'you-match you-' + kind), sum = el('summary'), top = el('span', 'you-top'), who = el('span', 'you-who');
+        var meter = el('span', 'you-meter'); meter.setAttribute('aria-hidden', 'true'); r.shared.forEach(function (k) { meter.append(el('i', Math.abs(val[k][A[k]] - r.t.p[k]) < .26 ? 'on' : '')); });
+        who.append(el('span', 'you-name', r.t.n), el('span', 'small', r.t.w), meter, el('span', 'you-count', (kind === 'near' ? 'Agrees with you on ' + r.agree : 'Differs from you on ' + (r.shared.length - r.agree)) + ' of ' + r.shared.length));
+        top.append(face(r.t), who); sum.append(top); box.append(sum);
         r.shared.forEach(function (k) {
-          var q = Q.find(function (x) { return x.id === k; }), row = el('div', 'you-line'), same = Math.abs(val[k][A[k]] - r.t.p[k]) < .26;
-          row.append(el('p', 'small', q.plain));
-          row.append(el('p', 'you-say', '“' + r.t.q[k][0] + '”'));
-          row.append(el('p', 'small', (same ? 'Same as you: ' : 'You said “' + plainOf(q, A[k]) + '”. Placed at: ') + r.t.q[k][1]));
+          var q = Q.find(function (x) { return x.id === k; }), row = el('div', 'you-line'), same = Math.abs(val[k][A[k]] - r.t.p[k]) < .26, chips = el('p', 'you-chips');
+          row.append(el('p', 'you-ask2', q.plain));
+          if (same) chips.append(chip('Both:', q, A[k])); else chips.append(chip('You:', q, A[k]), chip('Them:', q, null, r.t.q[k][1]));
+          if (!same) { var st = q.steps.find(function (x) { return x.plain === r.t.q[k][1]; }); if (st) chips.lastChild.style.setProperty('--c', 'var(--' + st.tone + ')'); }
+          row.append(chips);
+          var words = el('details', 'you-words'), ws = el('summary', '', 'Their words'); words.append(ws, el('p', 'you-say', '“' + r.t.q[k][0] + '”')); row.append(words);
           box.append(row);
         });
         var a = el('a', 'go', 'All of ' + r.t.n + '’s passages →'); a.href = '/thinkers/' + r.t.s; box.append(a);
@@ -159,6 +167,7 @@ const T = thinkers.map(t => {
         var n = 0;
         document.querySelectorAll('.you-q').forEach(function (row) { var q = row.dataset.q; if (A[q]) n++; row.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(A[q] === b.dataset.a)); }); });
         document.getElementById('count').textContent = 'Your answers · ' + n + ' of ' + Q.length;
+        document.getElementById('you-n').textContent = n; document.getElementById('you-fill').style.width = (n / Q.length * 100) + '%'; var nx = document.querySelector('.you-q:not(.done)'); document.querySelectorAll('.you-q').forEach(function (row) { row.classList.toggle('done', !!A[row.dataset.q]); }); nx = document.querySelector('.you-q:not(.done)'); var nb = document.getElementById('you-next'); if (nx) { nx.id = 'next-q'; document.querySelectorAll('.you-q').forEach(function (r2) { if (r2 !== nx && r2.id === 'next-q') r2.removeAttribute('id'); }); nb.href = '#next-q'; nb.hidden = false; nb.textContent = n ? 'Answer the next one ↓' : 'Start with the first question ↓'; } else nb.hidden = true;
         stickers(n);
         var res = document.getElementById('result'), need = document.getElementById('need');
         if (n < 3) { document.getElementById('you-bar').hidden = true; res.hidden = true; need.hidden = false; need.textContent = n ? 'Answer ' + (3 - n) + ' more to see your matches.' : 'Answer three questions to see your matches.'; return; }
