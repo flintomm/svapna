@@ -44,6 +44,9 @@ begin
 end $$;
 drop trigger if exists on_auth_user_created on auth.users;
 create trigger on_auth_user_created after insert on auth.users for each row execute function public.handle_new_user();
+-- Only the sign-in service runs this, through the trigger above. Nobody calls it directly.
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
+grant execute on function public.handle_new_user() to supabase_auth_admin;
 
 -- "Delete my account": removes the account and, through the references above, everything stored with it.
 create or replace function public.delete_my_account() returns void language sql security definer set search_path = public as $$
