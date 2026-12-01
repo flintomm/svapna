@@ -10,6 +10,7 @@
   var BUR = [['Sunday', 'the garuda, a mythical bird', 'the Sun', 'north-east', 'red'], ['Monday', 'the tiger', 'the Moon', 'east', 'yellow'], ['Tuesday', 'the lion', 'Mars', 'south-east', 'pink'], ['Wednesday', 'the elephant', 'Mercury', 'south', 'green'], ['Thursday', 'the rat', 'Jupiter', 'west', 'orange'], ['Friday', 'the guinea pig', 'Venus', 'north', 'light blue'], ['Saturday', 'the naga, a serpent-dragon', 'Saturn', 'south-west', 'purple']];
   var off = $('s-off'), here = Math.round(-new Date().getTimezoneOffset() / 30) / 2;
   for (var h = -12; h <= 14; h += .5) { var o = document.createElement('option'), a = Math.abs(h); o.value = h; o.textContent = h === 0 ? 'The same as Greenwich (UTC)' : (Math.floor(a) + (a % 1 ? ':30' : ':00') + (h > 0 ? ' ahead' : ' behind')); if (h === here) o.selected = true; off.appendChild(o); }
+  function pic(kind, i, alt) { return '<img class="sign-pic" src="/art/signs/' + kind + '-' + i + '.webp" alt="' + alt + '" loading="lazy" decoding="async">'; }
   function row(head, sub, body) { return '<div><b>' + head + '<small>' + sub + '</small></b><div>' + body + '</div></div>'; }
   function an(w) { return /^[AEIOU]/.test(w) ? 'an ' + w : 'a ' + w; }
   var MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -41,22 +42,26 @@
     if (r.sun[0] === r.sun[1]) b = '<p class="sign">' + glyph(r.sun[0]) + 'Sun in ' + w[0] + ', ' + w[1] + '</p><p>' + w[0] + ' is a sign of ' + w[2] + ', ruled by ' + w[3] + '. Western handbooks describe people born under it as ' + w[4] + '.</p>';
     else b = '<p class="sign">Sun in ' + w[0] + ' or ' + W[r.sun[1]][0] + '</p><p>The sun moved from ' + w[0] + ' into ' + W[r.sun[1]][0] + ' on this date' + (timed ? '.' : ', and the hour of birth decides which.') + ask() + '</p>';
     b += r.moon[0] === r.moon[1] ? '<p>The moon was in ' + W[r.moon[0]][0] + '. In a Western chart the moon’s sign is read for feeling and habit, and the sun’s for the conscious self.</p>' : '<p>The moon moved from ' + W[r.moon[0]][0] + ' into ' + W[r.moon[1]][0] + ' during this day.' + ask() + '</p>';
+    if (r.sun[0] === r.sun[1]) b = pic('w', r.sun[0], 'The constellation ' + w[0] + ' on a star card of 1824') + b;
     h += row('Western', 'Zodiac measured from the spring equinox', b);
     // Indian
     var v = W[r.ssun[0]];
     b = r.smoon[0] === r.smoon[1] ? '<p class="sign">Moon in ' + W[r.smoon[0]][5] + ' (' + W[r.smoon[0]][0] + ')</p><p>This is the <em>rashi</em>, the sign an Indian astrologer asks for first.' + (r.nak[0] === r.nak[1] ? ' The moon’s station, the birth <em>nakshatra</em>, was ' + NAK[r.nak[0]] + ', number ' + (r.nak[0] + 1) + ' of twenty-seven.' : ' The moon passed from the nakshatra ' + NAK[r.nak[0]] + ' into ' + NAK[r.nak[1]] + ' during this day.' + ask()) + '</p>'
       : '<p class="sign">Moon in ' + W[r.smoon[0]][5] + ' or ' + W[r.smoon[1]][5] + '</p><p>The moon’s sign, the <em>rashi</em>, is what an Indian astrologer asks for first. On this day the moon moved from ' + W[r.smoon[0]][5] + ' (' + W[r.smoon[0]][0] + ') into ' + W[r.smoon[1]][5] + ' (' + W[r.smoon[1]][0] + ').' + ask() + '</p>';
     b += r.ssun[0] === r.ssun[1] ? '<p>The sun was in ' + v[5] + ' (' + v[0] + ')' + (r.sun[0] === r.sun[1] && r.ssun[0] !== r.sun[0] ? ', one sign back from the Western ' + W[r.sun[0]][0] + ', because this zodiac is measured from the stars' : r.ssun[0] === r.sun[0] ? ', the same sign as in the Western zodiac, which is true of dates in the last week or so of each sign' : '') + '. Jyotisha uses the same rulers and much the same characters for the twelve signs as the West.</p>' : '<p>The sun moved from ' + v[5] + ' into ' + W[r.ssun[1]][5] + ' on this date.</p>';
+    if (r.smoon[0] === r.smoon[1]) b = pic('w', r.smoon[0], 'The constellation ' + W[r.smoon[0]][0] + ' on a star card of 1824') + b;
+    else if (r.ssun[0] === r.ssun[1]) b = pic('w', r.ssun[0], 'The constellation ' + v[0] + ' on a star card of 1824') + b;
     h += row('Indian', 'Jyotisha: zodiac measured from the stars', b);
     // Chinese
     var c = chinese(r.cy), c2 = chinese(r.ly), cd = r.cnyDate;
     b = '<p class="sign">Year of the ' + c.name + ' <span lang="zh">' + c.han + '</span></p><p>In ' + y + ' the Chinese new year fell on ' + cd.d + ' ' + MON[cd.m - 1] + (r.cy < y ? ', after this date, so the date belongs to the year that began in ' + r.cy : ', so the date belongs to the year that began then') + '. It is ' + an(c.a[0]) + ' year, in the phase of ' + c.ph.toLowerCase() + ', and a ' + c.yin + ' year. Almanacs describe people born in ' + an(c.a[0]) + ' year as ' + c.a[2] + '.</p>';
     if (r.ly !== r.cy) b += '<p>The Four Pillars method starts the year at <em>lichun</em>, the start of spring, which fell on ' + r.lichun.d + ' ' + MON[r.lichun.m - 1] + '. By that reckoning this date belongs to the year of the ' + c2.name + ' <span lang="zh">' + c2.han + '</span>. A fortune-teller would use that one.</p>';
     else b += '<p>A full reading would also take the month, day and hour of birth: the eight characters of the Four Pillars.</p>';
+    b = pic('c', ((r.cy - 4) % 12 + 12) % 12, 'Jade figure with the head of ' + an(c.a[0].toLowerCase())) + b;
     h += row('Chinese', 'The cycle of sixty years', b);
     // Maya
     var my = MAYA[r.tz[1]];
-    h += row('Maya', 'The count of 260 days', '<p class="sign">' + r.tz[0] + ' ' + my[0] + '</p><p>The day sign ' + my[0] + ' stands for ' + my[1] + ', and the number ' + r.tz[0] + ' is its place in the run of thirteen. The same pairing returns every 260 days. A daykeeper reads a person’s nature from the sign and number of the birth day.</p>');
+    h += row('Maya', 'The count of 260 days', pic('m', r.tz[1], 'The Maya glyph for the day ' + my[0]) + '<p class="sign">' + r.tz[0] + ' ' + my[0] + '</p><p>The day sign ' + my[0] + ' stands for ' + my[1] + ', and the number ' + r.tz[0] + ' is its place in the run of thirteen. The same pairing returns every 260 days. A daykeeper reads a person’s nature from the sign and number of the birth day.</p>');
     // Burmese
     var bu = BUR[r.dow], animal = bu[1];
     if (r.dow === 3) animal = r.pm == null ? 'the elephant: with tusks for a birth before noon, without tusks for a birth after noon, when the day belongs to the shadow planet Rahu' : r.pm ? 'the elephant without tusks, since from noon the day belongs to the shadow planet Rahu' : 'the elephant with tusks';
@@ -64,7 +69,7 @@
     var short = function (x) { x = x.replace(/^the /, '').split(',')[0].split(':')[0]; return x.charAt(0).toUpperCase() + x.slice(1); };
     var T5 = [['Western', GL.charAt(r.sun[0]) + '\uFE0E', r.sun[0] === r.sun[1] ? w[0] : w[0] + ' or ' + W[r.sun[1]][0], 'low'], ['Indian', GL.charAt(r.ssun[0]) + '\uFE0E', v[5] + ' (' + v[0] + ')', 'mid'], ['Chinese', c.han.charAt(1), c.name, 'high'], ['Maya', String(r.tz[0]), r.tz[0] + ' ' + my[0], 'low'], ['Burmese', bu[0].slice(0, 3), short(bu[1]), 'mid']];
     var tiles = '<div class="tiles">' + T5.map(function (t) { return '<div class="tile"><span class="sym" style="color:var(--' + t[3] + ')" aria-hidden="true">' + t[1] + '</span><b>' + t[2] + '</b><small>' + t[0] + '</small></div>'; }).join('') + '</div>';
-    out.innerHTML = '<h2>' + (example ? '<span class="small eg">An example</span>' : '') + d + ' ' + MON[m - 1] + ' ' + y + '</h2>' + tiles + '<div class="steps">' + h + '</div><p class="def">Five systems, five different answers for one day, each following its own rules exactly. On whether a sign says anything about a person, see <a href="/stars/horoscopes#tests">what tests have found</a>.</p>';
+    out.innerHTML = '<h2>' + (example ? '<span class="small eg">An example</span>' : '') + d + ' ' + MON[m - 1] + ' ' + y + '</h2>' + tiles + '<div class="steps">' + h + '</div><p class="def">Five systems, five different answers for one day, each following its own rules exactly. On whether a sign says anything about a person, see <a href="/stars/horoscopes#tests">what tests have found</a>.</p><p class="small">The pictures are star cards of 1824, jade figures in the Metropolitan Museum of Art, and drawings of Maya glyphs. <a href="/pictures#signs">Their credits</a>.</p>';
     [].forEach.call(out.querySelectorAll('.signs-add'), function (a) { a.addEventListener('click', function (e) { e.preventDefault(); form.querySelector('details').open = true; $('s-time').focus(); }); });
   }
 
