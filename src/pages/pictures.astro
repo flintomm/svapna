@@ -1,0 +1,34 @@
+---
+// Every picture on the site, with what it is, who holds it and the terms it is shared under.
+import Read from '../layouts/Read.astro';
+import art from '../data/art.json';
+import portraits from '../data/portraits.json';
+import { questions, thinkers } from '../lib/atlas.js';
+import { topics } from '../lib/topics.js';
+const qRows = questions.filter(q => art[`q/${q.id}`]).map(q => ({ a: art[`q/${q.id}`], href: `/questions/${q.id}`, where: q.plain }));
+const tRows = topics.filter(t => art[`t/${t.slug}`]).map(t => ({ a: art[`t/${t.slug}`], href: `/quotes/${t.slug}`, where: `Quotes about ${t.name}` }));
+const pRows = thinkers.filter(t => portraits[t.slug]).map(t => ({ t, p: portraits[t.slug] })).sort((x, y) => x.t.name.localeCompare(y.t.name, 'en'));
+const works = qRows.length + tRows.length;
+const desc = `The ${works} artworks and ${pRows.length} portraits shown on Svapna: what each one is, who made it, which museum or library holds it, and the terms it is shared under.`;
+---
+<Read title="The pictures and where they come from — Svapna" description={desc} path="/pictures" crumbs={[{ name: 'Pictures', path: '/pictures' }]}>
+  <p class="small crumb"><a href="/">Svapna</a> · Pictures</p>
+  <h1>The pictures, <em>and where they come from.</em></h1>
+  <p class="lede">{works} works of art and {pRows.length} portraits appear on Svapna. Each one is free to reuse, and each is credited here and on the page where it appears.</p>
+  <p class="def">The artworks come from museums and libraries that share their collections openly, among them the Metropolitan Museum of Art, the Art Institute of Chicago and the Cleveland Museum of Art, and from Wikimedia Commons. They were chosen to come from as many parts of the world as the quotes do. The pairing of each picture with its question or topic was made by machine, and no human editor has reviewed it yet. Pictures have been resized, some are shown without their frame or mount, and those marked “detail” are cropped.</p>
+  <p class="def">Seen a wrong credit, or a picture that sits badly with its page? <a href="/about/contact">Write to us</a> and it will be corrected.</p>
+
+  <section>
+    <h2>On the questions</h2>
+    <div class="credits">{qRows.map(r => <p><a class="credit-pic" href={r.href}><img src={`/art/${r.a.file}-${r.a.widths[0]}.webp`} alt="" width="96" height="96" loading="lazy" decoding="async" style={`background:${r.a.bg}${r.a.focus ? `;object-position:${r.a.focus}` : ''}`} /></a><span><cite>{r.a.title}</cite>{r.a.detail && ' (detail)'}{r.a.maker && `. ${r.a.maker}`}{r.a.date && `, ${r.a.date}`}. {r.a.holder}. <a href={r.a.url} target="_blank" rel="noopener">{r.a.license}{r.a.via && `, via ${r.a.via}`}<span aria-hidden="true"> ↗</span></a><br /><span class="small">Shown on <a href={r.href}>{r.where}</a></span></span></p>)}</div>
+  </section>
+  <section>
+    <h2>On the topics</h2>
+    <div class="credits">{tRows.map(r => <p><a class="credit-pic" href={r.href}><img src={`/art/${r.a.file}-${r.a.widths[0]}.webp`} alt="" width="96" height="96" loading="lazy" decoding="async" style={`background:${r.a.bg}${r.a.focus ? `;object-position:${r.a.focus}` : ''}`} /></a><span><cite>{r.a.title}</cite>{r.a.detail && ' (detail)'}{r.a.maker && `. ${r.a.maker}`}{r.a.date && `, ${r.a.date}`}. {r.a.holder}. <a href={r.a.url} target="_blank" rel="noopener">{r.a.license}{r.a.via && `, via ${r.a.via}`}<span aria-hidden="true"> ↗</span></a><br /><span class="small">Shown on <a href={r.href}>{r.where}</a></span></span></p>)}</div>
+  </section>
+  <section>
+    <h2>Portraits</h2>
+    <p class="def">The portraits on thinkers’ pages come from Wikimedia Commons. Each was matched to its voice by name and by dates, then checked by eye. A picture of someone who lived before photography often shows how later generations imagined them. Voices that are scriptures, proverbs or oral traditions have no portrait, and neither do people for whom no freely shared likeness was found. The Prophet Muhammad, the Báb and Bahá’u’lláh are left unpictured, in keeping with the traditions that honour them.</p>
+    <div class="index credit-list">{pRows.map(r => <a href={r.p.url} target="_blank" rel="noopener"><b>{r.t.name.replace(/\s*\(.*$/, '')}</b><span>{r.p.by ? `${r.p.by}, ` : ''}{r.p.license}</span></a>)}</div>
+  </section>
+</Read>

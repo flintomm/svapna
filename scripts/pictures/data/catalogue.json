@@ -1,0 +1,507 @@
+{
+ "q/relationships": {
+  "title": "Three Laughers of Tiger Ravine",
+  "maker": "Yosa Buson",
+  "date": "1760s",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "crop": [
+   0.125,
+   0.125,
+   0.875,
+   0.915
+  ],
+  "alt": "Hanging scroll painting of three old friends in robes laughing together beside a stream, under a pine tree."
+ },
+ "q/lasting-self": {
+  "title": "Portrait of a Youth with a Surgical Cut in One Eye",
+  "maker": "Unknown painter, Roman Egypt",
+  "date": "190–210 CE",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Painted wooden panel from a mummy: the face of a young man with dark curls and large dark eyes, looking straight out."
+ },
+ "q/given-or-made": {
+  "title": "Laila and Majnun in School",
+  "maker": "Shaikh Zada, for a Khamsa of Nizami, Herat",
+  "date": "1524–25",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Persian manuscript page showing a schoolroom in a tiled courtyard, with a teacher and children reading and writing."
+ },
+ "q/inward-or-others": {
+  "title": "Prince and Ascetics",
+  "maker": "Govardhan, Mughal court",
+  "date": "c. 1630",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "detail": true,
+  "crop": [
+   0.2,
+   0.17,
+   0.83,
+   0.83
+  ],
+  "alt": "Mughal painting of a young prince seated on the ground with a group of ascetics under a tree."
+ },
+ "q/solitude-or-company": {
+  "title": "Two Men Contemplating the Moon",
+  "maker": "Caspar David Friedrich",
+  "date": "c. 1825–30",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Two men stand close together on a wooded hillside at dusk, looking at the crescent moon through the branches of an old oak."
+ },
+ "q/self-or-others-first": {
+  "title": "Saint Martin and the Beggar",
+  "maker": "El Greco",
+  "date": "c. 1597–1600",
+  "holder": "Art Institute of Chicago",
+  "license": "CC0",
+  "alt": "A young man in armour on a white horse cuts his green cloak in two to share it with a man standing unclothed beside him.",
+  "focus": "50% 10%"
+ },
+ "q/death": {
+  "title": "Island of the Dead",
+  "maker": "Arnold Böcklin",
+  "date": "1880",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "A small boat carrying a figure in white crosses dark, still water toward a rocky island of tall cypress trees."
+ },
+ "q/free-will": {
+  "title": "The Choice of Hercules",
+  "maker": "Annibale Carracci",
+  "date": "1596",
+  "holder": "Museo di Capodimonte, Naples",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Hercules sits between two women, one pointing up a steep mountain path and the other toward an easy road."
+ },
+ "q/ultimate-reality": {
+  "title": "Mandala of Jnanadakini",
+  "maker": "Unknown painter, Tibet",
+  "date": "late 14th century",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Tibetan mandala painted in red and blue: a square palace with four gates set inside circles, with a deity at the centre."
+ },
+ "q/suffering": {
+  "title": "Sorrowing Old Man (At Eternity’s Gate)",
+  "maker": "Vincent van Gogh",
+  "date": "1890",
+  "holder": "Kröller-Müller Museum, Otterlo",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "An old man in blue work clothes sits on a chair by a fire, bent forward with his face in his fists."
+ },
+ "q/happiness": {
+  "title": "Hotei",
+  "maker": "Ogata Kōrin",
+  "date": "after 1704",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "crop": [
+   0.115,
+   0.085,
+   0.905,
+   0.905
+  ],
+  "alt": "Ink painting of Hotei, a laughing monk with a huge round belly, drawn in a few sweeping brushstrokes."
+ },
+ "q/desire": {
+  "title": "Yusuf Flees from Zulaykha",
+  "maker": "Kamal al-Din Bihzad, for a Bustan of Sa‘di, Herat",
+  "date": "1488",
+  "holder": "National Library of Egypt, Cairo",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Persian manuscript painting of a palace of many rooms and stairs; at the top a woman reaches for a young man who pulls away."
+ },
+ "q/meaning": {
+  "title": "The Concourse of the Birds",
+  "maker": "Habiballah of Sava, for Attar’s Language of the Birds, Isfahan",
+  "date": "c. 1600",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Persian manuscript painting of many kinds of birds gathered among rocks and trees by a stream, listening to a hoopoe perched above them."
+ },
+ "q/truth": {
+  "title": "Blind Monks Examining an Elephant",
+  "maker": "After Hanabusa Itchō",
+  "date": "printed 1888",
+  "holder": "Library of Congress, Washington",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Japanese print of blind monks climbing over an elephant, each feeling a different part of it."
+ },
+ "q/humiliation": {
+  "title": "Kanshin Crawling between the Legs of a Ruffian",
+  "maker": "Utagawa Kuniyoshi",
+  "date": "19th century",
+  "holder": "British Museum, London",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "crop": [
+   0,
+   0,
+   1,
+   0.972
+  ],
+  "alt": "Japanese woodblock print of the young Han Xin crawling between the legs of a street bully rather than fight him."
+ },
+ "q/love": {
+  "title": "The Child’s Bath",
+  "maker": "Mary Cassatt",
+  "date": "1893",
+  "holder": "Art Institute of Chicago",
+  "license": "CC0",
+  "alt": "A woman in a striped dress holds a small child on her lap and washes the child’s feet in a basin.",
+  "focus": "50% 22%"
+ },
+ "q/forgiveness": {
+  "title": "The Return of the Prodigal Son",
+  "maker": "Bartolomé Esteban Murillo",
+  "date": "1667–70",
+  "holder": "National Gallery of Art, Washington",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "An old father embraces his ragged son, who kneels before him, while servants bring fresh clothes and a small dog jumps up."
+ },
+ "q/good-at-heart": {
+  "title": "Children at Play",
+  "maker": "Xia Kui",
+  "date": "Ming dynasty, 1508",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "alt": "Chinese silk painting of a crowd of small children playing games together around tables and stools."
+ },
+ "q/hope": {
+  "title": "Hope",
+  "maker": "George Frederic Watts and assistants",
+  "date": "1886",
+  "holder": "Tate Britain, London",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A blindfolded woman sits on a globe, bent over a lyre that has only one string left, listening to it.",
+  "focus": "50% 32%"
+ },
+ "q/enough": {
+  "title": "Woman Holding a Balance",
+  "maker": "Johannes Vermeer",
+  "date": "c. 1664",
+  "holder": "National Gallery of Art, Washington",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A woman stands quietly at a table of pearls and gold, holding a small empty balance level in the light from a window."
+ },
+ "q/work": {
+  "title": "The Gleaners",
+  "maker": "Jean-François Millet",
+  "date": "1857",
+  "holder": "Musée d’Orsay, Paris",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Three women bend to pick up stray ears of wheat in a harvested field, with haystacks and carts far behind them."
+ },
+ "q/wisdom": {
+  "title": "Scholar Viewing a Waterfall",
+  "maker": "Ma Yuan",
+  "date": "early 13th century",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "crop": [
+   0.165,
+   0.105,
+   0.885,
+   0.875
+  ],
+  "alt": "Chinese album leaf of a scholar leaning on a railing under a pine tree, watching a waterfall, with a boy attendant behind him.",
+  "focus": "40% 85%"
+ },
+ "q/nature": {
+  "title": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm (The Oxbow)",
+  "maker": "Thomas Cole",
+  "date": "1836",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "A storm passes over wild forest on the left while sunlit farmland lies in the bend of a river on the right."
+ },
+ "t/anger": {
+  "title": "Mask of Fudō Myōō",
+  "maker": "School of Katsushika Hokusai",
+  "date": "18th–19th century",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Ink drawing of the fierce face of Fudō Myōō, with glaring eyes, bared fangs and a lotus on his head."
+ },
+ "t/change": {
+  "title": "Sudden Shower over Shin-Ōhashi Bridge and Atake",
+  "maker": "Utagawa Hiroshige",
+  "date": "1857",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Japanese woodblock print of people hurrying across a wooden bridge under hats and umbrellas as rain suddenly pours down."
+ },
+ "t/children": {
+  "title": "Mother and Child Figure",
+  "maker": "Unknown Kongo artist, probably Yombe",
+  "date": "late 1800s–early 1900s",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "alt": "Carved wooden figure of a woman seated cross-legged, holding a baby across her lap.",
+  "focus": "50% 28%"
+ },
+ "t/courage": {
+  "title": "Under the Wave off Kanagawa (The Great Wave)",
+  "maker": "Katsushika Hokusai",
+  "date": "1830–33",
+  "holder": "Art Institute of Chicago",
+  "license": "CC0",
+  "alt": "Japanese woodblock print of a huge wave curling over three small boats of rowers, with Mount Fuji small in the distance."
+ },
+ "t/death": {
+  "title": "Still Life with a Skull and a Writing Quill",
+  "maker": "Pieter Claesz",
+  "date": "1628",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "A skull rests on old books and papers beside a quill pen, an overturned glass and an oil lamp that has gone out."
+ },
+ "t/desire": {
+  "title": "Krishna Fluting for the Gopis",
+  "maker": "Unknown painter, Jodhpur, Rajasthan",
+  "date": "late 18th or early 19th century",
+  "holder": "Art Institute of Chicago",
+  "license": "CC0",
+  "alt": "Indian painting of blue-skinned Krishna playing his flute in a grove while two women turn toward him."
+ },
+ "t/fate": {
+  "title": "Codex Borbonicus, page 13",
+  "maker": "Aztec painters, Mexico; from the facsimile of 1899",
+  "date": "early 16th century",
+  "holder": "Bibliothèque de l’Assemblée nationale, Paris",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Page of an Aztec book of days: two large gods in bright colours, surrounded by a grid of small squares holding the signs of each day."
+ },
+ "t/fear": {
+  "title": "The Sleep of Reason Produces Monsters",
+  "maker": "Francisco Goya",
+  "date": "1799",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "crop": [
+   0.255,
+   0.135,
+   0.805,
+   0.745
+  ],
+  "alt": "Etching of a man asleep with his head on a desk while owls and bats crowd out of the darkness behind him."
+ },
+ "t/freedom": {
+  "title": "Breezing Up (A Fair Wind)",
+  "maker": "Winslow Homer",
+  "date": "1873–76",
+  "holder": "National Gallery of Art, Washington",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A man and three boys lean back in a small sailing boat as it heels over and runs fast across choppy water."
+ },
+ "t/friendship": {
+  "title": "Luncheon of the Boating Party",
+  "maker": "Pierre-Auguste Renoir",
+  "date": "1880–81",
+  "holder": "The Phillips Collection, Washington",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Friends talk and laugh around a table of wine and fruit on a riverside terrace under a striped awning."
+ },
+ "t/god": {
+  "title": "Folio from the Blue Qur’an",
+  "maker": "Unknown calligrapher, Tunisia, possibly Kairouan",
+  "date": "9th–10th century",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "A page of deep blue parchment with lines of Arabic script written in gold."
+ },
+ "t/grief": {
+  "title": "Marble Grave Stele of a Little Girl",
+  "maker": "Unknown Greek sculptor",
+  "date": "c. 450–440 BCE",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Marble relief of a small girl in a long dress, her head bowed, holding two doves close to her face.",
+  "focus": "50% 18%"
+ },
+ "t/happiness": {
+  "title": "Krishna Celebrates Holi",
+  "maker": "Unknown painter, Pahari kingdoms, northern India",
+  "date": "c. 1770",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "alt": "Indian painting on a bright yellow ground of Krishna and his companions throwing clouds of red colour at a group of women."
+ },
+ "t/hope": {
+  "title": "Impression, Sunrise",
+  "maker": "Claude Monet",
+  "date": "1872",
+  "holder": "Musée Marmottan Monet, Paris",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "An orange sun rises through blue-grey mist over a harbour, its reflection running across the water past small rowing boats."
+ },
+ "t/humility": {
+  "title": "Laozi Riding an Ox",
+  "maker": "Chen Hongshou",
+  "date": "first half of the 17th century",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "crop": [
+   0.07,
+   0.125,
+   0.885,
+   0.9
+  ],
+  "alt": "Chinese album leaf of the old sage Laozi sitting sideways on a walking ox, beside bamboo."
+ },
+ "t/justice": {
+  "title": "Justice",
+  "maker": "Raphael",
+  "date": "1509–11",
+  "holder": "Stanza della Segnatura, Vatican Museums",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Round ceiling painting of Justice seated on clouds, holding a sword and scales, with four winged children beside her."
+ },
+ "t/kindness": {
+  "title": "Welcoming Descent of Jizō",
+  "maker": "Unknown painter, Japan",
+  "date": "1200s",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "alt": "Japanese scroll painting in gold on dark silk of the monk Jizō standing on a cloud, a staff in one hand and a jewel in the other.",
+  "focus": "50% 22%"
+ },
+ "t/knowledge": {
+  "title": "Astronomers in the Istanbul Observatory of Taqi al-Din",
+  "maker": "Unknown Ottoman painter, for the Shahanshahnama",
+  "date": "c. 1581",
+  "holder": "Istanbul University Library",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Ottoman miniature of turbaned astronomers at work with a globe, an astrolabe, compasses and books."
+ },
+ "t/love": {
+  "title": "The Kiss",
+  "maker": "Gustav Klimt",
+  "date": "1907–08",
+  "holder": "Belvedere, Vienna",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A couple wrapped in gold patterned robes embrace at the edge of a flowered meadow; he bends to kiss her cheek.",
+  "focus": "50% 18%"
+ },
+ "t/mind": {
+  "title": "Bodhidharma (Daruma)",
+  "maker": "Attributed to Kano Sanraku",
+  "date": "17th century",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "crop": [
+   0.165,
+   0.05,
+   0.835,
+   0.965
+  ],
+  "alt": "Ink painting of the monk Bodhidharma seated in meditation, his robe drawn in a few thick strokes, his eyes fixed ahead.",
+  "focus": "50% 30%"
+ },
+ "t/nature": {
+  "title": "Bowl with a Fish",
+  "maker": "Unknown Mimbres potter, New Mexico",
+  "date": "c. 1000–1200",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "alt": "Shallow pale clay bowl painted with a single red-brown fish, with a small hole broken through its centre."
+ },
+ "t/solitude": {
+  "title": "Wanderer above the Sea of Fog",
+  "maker": "Caspar David Friedrich",
+  "date": "c. 1817",
+  "holder": "Hamburger Kunsthalle",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A man in a dark coat stands with his back to us on a rocky peak, looking out over mountains rising through fog.",
+  "focus": "50% 38%"
+ },
+ "t/soul": {
+  "title": "Ba-bird",
+  "maker": "Unknown maker, Egypt",
+  "date": "332–30 BCE or later",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Small painted wooden statue of a bird with a human head and a gold disc above it: the ba, one of the forms of the soul in ancient Egypt."
+ },
+ "t/suffering": {
+  "title": "The Sick Child",
+  "maker": "Edvard Munch",
+  "date": "1885–86",
+  "holder": "National Museum, Oslo",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "A pale red-haired girl propped on a pillow looks toward a woman who sits beside the bed with her head bowed, holding the girl’s hand."
+ },
+ "t/time": {
+  "title": "A Dance to the Music of Time",
+  "maker": "Nicolas Poussin",
+  "date": "c. 1634–36",
+  "holder": "The Wallace Collection, London",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "alt": "Four figures dance in a ring, hand in hand, to a lyre played by winged old Father Time, while a child watches an hourglass."
+ },
+ "t/truth": {
+  "title": "Plato’s Cave",
+  "maker": "Jan Saenredam, after Cornelis van Haarlem",
+  "date": "1604",
+  "holder": "Rijksmuseum, Amsterdam",
+  "license": "CC0",
+  "via": "Wikimedia Commons",
+  "alt": "Engraving of a crowd inside a cave arguing over shadows cast on the wall, while a few people near the entrance turn toward the light."
+ },
+ "t/virtue": {
+  "title": "Three Friends of Winter",
+  "maker": "Unknown printmaker, Suzhou, China",
+  "date": "1700s",
+  "holder": "The Cleveland Museum of Art",
+  "license": "CC0",
+  "alt": "Chinese colour woodblock print of a branch where pine, bamboo and flowering plum grow together, the three plants that stay alive through winter."
+ },
+ "t/wealth": {
+  "title": "Mansa Musa of Mali, from the Catalan Atlas",
+  "maker": "Attributed to Abraham Cresques",
+  "date": "1375",
+  "holder": "Bibliothèque nationale de France, Paris",
+  "license": "Public domain",
+  "via": "Wikimedia Commons",
+  "detail": true,
+  "alt": "Detail of a medieval map: the king of Mali seated on a throne, wearing a gold crown and holding up a large gold nugget."
+ },
+ "t/wisdom": {
+  "title": "Aristotle with a Bust of Homer",
+  "maker": "Rembrandt",
+  "date": "1653",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "The philosopher Aristotle, in a wide-sleeved robe and gold chain, rests his hand on a marble bust of the blind poet Homer and looks at it in thought."
+ },
+ "t/work": {
+  "title": "Sennedjem and Iineferti in the Fields of Iaru",
+  "maker": "Copy of 1922 by Charles K. Wilkinson of an Egyptian tomb painting of c. 1295–1213 BCE",
+  "date": "",
+  "holder": "The Metropolitan Museum of Art, New York",
+  "license": "CC0",
+  "alt": "Egyptian tomb painting in rows: a man and his wife plough with oxen, sow seed and harvest tall grain, beside canals and fruit trees."
+ }
+}

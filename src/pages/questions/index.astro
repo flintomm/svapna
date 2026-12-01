@@ -1,13 +1,16 @@
 ---
 import Read from '../../layouts/Read.astro';
+import art from '../../data/art.json';
+const thumb = (a, lazy) => ({ src: `/art/${a.file}-${a.widths[0]}.webp`, srcset: a.widths.slice(0, 2).map(w => `/art/${a.file}-${w}.webp ${w}w`).join(', '), sizes: '(max-width: 760px) 46vw, 350px', alt: '', loading: lazy ? 'lazy' : 'eager', decoding: 'async', style: `background:${a.bg}${a.focus ? `;object-position:${a.focus}` : ''}` });
 import { questions, cards, HOW_MANY, HOW_MANY_CAP } from '../../lib/atlas.js';
 ---
 <Read title={`The ${HOW_MANY} questions — Svapna`} description={`${HOW_MANY_CAP} of life’s big questions, each answered by thinkers from every continent across four thousand years: ${cards.length.toLocaleString('en')} passages checked at their sources.`} path="/questions" crumbs={[{ name: 'Questions', path: '/questions' }]}>
   <p class="small crumb"><a href="/">Svapna</a> · Questions</p>
   <h1>{HOW_MANY_CAP} <em>questions.</em></h1>
   <p class="lede">Each one has been answered for four thousand years, on every continent, and never the same way twice. {cards.length.toLocaleString('en')} passages in all, each in its author’s own words and checked at its source.</p>
-  <div class="qlist">
-    {questions.map(q => <a href={`/questions/${q.id}`}>{q.plain}<span>{q.placed.length} passages</span></a>)}
+  <div class="picgrid">
+    {questions.map((q, i) => <a href={`/questions/${q.id}`}>{art[`q/${q.id}`] && <img {...thumb(art[`q/${q.id}`], i > 5)} width="480" height="360" />}<b>{q.plain}</b><span>{q.placed.length} passages</span></a>)}
   </div>
+  <p class="small" style="margin-top:30px">The pictures are works of art from museum collections, each credited on its own page and listed on <a href="/pictures">the pictures page</a>.</p>
   <p class="def" style="margin-top:34px">Looking for words on a subject or for an occasion? See <a href="/quotes">quotes by topic and occasion</a>.</p>
 </Read>

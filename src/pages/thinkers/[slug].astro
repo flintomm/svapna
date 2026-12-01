@@ -3,6 +3,7 @@ import Coffee from '../../components/Coffee.astro';
 import Read from '../../layouts/Read.astro';
 import Passage from '../../components/Passage.astro';
 import LEADS from '../../data/leads.json';
+import portraits from '../../data/portraits.json';
 import { thinkers, thinkerOf, questions, slugify, regionName, countryOf, TOPIC, isText } from '../../lib/atlas.js';
 export function getStaticPaths() { return thinkers.map(t => ({ params: { slug: t.slug }, props: { t } })); }
 const { t } = Astro.props;
@@ -39,16 +40,25 @@ const seoDesc = `${t.about ? t.about + ' ' : ''}${n === 1 ? 'One passage' : n + 
 const jsonLd0 = { '@context': 'https://schema.org', '@type': 'ProfilePage', url: `https://svapnaproject.org/thinkers/${t.slug}`, mainEntity: { '@type': 'Person', name: t.name, description: `Passages by ${t.name} on ${qs.length} of life’s big questions.` } };
 const url = `https://svapnaproject.org/thinkers/${t.slug}`;
 const jsonLd = { '@context': 'https://schema.org', '@type': 'ProfilePage', url, name: seoTitle.replace(' — Svapna', ''), description: seoDesc,
-  mainEntity: { '@type': isText(t.name) ? 'CreativeWork' : 'Person', name: t.name, ...(t.about ? { description: t.about } : {}) },
+  mainEntity: { '@type': isText(t.name) ? 'CreativeWork' : 'Person', name: t.name, ...(t.about ? { description: t.about } : {}), ...(portraits[t.slug] ? { image: `https://svapnaproject.org/art/v/${t.slug}-${portraits[t.slug].widths[portraits[t.slug].widths.length - 1]}.webp` } : {}) },
   hasPart: own.slice(0, 20).map(c => ({ '@type': 'Quotation', text: c.excerpt, url: url + '#' + c.id, creator: { '@type': isText(t.name) ? 'Organization' : 'Person', name: t.name }, isBasedOn: { '@type': 'CreativeWork', name: c.work, url: c.readUrl } })) };
+const pic = portraits[t.slug];
 ---
 <Read title={seoTitle} description={seoDesc} path={`/thinkers/${t.slug}`} image={`/og/q-${(t.passages.find(p => p.home) || t.passages[0]).question.id}.jpg`} crumbs={[{ name: 'Thinkers', path: '/thinkers' }, { name: t.name, path: `/thinkers/${t.slug}` }]} jsonLd={jsonLd}>
+  <div class={pic ? 'head head-side head-portrait' : 'head'}>
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/thinkers">Thinkers</a></p>
   <h1>{t.name}</h1>
   <p class="lede">{t.about || `${t.where}, ${t.when}.`}</p>
   <p class="small pq-meta">{n === 1 ? 'One passage' : `${n} passages`} · {countryOf(t.where)} · {t.when}{t.about && t.tradition !== 'Other' ? ` · ${t.tradition}` : ''}</p>
   {jumps.length > 1 && <p class="pq-jump">On {jumps.map((j, i) => <>{i > 0 && (i === jumps.length - 1 ? ' and ' : ', ')}<a href={`#${j.id}`}>{j.tp}</a></>)}.</p>}
 
+    </div>
+    {pic && <figure class="art portrait">
+      <img src={`/art/v/${t.slug}-${pic.widths[pic.widths.length - 1]}.webp`} srcset={pic.widths.map(w => `/art/v/${t.slug}-${w}.webp ${w}w`).join(', ')} sizes="(max-width: 900px) 200px, 260px" width={pic.w} height={pic.h} alt={`${pic.old ? 'A likeness of' : 'Portrait of'} ${t.name.replace(/\s*\(.*$/, '')}`} loading="eager" decoding="async" />
+      <figcaption>Image: {pic.by && `${pic.by}, `}{pic.licenseUrl ? <a href={pic.licenseUrl} target="_blank" rel="noopener license">{pic.license}</a> : pic.license}, via <a href={pic.url} target="_blank" rel="noopener">Wikimedia Commons<span aria-hidden="true"> ↗</span></a></figcaption>
+    </figure>}
+  </div>
   <div class="rows" style="margin-top:34px">
     {own.map(c => <Passage c={c} mode="thinker" places={t.passages.filter(p => p.card.id === c.id)} />)}
   </div>

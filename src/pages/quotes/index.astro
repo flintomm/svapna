@@ -1,6 +1,8 @@
 ---
 // Quotes by topic and by occasion: the same verified passages, arranged the way people look for them.
 import Read from '../../layouts/Read.astro';
+import art from '../../data/art.json';
+const thumb = a => ({ src: `/art/${a.file}-${a.widths[0]}.webp`, alt: '', loading: 'lazy', decoding: 'async', style: `background:${a.bg}${a.focus ? `;object-position:${a.focus}` : ''}` });
 import { cards, thinkers } from '../../lib/atlas.js';
 import { topics, occasions } from '../../lib/topics.js';
 const desc = `${cards.length.toLocaleString('en')} quotes from ${thinkers.length} thinkers, scriptures and traditions, by topic and by occasion. Every quote is checked word for word against a linked source.`;
@@ -11,7 +13,7 @@ const desc = `${cards.length.toLocaleString('en')} quotes from ${thinkers.length
   <p class="lede">{cards.length.toLocaleString('en')} passages from four thousand years. Each one is quoted exactly, checked by machine against the page it comes from, and linked to it, so it can be used with confidence.</p>
   <section>
     <h2>By topic</h2>
-    <div class="index">{topics.map(t => <a href={`/quotes/${t.slug}`}><b>{t.name.charAt(0).toUpperCase() + t.name.slice(1)}</b><span>{t.passages.length} passages</span></a>)}</div>
+    <div class="picgrid picgrid-small">{topics.map(t => <a href={`/quotes/${t.slug}`}>{art[`t/${t.slug}`] && <img {...thumb(art[`t/${t.slug}`])} width="480" height="480" />}<b>{t.name.charAt(0).toUpperCase() + t.name.slice(1)}</b><span>{t.passages.length} passages</span></a>)}</div>
   </section>
   <section>
     <h2>For an occasion</h2>
