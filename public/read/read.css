@@ -269,6 +269,7 @@ html[data-big] body{zoom:1.25;width:80%}.who{font-size:15px}.row .tr,.row .why{f
 @media(max-width:760px){.credits{grid-template-columns:1fr}.credits p{grid-template-columns:72px minmax(0,1fr);gap:14px}.credits img{width:72px;height:72px}}
 .sign-pic{float:right;width:132px;height:auto;margin:2px 0 10px 20px;box-shadow:0 0 0 1px var(--line)}
 @media(max-width:760px){.sign-pic{width:92px;margin-left:14px}}
+.index a .face{display:inline-block;width:30px;height:30px;object-fit:cover;object-position:50% 20%;border-radius:50%;vertical-align:middle;margin:-4px 10px -2px 0;box-shadow:0 0 0 1px var(--line)}
 .head-portrait{grid-template-columns:minmax(0,1fr) minmax(150px,260px)}
 .art.portrait img{max-height:min(56vh,360px)}
 .art.portrait figcaption{max-width:22em}

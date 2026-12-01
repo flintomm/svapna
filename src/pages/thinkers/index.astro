@@ -1,4 +1,5 @@
 ---
+import portraits from '../../data/portraits.json';
 import Read from '../../layouts/Read.astro';
 import { thinkers, REGIONS, TRADITIONS } from '../../lib/atlas.js';
 const regions = REGIONS.map(([id, label]) => [id, label, thinkers.filter(t => t.region === id).length]).filter(r => r[2]);
@@ -16,7 +17,7 @@ const letters = [...new Set(thinkers.map(t => (t.sort[0] || '#').toUpperCase()))
     {letters.map(L => (
       <>
         <p class="letter">{L}</p>
-        {thinkers.filter(t => (t.sort[0] || '#').toUpperCase() === L).map(t => <a href={`/thinkers/${t.slug}`} data-r={t.region} data-t={t.tradition}>{t.name}<span>{t.when}</span></a>)}
+        {thinkers.filter(t => (t.sort[0] || '#').toUpperCase() === L).map(t => <a href={`/thinkers/${t.slug}`} data-r={t.region} data-t={t.tradition}>{portraits[t.slug] && <img class="face" src={`/art/v/${t.slug}-${portraits[t.slug].widths[0]}.webp`} alt="" width="36" height="36" loading="lazy" decoding="async" />}{t.name}<span>{t.when}</span></a>)}
       </>
     ))}
   </div>

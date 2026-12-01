@@ -44,7 +44,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'ProfilePage', url, 
   hasPart: own.slice(0, 20).map(c => ({ '@type': 'Quotation', text: c.excerpt, url: url + '#' + c.id, creator: { '@type': isText(t.name) ? 'Organization' : 'Person', name: t.name }, isBasedOn: { '@type': 'CreativeWork', name: c.work, url: c.readUrl } })) };
 const pic = portraits[t.slug];
 ---
-<Read title={seoTitle} description={seoDesc} path={`/thinkers/${t.slug}`} image={`/og/q-${(t.passages.find(p => p.home) || t.passages[0]).question.id}.jpg`} crumbs={[{ name: 'Thinkers', path: '/thinkers' }, { name: t.name, path: `/thinkers/${t.slug}` }]} jsonLd={jsonLd}>
+<Read title={seoTitle} description={seoDesc} path={`/thinkers/${t.slug}`} image={pic ? `/art/v/${t.slug}-${pic.widths[pic.widths.length - 1]}.webp` : `/og/q-${(t.passages.find(p => p.home) || t.passages[0]).question.id}.jpg`} imageSize={pic ? [pic.widths[pic.widths.length - 1], Math.round(pic.widths[pic.widths.length - 1] * pic.h / pic.w)] : undefined} crumbs={[{ name: 'Thinkers', path: '/thinkers' }, { name: t.name, path: `/thinkers/${t.slug}` }]} jsonLd={jsonLd}>
   <div class={pic ? 'head head-side head-portrait' : 'head'}>
     <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/thinkers">Thinkers</a></p>

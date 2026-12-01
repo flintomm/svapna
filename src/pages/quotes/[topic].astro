@@ -18,7 +18,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
   mainEntity: { '@type': 'ItemList', numberOfItems: n, itemListElement: t.passages.slice(0, 25).map((c, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Quotation', text: c.translation || c.excerpt, spokenByCharacter: { '@type': 'Person', name: c.name }, url: `https://svapnaproject.org/thinkers/${slugify(c.name)}#${c.id}` } })) } };
 const pic = art[`t/${t.slug}`];
 ---
-<Read title={title} description={desc} path={`/quotes/${t.slug}`} crumbs={[{ name: 'Quotes', path: '/quotes' }, { name: t.name, path: `/quotes/${t.slug}` }]} jsonLd={jsonLd}>
+<Read title={title} description={desc} path={`/quotes/${t.slug}`} image={pic ? `/og/t-${t.slug}.jpg` : undefined} crumbs={[{ name: 'Quotes', path: '/quotes' }, { name: t.name, path: `/quotes/${t.slug}` }]} jsonLd={jsonLd}>
   <div class={pic ? 'head head-float' : 'head'}>
     {pic && <Artwork id={`t/${t.slug}`} />}
     <p class="small crumb"><a href="/">Svapna</a> · <a href="/quotes">Quotes</a></p>

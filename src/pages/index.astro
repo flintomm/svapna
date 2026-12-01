@@ -2,6 +2,7 @@
 import Fonts from '../components/Fonts.astro';
 // The home page: one quote to begin with, a question to answer, then the three sections.
 import { organizationSchema, websiteSchema } from '../lib/seo.js';
+import art from '../data/art.json';
 import { questions, cards, thinkers, slugify, countryOf, HOW_MANY } from '../lib/atlas.js';
 import LEADS from '../data/leads.json';
 import { lessonsByModule } from '../lib/lessons.js';
@@ -176,6 +177,10 @@ const qIds = JSON.stringify(questions.map(q => q.id));
     </div>
   </section>
 
+  <nav class="art-strip" aria-label="Questions, in pictures">
+    {questions.slice(0, 6).map(q => art[`q/${q.id}`] && <a href={`/questions/${q.id}`}><img src={`/art/${art[`q/${q.id}`].file}-480.webp`} alt="" width="480" height="360" loading="lazy" decoding="async" style={`background:${art[`q/${q.id}`].bg}${art[`q/${q.id}`].focus ? `;object-position:${art[`q/${q.id}`].focus}` : ''}`} /><span>{q.plain}</span></a>)}
+    <a class="art-strip-all" href="/questions">All {questions.length} questions, in pictures →</a>
+  </nav>
   <div class="below">
     <section>
       <h2>The big questions</h2>

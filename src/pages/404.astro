@@ -1,12 +1,18 @@
 ---
 // Shown for any address that leads nowhere: the ways back in, and a search made from the address itself.
+import Artwork from '../components/Artwork.astro';
 import Read from '../layouts/Read.astro';
 import { cards, thinkers, questions } from '../lib/atlas.js';
 ---
 <Read title="Page not found — Svapna" description="This page isn’t here. The ways back in: the questions, the thinkers, Dreaming, and search." path="/404" noindex>
+  <div class="head head-side">
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · Not found</p>
   <h1>This page <em>isn’t here.</em></h1>
   <p class="lede">The link may be old, or the address mistyped.</p>
+    </div>
+    <Artwork id="q/truth" />
+  </div>
   <p id="nf-try" hidden><a class="go big" id="nf-link" href="/search"></a></p>
 
   <section>
