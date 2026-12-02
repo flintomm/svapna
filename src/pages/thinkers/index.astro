@@ -9,24 +9,30 @@ const letters = [...new Set(thinkers.map(t => (t.sort[0] || '#').toUpperCase()))
   <p class="small crumb"><a href="/">Svapna</a> · Thinkers</p>
   <h1>{thinkers.length} <em>voices.</em></h1>
   <p class="lede">Every thinker and text in the atlas, from about 2400 BCE to today. Each page gathers that voice’s own words on the questions, where they were written, and where to read them.</p>
-  <p class="faces" aria-hidden="true">{thinkers.filter(t => portraits[t.slug] && t.passages.length >= 6).slice(0, 400).filter((t, i) => i % 7 === 0).slice(0, 18).map(t => <a href={`/thinkers/${t.slug}`} tabindex="-1" title={t.name}><img src={`/art/v/${t.slug}-${portraits[t.slug].widths[0]}.webp`} alt="" width="64" height="64" decoding="async" /></a>)}</p>
+  <p class="faces" aria-hidden="true">{thinkers.filter(t => portraits[t.slug] && t.passages.length >= 6).slice(0, 400).filter((t, i) => i % 7 === 0).slice(0, 18).map(t => <a href={`/thinkers/${t.slug}`} tabindex="-1" title={t.name}><img src={`/art/v/${t.slug}-72.webp`} srcset={`/art/v/${t.slug}-72.webp 72w, /art/v/${t.slug}-${portraits[t.slug].widths[0]}.webp 240w`} sizes="56px" alt="" width="64" height="64" decoding="async" /></a>)}</p>
   <div class="find"><input id="find-q" type="search" placeholder="Find a thinker or a text" aria-label="Find a thinker or a text" /><span class="small" id="find-n" aria-live="polite"></span>
     <span class="find-eras find-regions"><button type="button" data-region="all" aria-pressed="true">Everywhere</button>{regions.map(([id, label, n]) => <button type="button" data-region={id} aria-pressed="false">{label} · {n}</button>)}</span>
     <label class="find-t"><span class="small">Tradition</span> <select id="find-t"><option value="">Any</option>{TRADITIONS.map(t => <option value={t}>{t} · {thinkers.filter(x => x.tradition === t).length}</option>)}</select></label>
     <a class="small" id="find-all" href="/search">Search every passage for a word →</a></div>
+  <nav class="az" aria-label="Jump to a letter">{letters.map(L => <a href={`#l-${L === '#' ? '0' : L}`}>{L}</a>)}</nav>
   <div class="index" id="index">
     {letters.map(L => (
       <>
-        <p class="letter">{L}</p>
-        {thinkers.filter(t => (t.sort[0] || '#').toUpperCase() === L).map(t => <a href={`/thinkers/${t.slug}`} data-r={t.region} data-t={t.tradition}>{portraits[t.slug] && <img class="face" src={`/art/v/${t.slug}-${portraits[t.slug].widths[0]}.webp`} alt="" width="36" height="36" loading="lazy" decoding="async" />}{t.name}<span>{t.when}</span></a>)}
+        <p class="letter" id={`l-${L === '#' ? '0' : L}`}>{L}</p>
+        {thinkers.filter(t => (t.sort[0] || '#').toUpperCase() === L).map(t => <a href={`/thinkers/${t.slug}`} data-r={t.region} data-t={t.tradition}>{portraits[t.slug] && <img class="face" src={`/art/v/${t.slug}-72.webp`} alt="" width="36" height="36" loading="lazy" decoding="async" />}{t.name}<span>{t.when}</span></a>)}
       </>
     ))}
   </div>
   <script is:inline>
     (function () {
       var q = document.getElementById('find-q'), n = document.getElementById('find-n'), box = document.getElementById('index'), items = [].slice.call(box.querySelectorAll('a')), fold = function (t) { return t.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }, text = items.map(function (a) { return fold(a.textContent); });
+      // Each letter shows its first ten names; a button shows the rest. Searching, filtering or jumping to a letter shows everything.
+      var folded = true; (function () { var count = 0, group = [], kids = [].slice.call(box.children); function close() { if (group.length > 13) { group.slice(10).forEach(function (a) { a.classList.add('more'); }); var b = document.createElement('button'); b.type = 'button'; b.className = 'small more-btn'; b.textContent = 'and ' + (group.length - 10) + ' more →'; b.addEventListener('click', function () { var x = b.previousElementSibling; while (x && x.tagName === 'A') { x.classList.remove('more'); x = x.previousElementSibling; } b.remove(); }); group[group.length - 1].after(b); } group = []; }
+        kids.forEach(function (k) { if (k.classList.contains('letter')) close(); else if (k.tagName === 'A') group.push(k); }); close(); box.classList.add('folded'); })();
+      function unfold() { if (!folded) return; folded = false; box.classList.remove('folded'); [].forEach.call(box.querySelectorAll('.more-btn'), function (b) { b.remove(); }); }
       var region = 'all', all = document.getElementById('find-all'), ts = document.getElementById('find-t');
       function run() {
+        if (q.value.trim() || region !== 'all' || ts.value) unfold();
         var w = fold(q.value.trim()), shown = 0; items.forEach(function (a, i) { var ok = (!w || text[i].indexOf(w) >= 0) && (region === 'all' || a.dataset.r === region) && (!ts.value || a.dataset.t === ts.value); a.hidden = !ok; if (ok) shown++; });
         var narrowed = Boolean(w) || region !== 'all' || Boolean(ts.value); box.querySelectorAll('.letter').forEach(function (l) { l.hidden = narrowed; });
         n.textContent = narrowed ? shown + ' of ' + items.length : '';

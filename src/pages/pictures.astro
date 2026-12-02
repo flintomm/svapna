@@ -45,6 +45,8 @@ const desc = `The ${works} artworks and ${pRows.length} portraits shown on Svapn
   <section>
     <h2>Portraits</h2>
     <p class="def">The portraits on thinkers’ pages come from Wikimedia Commons. Each was matched to its voice by name and by dates, then checked by eye. A picture of someone who lived before photography often shows how later generations imagined them. Voices that are scriptures, proverbs or oral traditions have no portrait, and neither do people for whom no freely shared likeness was found. The Prophet Muhammad, the Báb and Bahá’u’lláh are left unpictured, in keeping with the traditions that honour them.</p>
+    <details class="you-all"><summary>Show the credits for all {pRows.length} portraits</summary>
     <div class="index credit-list">{pRows.map(r => <a href={r.p.url} target="_blank" rel="noopener"><b>{r.t.name.replace(/\s*\(.*$/, '')}</b><span>{r.p.by ? `${r.p.by}, ` : ''}{r.p.license}</span></a>)}</div>
+    </details>
   </section>
 </Read>

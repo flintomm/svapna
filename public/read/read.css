@@ -381,6 +381,14 @@ html[data-big] body{zoom:1.25;width:80%}.who{font-size:15px}.row .tr,.row .why{f
 .rows.folded>.fold-rest{display:none}
 .fold-more{margin-top:22px}
 .prose p,.themes p,main section>p{max-width:44em}
+.az{position:sticky;top:0;z-index:3;display:flex;flex-wrap:wrap;gap:0 2px;margin:26px 0 0;padding:8px 0;background:var(--bg);border-bottom:1px solid var(--line)}
+.az a{min-width:30px;padding:8px 4px;text-align:center;text-decoration:none;font:600 14px/1 'Inter Tight',sans-serif}.az a:hover{text-decoration:underline}
+.index .letter{scroll-margin-top:64px}
+.index.folded a.more{display:none}.index .more-btn{display:block;padding:10px 0 4px;text-decoration:underline;text-underline-offset:4px;break-inside:avoid}
+.toc{margin:40px 0 0;max-width:44em;padding:18px 22px;border:1px solid var(--line);border-radius:14px}
+.toc ol{margin:10px 0 0;padding-left:1.3em;columns:2 16em;column-gap:34px}.toc li{padding:5px 0;break-inside:avoid;font:500 15px/1.35 'Inter Tight',sans-serif}.toc a{text-underline-offset:4px;text-decoration-thickness:1px}
+.prose h2{scroll-margin-top:24px}
+.row.snippet p{max-width:44em}
 .picgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px;margin-top:48px}
 .picgrid a{display:block;text-decoration:none}
 .picgrid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;box-shadow:0 0 0 1px var(--line);transition:opacity .2s}

@@ -1,4 +1,5 @@
 ---
+import Artwork from '../../../components/Artwork.astro';
 import Read from '../../../layouts/Read.astro';
 import Coffee from '../../../components/Coffee.astro';
 import { themes } from '../../../lib/content.js';
@@ -12,11 +13,18 @@ for (const e of (data ? data.entries : [])) { if (!by.has(e.source_title)) by.se
 const sources = [...by.values()].sort((a, b) => b.passages.length - a.passages.length);
 const total = sources.reduce((n, s) => n + s.passages.length, 0);
 const idx = themes.findIndex(t => t.id === theme.id), prev = idx > 0 ? themes[idx - 1] : null, next = idx < themes.length - 1 ? themes[idx + 1] : null;
+const THEME_ART = { bardo_death: 'g/bardo', compassion_bodhicitta: 't/kindness', dream_recall_journaling: 'd/lessons', dream_yoga_practice: 'h/tibetan-dream-yoga', four_states_of_consciousness: 'h/ancient-origins', lucidity_in_dream: 'd/glossary', obstacles: 't/fear', witness_consciousness_atman: 'q/inward-or-others', rigpa_kunzhi: 'h/tibetan-dream-yoga', sleep_yoga_clear_light: 'h/tibetan-dream-yoga' };
+const themeArt = THEME_ART[theme.id];
 ---
 <Read title={`${theme.label}: ${total} passages across the texts — Svapna`} description={`${theme.desc} ${total} passages from ${sources.length} texts.`.slice(0, 180)} path={`/library/themes/${theme.id}`} crumbs={[{ name: 'Library', path: '/library' }, { name: theme.label, path: `/library/themes/${theme.id}` }]}>
+  <div class={themeArt ? 'head head-side' : 'head'}>
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/dream">Dreaming</a> · <a href="/library#themes">Themes</a></p>
   <h1 class="h-read">{theme.label}</h1>
   <p class="lede">{theme.desc}</p>
+    </div>
+    {themeArt && <Artwork id={themeArt} />}
+  </div>
   <p class="small" style="margin-top:22px">{total} passages in {sources.length} texts. Each is a short stretch of the text around a matching word, as an index gives it, not an edited quotation.</p>
   {sources.map(s => (
     <section>
