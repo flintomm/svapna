@@ -9,6 +9,7 @@ const letters = [...new Set(thinkers.map(t => (t.sort[0] || '#').toUpperCase()))
   <p class="small crumb"><a href="/">Svapna</a> · Thinkers</p>
   <h1>{thinkers.length} <em>voices.</em></h1>
   <p class="lede">Every thinker and text in the atlas, from about 2400 BCE to today. Each page gathers that voice’s own words on the questions, where they were written, and where to read them.</p>
+  <p class="faces" aria-hidden="true">{thinkers.filter(t => portraits[t.slug] && t.passages.length >= 6).slice(0, 400).filter((t, i) => i % 7 === 0).slice(0, 18).map(t => <a href={`/thinkers/${t.slug}`} tabindex="-1" title={t.name}><img src={`/art/v/${t.slug}-${portraits[t.slug].widths[0]}.webp`} alt="" width="64" height="64" decoding="async" /></a>)}</p>
   <div class="find"><input id="find-q" type="search" placeholder="Find a thinker or a text" aria-label="Find a thinker or a text" /><span class="small" id="find-n" aria-live="polite"></span>
     <span class="find-eras find-regions"><button type="button" data-region="all" aria-pressed="true">Everywhere</button>{regions.map(([id, label, n]) => <button type="button" data-region={id} aria-pressed="false">{label} · {n}</button>)}</span>
     <label class="find-t"><span class="small">Tradition</span> <select id="find-t"><option value="">Any</option>{TRADITIONS.map(t => <option value={t}>{t} · {thinkers.filter(x => x.tradition === t).length}</option>)}</select></label>

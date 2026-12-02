@@ -79,6 +79,17 @@ const canonical = siteUrl.replace(/\/$/, '') + path;
       document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-say]'); if (!b) return; speechSynthesis.cancel(); if (saying === b) { saying = null; b.textContent = 'Listen'; return; } if (saying) saying.textContent = 'Listen';
         var u = new SpeechSynthesisUtterance(b.dataset.say); u.lang = 'en'; u.rate = .92; u.onend = function () { if (saying === b) { saying = null; b.textContent = 'Listen'; } }; saying = b; b.textContent = 'Stop'; speechSynthesis.speak(u); }); }
     // Copy a passage with its citation. Rows can be added later (search), so the click is caught on the page.
+    // Long lists of passages show their first few and a button for the rest, so a page is not hundreds of screens long. Everything stays in the page.
+    (function () { var lists = document.querySelectorAll('.rows[data-fold]'); if (!lists.length) return;
+      function open(l) { l.classList.remove('folded'); var b = l.nextElementSibling; if (b && b.classList.contains('fold-more')) b.remove(); }
+      lists.forEach(function (l) { var n = l.children.length, keep = +l.dataset.fold; if (n <= keep + 4) return; l.classList.add('folded'); l.style.setProperty('--keep', keep);
+        for (var i = keep; i < n; i++) l.children[i].classList.add('fold-rest');
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'go fold-more'; b.textContent = 'Show all ' + n + ' →'; b.addEventListener('click', function () { open(l); }); l.after(b); });
+      function reveal() { var id = decodeURIComponent(location.hash.slice(1)), t = id && document.getElementById(id); if (!t) return; var l = t.closest('.rows.folded'); if (l && t.closest('.fold-rest')) { open(l); t.scrollIntoView(); } }
+      reveal(); addEventListener('hashchange', reveal);
+      ['change', 'input'].forEach(function (ev) { document.addEventListener(ev, function (e) { if (e.target.closest && e.target.closest('.find, #find-fold')) lists.forEach(open); }); });
+      document.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('.find button, #find-fold button')) lists.forEach(open); });
+      addEventListener('beforeprint', function () { lists.forEach(open); }); })();
     // "Correct or disagree?" is a button, not a link, so that the site does not publish one contact address per passage for crawlers to follow.
     document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-about]'); if (!b) return; location.href = '/about/contact/?about=' + encodeURIComponent(b.dataset.about); });
     document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-copy]'); if (!b) return; var was = b.textContent, done = function (m) { b.textContent = m; setTimeout(function () { b.textContent = was; }, 2200); };

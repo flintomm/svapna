@@ -216,8 +216,10 @@ const T = thinkers.map(t => {
           [[NEARFAR[0], im[0], 'I think most like', 64, 'high'], [NEARFAR[1], im[1], 'and least like', 632, 'low']].forEach(function (p) { var X = p[3];
             x.fillStyle = col(p[4]); x.globalAlpha = .16; x.fillRect(X - 24, 130, 528, 380); x.globalAlpha = 1; disc(p[1], p[0].t, X + 96, 250, 96);
             x.textAlign = 'left'; x.textBaseline = 'top'; x.fillStyle = soft; x.font = "500 26px 'Inter Tight', sans-serif"; x.fillText(p[2], X + 216, 190);
-            x.fillStyle = ink; x.font = "600 44px 'Inter Tight', sans-serif"; var y = 228; wrap(p[0].t.n, 264).slice(0, 3).forEach(function (l) { x.fillText(l, X + 216, y); y += 50; });
-            x.fillStyle = soft; x.font = "500 24px 'Inter Tight', sans-serif"; x.fillText(pct(p[0]) + '% alike, on ' + p[0].shared.length + ' questions', X, 420); });
+            x.fillStyle = ink; var nm = p[0].t.n.replace(/\s*\(.*$/, ''), fs = 44, nl; do { x.font = "600 " + fs + "px 'Inter Tight', sans-serif"; nl = wrap(nm, 272); fs -= 4; } while ((nl.length > 2 || nl.some(function (l) { return x.measureText(l).width > 276; })) && fs > 22); var y = 228; nl.slice(0, 3).forEach(function (l) { x.fillText(l, X + 216, y); y += fs + 10; });
+            x.fillStyle = soft; x.font = "500 24px 'Inter Tight', sans-serif"; x.fillText(pct(p[0]) + '% alike, on ' + p[0].shared.length + ' questions', X, 372);
+            var lines = []; p[0].shared.forEach(function (k) { var q = Q.find(function (z) { return z.id === k; }), same = Math.abs(val[k][A[k]] - p[0].t.p[k]) < .26; if ((p[4] === 'high') === same && lines.length < 1) lines.push(q.plain + ' ' + (same ? 'Both: ' + plainOf(q, A[k]) : 'Me: ' + plainOf(q, A[k]) + ' · Them: ' + p[0].t.q[k][1])); });
+            x.fillStyle = ink; x.font = "500 21px 'Inter Tight', sans-serif"; var yy = 414; lines.forEach(function (l) { wrap(l, 480).slice(0, 3).forEach(function (w2) { if (yy < 500) { x.fillText(w2, X, yy); yy += 27; } }); yy += 6; }); });
           x.fillStyle = soft; x.font = "500 24px 'Inter Tight', sans-serif"; x.fillText('Who thinks like you? Out of ' + T.length + ' thinkers across four thousand years · svapnaproject.org/you', 64, 556);
           c.toBlob(function (blob) { if (!blob) return; var file = new File([blob], 'my-match-svapna.png', { type: 'image/png' });
             if (navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file], title: 'Svapna', text: 'Who thinks like you?' }).catch(function () {}); return; }

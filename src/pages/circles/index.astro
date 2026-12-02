@@ -1,4 +1,5 @@
 ---
+import art from '../../data/art.json';
 import Read from '../../layouts/Read.astro';
 import { AXES, circles, HOW_MANY } from '../../lib/atlas.js';
 ---
@@ -11,8 +12,8 @@ import { AXES, circles, HOW_MANY } from '../../lib/atlas.js';
     <section>
       <h2>{ax.name}</h2>
       <p class="def">From their answers on: {ax.qs.length} questions.</p>
-      <div class="qlist">
-        {circles.filter(c => c.axis.id === ax.id).map(c => <a href={`/circles/${c.id}`}><span><span class="dot" style={`--c:var(--${c.tone})`}></span><b class="circle-name">{c.name}</b><i class="circle-line">{c.line}</i></span><span>{c.members.length} thinkers</span></a>)}
+      <div class="picgrid">
+        {circles.filter(c => c.axis.id === ax.id).map(c => <a href={`/circles/${c.id}`}>{art[`c/${c.id}`] && <img src={`/art/${art[`c/${c.id}`].file}-320.webp`} srcset={`/art/${art[`c/${c.id}`].file}-320.webp 320w, /art/${art[`c/${c.id}`].file}-480.webp 480w`} sizes="(max-width: 760px) 46vw, 350px" alt="" width="480" height="360" loading="lazy" decoding="async" style={`background:${art[`c/${c.id}`].bg}`} />}<b><span class="dot" style={`--c:var(--${c.tone})`}></span> {c.name}</b><span>{c.line}</span><span>{c.members.length} thinkers</span></a>)}
       </div>
     </section>
   ))}

@@ -26,7 +26,7 @@ const pic = art[`t/${t.slug}`];
     <p class="lede">{t.line} {n} passages from {voices} voices, {first.dateShort} to {last.dateShort}, oldest first, each checked against its source.</p>
   </div>
   <div class="find"><label class="find-short"><input type="checkbox" id="q-short" /> Short enough for a card ({brief})</label></div>
-  <div class="rows" id="q-rows">{t.passages.map(c => <Passage c={c} />)}</div>
+  <div class="rows" id="q-rows" data-fold="24">{t.passages.map(c => <Passage c={c} />)}</div>
   <p class="def">A passage is here because its own words name the subject. It was chosen by rule, not by an editor, so a few use the word in passing.</p>
   <section>
     <h2>More topics</h2>

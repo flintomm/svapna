@@ -68,7 +68,7 @@ const pic = art[`q/${q.id}`];
     <section id={s.id}>
       <h2><span class="dot" style={`--c:var(--${s.tone})`}></span>{s.tone === 'none' ? 'Another kind of answer' : s.plain}</h2>
       <p class="def">{s.definition}</p>
-      <div class="rows">
+      <div class="rows" data-fold="12">
         {q.placed.filter(c => c.score === s.id).map(c => (
           <Passage c={c} mode="question" q={q} attrs={{ 'data-y': c.sortYear, 'data-r': c.region, 'data-t': c.tradition }} />
         ))}

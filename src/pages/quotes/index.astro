@@ -2,7 +2,7 @@
 // Quotes by topic and by occasion: the same verified passages, arranged the way people look for them.
 import Read from '../../layouts/Read.astro';
 import art from '../../data/art.json';
-const thumb = a => ({ src: `/art/${a.file}-${a.widths[0]}.webp`, alt: '', loading: 'lazy', decoding: 'async', style: `background:${a.bg}${a.focus ? `;object-position:${a.focus}` : ''}` });
+const thumb = a => ({ src: `/art/${a.file}-320.webp`, alt: '', loading: 'lazy', decoding: 'async', style: `background:${a.bg}${a.focus ? `;object-position:${a.focus}` : ''}` });
 import { cards, thinkers } from '../../lib/atlas.js';
 import { topics, occasions } from '../../lib/topics.js';
 const desc = `${cards.length.toLocaleString('en')} quotes from ${thinkers.length} thinkers, scriptures and traditions, by topic and by occasion. Every quote is checked word for word against a linked source.`;
