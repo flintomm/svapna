@@ -22,7 +22,7 @@ const desc = `The ${works} artworks and ${pRows.length} portraits shown on Svapn
 <Read title="The pictures and where they come from — Svapna" description={desc} path="/pictures" crumbs={[{ name: 'Pictures', path: '/pictures' }]}>
   <p class="small crumb"><a href="/">Svapna</a> · Pictures</p>
   <h1>The pictures, <em>and where they come from.</em></h1>
-  <p class="lede">{works} works of art and {pRows.length} portraits appear on Svapna. Each one is free to reuse, and each is credited here and on the page where it appears.</p>
+  <p class="lede">{works} works of art and {pRows.length} portraits and stand-ins appear on Svapna. Each one is free to reuse, and each is credited here and on the page where it appears.</p>
   <p class="def">The artworks come from museums and libraries that share their collections openly, among them the Metropolitan Museum of Art, the Art Institute of Chicago and the Cleveland Museum of Art, and from Wikimedia Commons. They were chosen to come from as many parts of the world as the quotes do. The pairing of each picture with its question or topic was made by machine, and no human editor has reviewed it yet. Pictures have been resized, some are shown without their frame or mount, and those marked “detail” are cropped.</p>
   <p class="def">Seen a wrong credit, or a picture that sits badly with its page? <a href="/about/contact">Write to us</a> and it will be corrected.</p>
 
@@ -44,9 +44,9 @@ const desc = `The ${works} artworks and ${pRows.length} portraits shown on Svapn
   </section>
   <section>
     <h2>Portraits</h2>
-    <p class="def">The portraits on thinkers’ pages come from Wikimedia Commons. Each was matched to its voice by name and by dates, then checked by eye. A picture of someone who lived before photography often shows how later generations imagined them. Voices that are scriptures, proverbs or oral traditions have no portrait, and neither do people for whom no freely shared likeness was found. The Prophet Muhammad, the Báb and Bahá’u’lláh are left unpictured, in keeping with the traditions that honour them.</p>
+    <p class="def">The portraits on thinkers’ pages come from Wikimedia Commons. Where a voice is a text, the page shows a copy of that text or of the collection it belongs to, and says so under the picture. Each was matched to its voice by name and by dates, then checked by eye. A picture of someone who lived before photography often shows how later generations imagined them. Proverbs and oral traditions gathered by a collector have no picture, and neither do people for whom no freely shared likeness was found. The Prophet Muhammad, the Báb and Bahá’u’lláh are left unpictured, in keeping with the traditions that honour them.</p>
     <details class="you-all"><summary>Show the credits for all {pRows.length} portraits</summary>
-    <div class="index credit-list">{pRows.map(r => <a href={r.p.url} target="_blank" rel="noopener"><b>{r.t.name.replace(/\s*\(.*$/, '')}</b><span>{r.p.by ? `${r.p.by}, ` : ''}{r.p.license}</span></a>)}</div>
+    <div class="index credit-list">{pRows.map(r => <a href={r.p.url} target="_blank" rel="noopener"><b>{r.t.name.replace(/\s*\(.*$/, '')}</b><span>{r.p.standin ? 'Stand-in · ' : ''}{r.p.by ? `${r.p.by}, ` : ''}{r.p.license}</span></a>)}</div>
     </details>
   </section>
 </Read>

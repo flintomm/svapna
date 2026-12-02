@@ -28,3 +28,7 @@ Only works a museum has released as CC0, or that are in the public domain, are u
 3. `node pprocess.cjs` resizes into `public/art/v` and writes `src/data/portraits.json`.
 
 The scripts expect the atlas repository beside this one, or its path in `GLOBE_DIR`.
+
+## Stand-ins
+
+`standin.cjs` looks up each unpictured voice under the name Wikipedia uses (`data/standin-alias.json`) and takes the image of that entry: a person, a copy of a text, or the collection a text belongs to. Every candidate is checked by eye. `sprocess.cjs` adds the accepted ones to `src/data/portraits.json` with `standin` set, so the page says what the picture is.

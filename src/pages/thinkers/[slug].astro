@@ -41,7 +41,7 @@ const seoDesc = `${t.about ? t.about + ' ' : ''}${n === 1 ? 'One passage' : n + 
 const jsonLd0 = { '@context': 'https://schema.org', '@type': 'ProfilePage', url: `https://svapnaproject.org/thinkers/${t.slug}`, mainEntity: { '@type': 'Person', name: t.name, description: `Passages by ${t.name} on ${qs.length} of life’s big questions.` } };
 const url = `https://svapnaproject.org/thinkers/${t.slug}`;
 const jsonLd = { '@context': 'https://schema.org', '@type': 'ProfilePage', url, name: seoTitle.replace(' — Svapna', ''), description: seoDesc,
-  mainEntity: { '@type': isText(t.name) ? 'CreativeWork' : 'Person', name: t.name, ...(t.about ? { description: t.about } : {}), ...(portraits[t.slug] ? { image: `https://svapnaproject.org/art/v/${t.slug}-${portraits[t.slug].widths[portraits[t.slug].widths.length - 1]}.webp` } : {}) },
+  mainEntity: { '@type': isText(t.name) ? 'CreativeWork' : 'Person', name: t.name, ...(t.about ? { description: t.about } : {}), ...(portraits[t.slug] && !portraits[t.slug].standin ? { image: `https://svapnaproject.org/art/v/${t.slug}-${portraits[t.slug].widths[portraits[t.slug].widths.length - 1]}.webp` } : {}) },
   hasPart: own.slice(0, 20).map(c => ({ '@type': 'Quotation', text: c.excerpt, url: url + '#' + c.id, creator: { '@type': isText(t.name) ? 'Organization' : 'Person', name: t.name }, isBasedOn: { '@type': 'CreativeWork', name: c.work, url: c.readUrl } })) };
 const pic = portraits[t.slug];
 ---
@@ -57,8 +57,8 @@ const pic = portraits[t.slug];
   <Where small points={t.own.map(c => ({ lat: c.lat, lng: c.lng, year: c.sortYear }))} />
     </div>
     {pic && <figure class="art portrait">
-      <img src={`/art/v/${t.slug}-${pic.widths[pic.widths.length - 1]}.webp`} srcset={pic.widths.map(w => `/art/v/${t.slug}-${w}.webp ${w}w`).join(', ')} sizes="(max-width: 900px) 200px, 260px" width={pic.w} height={pic.h} alt={`${pic.old ? 'A likeness of' : 'Portrait of'} ${t.name.replace(/\s*\(.*$/, '')}`} loading="eager" decoding="async" />
-      <figcaption>Image: {pic.by && `${pic.by}, `}{pic.licenseUrl ? <a href={pic.licenseUrl} target="_blank" rel="noopener license">{pic.license}</a> : pic.license}, via <a href={pic.url} target="_blank" rel="noopener">Wikimedia Commons<span aria-hidden="true"> ↗</span></a></figcaption>
+      <img src={`/art/v/${t.slug}-${pic.widths[pic.widths.length - 1]}.webp`} srcset={pic.widths.map(w => `/art/v/${t.slug}-${w}.webp ${w}w`).join(', ')} sizes="(max-width: 900px) 200px, 260px" width={pic.w} height={pic.h} alt={pic.standin ? `${pic.standin.charAt(0).toUpperCase() + pic.standin.slice(1)}, shown in place of a portrait` : `${pic.old ? 'A likeness of' : 'Portrait of'} ${t.name.replace(/\s*\(.*$/, '')}`} loading="eager" decoding="async" />
+      <figcaption>{pic.standin ? `In place of a portrait: ${pic.standin}. ` : 'Image: '}{pic.by && `${pic.by}, `}{pic.licenseUrl ? <a href={pic.licenseUrl} target="_blank" rel="noopener license">{pic.license}</a> : pic.license}, via <a href={pic.url} target="_blank" rel="noopener">Wikimedia Commons<span aria-hidden="true"> ↗</span></a></figcaption>
     </figure>}
   </div>
   <div class="rows" style="margin-top:34px">
