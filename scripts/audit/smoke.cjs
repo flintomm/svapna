@@ -1,0 +1,6 @@
+const { chromium } = require('playwright'); const B = 'http://localhost:4399';
+(async () => { const b = await chromium.launch({ args: ['--use-gl=swiftshader', '--enable-unsafe-swiftshader'] }); const p = await (await b.newContext({ viewport: { width: 1280, height: 800 } })).newPage(); const errs = [];
+ p.on('pageerror', e => errs.push(p.url().replace(B, '') + ' ' + e.message)); p.on('console', m => { if (m.type() === 'error' && !/ViewTransition/.test(m.text())) errs.push(p.url().replace(B, '') + ' ' + m.text().slice(0, 120)); });
+ const pages = ['/', '/dream', '/questions', '/questions/death', '/thinkers', '/thinkers/mary-prince', '/thinkers/book-of-psalms', '/thinkers/luther-standing-bear-ota-k-te', '/thinkers/psalms', '/world', '/questions/meaning', '/you', '/search?q=river', '/letter', '/support', '/community', '/about/contact', '/how-it-works', '/how-it-works/open', '/how-it-works/changes', '/data', '/dream/lessons', '/glossary', '/library', '/circles', '/curriculum/module-03/zhuangzi-butterfly'];
+ const bad = []; for (const u of pages) { const r = await p.goto(B + u); await p.waitForTimeout(u === '/' || u === '/dream' ? 2000 : 300); if (r.status() >= 400) bad.push(u + ' ' + r.status()); }
+ console.log('checked', pages.length, 'bad', bad, 'errors', errs); await b.close(); })();

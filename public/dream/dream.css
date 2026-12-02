@@ -170,5 +170,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}a,button,summary,select
 .night-line .num{fill:var(--ink);font-weight:600;font-size:7px;dominant-baseline:auto}
 .night-line a:hover circle{r:4.6}
 .night-line figcaption{margin-top:10px}
-@media(max-width:820px){.night-line text{font-size:9px}.night-line .num{font-size:9.5px}.night-line svg{margin-left:-2px}}
+@media(max-width:820px){.night-line .lab,.night-line .hr{display:none}.night-line .num{font-size:15px}.night-line circle{r:5}.night-line .line{stroke-width:2}.night-line .only-wide{display:none}}
+.night-line .only-narrow{display:none}@media(max-width:820px){.night-line .only-narrow{display:inline}}
+@media(pointer:coarse){.gauge a{min-height:28px}}
 

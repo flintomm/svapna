@@ -1,6 +1,8 @@
 ---
 // A full lesson, in the reading look. Lessons belong to a depth of the night in Dreaming.
 import Coffee from '../../../components/Coffee.astro';
+import Artwork from '../../../components/Artwork.astro';
+import art from '../../../data/art.json';
 import Read from '../../../layouts/Read.astro';
 import MarkdownBody from '../../../components/MarkdownBody.astro';
 import InlineMarkdown from '../../../components/InlineMarkdown.astro';
@@ -34,9 +36,14 @@ const jsonLd = articleSchema({ url: 'https://svapnaproject.org' + path, headline
 ---
 <Read title={`${/^(What This|Why We Begin)/i.test(lesson.title) ? `${mod.title}: what this unit covers` : lesson.title} — Dreaming, Svapna`} description={description} path={path}
   crumbs={[{ name: 'Dreaming', path: '/dream' }, { name: lesson.title, path }]} jsonLd={jsonLd}>
+  <div class={art[`h/${['ancient-origins','tibetan-dream-yoga','other-asian-traditions','western-rediscovery','modern-scientific-era','convergence'][curriculumModules.indexOf(mod)]}`] ? 'head head-side' : 'head'}>
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/dream">Dreaming</a>{short && <> · <a href={`/dream#${short.layer}`}>{LAYER[short.layer]}</a></>} · {mod.title}</p>
   <h1 class="h-read">{lesson.title}</h1>
   {kicker && <p class="lede">{kicker}</p>}
+    </div>
+    <Artwork id={`h/${['ancient-origins','tibetan-dream-yoga','other-asian-traditions','western-rediscovery','modern-scientific-era','convergence'][curriculumModules.indexOf(mod)]}`} />
+  </div>
   <div class="prose"><MarkdownBody text={lesson.body} /></div>
   {lesson.prompt && <p class="prompt">“<InlineMarkdown text={lesson.prompt} />”</p>}
   <nav class="turn">

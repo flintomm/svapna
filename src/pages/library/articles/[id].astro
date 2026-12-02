@@ -1,4 +1,6 @@
 ---
+import Artwork from '../../../components/Artwork.astro';
+import art from '../../../data/art.json';
 import Read from '../../../layouts/Read.astro';
 import Coffee from '../../../components/Coffee.astro';
 import InlineMarkdown from '../../../components/InlineMarkdown.astro';
@@ -13,9 +15,14 @@ const jsonLd = articleSchema({ url: 'https://svapnaproject.org' + path, headline
 const blocks = article ? article.blocks : [];
 ---
 <Read title={`${meta.label}: ${meta.title} — Svapna`} description={meta.blurb.slice(0, 180)} path={path} crumbs={[{ name: 'Library', path: '/library' }, { name: meta.label, path }]} jsonLd={jsonLd}>
+  <div class={art[`h/${['ancient-origins','tibetan-dream-yoga','other-asian-traditions','western-rediscovery','modern-scientific-era','convergence'][idx]}`] ? 'head head-side' : 'head'}>
+    <div>
   <p class="small crumb"><a href="/">Svapna</a> · <a href="/dream">Dreaming</a> · <a href="/library">Library</a> · Essay {meta.num} of {articles.length} · {Math.round(meta.word_count / 230)} min</p>
   <h1 class="h-read">{meta.label}</h1>
   <p class="lede">{meta.blurb}</p>
+    </div>
+    <Artwork id={`h/${['ancient-origins','tibetan-dream-yoga','other-asian-traditions','western-rediscovery','modern-scientific-era','convergence'][idx]}`} />
+  </div>
   <div class="prose">
     {blocks.map(b => b.kind === 'rule' ? <hr /> : b.kind === 'h2' ? <h2><InlineMarkdown text={b.text} /></h2> : b.kind === 'h3' ? <h3><InlineMarkdown text={b.text} /></h3>
       : b.kind === 'quote' ? <blockquote><p><InlineMarkdown text={b.text} /></p></blockquote>

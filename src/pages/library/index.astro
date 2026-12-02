@@ -1,4 +1,6 @@
 ---
+import art from '../../data/art.json';
+const ERA = ['ancient-origins','tibetan-dream-yoga','other-asian-traditions','western-rediscovery','modern-scientific-era','convergence'];
 import Read from '../../layouts/Read.astro';
 import Coffee from '../../components/Coffee.astro';
 import { articles, library, themes } from '../../lib/content.js';
@@ -13,8 +15,8 @@ const types = [...new Set(library.map(b => b.type))];
   <section id="essays">
     <h2>Six essays</h2>
     <p class="def">One for each tradition and era, from the Upaniṣads to the sleep laboratory. Long reads, with their citations.</p>
-    <div class="qlist">
-      {articles.map(a => <a href={`/library/articles/${a.id}`}><span><b class="circle-name">{a.label}</b><i class="circle-line">{a.blurb}</i></span><span>{Math.round(a.word_count / 230)} min</span></a>)}
+    <div class="picgrid">
+      {articles.map((a, i) => <a href={`/library/articles/${a.id}`}>{art[`h/${ERA[i]}`] && <img src={`/art/${art[`h/${ERA[i]}`].file}-320.webp`} srcset={`/art/${art[`h/${ERA[i]}`].file}-320.webp 320w, /art/${art[`h/${ERA[i]}`].file}-480.webp 480w`} sizes="(max-width: 760px) 46vw, 350px" alt="" width="480" height="360" decoding="async" style={`background:${art[`h/${ERA[i]}`].bg}`} />}<b>{a.label}</b><span>{a.blurb}</span><span>{Math.round(a.word_count / 230)} min read</span></a>)}
     </div>
   </section>
 

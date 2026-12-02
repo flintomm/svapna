@@ -380,6 +380,7 @@ html[data-big] body{zoom:1.25;width:80%}.who{font-size:15px}.row .tr,.row .why{f
 @media(max-width:760px){.faces img{width:44px;height:44px}.faces a:nth-child(n+13){display:none}}
 .rows.folded>.fold-rest{display:none}
 .fold-more{margin-top:22px}
+.prose p,.themes p,main section>p{max-width:44em}
 .picgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px;margin-top:48px}
 .picgrid a{display:block;text-decoration:none}
 .picgrid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;box-shadow:0 0 0 1px var(--line);transition:opacity .2s}
