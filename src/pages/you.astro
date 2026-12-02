@@ -5,10 +5,11 @@ import Coffee from '../components/Coffee.astro';
 import Read from '../layouts/Read.astro';
 import { questions, thinkers, AXES, HOW_MANY } from '../lib/atlas.js';
 import portraits from '../data/portraits.json';
+import art from '../data/art.json';
 const AX = AXES.map(a => ({ id: a.id, name: a.name, qs: a.qs, tone: a.tone, circles: a.circles }));
 
 const value = (q, id) => { const s = q.steps.filter(x => x.tone !== 'none'); const i = s.findIndex(x => x.id === id); return i < 0 ? null : (s.length > 1 ? i / (s.length - 1) : .5); };
-const Q = questions.map(q => ({ id: q.id, plain: q.plain, steps: q.steps.filter(s => s.tone !== 'none').map(s => ({ id: s.id, plain: s.plain, tone: s.tone })) }));
+const Q = questions.map(q => ({ id: q.id, plain: q.plain, ...(art[`q/${q.id}`] ? { a: [art[`q/${q.id}`].file, art[`q/${q.id}`].bg, art[`q/${q.id}`].focus || '', art[`q/${q.id}`].alt] } : {}), steps: q.steps.filter(s => s.tone !== 'none').map(s => ({ id: s.id, plain: s.plain, tone: s.tone })) }));
 // Each thinker's position on each question, from their own passages (the average where they have more than one).
 const T = thinkers.map(t => {
   const pos = {}, say = {};
@@ -26,7 +27,7 @@ const T = thinkers.map(t => {
   <p class="small crumb"><a href="/">Svapna</a> · You</p>
   <h1>Who thinks <em>like you?</em></h1>
   <p class="lede">Answer a few questions and meet the thinkers who answered the same way, and the ones who answered the opposite. <span id="where">Your answers stay on this device.</span></p>
-  <div class="you-progress"><div class="you-track" aria-hidden="true"><i id="you-fill"></i></div><p><b id="you-n">0</b> of {Q.length} answered<a class="go" id="you-next" href="#qs">Answer the next one ↓</a></p></div>
+  <div class="you-progress"><div class="you-track" aria-hidden="true"><i id="you-fill"></i></div><p><b id="you-n">0</b> of {Q.length} answered<a class="go" id="you-next" href="#qs" hidden>Answer the next one ↓</a></p></div>
   <div id="acct" class="acct" hidden>
     <p id="acct-out" hidden><a class="go" href="/join">Sign in to keep them across devices →</a></p>
     <div id="acct-in" hidden>
@@ -36,9 +37,21 @@ const T = thinkers.map(t => {
     </div>
   </div>
 
+  <section id="ask-card" class="you-askcard" hidden>
+    <img id="ac-img" alt="" width="480" height="360" decoding="async" />
+    <div>
+      <p class="small" id="ac-step"></p>
+      <h2 id="ac-q"></h2>
+      <p class="you-opts" id="ac-opts"></p>
+      <p class="you-askfoot"><span class="small" id="need">Answer three questions to see your matches.</span><button type="button" class="go quiet" id="ac-skip">Skip this one →</button></p>
+    </div>
+  </section>
+
   <div id="friend" class="you-friend" hidden></div>
   <section id="result" class="you-result" hidden>
+    <div class="you-duo" id="you-duo"></div>
     <p class="you-head" id="you-head"></p>
+    <div class="you-lean" id="you-lean"></div>
     <p class="you-share"><button type="button" class="go" id="share">Share your match →</button><button type="button" class="go" id="share-compare" title="The link carries your answers" hidden>Send a friend a link to compare →</button><span class="small" id="share-ok" role="status"></span></p>
     <div class="you-cols">
       <div><p class="small">Closest to you</p><div id="near"></div></div>
@@ -46,10 +59,11 @@ const T = thinkers.map(t => {
     </div>
     <p class="fine you-note">A match compares your answers with where each thinker’s own words were placed, on the questions you both answered. Those placements have been read twice by machine and not yet by a human editor. A few quoted lines are not a whole philosophy.</p>
   </section>
-  <p class="lede" id="need">Answer three questions to see your matches.</p>
+
 
   <section>
     <h2 id="count">Your answers</h2>
+    <p class="def">Every question, to answer in any order or to change.</p>
     <div class="rows" id="qs">
       {Q.map(q => (
         <div class="row you-q" data-q={q.id}>
@@ -154,6 +168,32 @@ const T = thinkers.map(t => {
         var left = Q.filter(function (q) { return FR[q.id] && !A[q.id]; }).length; if (left) box.append(el('p', 'small', left + ' more of their answers will show as you answer.'));
         var back = el('button', 'go', 'Send your answers back →'); back.type = 'button'; back.addEventListener('click', function () { document.getElementById('share-compare').click(); }); box.append(back);
       }
+      var SKIP = 0;
+      function askCard(n) {
+        var box = document.getElementById('ask-card'), open = Q.filter(function (q) { return !A[q.id]; });
+        if (!open.length) { box.hidden = true; return; } box.hidden = false;
+        var q = open[SKIP % open.length], img = document.getElementById('ac-img'), opts = document.getElementById('ac-opts');
+        if (q.a) { img.hidden = false; img.src = '/art/' + q.a[0] + '-480.webp'; img.style.background = q.a[1]; img.style.objectPosition = q.a[2] || ''; img.alt = q.a[3] || ''; } else img.hidden = true;
+        document.getElementById('ac-step').textContent = n ? 'Question ' + (n + 1) + ' of ' + Q.length : 'Start here';
+        document.getElementById('ac-q').textContent = q.plain; opts.textContent = '';
+        q.steps.forEach(function (s) { var b = el('button'); b.type = 'button'; b.style.setProperty('--c', 'var(--' + s.tone + ')'); b.append(el('span', 'dot'), s.plain);
+          b.addEventListener('click', function () { A[q.id] = s.id; save(); paint(); if (Acct.user) Acct.saveAnswer(q.id, s.id); }); opts.append(b); });
+        document.getElementById('ac-skip').hidden = open.length < 2;
+      }
+      document.getElementById('ac-skip').addEventListener('click', function () { SKIP++; askCard(Object.keys(A).length); });
+      function duo(near, far) {
+        var box = document.getElementById('you-duo'); box.textContent = '';
+        [['Closest to you', near, 'near'], ['Furthest from you', far, 'far']].forEach(function (x) { var a = el('a', 'you-duo-one you-' + x[2]); a.href = '/thinkers/' + x[1].t.s; var f = face(x[1].t), d = el('span');
+          d.append(el('span', 'small', x[0]), el('b', '', x[1].t.n), el('span', 'small', (x[2] === 'near' ? 'agrees on ' + x[1].agree : 'differs on ' + (x[1].shared.length - x[1].agree)) + ' of ' + x[1].shared.length)); a.append(f, d); box.append(a); });
+      }
+      function lean() {
+        var box = document.getElementById('you-lean'); box.textContent = '';
+        D.AX.forEach(function (ax) { var vals = ax.qs.filter(function (k) { return A[k] && val[k] && val[k][A[k]] != null; }).map(function (k) { return val[k][A[k]]; }); if (vals.length < 2) return;
+          var m = vals.reduce(function (a, b) { return a + b; }, 0) / vals.length, row = el('div', 'you-axis'), track = el('div', 'you-axis-track'), dot = el('i'); dot.style.left = (m * 100) + '%'; track.append(dot);
+          var ends = el('p', 'you-axis-ends'); ends.append(el('span', '', ax.circles[0][1]), el('span', '', ax.circles[1][1]), el('span', '', ax.circles[2][1]));
+          row.append(el('p', 'small', ax.name), track, ends); box.append(row); });
+        if (box.children.length) box.prepend(el('p', 'you-lean-h', 'Where you stand'));
+      }
       var LAST = null;
       function share(text, url) {
         var ok = document.getElementById('share-ok'), done = function (m) { ok.textContent = ' ' + m; setTimeout(function () { ok.textContent = ''; }, 2600); };
@@ -167,8 +207,8 @@ const T = thinkers.map(t => {
         var n = 0;
         document.querySelectorAll('.you-q').forEach(function (row) { var q = row.dataset.q; if (A[q]) n++; row.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(A[q] === b.dataset.a)); }); });
         document.getElementById('count').textContent = 'Your answers · ' + n + ' of ' + Q.length;
-        document.getElementById('you-n').textContent = n; document.getElementById('you-fill').style.width = (n / Q.length * 100) + '%'; var nx = document.querySelector('.you-q:not(.done)'); document.querySelectorAll('.you-q').forEach(function (row) { row.classList.toggle('done', !!A[row.dataset.q]); }); nx = document.querySelector('.you-q:not(.done)'); var nb = document.getElementById('you-next'); if (nx) { nx.id = 'next-q'; document.querySelectorAll('.you-q').forEach(function (r2) { if (r2 !== nx && r2.id === 'next-q') r2.removeAttribute('id'); }); nb.href = '#next-q'; nb.hidden = false; nb.textContent = n ? 'Answer the next one ↓' : 'Start with the first question ↓'; } else nb.hidden = true;
-        stickers(n);
+        document.getElementById('you-n').textContent = n; document.getElementById('you-fill').style.width = (n / Q.length * 100) + '%'; var nx = document.querySelector('.you-q:not(.done)'); document.querySelectorAll('.you-q').forEach(function (row) { row.classList.toggle('done', !!A[row.dataset.q]); }); nx = document.querySelector('.you-q:not(.done)'); var nb = document.getElementById('you-next'); if (nx) { nx.id = 'next-q'; document.querySelectorAll('.you-q').forEach(function (r2) { if (r2 !== nx && r2.id === 'next-q') r2.removeAttribute('id'); }); nb.href = '#next-q'; nb.hidden = true; nb.textContent = n ? 'Answer the next one ↓' : 'Start with the first question ↓'; } else nb.hidden = true;
+        stickers(n); askCard(n);
         var res = document.getElementById('result'), need = document.getElementById('need');
         if (n < 3) { document.getElementById('you-bar').hidden = true; res.hidden = true; need.hidden = false; need.textContent = n ? 'Answer ' + (3 - n) + ' more to see your matches.' : 'Answer three questions to see your matches.'; return; }
         var r = rank(); need.hidden = true; res.hidden = false; document.getElementById('share-compare').hidden = false;
@@ -177,6 +217,7 @@ const T = thinkers.map(t => {
         var N = document.getElementById('near'), F = document.getElementById('far'); N.textContent = ''; F.textContent = '';
         var head = document.getElementById('you-head'); head.textContent = ''; if (near.length) { LAST = [near[0].t.n, far[0].t.n]; head.append((n < 7 ? 'So far, you think most like ' : 'You think most like '), el('b', '', near[0].t.n), ', and least like ', el('b', '', far[0].t.n), '.'); if (n < 7) head.append(el('span', 'small', ' That rests on ' + n + ' answers. It settles as you answer more.')); }
         var bar = document.getElementById('you-bar'); bar.hidden = !near.length; if (near.length) bar.textContent = 'Closest to you: ' + near[0].t.n + ' · furthest: ' + far[0].t.n + '  ↑';
+        if (near.length) duo(near[0], far[0]); lean();
         near.forEach(function (x, i) { var c = card(x, 'near'); if (!i) c.open = true; N.append(c); }); far.forEach(function (x, i) { var c = card(x, 'far'); if (!i) c.open = true; F.append(c); });
       }
       (function kept() {
