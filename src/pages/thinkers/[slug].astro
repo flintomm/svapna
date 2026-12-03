@@ -58,7 +58,7 @@ const pic = portraits[t.slug];
     </div>
     {pic && <figure class="art portrait">
       <img src={`/art/v/${t.slug}-${pic.widths[pic.widths.length - 1]}.webp`} srcset={pic.widths.map(w => `/art/v/${t.slug}-${w}.webp ${w}w`).join(', ')} sizes="(max-width: 900px) 200px, 260px" width={pic.w} height={pic.h} alt={pic.standin ? `${pic.standin.charAt(0).toUpperCase() + pic.standin.slice(1)}, shown in place of a portrait` : `${pic.old ? 'A likeness of' : 'Portrait of'} ${t.name.replace(/\s*\(.*$/, '')}`} loading="eager" decoding="async" />
-      <figcaption>{pic.standin ? `In place of a portrait: ${pic.standin}. ` : 'Image: '}{pic.by && `${pic.by}, `}{pic.licenseUrl ? <a href={pic.licenseUrl} target="_blank" rel="noopener license">{pic.license}</a> : pic.license}, via <a href={pic.url} target="_blank" rel="noopener">Wikimedia Commons<span aria-hidden="true"> ↗</span></a></figcaption>
+      <figcaption>{pic.standin ? `In place of a portrait: ${pic.standin}. ` : 'Image: '}{pic.by && `${pic.by}, `}{pic.licenseUrl ? <a href={pic.licenseUrl} target="_blank" rel="noopener license">{pic.license}</a> : pic.license}, <a href={pic.url} target="_blank" rel="noopener">{pic.object ? 'museum record' : 'via Wikimedia Commons'}<span aria-hidden="true"> ↗</span></a></figcaption>
     </figure>}
   </div>
   <div class="rows" style="margin-top:34px">
