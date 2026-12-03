@@ -12,3 +12,13 @@ A page is rated out of 10 by these, one point each: (1) no script errors, (2) fi
 modes, (4) tap targets and text are large enough, (5) says what it is in the first screen, (6) has a picture or drawing
 near the top where the subject allows, (7) is under 30 screens on a phone or folds its long lists, (8) weighs under
 600 KB, (9) every picture is credited and every quote sourced, (10) the next step is obvious on the first screen.
+
+## Properties
+
+- `node scripts/audit/properties.cjs` (after a build) checks 33 rules on every built page and on the sky arithmetic for
+  every day from 1900 to 2100. The "B" rules are past bugs restated so they cannot return; the "I" rules are things the
+  site relies on; the "S" rules cover the astronomy. Because every page and every day is checked, a pass is a proof for
+  the site as built and for that range of dates.
+- `node scripts/audit/properties-browser.cjs [seed]` tests 12 rules in a browser on random pages, dates and answers. It
+  prints its seed; pass the seed back to replay a failure. These are tests, not proofs.
+- The atlas has its own: `node tools/properties.cjs` in the Globe-of-Thought repository.
