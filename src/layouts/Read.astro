@@ -44,6 +44,7 @@ const canonical = siteUrl.replace(/\/$/, '') + path;
 <Fonts />
 <link rel="stylesheet" href="/read/read.css" />
 <script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="ZKEB8d2dhWfXicXcGrjg6juT4izbzLaK"></script>
+<script defer src="/track.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
@@ -128,7 +129,7 @@ const canonical = siteUrl.replace(/\/$/, '') + path;
         x.fillStyle = 'rgba(' + ink + ',.66)'; x.font = "500 25px 'Inter Tight', sans-serif"; yy += 6; wrap(x, rest, W - 168).slice(0, square ? 2 : 3).forEach(function (l) { x.fillText(l, 84, yy); yy += 35; });
         x.fillStyle = 'rgba(' + ink + ',.5)'; x.font = "500 23px 'Inter Tight', sans-serif"; x.fillText('Checked word for word against its source · svapnaproject.org', 84, H - 110);
         c.toBlob(function (blob) { b.textContent = was; if (!blob) return; var name = 'svapna-' + (row.id || 'passage') + '.jpg', file; try { file = new File([blob], name, { type: 'image/jpeg' }); } catch (err) {}
-          if (window.pirsch) { try { window.pirsch('card_saved'); } catch (err) {} }
+          if (window.svapnaEvent) window.svapnaEvent('card_saved');
           if (file && navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file] }).catch(function () {}); return; }
           var a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 2000); }, 'image/jpeg', .92);
       }); });
