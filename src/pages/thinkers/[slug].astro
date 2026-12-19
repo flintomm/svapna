@@ -54,6 +54,7 @@ const pic = portraits[t.slug];
   <p class="small pq-meta">{n === 1 ? 'One passage' : `${n} passages`} · {countryOf(t.where)} · {t.when}{t.about && t.tradition !== 'Other' ? ` · ${t.tradition}` : ''}</p>
   {jumps.length > 1 && <p class="pq-jump">On {jumps.map((j, i) => <>{i > 0 && (i === jumps.length - 1 ? ' and ' : ', ')}<a href={`#${j.id}`}>{j.tp}</a></>)}.</p>}
 
+  <a class="atlas-link" href={`/?pin=${t.own[0].id}`}>Locate on the atlas →</a>
   <Where small points={t.own.map(c => ({ lat: c.lat, lng: c.lng, year: c.sortYear }))} />
     </div>
     {pic && <figure class="art portrait">

@@ -40,7 +40,7 @@ const pic = art[`q/${q.id}`];
   <p class="keys pq-keys">{q.steps.map(s => count(s) > 0 && <a href={`#${s.id}`}><span class="dot" style={`--c:var(--${s.tone})`}></span><b>{count(s)}</b> {s.tone === 'none' ? 'give another kind of answer' : <>say “{s.plain.toLowerCase()}”</>}</a>)}</p>
   <div class="tally" aria-hidden="true">{q.steps.map(s => count(s) > 0 && <i style={`flex:${count(s)};background:var(--${s.tone})`}></i>)}</div>
   {lead && <figure class="lead-voice"><blockquote>“{lead.excerpt}”</blockquote><figcaption><a href={`#${lead.id}`}>{lead.name}</a> · {lead.dateShort}</figcaption></figure>}
-  <p class="pq-ways"><a class="go" href={`/world#${q.id}`}>Give your own answer and see who agrees →</a></p>
+  <p class="pq-ways"><a class="atlas-link" href={`/?q=${q.id}`}>Compare across time →</a> <a class="go" href={`/world#${q.id}`}>Give your own answer and see who agrees →</a></p>
   {HEAVY[q.id] && <p class="def gentle">These are the thoughts of others, gathered across four thousand years. For anyone in crisis, <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> lists free, confidential lines by country.</p>}
     </div>
     {pic && <Artwork id={`q/${q.id}`} sizes={pic.w / pic.h >= 1.9 ? '(max-width: 900px) 92vw, 1100px' : undefined} />}

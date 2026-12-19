@@ -417,3 +417,11 @@ html[data-big] body{zoom:1.25;width:80%}.who{font-size:15px}.row .tr,.row .why{f
 @media(max-width:900px){.head-side>.art.portrait{margin-top:22px}.art.portrait img{max-width:104px;max-height:132px}}
 @media(max-width:900px){.head-side{display:flex;flex-direction:column;gap:0}.head-side>div{display:contents}.head-side>.art{order:1;justify-self:auto;margin-top:28px}.head-side>div>:not(.crumb):not(h1):not(.lede):not(.lead-voice){order:2}.art{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:flex-end}.art img{max-height:26vh}.art img{flex:none}.art figcaption{flex:1 1 130px;min-width:0;margin-top:0}.art figcaption a{white-space:normal}}
 @media print{.art{display:none!important}}
+
+/* Shared atlas masthead and reading palette */
+html{--bg:#080e13;--ink:#f8f4e9;--soft:#abb6bc;--gold:#edc384}
+html[data-mode=light]{--bg:#f5f1e8;--ink:#182b35;--soft:#495962;--gold:#91551a}
+.top .mark{display:inline-flex;align-items:center;gap:8px;font:30px/1 'Instrument Serif',Georgia,serif}
+.mark svg,.atlas-link{color:var(--gold)}
+.atlas-link{display:inline-block;font-size:15px;margin:8px 16px 8px 0}
+@media(max-width:520px){.mark svg{display:none}.top .mark{font-size:24px}.top{flex-wrap:wrap;gap:9px}.top nav{flex-wrap:wrap}}

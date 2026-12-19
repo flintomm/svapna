@@ -1,235 +1,62 @@
 ---
 import Fonts from '../components/Fonts.astro';
-// The home page: one quote to begin with, a question to answer, then the three sections.
 import { organizationSchema, websiteSchema } from '../lib/seo.js';
-import art from '../data/art.json';
-import { questions, cards, thinkers, slugify, countryOf, HOW_MANY } from '../lib/atlas.js';
-import LEADS from '../data/leads.json';
-import { lessonsByModule } from '../lib/lessons.js';
-import { occasions, topics } from '../lib/topics.js';
-const siteUrl = 'https://svapnaproject.org/';
-const title = 'Svapna — sourced quotes on life’s big questions, dreaming and astrology';
-const description = `${cards.length.toLocaleString('en')} sourced quotes on ${HOW_MANY} of life’s big questions, a history of dreaming, and the history of astrology. Free to read, every quote checked.`;
-// One light on the globe for every passage: where it was written, and the tone of its answer.
-const TONE = { low: 0, mid: 1, high: 2, none: 3 };
-const lights = cards.map(c => { const q = questions.find(x => x.id === c.question), st = q && q.steps.find(s => s.id === (c.readings[c.question] || {}).score); return [Math.round(c.lat * 10) / 10, Math.round(c.lng * 10) / 10, st ? TONE[st.tone] : 3]; });
-const depths = [['awake', 'Awake', '23:00'], ['drifting', 'Drifting', '23:20'], ['deep', 'Deep sleep', '00:05'], ['dreaming', 'Dreaming', '00:40'], ['lucid', 'Knowing it is a dream', '05:25'], ['working', 'Working with the dream', '05:55'], ['ground', 'The ground beneath', '06:20'], ['morning', 'Morning', '07:00']];
-const lessons = Object.values(lessonsByModule).reduce((n, l) => n + l.length, 0);
-// The quote a visitor meets first: short, glad, well known, from many places. One is chosen on each visit.
-const HERO = [
-  // North America
-  'ralph-waldo-emerson-inward-or-others', 'william-james-meaning', 'booker-t-washington-happiness', 'walt-whitman-lasting-self', 'emma-goldman-desire', 'luther-standing-bear-happiness', 'zitkala-sa-ultimate-reality',
-  // Latin America and the Caribbean, in their own language
-  'amado-nervo-free-will', 'sor-juana-ines-de-la-cruz-happiness', 'jose-enrique-rodo-lasting-self', 'jose-de-la-luz-y-caballero-self-or-others-first',
-  // Europe
-  'charlotte-bronte-free-will', 'john-donne', 'william-blake-truth', 'spinoza-happiness', 'marcus-aurelius-happiness', 'marcus-tullius-cicero-inward-or-others', 'adam-smith-happiness', 'jean-paul-sartre-given-or-made', 'pindar-desire', 'ludwig-wittgenstein', 'locke-truth',
-  // West Asia and North Africa
-  'ben-sira-solitude-or-company', 'hillel-the-elder-inward-or-others', 'saadi-happiness', 'rustaveli-self-or-others-first', 'albert-camus-happiness', 'augustine',
-  // Africa south of the Sahara
-  'ashanti-proverbs-ultimate-reality', 'swahili-proverbs-given-or-made', 'sotho-proverbs-solitude-or-company', 'nandi-proverbs-solitude-or-company', 'yoruba-proverbs-given-or-made',
-  // South Asia
-  'kabir-inward-or-others', 'dhammapada-happiness', 'iqbal-meaning', 'mahatma-gandhi-ultimate-reality', 'guru-nanak-ultimate-reality', 'panchatantra-given-or-made', 'the-buddha-given-or-made',
-  // East and South-East Asia
-  'dogen', 'zhuangzi-lasting-self', 'confucius-given-or-made', 'laozi-desire', 'kartini-meaning', 'lu-xun-meaning', 'ho-xuan-huong', 'li-bai-meaning', 'emilio-jacinto-self-or-others-first',
-  // The Pacific
-  'tamasese-efi', 'witi-ihimaera-relationships',
-];
-const byId = Object.fromEntries(cards.map(c => [c.id, c]));
-// A short name for the place each was written or taught, for the pin on the globe.
-const PLACE = {
-  'ralph-waldo-emerson-inward-or-others': 'Concord, Massachusetts', 'william-james-meaning': 'Cambridge, Massachusetts', 'booker-t-washington-happiness': 'Tuskegee, Alabama', 'walt-whitman-lasting-self': 'Brooklyn, New York', 'emma-goldman-desire': 'New York', 'luther-standing-bear-happiness': 'Los Angeles', 'zitkala-sa-ultimate-reality': 'Yankton, South Dakota',
-  'amado-nervo-free-will': 'Mexico City', 'sor-juana-ines-de-la-cruz-happiness': 'Mexico City', 'jose-enrique-rodo-lasting-self': 'Montevideo, Uruguay', 'jose-de-la-luz-y-caballero-self-or-others-first': 'Havana, Cuba',
-  'charlotte-bronte-free-will': 'Haworth, Yorkshire', 'john-donne': 'London', 'william-blake-truth': 'London', 'spinoza-happiness': 'The Hague', 'marcus-aurelius-happiness': 'Carnuntum, on the Danube', 'marcus-tullius-cicero-inward-or-others': 'Tusculum, Italy', 'adam-smith-happiness': 'Glasgow', 'jean-paul-sartre-given-or-made': 'Paris', 'pindar-desire': 'Syracuse, Sicily', 'ludwig-wittgenstein': 'Vienna', 'locke-truth': 'London',
-  'ben-sira-solitude-or-company': 'Jerusalem', 'hillel-the-elder-inward-or-others': 'Jerusalem', 'saadi-happiness': 'Shiraz, Iran', 'rustaveli-self-or-others-first': 'Tbilisi, Georgia', 'albert-camus-happiness': 'Oran, Algeria', augustine: 'Hippo, North Africa',
-  'ashanti-proverbs-ultimate-reality': 'Ashanti, Ghana', 'swahili-proverbs-given-or-made': 'Mombasa, Kenya', 'sotho-proverbs-solitude-or-company': 'Morija, Lesotho', 'nandi-proverbs-solitude-or-company': 'Nandi country, Kenya', 'yoruba-proverbs-given-or-made': 'Yorubaland, Nigeria',
-  'kabir-inward-or-others': 'Varanasi, India', 'dhammapada-happiness': 'Rajgir, India', 'iqbal-meaning': 'Lahore', 'mahatma-gandhi-ultimate-reality': 'Ahmedabad, India', 'guru-nanak-ultimate-reality': 'Kartarpur, Punjab', 'panchatantra-given-or-made': 'Kashmir', 'the-buddha-given-or-made': 'Shravasti, India',
-  dogen: 'Kyoto, Japan', 'zhuangzi-lasting-self': 'Meng, China', 'confucius-given-or-made': 'Qufu, China', 'laozi-desire': 'Henan, China', 'kartini-meaning': 'Jepara, Java', 'lu-xun-meaning': 'Beijing', 'ho-xuan-huong': 'Hanoi', 'li-bai-meaning': 'Anlu, China', 'emilio-jacinto-self-or-others-first': 'Manila',
-  'tamasese-efi': 'Apia, Samoa', 'witi-ihimaera-relationships': 'Auckland',
-};
-const scale = t => t.length < 62 ? 1.16 : t.length < 96 ? 1 : t.length < 126 ? .88 : .78;
-const when = c => c.dateShort.replace(/\s*\(compiled\)/, '');
-// A passage in another language is shown in its own words, with the English under it.
-const hero = HERO.map(id => byId[id]).filter(Boolean).map(c => ({ t: c.excerpt, tr: c.translation ? c.translation.replace(/[;,]$/, '.') : '', lg: c.translation ? c.lang || '' : '', n: c.name, w: `${c.work} · ${when(c)}`, u: c.readUrl, h: `/thinkers/${slugify(c.name)}#${c.id}`, c: `“${c.excerpt}” — ${c.name}, ${c.work} (${c.dateShort}). ${c.readUrl}`, la: c.lat, lo: c.lng, pl: `${PLACE[c.id] || countryOf(c.place)} · ${when(c)}`, k: scale(c.excerpt) }));
-// A question to answer on the spot. For each answer: how many passages say the same, and three of them from different parts of the world.
-const ASK = ['happiness', 'love', 'hope', 'wisdom', 'good-at-heart', 'enough', 'work', 'nature', 'forgiveness', 'meaning', 'free-will', 'given-or-made', 'solitude-or-company', 'relationships', 'inward-or-others', 'self-or-others-first', 'desire', 'truth', 'lasting-self', 'ultimate-reality'];
-const known = new Set(Object.values(LEADS)), weight = Object.fromEntries(thinkers.map(t => [t.name, t.own.length]));
-const fits = c => { const x = (c.translation || c.excerpt).trim(); return c.second === 'agreed' && /^[A-Z“‘"']/.test(x) && x.length >= 40 && x.length <= 170; };
-// Lines that read easily today: no thee and thou, no broken dashes, and ending where a sentence ends.
-const plainly = c => { const x = (c.translation || c.excerpt).trim(); return x.length <= 140 && /[.!?”’"']$/.test(x) && !/\b(hath|thee|thou|thy|thine|ye|doth|saith|unto|shalt)\b|--/i.test(x); };
-const asks = ASK.map(id => questions.find(q => q.id === id)).filter(Boolean).map(q => ({ id: q.id, p: q.plain, total: q.placed.length, steps: q.steps.filter(s => s.tone !== 'none').map(s => {
-  // Voices a visitor is likely to know come first: authors with the most passages here, then a passage chosen to lead its author's page.
-  const pool = q.placed.filter(c => c.score === s.id), good = pool.filter(fits).sort((a, b) => plainly(b) - plainly(a) || (weight[b.name] || 0) - (weight[a.name] || 0) || known.has(b.id) - known.has(a.id)), pick = [];
-  for (const c of good) { if (pick.length >= 3) break; if (!pick.some(x => x.region === c.region || x.name === c.name)) pick.push(c); }
-  for (const c of good) { if (pick.length >= 3) break; if (!pick.some(x => x.name === c.name)) pick.push(c); }
-  return { id: s.id, a: s.plain, tone: s.tone, n: pool.length, v: pick.map(c => ({ t: c.translation || c.excerpt, n: c.name, d: c.dateShort, h: `/thinkers/${slugify(c.name)}#${c.id}` })) };
-}) }));
-const ask0 = asks[0];
-const qIds = JSON.stringify(questions.map(q => q.id));
+import {cards,thinkers,questions} from '../lib/atlas.js';
+const description = `Explore ${cards.length.toLocaleString('en')} passages from ${thinkers.length.toLocaleString('en')} thinkers and texts by place and time. Compare answers to ${questions.length} philosophical questions and trace recorded exchanges.`;
 ---
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<link rel="canonical" href={siteUrl} />
-<title>{title}</title>
-<meta name="description" content={description} />
-<meta property="og:type" content="website" />
-<meta property="og:title" content={title} />
-<meta property="og:description" content={description} />
-<meta property="og:url" content={siteUrl} />
-<meta property="og:image" content={siteUrl + 'og.jpg'} />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:site_name" content="Svapna" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:image" content={siteUrl + 'og.jpg'} />
-<meta name="theme-color" content="#03040a" />
-<link rel="manifest" href="/manifest.webmanifest" />
-<meta name="apple-mobile-web-app-capable" content="yes" />
-<meta name="mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<meta name="apple-mobile-web-app-title" content="Svapna" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<link rel="alternate" type="application/rss+xml" title="Svapna" href="/rss.xml" />
-<script type="application/ld+json" set:html={JSON.stringify(organizationSchema(siteUrl))} />
-<script type="application/ld+json" set:html={JSON.stringify(websiteSchema(siteUrl))} />
-<script is:inline set:html={`var QS=${qIds};`}></script>
-<script is:inline>
-  // Links shared before the questions moved to their own address still arrive at the right place.
-  (function () { var h = location.hash.slice(1); if (h && QS.indexOf(h) >= 0) { location.replace('/world/#' + h); return; }
-    var m = null; try { m = localStorage.getItem('svapna_mode'); } catch (e) {} if (m !== 'light' && m !== 'night') m = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'night'; document.documentElement.dataset.mode = m; })();
-</script>
-<Fonts italic />
-<link rel="stylesheet" href="/home/home.css" />
-<script defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="ZKEB8d2dhWfXicXcGrjg6juT4izbzLaK"></script>
-<script defer src="/track.js"></script>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Svapna — Atlas of Thought</title>
+<meta name="description" content={description}/><link rel="canonical" href="https://svapnaproject.org/"/>
+<link rel="icon" href="/favicon.svg"/><Fonts world italic/>
+<link rel="stylesheet" href="/atlas/atlas.css"/>
+<script type="application/ld+json" set:html={JSON.stringify([organizationSchema('https://svapnaproject.org/'),websiteSchema('https://svapnaproject.org/')])}/>
+<script is:inline>try{document.documentElement.dataset.mode=localStorage.getItem('svapna_mode')||'night'}catch{}</script>
 </head>
 <body>
-<header class="top">
-  <a class="mark" href="/" aria-label="Svapna home">∴ Svapna</a>
-  <nav class="top-right" aria-label="Sections"><a class="wide" href="/questions">Questions</a><a class="wide" href="/quotes">Quotes</a><a class="wide" href="/dream">Dreaming</a><a class="wide" href="/stars">Astrology</a><a id="you-link" href="/you" hidden>Your answers</a><a href="/search">Search</a><button id="mode" type="button">Light</button></nav>
+<header>
+<a href="/" class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/>{[0,60,120].map(a=><ellipse cx="20" cy="20" rx="8" ry="17" transform={`rotate(${a} 20 20)`}/>)}<circle cx="20" cy="20" r="2" fill="currentColor"/></svg>Svapna</a>
+<nav><a class="current" href="/">Atlas</a><button data-act="questions">Questions</button><button data-act="links">Connections</button><button data-act="compare">Compare</button></nav>
+<div class="actions">
+<button id="search" data-act="search" aria-label="Search the archive"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>Search</span></button>
+<button id="mode" aria-label="Toggle light and dark"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg></button>
+<button id="more" popovertarget="menu" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M1 8h22M1 15h22"/></svg></button></div>
 </header>
+<div id="menu" popover>
+<button data-act="questions">Questions</button><button data-act="links">Connections</button><button data-act="compare">Compare regions</button>
+<a href="/you/">Your answers</a><a href="/thinkers/">Thinkers & texts</a><a href="/quotes/">Quote library</a><a href="/dream/">Dreaming</a><a href="/stars/">Astrology</a><a href="/how-it-works/">How we check sources</a><button data-act="guide">Reading the atlas</button>
+</div>
 <main>
-  <section class="hero">
-    <div class="hero-main">
-      <h1 class="kicker">Svapna is a free library of {cards.length.toLocaleString('en')} quotes on life’s big questions, each checked against its source and pinned to the place it comes from.</h1>
-      <figure class="hq">
-        <blockquote id="hq-t" style={`--k:${hero[0].k}`}>“{hero[0].t}”</blockquote>
-        <p class="hq-tr" id="hq-tr" hidden={!hero[0].tr}>{hero[0].tr}</p>
-        <figcaption><a id="hq-n" href={hero[0].h}>{hero[0].n}</a><span id="hq-w">{hero[0].w}</span><span id="hq-p" class="hq-place">{hero[0].pl.split(' · ')[0]}</span></figcaption>
-        <p class="hq-acts"><a id="hq-u" href={hero[0].u} target="_blank" rel="noopener">Checked against its source ↗</a><button id="hq-copy" type="button" data-copy={hero[0].c}>Copy with citation</button><button id="hq-next" type="button">Another quote →</button></p>
-      </figure>
-    </div>
-    <div class="hero-globe" aria-hidden="true"><canvas id="hg"></canvas><span id="hg-label">{hero[0].pl}</span></div>
-    <script is:inline type="application/json" id="hq-pool" set:html={JSON.stringify(hero)}></script>
-    <script is:inline>
-      // A different quote on each visit, chosen before the page is painted.
-      (function () { try { var P = JSON.parse(document.getElementById('hq-pool').textContent), i = Math.floor(Math.random() * P.length);
-        window.__hq = { P: P, i: i, put: function (q) { var t = document.getElementById('hq-t'); t.textContent = '“' + q.t + '”'; t.style.setProperty('--k', q.k); if (q.lg) { t.lang = q.lg; t.setAttribute('translate', 'no'); } else { t.removeAttribute('lang'); t.removeAttribute('translate'); } var r = document.getElementById('hq-tr'); r.textContent = q.tr || ''; r.hidden = !q.tr; var n = document.getElementById('hq-n'); n.textContent = q.n; n.href = q.h; document.getElementById('hq-w').textContent = q.w; document.getElementById('hq-p').textContent = q.pl.split(' · ')[0]; document.getElementById('hq-u').href = q.u; document.getElementById('hq-copy').dataset.copy = q.c; if (window.__globe) window.__globe.to(q.la, q.lo, q.pl); } };
-        window.__hq.put(P[i]); } catch (e) {} })();
-    </script>
-    <div class="hero-find">
-      <form class="hs" action="/search/" method="get" role="search">
-        <input name="q" type="search" placeholder="Search the quotes: a word, a name, a place" aria-label="Search the quotes" /><button type="submit">Search</button>
-      </form>
-      <p class="chips"><span class="sr-only">Quotes on </span>{topics.slice(0, 8).map(t => <a href={`/quotes/${t.slug}`}>{t.name}</a>)}<a class="all" href="/quotes">all {topics.length} topics →</a></p>
-    </div>
-  </section>
-
-  <section class="ask" id="ask" data-total={asks.length}>
-    <p class="eyebrow" id="ask-eyebrow">A question. Pick an answer to see who said the same.</p>
-    <h2 id="ask-q">{ask0.p}</h2>
-    <div class="ask-opts" id="ask-opts">{ask0.steps.map(s => <a class="opt" href={`/questions/${ask0.id}#${s.id}`} data-step={s.id} style={`--c:var(--${s.tone})`}><span class="dot"></span>{s.a}</a>)}</div>
-    <div class="ask-out" id="ask-out" hidden aria-live="polite">
-      <div class="ask-bar" id="ask-bar" aria-hidden="true"></div>
-      <p class="ask-n" id="ask-n"></p>
-      <div class="ask-voices" id="ask-voices"></div>
-      <p class="ask-go"><a class="go" id="ask-world" href="/world">See everyone on the globe →</a><a class="go" id="ask-all" href="/questions">Read every answer →</a><button class="go" id="ask-next" type="button">Another question →</button></p>
-    </div>
-    <script is:inline type="application/json" id="ask-data" set:html={JSON.stringify(asks)}></script>
-  </section>
-
-  <section class="rooms" aria-label="The three sections">
-    <div class="stage">
-      <canvas id="doors-gl" aria-hidden="true"></canvas>
-      <div class="doors">
-        <a class="door" id="door-q" href="/world" data-total={questions.length} data-pirsch-event="door_questions">
-          <span class="small">What people have thought</span>
-          <span class="big">The big questions</span>
-          <span class="sub">{cards.length.toLocaleString('en')} quotes on {HOW_MANY} questions, from four thousand years, shown on a globe where each was written.</span>
-          <span class="go" id="door-q-go">Answer a question →</span>
-        </a>
-        <a class="door" id="door-d" href="/dream" data-depths={JSON.stringify(Object.fromEntries(depths.map(d => [d[0], d[1]])))} data-pirsch-event="door_night">
-          <span class="small">What people have dreamed</span>
-          <span class="big">Dreaming</span>
-          <span class="sub">A history of dreaming told as one night, from the Upanishads to the sleep laboratory.</span>
-          <span class="go" id="door-d-go">Read the night →</span>
-        </a>
-        <a class="door" id="door-s" href="/stars" data-pirsch-event="door_stars">
-          <span class="small">What people have read in the stars</span>
-          <span class="big">Astrology</span>
-          <span class="sub">Your birthday in five traditions, the history of astrology, and how horoscopes are written.</span>
-          <span class="go">See your signs →</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <nav class="art-strip" aria-label="Questions, in pictures">
-    {questions.slice(0, 6).map(q => art[`q/${q.id}`] && <a href={`/questions/${q.id}`}><img src={`/art/${art[`q/${q.id}`].file}-320.webp`} alt="" width="480" height="360" loading="lazy" decoding="async" style={`background:${art[`q/${q.id}`].bg}${art[`q/${q.id}`].focus ? `;object-position:${art[`q/${q.id}`].focus}` : ''}`} /><span>{q.plain}</span></a>)}
-    <a class="art-strip-all" href="/questions">All {questions.length} questions, in pictures →</a>
-  </nav>
-  <div class="below">
-    <section>
-      <h2>The big questions</h2>
-      <p>Each one answered by thinkers, scriptures and traditions on every continent, in their own words.</p>
-      <ol>{questions.map(q => <li><a href={`/questions/${q.id}`}>{q.plain}<span>{q.placed.length}</span></a></li>)}</ol>
-    </section>
-    <section>
-      <h2>Quotes by topic</h2>
-      <p>Each one checked against its source, with a citation to copy.</p>
-      <ul>{topics.slice(0, 8).map(t => <li><a href={`/quotes/${t.slug}`}>{t.name.charAt(0).toUpperCase() + t.name.slice(1)}<span>{t.passages.length}</span></a></li>)}<li><a href="/quotes">All {topics.length} topics</a></li><li><a href="/thinkers">All {thinkers.length.toLocaleString('en')} thinkers and texts</a></li></ul>
-      <h2 style="margin-top:44px">Words for an occasion</h2>
-      <ul>{occasions.map(o => <li><a href={`/quotes/for/${o.slug}`}>{o.short}<span>{o.passages.length}</span></a></li>)}</ul>
-    </section>
-    <section>
-      <h2>Dreaming</h2>
-      <p>What people have found at each depth of sleep, over three and a half thousand years.</p>
-      <ol>{depths.map(d => <li><a href={`/dream#${d[0]}`}>{d[1]}<span>{d[2]}</span></a></li>)}</ol>
-      <ul style="margin-top:26px">
-        <li><a href="/dream/lessons">Every lesson, by unit<span>{lessons}</span></a></li>
-        <li><a href="/glossary">The glossary</a></li>
-        <li><a href="/library">The library</a></li>
-      </ul>
-    </section>
-    <section>
-      <h2>Astrology</h2>
-      <p>Where it came from, how it differs around the world, and how today’s horoscopes are made.</p>
-      <ul>
-        <li><a href="/stars/your-signs">Your birthday in five traditions</a></li>
-        <li><a href="/stars/history">The history, from Babylon to the apps</a></li>
-        <li><a href="/stars/traditions">Astrology around the world</a></li>
-        <li><a href="/stars/horoscopes">How horoscopes are made</a></li>
-      </ul>
-      <h2 style="margin-top:44px">About</h2>
-      <ul>
-        <li><a href="/how-it-works">How every quote is checked</a></li>
-        <li><a href="/support">Who makes it, and how it is paid for</a></li>
-      </ul>
-    </section>
-  </div>
+<section id="scene" aria-label="Explore the globe">
+<div id="sphere"><canvas id="earth"></canvas><canvas id="flat"></canvas></div>
+<canvas id="pins" aria-label="Drag to rotate. Select a point to read its passages."></canvas>
+<div id="labels"></div>
+<div class="tools">
+<button data-act="guide" aria-label="Reading the atlas" title="Reading the atlas">i</button>
+<button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button>
+<button id="reset" aria-label="Recenter globe" title="Recenter globe"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5m0 12v5M1 12h5m12 0h5"/></svg></button>
+</div>
+<div id="legend"></div>
+</section>
+<aside>
+<h1>Atlas of Thought</h1>
+<div id="date">450 <em>BCE</em></div>
+<div id="stats">Loading passages…</div>
+<div class="filters"><select id="topic" aria-label="Question"></select><select id="region" aria-label="Region"></select></div>
+<div id="selection"></div>
+<div class="listhead"><span>Voices in view</span><button id="all" data-act="voices">View all ↗</button></div>
+<div id="voices"></div>
+</aside>
 </main>
-<footer class="foot">
-  <p><a href="/world">The world</a><a href="/questions">Questions</a><a href="/quotes">Quotes</a><a href="/thinkers">Thinkers</a><a href="/circles">Circles</a><a href="/dream">Dreaming</a><a href="/stars">Astrology</a><a href="/you">Your answers</a><a href="/search">Search</a></p>
-  <p><a href="/how-it-works">How it works</a><a href="/community">Community</a><a href="/letter">The letter</a><a href="/support">Support Svapna</a><a href="/about/privacy">Privacy</a><a href="/about/terms">Terms</a></p>
-  <p><span class="fine">Quotes are checked word for word against the linked source. Where a passage sits on a scale has been read twice, independently, by machine; no human editor has reviewed it yet.</span></p>
+<footer>
+<div class="playback"><button id="play" aria-label="Play timeline"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 3L21 12 6 21Z"/></svg></button>
+<select id="span" aria-label="Period width"><option value="20">20 years</option><option value="100" selected>100 years</option><option value="500">500 years</option><option value="all">All time</option></select></div>
+<div id="track"><canvas id="bars"></canvas><div id="cursor"><b></b></div><input id="time" aria-label="Center year" type="range" min="-2500" max="2025" value="-450"/><div id="ticks"></div></div>
 </footer>
-<script is:inline type="application/json" id="lights" set:html={JSON.stringify(lights)}></script>
-<script is:inline defer src="/doors/doors.js"></script>
-<script is:inline defer src="/home/home.js"></script>
-<script is:inline defer src="/home/globe.js"></script>
-</body>
-</html>
+<dialog id="panel"><div class="paneltop"><button id="back">← Back</button><button id="close" aria-label="Close">×</button></div><article></article></dialog>
+<noscript>{description} <a href="/questions/">Browse questions</a> · <a href="/thinkers/">Browse thinkers</a></noscript>
+<script is:inline defer src="/globe-of-thought/d3.min.js"></script><script is:inline defer src="/globe-of-thought/land.js"></script>
+<script is:inline defer src="/atlas/globe.js"></script><script is:inline defer src="/atlas/app.js"></script>
+</body></html>
