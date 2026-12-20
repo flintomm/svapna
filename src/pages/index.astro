@@ -14,6 +14,8 @@ const description = `Explore ${cards.length.toLocaleString('en')} passages from 
 <link rel="stylesheet" href="/atlas/atlas.css"/>
 <script type="application/ld+json" set:html={JSON.stringify([organizationSchema('https://svapnaproject.org/'),websiteSchema('https://svapnaproject.org/')])}/>
 <script is:inline>try{document.documentElement.dataset.mode=localStorage.getItem('svapna_mode')||'night'}catch{}</script>
+<script is:inline defer src="https://api.pirsch.io/pa.js" id="pianjs" data-code="ZKEB8d2dhWfXicXcGrjg6juT4izbzLaK"></script>
+<script is:inline defer src="/track.js"></script>
 </head>
 <body>
 <header>
@@ -59,4 +61,18 @@ const description = `Explore ${cards.length.toLocaleString('en')} passages from 
 <noscript>{description} <a href="/questions/">Browse questions</a> · <a href="/thinkers/">Browse thinkers</a></noscript>
 <script is:inline defer src="/globe-of-thought/d3.min.js"></script><script is:inline defer src="/globe-of-thought/land.js"></script>
 <script is:inline defer src="/atlas/globe.js"></script><script is:inline defer src="/atlas/app.js"></script>
+<script is:inline>
+  // Use the existing once-per-page event names. Never pass the control value or passage ID.
+  document.addEventListener('click', function (event) {
+    const action = event.target.closest('[data-act]')?.dataset.act?.split(':')[0];
+    if (action === 'read') window.svapnaEvent?.('passage_details');
+    if (action === 'voices') window.svapnaEvent?.('list_opened');
+    if (action === 'copy') window.svapnaEvent?.('citation_copied');
+  });
+  document.addEventListener('input', function (event) {
+    const field = event.target;
+    if (['query', 'terms'].includes(field.id) && field.value.trim().length >= 3) window.svapnaEvent?.('searched');
+    if (['time', 'span', 'topic', 'region', 'compareQ', 'landQ'].includes(field.id)) window.svapnaEvent?.('filter_used');
+  });
+</script>
 </body></html>
