@@ -1,4 +1,5 @@
 ---
+import SiteHeader from '../components/SiteHeader.astro';
 import Fonts from '../components/Fonts.astro';
 // The reading layout: the new look for pages meant to be read and found by search.
 import { organizationSchema, breadcrumbSchema, buildCrumbs } from '../lib/seo.js';
@@ -48,10 +49,8 @@ const canonical = siteUrl.replace(/\/$/, '') + path;
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
-<header class="top">
-  <a class="mark" href="/"><svg width="30" height="30" viewBox="0 0 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="20" cy="20" r="17"/>{[0,60,120].map(a=><ellipse cx="20" cy="20" rx="8" ry="17" transform={`rotate(${a} 20 20)`}/>)}<circle cx="20" cy="20" r="2" fill="currentColor"/></svg>Svapna</a>
-  <nav><a href="/" class="wide-only">Atlas</a><a href="/questions">Questions</a><a href="/thinkers">Thinkers</a><a href="/dream">Dreaming</a><a href="/you">You</a><a href="/search" class="wide-only">Search</a><button id="big-top" type="button" aria-label="A+ larger text" title="Larger text">A+</button><button id="mode" type="button">Mode</button></nav>
-</header>
+<SiteHeader variant="read" />
+
 <p class="what" id="what">{path.startsWith('/stars') ? 'New here? This is the astrology section of Svapna, a free library on life’s big questions, dreaming and the stars.' : /^\/(dream|curriculum|glossary|library|history)/.test(path) ? 'New here? This is the dreaming section of Svapna, a free library on life’s big questions, dreaming and the stars.' : 'New here? Svapna is an atlas of philosophical questions, texts and places.'} <a href="/">Explore the atlas →</a></p>
 <script is:inline>
   // Shown on a first visit only: a line saying what this site is, for someone arriving from a search.

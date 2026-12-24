@@ -6,14 +6,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px 'Inter Tight',sans
 button,select,input,a{color:inherit;font:inherit;background:none;border:none;padding:0;cursor:pointer;transition:color .18s,background .18s}
 a{text-decoration:none}button:hover,a:hover,select:hover{color:var(--accent)}button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--accent)}
 svg{height:21px;width:21px;fill:none;stroke:currentColor;stroke-width:1.5}
-header,footer,nav,.actions,.brand,#search,.listhead,.playback,.row,.paneltop,.filters{display:flex;align-items:center}
+footer,.listhead,.playback,.row,.paneltop,.filters{display:flex;align-items:center}
 header,footer{padding:0 var(--edge);justify-content:space-between;border-bottom:1px solid var(--hair);z-index:2;background:var(--bg)}
 .brand{font:36px var(--serif);gap:11px;letter-spacing:-1px}.brand svg{color:var(--accent);width:39px;height:39px;stroke-width:1.1}
-nav{height:100%;gap:clamp(22px,3vw,65px);color:var(--quiet)}.current{height:100%;display:grid;align-items:center;border-bottom:2px solid var(--accent);color:var(--accent)}
-.actions{gap:24px}.actions button{display:flex;align-items:center;gap:9px}#search{padding-right:24px;border-right:1px solid var(--hair)}
-#more{anchor-name:--more}#menu{position:fixed;inset:68px var(--edge) auto auto;margin:0;background:var(--paper);border:1px solid var(--hair);padding:12px;width:235px;color:var(--ink);box-shadow:0 20px 70px #0005;max-height:80vh;overflow:auto}
-@supports(top:anchor(bottom)){#menu{position-anchor:--more;top:calc(anchor(bottom) + 16px);right:anchor(right)}}
-#menu>*{display:block;text-align:left;padding:10px;width:100%}
 main{position:relative;overflow:hidden;isolation:isolate}
 #scene{position:absolute;inset:0 0 0 26%;overflow:hidden;touch-action:none}
 #sphere{position:absolute;border-radius:100%;box-shadow:0 0 1px 1px #b6e6f68c,0 0 24px #78c0f534,0 0 100px #518daf21;overflow:hidden}

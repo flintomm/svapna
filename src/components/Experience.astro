@@ -1,4 +1,5 @@
 ---
+import SiteHeader from '../components/SiteHeader.astro';
 import Fonts from './Fonts.astro';
 // The Svapna experience: a question, the world lit by everyone who answered it, and their words one at a time.
 // Used as the home page and, unlisted, at /next for comparing looks.
@@ -61,15 +62,8 @@ const sample = atlas.questions.map(q => ({ id: q.id, q: q.question, cards: atlas
 <canvas id="w3" aria-hidden="true"></canvas>
 <canvas id="world" aria-label="The world, lit where people answered"></canvas>
 
-<header class="top">
-  <a class="mark" href="/" aria-label="Svapna home">∴ Svapna</a>
-  <div class="top-right">
-    <button id="mode" class="mono" type="button">Dark</button>
-    <button id="open-menu" class="mono" type="button">Menu</button>
-    <a class="mono" href="/dream">Dreaming</a>
-    <a class="mono" id="you-link" href="/you">Your answers</a>
-  </div>
-</header>
+<SiteHeader variant="world" />
+
 
 <main id="stage" aria-live="polite">
   <section id="ask" class="scene">

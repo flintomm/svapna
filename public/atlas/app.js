@@ -206,7 +206,7 @@ function start({records,people,edges,prompts,regions}){
  document.addEventListener('click',async e=>{
   const b=e.target.closest('[data-act]');if(!b)return;
   const a=b.dataset.act,[kind,id,value]=a.split(':');
-  if($('menu').matches(':popover-open'))$('menu').hidePopover();
+  $('menu').hidePopover?.();
   if(kind==='land'){
    try{await getCrop();open('land:'+($('compareQ')?.value||''))}catch{b.textContent='Could not load estimates. Retry →'}return
   }

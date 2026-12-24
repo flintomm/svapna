@@ -1,0 +1,95 @@
+---
+const { variant = 'read' } = Astro.props;
+const atlas = variant === 'atlas', world = variant === 'world', dream = variant === 'dream';
+const path = Astro.url.pathname.replace(/\/$/,'') || '/';
+const menu = atlas ? 'menu' : 'site-directory';
+const kids = 'https://kids.svapnaproject.org/';
+const primary = [['/','Atlas'],['/questions','Questions'],['/thinkers','Thinkers'],['/quotes','Quotes']];
+const groups = [
+  ['Explore', [...primary, ['/world','Question globe'],['/you','Your answers'],['/circles','Circles of thinkers']]],
+  ['Read', [[kids,'Svapna Kids'],['/dream','Dreaming'],['/stars','Astrology'],['/library','Library'],['/curriculum','Lessons'],['/glossary','Glossary']]],
+  ['Project', [['/how-it-works','How sources are checked'],['/data','Open data'],['/about/contact','Contact'],['/about/privacy','Privacy']]]
+] as const;
+const current = (url:string) => path===url ? 'page' : url!=='/' && path.startsWith(url+'/') ? 'location' : undefined;
+---
+<header class:list={['sv-head',{top:!atlas}]} data-header={variant}>
+  <a class="sv-home" href="/" aria-label="Svapna home"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/>{[0,60,120].map(a=><ellipse cx="20" cy="20" rx="8" ry="17" transform={`rotate(${a} 20 20)`}/>)}<circle cx="20" cy="20" r="2" fill="currentColor"/></svg>Svapna</a>
+  <nav class="sv-links" aria-label="Primary">
+    {primary.map(([url,name])=><a href={url} aria-current={current(url)}>{name}</a>)}
+    {!atlas && <a href="/dream" aria-current={current('/dream')}>Dreaming</a>}
+    {atlas && <><button data-act="links">Connections</button><button data-act="compare">Compare</button></>}
+  </nav>
+  <div class="sv-actions">
+    {world && <button id="open-menu">Topics</button>}
+    {dream && <button id="open-dates">By date</button>}
+    <a class="sv-kids" href={kids} data-kids aria-label="Svapna Kids">Kids <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10"/></svg></a>
+    {atlas ? <button data-act="search" aria-label="Search the archive" class="sv-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button> :
+    <a href="/search" class="sv-search" aria-label="Search the archive" aria-current={current('/search')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></a>}
+    <button class="sv-trigger" popovertarget={menu} aria-controls={menu}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8h20M2 16h20"/></svg>Menu</button>
+  </div>
+  <div id={menu} class="sv-panel" popover="auto" role="navigation" aria-label="Site directory">
+    <div class="sv-tools">
+      <button id="mode" aria-label="Toggle light and dark">Theme</button>
+      {variant==='read' && <button id="big-top" aria-label="Larger text">A+</button>}
+      {dream && <button data-tilt hidden>Tilt</button>}
+      <button class="sv-close" popovertarget={menu} popovertargetaction="hide" aria-label="Close menu">Close ×</button>
+    </div>
+    {atlas && <div class="sv-local"><button data-act="questions">Answer a question</button><button data-act="links">Connections</button><button data-act="compare">Compare regions</button><button data-act="guide">Atlas guide</button></div>}
+    <div class="sv-groups">
+      {groups.map(([label,items])=><div><strong>{label}</strong>{items.map(([url,name])=><a href={url} data-kids={url===kids?'yes':undefined} id={world&&url==='/you'?'you-link':undefined} aria-current={current(url)}>{name}</a>)}</div>)}
+    </div>
+  </div>
+</header>
+<script is:inline>
+  (function(){
+    const header=document.querySelector('.sv-head'), panel=header.querySelector('.sv-panel');
+    const trigger=header.querySelector('.sv-trigger');
+    header.addEventListener('click',function(e){
+      if(e.target.closest('[data-kids]')) window.svapnaEvent?.('kids_opened');
+    });
+    if (!('showPopover' in panel)) {
+      panel.hidden=true;
+      const toggle=open=>{panel.hidden=!open;trigger.setAttribute('aria-expanded',String(open))};
+      trigger.onclick=()=>toggle(panel.hidden);
+      panel.querySelector('.sv-close').onclick=()=>toggle(false);
+      document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){toggle(false);trigger.focus()}});
+      document.addEventListener('click',e=>{if(!header.contains(e.target)||e.target.closest('[data-act]'))toggle(false)});
+    }
+  })();
+</script>
+<style is:global>
+.sv-head.sv-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:12px;padding:0 clamp(18px,3.6vw,72px);height:100%;max-height:76px;font:500 15px/1.25 'Inter Tight',system-ui,sans-serif;--sv-gold:#edc384;--sv-line:#ffffff2b;--sv-paper:#101a21;--sv-type:#f8f4e9}
+html[data-mode=light] .sv-head,body.light-now .sv-head{--sv-gold:#865018;--sv-line:#172b3630;--sv-paper:#fffaf2;--sv-type:#182b35}
+.sv-head.top{height:68px}
+.sv-head :is(a,button){display:inline-flex;align-items:center;justify-content:center;min-height:44px;color:inherit;font:inherit;text-decoration:none;background:none;border:0;padding:0;cursor:pointer;letter-spacing:normal;white-space:nowrap;opacity:1}
+.sv-head [hidden]{display:none!important}
+.sv-head .sv-home{gap:9px;font:34px/1 'Instrument Serif',Georgia,serif;letter-spacing:-.025em}
+.sv-head svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6}
+.sv-head .sv-home svg{width:34px;height:34px;stroke-width:1.1;color:var(--sv-gold)}
+.sv-head nav.sv-links,.sv-actions,.sv-tools{display:flex;align-items:center;gap:clamp(16px,2vw,32px);height:100%;font-size:inherit}
+.sv-head nav.sv-links>*{height:100%;padding:0;opacity:.88}
+.sv-head nav.sv-links [aria-current]{box-shadow:inset 0 -2px;opacity:1}
+.sv-head :is(a,button):hover,.sv-head [aria-current],.sv-head .sv-kids{color:var(--sv-gold)}
+.sv-head :focus-visible{outline:2px solid currentColor;outline-offset:-2px}
+.sv-head .sv-actions{gap:12px}
+.sv-head .sv-search{width:44px}.sv-head .sv-kids svg{width:13px;height:13px}.sv-head .sv-panel [data-kids]{color:var(--sv-gold)}
+.sv-head .sv-kids,.sv-head .sv-trigger{gap:6px;min-width:44px}
+.sv-head .sv-trigger{padding-left:17px;position:relative}
+.sv-trigger:before{content:'';position:absolute;left:0;height:20px;border-left:1px solid var(--sv-line)}
+.sv-head .sv-panel.sv-panel{box-sizing:border-box;position:fixed;inset:66px clamp(12px,3.6vw,72px) auto auto;margin:0;width:min(532px,100vw - 24px);max-height:calc(100dvh - 86px);overflow:auto;overscroll-behavior:contain;padding:10px 22px 18px;border:1px solid var(--sv-line);background:var(--sv-paper);color:var(--sv-type);border-radius:12px;box-shadow:0 22px 70px #0004;z-index:100;font:500 15px/1.3 'Inter Tight',system-ui,sans-serif}
+.sv-head .sv-panel.sv-panel>div{display:flex;gap:16px;padding:0;text-align:left;height:auto}
+.sv-head .sv-panel.sv-panel .sv-groups,.sv-head .sv-panel.sv-panel .sv-local{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;border-top:1px solid var(--sv-line);padding-top:10px}
+.sv-head .sv-panel.sv-panel .sv-local{padding:6px 0}
+.sv-groups>div:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;column-gap:18px}
+.sv-panel strong{display:block;grid-column:1/-1;color:var(--sv-gold);text-transform:uppercase;font:11px/1.4 system-ui;letter-spacing:.14em;margin:10px 0 6px}
+.sv-head .sv-panel :is(a,button){justify-content:flex-start;min-height:40px;white-space:normal;text-align:left}
+.sv-head .sv-panel a{display:flex}
+.sv-head .sv-panel .sv-close{margin-left:auto}
+.sv-panel [aria-current]::before{content:'•';margin-right:6px}
+.sv-panel::backdrop{background:#04090d40}
+@media(max-width:1020px){.sv-head nav.sv-links{display:none}}
+@media(max-width:760px){.sv-head.sv-head{font-size:14px;padding:0 14px;gap:6px;max-height:58px}.sv-head .sv-home{font-size:29px;gap:6px}.sv-head .sv-home svg{width:27px;height:27px}.sv-head .sv-actions{gap:6px}.sv-head .sv-trigger{padding-left:9px}.sv-head .sv-panel.sv-panel{top:56px;padding:6px 16px 12px;max-height:calc(100dvh - 68px);font-size:14px}}
+@media(max-width:410px){.sv-head:is([data-header=world],[data-header=dream]) .sv-home svg{display:none}.sv-head .sv-actions{gap:3px}.sv-head .sv-trigger svg{display:none}}
+@media(max-width:350px){.sv-head.sv-head{padding:0 8px;font-size:13px}.sv-head .sv-home{font-size:24px}}
+@media print{.sv-head.sv-head{display:none}}
+</style>

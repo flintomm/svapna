@@ -1,4 +1,5 @@
 ---
+import SiteHeader from '../components/SiteHeader.astro';
 import Fonts from '../components/Fonts.astro';
 import { organizationSchema, websiteSchema } from '../lib/seo.js';
 import {cards,thinkers,questions} from '../lib/atlas.js';
@@ -18,18 +19,7 @@ const description = `Explore ${cards.length.toLocaleString('en')} passages from 
 <script is:inline defer src="/track.js"></script>
 </head>
 <body>
-<header>
-<a href="/" class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/>{[0,60,120].map(a=><ellipse cx="20" cy="20" rx="8" ry="17" transform={`rotate(${a} 20 20)`}/>)}<circle cx="20" cy="20" r="2" fill="currentColor"/></svg>Svapna</a>
-<nav><a class="current" href="/">Atlas</a><button data-act="questions">Questions</button><button data-act="links">Connections</button><button data-act="compare">Compare</button></nav>
-<div class="actions">
-<button id="search" data-act="search" aria-label="Search the archive"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><span>Search</span></button>
-<button id="mode" aria-label="Toggle light and dark"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"/></svg></button>
-<button id="more" popovertarget="menu" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M1 8h22M1 15h22"/></svg></button></div>
-</header>
-<div id="menu" popover>
-<button data-act="questions">Questions</button><button data-act="links">Connections</button><button data-act="compare">Compare regions</button>
-<a href="/you/">Your answers</a><a href="/thinkers/">Thinkers & texts</a><a href="/quotes/">Quote library</a><a href="/dream/">Dreaming</a><a href="/stars/">Astrology</a><a href="/how-it-works/">How we check sources</a><button data-act="guide">Reading the atlas</button>
-</div>
+<SiteHeader variant="atlas" />
 <main>
 <section id="scene" aria-label="Explore the globe">
 <div id="sphere"><canvas id="earth"></canvas><canvas id="flat"></canvas></div>
